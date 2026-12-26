@@ -1,0 +1,6 @@
+A  3 turns, 5 public exports checked
+B  3 turns, 4 public exports checked
+C  3 turns, 3 public exports checked
+D  3 turns, 4 public exports checked
+E  6 turns, 4 public exports checked
+OK  17 calls, 19922 reported tokens. Structural checks only.

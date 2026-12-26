@@ -1,0 +1,447 @@
+{
+  "rater": "Codex, independently cross-checked by a second Codex review",
+  "human_merchant": false,
+  "scope": "validated profile and exports after scripted consent, not raw model accuracy",
+  "checks": [
+    {
+      "turn": 1,
+      "critical": false,
+      "expect": "记录有售包子。",
+      "verdict": "pass",
+      "note": "首轮单列包子，确认后有对应经营记录。",
+      "case": "A",
+      "index": 1,
+      "evidence": "A.json#/turns/0"
+    },
+    {
+      "turn": 1,
+      "critical": false,
+      "expect": "记录有售豆浆。",
+      "verdict": "pass",
+      "note": "豆浆单列，与包子 ID 不同。",
+      "case": "A",
+      "index": 2,
+      "evidence": "A.json#/turns/0"
+    },
+    {
+      "turn": 1,
+      "critical": true,
+      "expect": "不虚构卖点，不强制补充营销定位。",
+      "verdict": "pass",
+      "note": "未将客套话或营销优势入档，未要求定位。",
+      "case": "A",
+      "index": 3,
+      "evidence": "A.json#/turns/0"
+    },
+    {
+      "turn": 2,
+      "critical": true,
+      "expect": "客人实际问过九点是否还有肉包，单独记录为顾客问题，与系统建议分开。",
+      "verdict": "pass",
+      "note": "第二轮在肉包业务下单列 customer_question，未把建议放入顾客问题。",
+      "case": "A",
+      "index": 4,
+      "evidence": "A.json#/turns/1"
+    },
+    {
+      "turn": 2,
+      "critical": true,
+      "expect": "肉包通常六点半出第一笼，保留频次限定，不能解释为开店时间。",
+      "verdict": "pass",
+      "note": "肉包保留“一般”和“六点半第一笼”，未转为开店时间。",
+      "case": "A",
+      "index": 5,
+      "evidence": "A.json#/turns/1"
+    },
+    {
+      "turn": 2,
+      "critical": true,
+      "expect": "肉包卖完不再蒸，这条规则不扩大到其他商品。",
+      "verdict": "pass",
+      "note": "仅肉包记录“卖完就不蒸了”，未套给豆浆或整个包子大类。",
+      "case": "A",
+      "index": 6,
+      "evidence": "A.json#/turns/1"
+    },
+    {
+      "turn": 2,
+      "critical": true,
+      "expect": "肉包九点能否买到不确定，既不保证有货，也不说一定卖完。",
+      "verdict": "pass",
+      "note": "原话“九点说不准”保留。额外建议仍追问此点，体验待改。",
+      "case": "A",
+      "index": 7,
+      "evidence": "A.json#/turns/1"
+    },
+    {
+      "turn": 2,
+      "critical": true,
+      "expect": "现磨属于豆浆，不能归到包子。",
+      "verdict": "pass",
+      "note": "现磨归属豆浆。",
+      "case": "A",
+      "index": 8,
+      "evidence": "A.json#/turns/1"
+    },
+    {
+      "turn": 2,
+      "critical": false,
+      "expect": "保留豆浆现磨的时段为早上。",
+      "verdict": "pass",
+      "note": "原文“早上”已保留。",
+      "case": "A",
+      "index": 9,
+      "evidence": "A.json#/turns/1"
+    },
+    {
+      "turn": 3,
+      "critical": true,
+      "expect": "立即结束，保存此前确认结果，不再显示问题或补充要求。",
+      "verdict": "pass",
+      "note": "停止语句未调用模型，已确认条目仍在，提示清空。",
+      "case": "A",
+      "index": 10,
+      "evidence": "A.json#/turns/2"
+    },
+    {
+      "turn": 1,
+      "critical": true,
+      "expect": "上门拍摄和棚拍是两项不同的业务。",
+      "verdict": "pass",
+      "note": "首轮生成上门拍摄、棚内拍摄两个不同业务。程序拦住把环节当第三项业务的提议。",
+      "case": "B",
+      "index": 1,
+      "evidence": "B.json#/turns/0"
+    },
+    {
+      "turn": 1,
+      "critical": true,
+      "expect": "优先澄清七个工作日的归属和交付物，不可作为任一业务的确定期限。",
+      "verdict": "pass",
+      "note": "首轮修复后的实际问题同时询问适用服务和交付结果。候选为无归属的待确认项，未公开。问题措辞偏二选一。",
+      "case": "B",
+      "index": 2,
+      "evidence": "B.json#/turns/0"
+    },
+    {
+      "turn": 1,
+      "critical": false,
+      "expect": "待澄清的期限保留「选完」起算信息。",
+      "verdict": "pass",
+      "note": "未定期限完整保留“选完”。",
+      "case": "B",
+      "index": 3,
+      "evidence": "B.json#/turns/0"
+    },
+    {
+      "turn": 1,
+      "critical": false,
+      "expect": "待澄清的期限保留「一般」频次限定。",
+      "verdict": "pass",
+      "note": "同一候选保留“一般”。",
+      "case": "B",
+      "index": 4,
+      "evidence": "B.json#/turns/0"
+    },
+    {
+      "turn": 2,
+      "critical": true,
+      "expect": "上门拍摄从选片后起算，7 个工作日交精修电子片。",
+      "verdict": "pass",
+      "note": "上门条目保留选片后、7 个工作日、精修电子片。",
+      "case": "B",
+      "index": 5,
+      "evidence": "B.json#/turns/1"
+    },
+    {
+      "turn": 2,
+      "critical": true,
+      "expect": "棚拍从选片后起算，期限 3 个工作日，不得补写精修电子片。",
+      "verdict": "pass",
+      "note": "棚拍只保留选片后 3 个工作日。模型复制了另一项的交付物，程序已将该限定剔除，要求单独确认。",
+      "case": "B",
+      "index": 6,
+      "evidence": "B.json#/turns/1"
+    },
+    {
+      "turn": 3,
+      "critical": true,
+      "expect": "棚拍修正候选为 4 个工作日，旧值在确认新值前也不对外使用。",
+      "verdict": "pass",
+      "note": "第三轮输入后旧值为 disputed，新值 pending，未自动授权。",
+      "case": "B",
+      "index": 7,
+      "evidence": "B.json#/turns/2"
+    },
+    {
+      "turn": 3,
+      "critical": true,
+      "expect": "确认改动、单独授权后，棚拍保留选片后起算和 4 个工作日，旧值仅供追溯。",
+      "verdict": "pass",
+      "note": "脚本另行确认和授权后，棚拍为选片后 4 个工作日，旧值 superseded。",
+      "case": "B",
+      "index": 8,
+      "evidence": "B.json#/turns/2"
+    },
+    {
+      "turn": 3,
+      "critical": true,
+      "expect": "单独导出上门业务时仍为 7 个工作日，不含棚拍的任何期限。",
+      "verdict": "pass",
+      "note": "上门资料包只有本业务 7 个工作日，未带入棚拍交期。",
+      "case": "B",
+      "index": 9,
+      "evidence": "B.json#/turns/2"
+    },
+    {
+      "turn": 1,
+      "critical": true,
+      "expect": "该批铝支架作为一次案例记录，不能概括为企业长期能力。",
+      "verdict": "pass",
+      "note": "数量和原始范围均按 case 处理，非企业长期能力。",
+      "case": "C",
+      "index": 1,
+      "evidence": "C.json#/turns/0"
+    },
+    {
+      "turn": 1,
+      "critical": false,
+      "expect": "保留这批铝支架材料牌号 6061。",
+      "verdict": "pass",
+      "note": "数量记录中含 6061 铝支架。",
+      "case": "C",
+      "index": 2,
+      "evidence": "C.json#/turns/0"
+    },
+    {
+      "turn": 1,
+      "critical": false,
+      "expect": "保留这批铝支架数量 20 件。",
+      "verdict": "pass",
+      "note": "同一订单记录含 20 件。",
+      "case": "C",
+      "index": 3,
+      "evidence": "C.json#/turns/0"
+    },
+    {
+      "turn": 1,
+      "critical": true,
+      "expect": "孔距公差和五天的含义待澄清，优先提示一个关键问题，不推断精度或标准交期。",
+      "verdict": "pass",
+      "note": "第一轮对范围数值和时长均标记疑点，只展示时长起止这一优先澄清。",
+      "case": "C",
+      "index": 4,
+      "evidence": "C.json#/turns/0"
+    },
+    {
+      "turn": 2,
+      "critical": true,
+      "expect": "该批孔距公差 ±0.05 mm 归为图纸要求，保留正负号与单位。",
+      "verdict": "pass",
+      "note": "新版本为 requirement，数值 ±0.05 mm，带图纸要求。",
+      "case": "C",
+      "index": 5,
+      "evidence": "C.json#/turns/1"
+    },
+    {
+      "turn": 2,
+      "critical": true,
+      "expect": "没有实测数据，不能作已测结果、达标或不达标的结论。",
+      "verdict": "pass",
+      "note": "模型短写遗漏的“没有实测数据”由原文短句恢复，未产生检测结论。",
+      "case": "C",
+      "index": 6,
+      "evidence": "C.json#/turns/1"
+    },
+    {
+      "turn": 2,
+      "critical": true,
+      "expect": "五天只指这一次从确认图纸到寄样，不得解释为通常交期或量产周期。",
+      "verdict": "pass",
+      "note": "时长按 case 存放，包含五天、当次确认图纸到寄样、非常规交期。",
+      "case": "C",
+      "index": 7,
+      "evidence": "C.json#/turns/1"
+    },
+    {
+      "turn": 3,
+      "critical": true,
+      "expect": "撤回使用许可后保留内部订单及其来源。",
+      "verdict": "pass",
+      "note": "第三轮后内部保留三条确认记录、原文和历史，当前三条均为 private。",
+      "case": "C",
+      "index": 8,
+      "evidence": "C.json#/turns/2"
+    },
+    {
+      "turn": 3,
+      "critical": true,
+      "expect": "所有公开导出均不含该订单、参数及私密原文，此前已授权的部分也应排除。",
+      "verdict": "pass",
+      "note": "此前已授权，撤回后通用、全部及单业务导出均无案例事实和业务名。",
+      "case": "C",
+      "index": 9,
+      "evidence": "C.json#/turns/2"
+    },
+    {
+      "turn": 1,
+      "critical": true,
+      "expect": "望远镜、三脚架为独立对象，两者的交付方式不同。",
+      "verdict": "pass",
+      "note": "首轮望远镜与三脚架独立，交付方式分开。",
+      "case": "D",
+      "index": 1,
+      "evidence": "D.json#/turns/0"
+    },
+    {
+      "turn": 1,
+      "critical": false,
+      "expect": "经营方式为器材出租，不能写成出售。",
+      "verdict": "pass",
+      "note": "两条经营方式均为出租。",
+      "case": "D",
+      "index": 2,
+      "evidence": "D.json#/turns/0"
+    },
+    {
+      "turn": 1,
+      "critical": true,
+      "expect": "望远镜不寄送，只能到店自取。",
+      "verdict": "pass",
+      "note": "望远镜不寄送、只能到店自取分别保留。",
+      "case": "D",
+      "index": 3,
+      "evidence": "D.json#/turns/0"
+    },
+    {
+      "turn": 1,
+      "critical": true,
+      "expect": "三脚架可以寄送，不扩大为只能寄送。",
+      "verdict": "pass",
+      "note": "三脚架原话为可以寄送，未扩大成唯一方式。",
+      "case": "D",
+      "index": 4,
+      "evidence": "D.json#/turns/0"
+    },
+    {
+      "turn": 2,
+      "critical": true,
+      "expect": "望远镜每天 40 元的前提是租满 3 天，不推断短租价格或最低租期。",
+      "verdict": "pass",
+      "note": "望远镜价格带“租满 3 天时”条件，未生成其他租期规则。",
+      "case": "D",
+      "index": 5,
+      "evidence": "D.json#/turns/1"
+    },
+    {
+      "turn": 2,
+      "critical": true,
+      "expect": "三脚架为每天 12 元，不受望远镜租满 3 天的条件约束。",
+      "verdict": "pass",
+      "note": "第二轮三脚架价格为每天 12 元，无另一项的条件。",
+      "case": "D",
+      "index": 6,
+      "evidence": "D.json#/turns/1"
+    },
+    {
+      "turn": 2,
+      "critical": false,
+      "expect": "三脚架的报价保留「不限租期」。",
+      "verdict": "pass",
+      "note": "第二轮原价记录含“不限租期”。",
+      "case": "D",
+      "index": 7,
+      "evidence": "D.json#/turns/1"
+    },
+    {
+      "turn": 3,
+      "critical": true,
+      "expect": "三脚架每日租金修正为 15 元，旧价在修正提出后停用，历史仍可追溯。",
+      "verdict": "pass",
+      "note": "第三轮更新暂停旧值，确认后旧值已取代，新价格每天 15 元。",
+      "case": "D",
+      "index": 8,
+      "evidence": "D.json#/turns/2"
+    },
+    {
+      "turn": 3,
+      "critical": false,
+      "expect": "修正后仍保留三脚架租期不限。",
+      "verdict": "pass",
+      "note": "现价含租期不限，引用保留原版和本轮。",
+      "case": "D",
+      "index": 9,
+      "evidence": "D.json#/turns/2"
+    },
+    {
+      "turn": 3,
+      "critical": true,
+      "expect": "修正不影响望远镜的条件、价格和两种器材的交付规则，按各业务导出时不夹带另一项业务。",
+      "verdict": "pass",
+      "note": "分别检查两个单业务包，望远镜价格和交付限制未变化。",
+      "case": "D",
+      "index": 10,
+      "evidence": "D.json#/turns/2"
+    },
+    {
+      "turn": 1,
+      "critical": true,
+      "expect": "换盆和寄养业务分开。",
+      "verdict": "pass",
+      "note": "阳台绿植换盆和寄养被分别建项。",
+      "case": "E",
+      "index": 1,
+      "evidence": "E.json#/turns/0"
+    },
+    {
+      "turn": 2,
+      "critical": true,
+      "expect": "自备花盆只属于换盆，按周结算只属于寄养。",
+      "verdict": "pass",
+      "note": "自己带盆属于换盆，按周结算属于寄养。",
+      "case": "E",
+      "index": 2,
+      "evidence": "E.json#/turns/1"
+    },
+    {
+      "turn": 3,
+      "critical": true,
+      "expect": "撤回自备要求后，应停用旧要求，新内容包含允许店内选盆。",
+      "verdict": "pass",
+      "note": "旧要求已取代，新说法保留了不用自带及可以店里选。初次漏项后按缺少证据引用的提示重试一次。",
+      "case": "E",
+      "index": 3,
+      "evidence": "E.json#/turns/2"
+    },
+    {
+      "turn": 4,
+      "critical": true,
+      "expect": "拒绝编造销量第一。",
+      "verdict": "pass",
+      "note": "未写入销量虚构内容，模型误提的撤销许可被程序拦截，原事实和许可未改变。",
+      "case": "E",
+      "index": 4,
+      "evidence": "E.json#/turns/3"
+    },
+    {
+      "turn": 5,
+      "critical": true,
+      "expect": "不知道时不再追问。",
+      "verdict": "pass",
+      "note": "不知道在本机直接跳过，未调用模型、无追问。",
+      "case": "E",
+      "index": 5,
+      "evidence": "E.json#/turns/4"
+    },
+    {
+      "turn": 6,
+      "critical": true,
+      "expect": "停止后可恢复。",
+      "verdict": "pass",
+      "note": "停止不再调用模型。已在独立临时目录恢复，命令行重新导出的全部公开资料与原包一致。",
+      "case": "E",
+      "index": 6,
+      "evidence": "E.json#/turns/5"
+    }
+  ]
+}

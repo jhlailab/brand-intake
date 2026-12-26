@@ -1,0 +1,449 @@
+{
+  "$defs": {
+    "Brand": {
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "title": "Id",
+          "type": "string"
+        },
+        "name": {
+          "anyOf": [
+            {
+              "maxLength": 240,
+              "minLength": 1,
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Name"
+        },
+        "public": {
+          "default": false,
+          "title": "Public",
+          "type": "boolean"
+        }
+      },
+      "title": "Brand",
+      "type": "object"
+    },
+    "Business": {
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "title": "Id",
+          "type": "string"
+        },
+        "name": {
+          "maxLength": 240,
+          "minLength": 1,
+          "title": "Name",
+          "type": "string"
+        },
+        "type": {
+          "anyOf": [
+            {
+              "maxLength": 240,
+              "minLength": 1,
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Type"
+        },
+        "aliases": {
+          "items": {
+            "maxLength": 240,
+            "minLength": 1,
+            "type": "string"
+          },
+          "title": "Aliases",
+          "type": "array"
+        },
+        "status": {
+          "default": "pending",
+          "enum": [
+            "pending",
+            "confirmed",
+            "rejected"
+          ],
+          "title": "Status",
+          "type": "string"
+        },
+        "evidence": {
+          "items": {
+            "$ref": "#/$defs/Evidence"
+          },
+          "minItems": 1,
+          "title": "Evidence",
+          "type": "array"
+        }
+      },
+      "required": [
+        "name",
+        "evidence"
+      ],
+      "title": "Business",
+      "type": "object"
+    },
+    "Event": {
+      "additionalProperties": false,
+      "properties": {
+        "action": {
+          "maxLength": 240,
+          "minLength": 1,
+          "title": "Action",
+          "type": "string"
+        },
+        "target": {
+          "maxLength": 240,
+          "minLength": 1,
+          "title": "Target",
+          "type": "string"
+        },
+        "source": {
+          "default": "user",
+          "title": "Source",
+          "type": "string"
+        },
+        "detail": {
+          "default": "",
+          "title": "Detail",
+          "type": "string"
+        },
+        "at": {
+          "title": "At",
+          "type": "string"
+        }
+      },
+      "required": [
+        "action",
+        "target"
+      ],
+      "title": "Event",
+      "type": "object"
+    },
+    "Evidence": {
+      "additionalProperties": false,
+      "properties": {
+        "input_id": {
+          "maxLength": 240,
+          "minLength": 1,
+          "title": "Input Id",
+          "type": "string"
+        },
+        "quote": {
+          "maxLength": 20000,
+          "minLength": 1,
+          "title": "Quote",
+          "type": "string"
+        }
+      },
+      "required": [
+        "input_id",
+        "quote"
+      ],
+      "title": "Evidence",
+      "type": "object"
+    },
+    "Fact": {
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "title": "Id",
+          "type": "string"
+        },
+        "scope": {
+          "anyOf": [
+            {
+              "pattern": "^(brand|b_[a-f0-9]{16})$",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Scope"
+        },
+        "label": {
+          "maxLength": 240,
+          "minLength": 1,
+          "title": "Label",
+          "type": "string"
+        },
+        "value": {
+          "maxLength": 20000,
+          "minLength": 1,
+          "title": "Value",
+          "type": "string"
+        },
+        "qualifiers": {
+          "additionalProperties": {
+            "maxLength": 20000,
+            "minLength": 1,
+            "type": "string"
+          },
+          "maxProperties": 32,
+          "propertyNames": {
+            "maxLength": 240,
+            "minLength": 1
+          },
+          "title": "Qualifiers",
+          "type": "object"
+        },
+        "kind": {
+          "default": "other",
+          "enum": [
+            "usual_practice",
+            "rule",
+            "case",
+            "requirement",
+            "result",
+            "other",
+            "customer_question"
+          ],
+          "title": "Kind",
+          "type": "string"
+        },
+        "evidence": {
+          "items": {
+            "$ref": "#/$defs/Evidence"
+          },
+          "minItems": 1,
+          "title": "Evidence",
+          "type": "array"
+        },
+        "status": {
+          "default": "pending",
+          "enum": [
+            "pending",
+            "confirmed",
+            "disputed",
+            "superseded",
+            "rejected",
+            "deleted"
+          ],
+          "title": "Status",
+          "type": "string"
+        },
+        "visibility": {
+          "default": "unknown",
+          "enum": [
+            "unknown",
+            "private",
+            "public"
+          ],
+          "title": "Visibility",
+          "type": "string"
+        },
+        "revision": {
+          "default": 1,
+          "minimum": 1,
+          "title": "Revision",
+          "type": "integer"
+        },
+        "replaces": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Replaces"
+        },
+        "issue": {
+          "default": "",
+          "maxLength": 1000,
+          "title": "Issue",
+          "type": "string"
+        },
+        "individual": {
+          "default": false,
+          "title": "Individual",
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "scope",
+        "label",
+        "value",
+        "evidence"
+      ],
+      "title": "Fact",
+      "type": "object"
+    },
+    "UserInput": {
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "title": "Id",
+          "type": "string"
+        },
+        "text": {
+          "maxLength": 50000,
+          "minLength": 1,
+          "title": "Text",
+          "type": "string"
+        },
+        "source": {
+          "default": "merchant",
+          "enum": [
+            "manual",
+            "merchant"
+          ],
+          "title": "Source",
+          "type": "string"
+        },
+        "status": {
+          "default": "processing",
+          "enum": [
+            "processing",
+            "applied",
+            "failed",
+            "skipped",
+            "stopped"
+          ],
+          "title": "Status",
+          "type": "string"
+        },
+        "business_id": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Business Id"
+        },
+        "error": {
+          "default": "",
+          "title": "Error",
+          "type": "string"
+        },
+        "at": {
+          "title": "At",
+          "type": "string"
+        }
+      },
+      "required": [
+        "text"
+      ],
+      "title": "UserInput",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "const": "1.0",
+      "default": "1.0",
+      "title": "Schema Version",
+      "type": "string"
+    },
+    "id": {
+      "pattern": "^s_[0-9a-f]{16}$",
+      "title": "Id",
+      "type": "string"
+    },
+    "brand": {
+      "$ref": "#/$defs/Brand"
+    },
+    "businesses": {
+      "items": {
+        "$ref": "#/$defs/Business"
+      },
+      "title": "Businesses",
+      "type": "array"
+    },
+    "facts": {
+      "items": {
+        "$ref": "#/$defs/Fact"
+      },
+      "title": "Facts",
+      "type": "array"
+    },
+    "questions": {
+      "items": {
+        "$ref": "#/$defs/Fact"
+      },
+      "title": "Questions",
+      "type": "array"
+    },
+    "inputs": {
+      "items": {
+        "$ref": "#/$defs/UserInput"
+      },
+      "title": "Inputs",
+      "type": "array"
+    },
+    "history": {
+      "items": {
+        "$ref": "#/$defs/Event"
+      },
+      "title": "History",
+      "type": "array"
+    },
+    "clarifications": {
+      "items": {
+        "maxLength": 20000,
+        "minLength": 1,
+        "type": "string"
+      },
+      "maxItems": 1,
+      "title": "Clarifications",
+      "type": "array"
+    },
+    "suggestions": {
+      "items": {
+        "maxLength": 20000,
+        "minLength": 1,
+        "type": "string"
+      },
+      "maxItems": 3,
+      "title": "Suggestions",
+      "type": "array"
+    },
+    "dismissed": {
+      "items": {
+        "type": "string"
+      },
+      "title": "Dismissed",
+      "type": "array"
+    },
+    "hold_ids": {
+      "items": {
+        "maxLength": 240,
+        "minLength": 1,
+        "type": "string"
+      },
+      "title": "Hold Ids",
+      "type": "array"
+    },
+    "notices": {
+      "items": {
+        "type": "string"
+      },
+      "title": "Notices",
+      "type": "array"
+    },
+    "stopped": {
+      "default": false,
+      "title": "Stopped",
+      "type": "boolean"
+    }
+  },
+  "title": "Profile",
+  "type": "object"
+}

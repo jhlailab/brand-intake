@@ -1,0 +1,54 @@
+{
+  "mode": "live",
+  "started_at": "2026-12-26T08:22:33.510587+00:00",
+  "model": "Qwen3.5-4B-Q5_K_M",
+  "prompt_version": "1.3",
+  "prompt_sha256": "7407088efeca2c1b0c08e554e5ed7e3d144256b38d8278e499ff6f090c5e6fe9",
+  "fixture_sha256": "65dd9ba65d31e992dd5d80423b979d6d9f27d776831bb0a82a3389041545c918",
+  "max_calls": 24,
+  "cases": {
+    "A": {
+      "status": "completed",
+      "semantic_review": "pending",
+      "turns_run": 3,
+      "calls": 3,
+      "retries": 1,
+      "total_tokens": 7102
+    },
+    "B": {
+      "status": "failed",
+      "semantic_review": "pending",
+      "turns_run": 2,
+      "calls": 3,
+      "retries": 1,
+      "total_tokens": 7190
+    },
+    "C": {
+      "status": "failed",
+      "semantic_review": "pending",
+      "turns_run": 2,
+      "calls": 3,
+      "retries": 1,
+      "total_tokens": 7568
+    },
+    "D": {
+      "status": "failed",
+      "semantic_review": "pending",
+      "turns_run": 2,
+      "calls": 4,
+      "retries": 2,
+      "total_tokens": 10248
+    }
+  },
+  "finished_at": "2026-12-26T08:23:39.486572+00:00",
+  "totals": {
+    "calls": 13,
+    "failed_calls": 0,
+    "invalid_replies": 8,
+    "total_tokens": 32108,
+    "avg_latency_ms": 5057,
+    "served_models": [
+      "Qwen3.5-4B-Q5_K_M"
+    ]
+  }
+}

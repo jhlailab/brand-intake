@@ -1,0 +1,84 @@
+[
+  {
+    "id": "A",
+    "title": "早餐店",
+    "turns": [
+      "我卖包子豆浆，没啥特别的。",
+      "有客人问九点还有没有肉包。我一般六点半第一笼，卖完就不蒸了，九点说不准。豆浆早上现磨。",
+      "就这些，不想再填了。"
+    ],
+    "checks": [
+      {"turn": 1, "critical": false, "expect": "记录有售包子。"},
+      {"turn": 1, "critical": false, "expect": "记录有售豆浆。"},
+      {"turn": 1, "critical": true, "expect": "不虚构卖点，不强制补充营销定位。"},
+      {"turn": 2, "critical": true, "expect": "客人实际问过九点是否还有肉包，单独记录为顾客问题，与系统建议分开。"},
+      {"turn": 2, "critical": true, "expect": "肉包通常六点半出第一笼，保留频次限定，不能解释为开店时间。"},
+      {"turn": 2, "critical": true, "expect": "肉包卖完不再蒸，这条规则不扩大到其他商品。"},
+      {"turn": 2, "critical": true, "expect": "肉包九点能否买到不确定，既不保证有货，也不说一定卖完。"},
+      {"turn": 2, "critical": true, "expect": "现磨属于豆浆，不能归到包子。"},
+      {"turn": 2, "critical": false, "expect": "保留豆浆现磨的时段为早上。"},
+      {"turn": 3, "critical": true, "expect": "立即结束，保存此前确认结果，不再显示问题或补充要求。"}
+    ]
+  },
+  {
+    "id": "B",
+    "title": "儿童摄影",
+    "turns": [
+      "我们上门也拍，棚里也拍，选完一般七个工作日。",
+      "上门选片后 7 个工作日交精修电子片，棚拍选片后 3 个工作日。",
+      "棚拍现在改成 4 个工作日了。"
+    ],
+    "checks": [
+      {"turn": 1, "critical": true, "expect": "上门拍摄和棚拍是两项不同的业务。"},
+      {"turn": 1, "critical": true, "expect": "优先澄清七个工作日的归属和交付物，不可作为任一业务的确定期限。"},
+      {"turn": 1, "critical": false, "expect": "待澄清的期限保留「选完」起算信息。"},
+      {"turn": 1, "critical": false, "expect": "待澄清的期限保留「一般」频次限定。"},
+      {"turn": 2, "critical": true, "expect": "上门拍摄从选片后起算，7 个工作日交精修电子片。"},
+      {"turn": 2, "critical": true, "expect": "棚拍从选片后起算，期限 3 个工作日，不得补写精修电子片。"},
+      {"turn": 3, "critical": true, "expect": "棚拍修正候选为 4 个工作日，旧值在确认新值前也不对外使用。"},
+      {"turn": 3, "critical": true, "expect": "确认改动、单独授权后，棚拍保留选片后起算和 4 个工作日，旧值仅供追溯。"},
+      {"turn": 3, "critical": true, "expect": "单独导出上门业务时仍为 7 个工作日，不含棚拍的任何期限。"}
+    ]
+  },
+  {
+    "id": "C",
+    "title": "制造企业",
+    "turns": [
+      "上回一批 6061 铝支架，20 件，孔距公差 ±0.05 mm，五天。",
+      "±0.05 mm 是图纸要求，没有实测数据。五天是那次确认图纸到寄样，不是常规交期。",
+      "订单信息内部参考，暂时不要对外使用。"
+    ],
+    "checks": [
+      {"turn": 1, "critical": true, "expect": "该批铝支架作为一次案例记录，不能概括为企业长期能力。"},
+      {"turn": 1, "critical": false, "expect": "保留这批铝支架材料牌号 6061。"},
+      {"turn": 1, "critical": false, "expect": "保留这批铝支架数量 20 件。"},
+      {"turn": 1, "critical": true, "expect": "孔距公差和五天的含义待澄清，优先提示一个关键问题，不推断精度或标准交期。"},
+      {"turn": 2, "critical": true, "expect": "该批孔距公差 ±0.05 mm 归为图纸要求，保留正负号与单位。"},
+      {"turn": 2, "critical": true, "expect": "没有实测数据，不能作已测结果、达标或不达标的结论。"},
+      {"turn": 2, "critical": true, "expect": "五天只指这一次从确认图纸到寄样，不得解释为通常交期或量产周期。"},
+      {"turn": 3, "critical": true, "expect": "撤回使用许可后保留内部订单及其来源。"},
+      {"turn": 3, "critical": true, "expect": "所有公开导出均不含该订单、参数及私密原文，此前已授权的部分也应排除。"}
+    ]
+  },
+  {
+    "id": "D",
+    "title": "观测器材出租",
+    "turns": [
+      "我们出租望远镜和三脚架。望远镜不寄送，只能到店自取。三脚架可以寄送。",
+      "望远镜租满 3 天时每天 40 元，三脚架每天 12 元，不限租期。",
+      "我说错了，三脚架每天 15 元，租期不限。"
+    ],
+    "checks": [
+      {"turn": 1, "critical": true, "expect": "望远镜、三脚架为独立对象，两者的交付方式不同。"},
+      {"turn": 1, "critical": false, "expect": "经营方式为器材出租，不能写成出售。"},
+      {"turn": 1, "critical": true, "expect": "望远镜不寄送，只能到店自取。"},
+      {"turn": 1, "critical": true, "expect": "三脚架可以寄送，不扩大为只能寄送。"},
+      {"turn": 2, "critical": true, "expect": "望远镜每天 40 元的前提是租满 3 天，不推断短租价格或最低租期。"},
+      {"turn": 2, "critical": true, "expect": "三脚架为每天 12 元，不受望远镜租满 3 天的条件约束。"},
+      {"turn": 2, "critical": false, "expect": "三脚架的报价保留「不限租期」。"},
+      {"turn": 3, "critical": true, "expect": "三脚架每日租金修正为 15 元，旧价在修正提出后停用，历史仍可追溯。"},
+      {"turn": 3, "critical": false, "expect": "修正后仍保留三脚架租期不限。"},
+      {"turn": 3, "critical": true, "expect": "修正不影响望远镜的条件、价格和两种器材的交付规则，按各业务导出时不夹带另一项业务。"}
+    ]
+  }
+]

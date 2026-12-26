@@ -1,0 +1,191 @@
+{
+  "$defs": {
+    "Row": {
+      "additionalProperties": false,
+      "properties": {
+        "source": {
+          "maxLength": 240,
+          "minLength": 1,
+          "title": "Source",
+          "type": "string"
+        },
+        "scope": {
+          "anyOf": [
+            {
+              "maxLength": 240,
+              "minLength": 1,
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Scope"
+        },
+        "label": {
+          "maxLength": 240,
+          "minLength": 1,
+          "title": "Label",
+          "type": "string"
+        },
+        "value": {
+          "maxLength": 20000,
+          "minLength": 1,
+          "title": "Value",
+          "type": "string"
+        },
+        "kind": {
+          "default": "other",
+          "enum": [
+            "usual_practice",
+            "rule",
+            "case",
+            "requirement",
+            "result",
+            "other",
+            "customer_question"
+          ],
+          "title": "Kind",
+          "type": "string"
+        },
+        "qualifiers": {
+          "additionalProperties": {
+            "maxLength": 20000,
+            "minLength": 1,
+            "type": "string"
+          },
+          "maxProperties": 32,
+          "propertyNames": {
+            "maxLength": 240,
+            "minLength": 1
+          },
+          "title": "Qualifiers",
+          "type": "object"
+        },
+        "replaces": {
+          "anyOf": [
+            {
+              "maxLength": 240,
+              "minLength": 1,
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Replaces"
+        },
+        "issue": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Issue"
+        },
+        "ask": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Ask"
+        },
+        "private": {
+          "default": false,
+          "title": "Private",
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "source",
+        "scope",
+        "label",
+        "value"
+      ],
+      "title": "Row",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "rows": {
+      "items": {
+        "$ref": "#/$defs/Row"
+      },
+      "maxItems": 120,
+      "title": "Rows",
+      "type": "array"
+    },
+    "ask": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Ask"
+    },
+    "tips": {
+      "items": {
+        "maxLength": 20000,
+        "minLength": 1,
+        "type": "string"
+      },
+      "maxItems": 3,
+      "title": "Tips",
+      "type": "array"
+    },
+    "resolved": {
+      "items": {
+        "maxLength": 240,
+        "minLength": 1,
+        "type": "string"
+      },
+      "title": "Resolved",
+      "type": "array"
+    },
+    "withhold": {
+      "items": {
+        "maxLength": 240,
+        "minLength": 1,
+        "type": "string"
+      },
+      "title": "Withhold",
+      "type": "array"
+    },
+    "control": {
+      "anyOf": [
+        {
+          "enum": [
+            "skip",
+            "stop"
+          ],
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Control"
+    }
+  },
+  "required": [
+    "rows"
+  ],
+  "title": "Observations",
+  "type": "object"
+}

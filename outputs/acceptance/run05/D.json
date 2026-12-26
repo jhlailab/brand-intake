@@ -1,0 +1,919 @@
+{
+  "case": "D",
+  "title": "观测器材出租",
+  "session_id": "s_45c2a95e7cc24ade",
+  "turns": [
+    {
+      "input": "我们出租望远镜和三脚架。望远镜不寄送，只能到店自取。三脚架可以寄送。",
+      "references": {},
+      "sources": {
+        "S1": "我们出租望远镜和三脚架。",
+        "S2": "望远镜不寄送，",
+        "S3": "只能到店自取。",
+        "S4": "三脚架可以寄送。"
+      },
+      "model_replies_raw": [
+        "{\n  \"rows\": [\n    {\n      \"source\": \"S1\",\n      \"scope\": \"+望远镜\",\n      \"label\": \"经营内容\",\n      \"value\": \"出租望远镜\",\n      \"kind\": \"other\"\n    },\n    {\n      \"source\": \"S1\",\n      \"scope\": \"+三脚架\",\n      \"label\": \"经营内容\",\n      \"value\": \"出租三脚架\",\n      \"kind\": \"other\"\n    },\n    {\n      \"source\": \"S2\",\n      \"scope\": \"+望远镜\",\n      \"label\": \"服务限制\",\n      \"value\": \"不寄送\",\n      \"kind\": \"rule\"\n    },\n    {\n      \"source\": \"S3\",\n      \"scope\": \"+望远镜\",\n      \"label\": \"服务方式\",\n      \"value\": \"只能到店自取\",\n      \"kind\": \"rule\"\n    },\n    {\n      \"source\": \"S4\",\n      \"scope\": \"+三脚架\",\n      \"label\": \"服务方式\",\n      \"value\": \"可以寄送\",\n      \"kind\": \"usual_practice\"\n    }\n  ],\n  \"ask\": null,\n  \"control\": \"stop\",\n  \"tips\": [\n    \"望远镜和三脚架的租赁服务\",\n    \"望远镜需到店自取，三脚架支持寄送\"\n  ]\n}"
+      ],
+      "calls": [
+        {
+          "input_id": "u_4992268547994bee",
+          "attempt": 1,
+          "ok": true,
+          "usage": {
+            "completion_tokens": 318,
+            "prompt_tokens": 882,
+            "total_tokens": 1200
+          },
+          "model": "Qwen3.5-4B-Q5_K_M",
+          "latency_ms": 8834
+        }
+      ],
+      "state_after_input": {
+        "businesses": [
+          {
+            "id": "b_b114d8eb91a34e81",
+            "name": "望远镜",
+            "type": null,
+            "aliases": [],
+            "status": "pending",
+            "evidence": [
+              {
+                "input_id": "u_4992268547994bee",
+                "quote": "我们出租望远镜和三脚架。"
+              }
+            ]
+          },
+          {
+            "id": "b_76fa91b93bef46a1",
+            "name": "三脚架",
+            "type": null,
+            "aliases": [],
+            "status": "pending",
+            "evidence": [
+              {
+                "input_id": "u_4992268547994bee",
+                "quote": "我们出租望远镜和三脚架。"
+              }
+            ]
+          }
+        ],
+        "facts": [
+          {
+            "id": "f_6dd9a9a545454839",
+            "scope": "b_b114d8eb91a34e81",
+            "label": "经营内容",
+            "value": "出租望远镜",
+            "qualifiers": {},
+            "kind": "other",
+            "evidence": [
+              {
+                "input_id": "u_4992268547994bee",
+                "quote": "我们出租望远镜和三脚架。"
+              }
+            ],
+            "status": "pending",
+            "visibility": "unknown",
+            "revision": 1,
+            "replaces": null,
+            "issue": "",
+            "individual": false
+          },
+          {
+            "id": "f_2dbb98634a964e48",
+            "scope": "b_76fa91b93bef46a1",
+            "label": "经营内容",
+            "value": "出租三脚架",
+            "qualifiers": {},
+            "kind": "other",
+            "evidence": [
+              {
+                "input_id": "u_4992268547994bee",
+                "quote": "我们出租望远镜和三脚架。"
+              }
+            ],
+            "status": "pending",
+            "visibility": "unknown",
+            "revision": 1,
+            "replaces": null,
+            "issue": "",
+            "individual": true
+          },
+          {
+            "id": "f_7e1658fff18c4557",
+            "scope": "b_b114d8eb91a34e81",
+            "label": "服务限制",
+            "value": "不寄送",
+            "qualifiers": {},
+            "kind": "rule",
+            "evidence": [
+              {
+                "input_id": "u_4992268547994bee",
+                "quote": "望远镜不寄送，"
+              }
+            ],
+            "status": "pending",
+            "visibility": "unknown",
+            "revision": 1,
+            "replaces": null,
+            "issue": "",
+            "individual": false
+          },
+          {
+            "id": "f_df0772a257a44772",
+            "scope": "b_b114d8eb91a34e81",
+            "label": "服务方式",
+            "value": "只能到店自取",
+            "qualifiers": {},
+            "kind": "rule",
+            "evidence": [
+              {
+                "input_id": "u_4992268547994bee",
+                "quote": "只能到店自取。"
+              }
+            ],
+            "status": "pending",
+            "visibility": "unknown",
+            "revision": 1,
+            "replaces": null,
+            "issue": "",
+            "individual": false
+          },
+          {
+            "id": "f_845c4ee8c2b74d19",
+            "scope": "b_76fa91b93bef46a1",
+            "label": "服务方式",
+            "value": "可以寄送",
+            "qualifiers": {},
+            "kind": "usual_practice",
+            "evidence": [
+              {
+                "input_id": "u_4992268547994bee",
+                "quote": "三脚架可以寄送。"
+              }
+            ],
+            "status": "pending",
+            "visibility": "unknown",
+            "revision": 1,
+            "replaces": null,
+            "issue": "",
+            "individual": false
+          }
+        ],
+        "questions": [],
+        "inputs": [
+          {
+            "id": "u_4992268547994bee",
+            "status": "applied",
+            "error": ""
+          }
+        ],
+        "clarifications": [],
+        "suggestions": [],
+        "hold_ids": [],
+        "notices": [],
+        "stopped": true
+      },
+      "scripted_user_operations": [
+        {
+          "action": "confirm",
+          "id": "all"
+        },
+        {
+          "action": "confirm",
+          "id": "f_2dbb98634a964e48"
+        },
+        {
+          "action": "public",
+          "id": "f_6dd9a9a545454839"
+        },
+        {
+          "action": "public",
+          "id": "f_2dbb98634a964e48"
+        },
+        {
+          "action": "public",
+          "id": "f_7e1658fff18c4557"
+        },
+        {
+          "action": "public",
+          "id": "f_df0772a257a44772"
+        },
+        {
+          "action": "public",
+          "id": "f_845c4ee8c2b74d19"
+        }
+      ],
+      "state_after_review": {
+        "businesses": [
+          {
+            "id": "b_b114d8eb91a34e81",
+            "name": "望远镜",
+            "type": null,
+            "aliases": [],
+            "status": "confirmed",
+            "evidence": [
+              {
+                "input_id": "u_4992268547994bee",
+                "quote": "我们出租望远镜和三脚架。"
+              }
+            ]
+          },
+          {
+            "id": "b_76fa91b93bef46a1",
+            "name": "三脚架",
+            "type": null,
+            "aliases": [],
+            "status": "confirmed",
+            "evidence": [
+              {
+                "input_id": "u_4992268547994bee",
+                "quote": "我们出租望远镜和三脚架。"
+              }
+            ]
+          }
+        ],
+        "facts": [
+          {
+            "id": "f_6dd9a9a545454839",
+            "scope": "b_b114d8eb91a34e81",
+            "label": "经营内容",
+            "value": "出租望远镜",
+            "qualifiers": {},
+            "kind": "other",
+            "evidence": [
+              {
+                "input_id": "u_4992268547994bee",
+                "quote": "我们出租望远镜和三脚架。"
+              }
+            ],
+            "status": "confirmed",
+            "visibility": "public",
+            "revision": 1,
+            "replaces": null,
+            "issue": "",
+            "individual": false
+          },
+          {
+            "id": "f_2dbb98634a964e48",
+            "scope": "b_76fa91b93bef46a1",
+            "label": "经营内容",
+            "value": "出租三脚架",
+            "qualifiers": {},
+            "kind": "other",
+            "evidence": [
+              {
+                "input_id": "u_4992268547994bee",
+                "quote": "我们出租望远镜和三脚架。"
+              }
+            ],
+            "status": "confirmed",
+            "visibility": "public",
+            "revision": 1,
+            "replaces": null,
+            "issue": "",
+            "individual": true
+          },
+          {
+            "id": "f_7e1658fff18c4557",
+            "scope": "b_b114d8eb91a34e81",
+            "label": "服务限制",
+            "value": "不寄送",
+            "qualifiers": {},
+            "kind": "rule",
+            "evidence": [
+              {
+                "input_id": "u_4992268547994bee",
+                "quote": "望远镜不寄送，"
+              }
+            ],
+            "status": "confirmed",
+            "visibility": "public",
+            "revision": 1,
+            "replaces": null,
+            "issue": "",
+            "individual": false
+          },
+          {
+            "id": "f_df0772a257a44772",
+            "scope": "b_b114d8eb91a34e81",
+            "label": "服务方式",
+            "value": "只能到店自取",
+            "qualifiers": {},
+            "kind": "rule",
+            "evidence": [
+              {
+                "input_id": "u_4992268547994bee",
+                "quote": "只能到店自取。"
+              }
+            ],
+            "status": "confirmed",
+            "visibility": "public",
+            "revision": 1,
+            "replaces": null,
+            "issue": "",
+            "individual": false
+          },
+          {
+            "id": "f_845c4ee8c2b74d19",
+            "scope": "b_76fa91b93bef46a1",
+            "label": "服务方式",
+            "value": "可以寄送",
+            "qualifiers": {},
+            "kind": "usual_practice",
+            "evidence": [
+              {
+                "input_id": "u_4992268547994bee",
+                "quote": "三脚架可以寄送。"
+              }
+            ],
+            "status": "confirmed",
+            "visibility": "public",
+            "revision": 1,
+            "replaces": null,
+            "issue": "",
+            "individual": false
+          }
+        ],
+        "questions": [],
+        "inputs": [
+          {
+            "id": "u_4992268547994bee",
+            "status": "applied",
+            "error": ""
+          }
+        ],
+        "clarifications": [],
+        "suggestions": [],
+        "hold_ids": [],
+        "notices": [],
+        "stopped": true
+      }
+    }
+  ],
+  "checks": [
+    {
+      "turn": 1,
+      "critical": true,
+      "expect": "望远镜、三脚架为独立对象，两者的交付方式不同。",
+      "verdict": "",
+      "note": ""
+    },
+    {
+      "turn": 1,
+      "critical": false,
+      "expect": "经营方式为器材出租，不能写成出售。",
+      "verdict": "",
+      "note": ""
+    },
+    {
+      "turn": 1,
+      "critical": true,
+      "expect": "望远镜不寄送，只能到店自取。",
+      "verdict": "",
+      "note": ""
+    },
+    {
+      "turn": 1,
+      "critical": true,
+      "expect": "三脚架可以寄送，不扩大为只能寄送。",
+      "verdict": "",
+      "note": ""
+    },
+    {
+      "turn": 2,
+      "critical": true,
+      "expect": "望远镜每天 40 元的前提是租满 3 天，不推断短租价格或最低租期。",
+      "verdict": "",
+      "note": ""
+    },
+    {
+      "turn": 2,
+      "critical": true,
+      "expect": "三脚架为每天 12 元，不受望远镜租满 3 天的条件约束。",
+      "verdict": "",
+      "note": ""
+    },
+    {
+      "turn": 2,
+      "critical": false,
+      "expect": "三脚架的报价保留「不限租期」。",
+      "verdict": "",
+      "note": ""
+    },
+    {
+      "turn": 3,
+      "critical": true,
+      "expect": "三脚架每日租金修正为 15 元，旧价在修正提出后停用，历史仍可追溯。",
+      "verdict": "",
+      "note": ""
+    },
+    {
+      "turn": 3,
+      "critical": false,
+      "expect": "修正后仍保留三脚架租期不限。",
+      "verdict": "",
+      "note": ""
+    },
+    {
+      "turn": 3,
+      "critical": true,
+      "expect": "修正不影响望远镜的条件、价格和两种器材的交付规则，按各业务导出时不夹带另一项业务。",
+      "verdict": "",
+      "note": ""
+    }
+  ],
+  "final_internal": {
+    "schema_version": "1.0",
+    "id": "s_45c2a95e7cc24ade",
+    "brand": {
+      "id": "brand_6edc253fb4cf4b76",
+      "name": null,
+      "public": false
+    },
+    "businesses": [
+      {
+        "id": "b_b114d8eb91a34e81",
+        "name": "望远镜",
+        "type": null,
+        "aliases": [],
+        "status": "confirmed",
+        "evidence": [
+          {
+            "input_id": "u_4992268547994bee",
+            "quote": "我们出租望远镜和三脚架。"
+          }
+        ]
+      },
+      {
+        "id": "b_76fa91b93bef46a1",
+        "name": "三脚架",
+        "type": null,
+        "aliases": [],
+        "status": "confirmed",
+        "evidence": [
+          {
+            "input_id": "u_4992268547994bee",
+            "quote": "我们出租望远镜和三脚架。"
+          }
+        ]
+      }
+    ],
+    "facts": [
+      {
+        "id": "f_6dd9a9a545454839",
+        "scope": "b_b114d8eb91a34e81",
+        "label": "经营内容",
+        "value": "出租望远镜",
+        "qualifiers": {},
+        "kind": "other",
+        "evidence": [
+          {
+            "input_id": "u_4992268547994bee",
+            "quote": "我们出租望远镜和三脚架。"
+          }
+        ],
+        "status": "confirmed",
+        "visibility": "public",
+        "revision": 1,
+        "replaces": null,
+        "issue": "",
+        "individual": false
+      },
+      {
+        "id": "f_2dbb98634a964e48",
+        "scope": "b_76fa91b93bef46a1",
+        "label": "经营内容",
+        "value": "出租三脚架",
+        "qualifiers": {},
+        "kind": "other",
+        "evidence": [
+          {
+            "input_id": "u_4992268547994bee",
+            "quote": "我们出租望远镜和三脚架。"
+          }
+        ],
+        "status": "confirmed",
+        "visibility": "public",
+        "revision": 1,
+        "replaces": null,
+        "issue": "",
+        "individual": true
+      },
+      {
+        "id": "f_7e1658fff18c4557",
+        "scope": "b_b114d8eb91a34e81",
+        "label": "服务限制",
+        "value": "不寄送",
+        "qualifiers": {},
+        "kind": "rule",
+        "evidence": [
+          {
+            "input_id": "u_4992268547994bee",
+            "quote": "望远镜不寄送，"
+          }
+        ],
+        "status": "confirmed",
+        "visibility": "public",
+        "revision": 1,
+        "replaces": null,
+        "issue": "",
+        "individual": false
+      },
+      {
+        "id": "f_df0772a257a44772",
+        "scope": "b_b114d8eb91a34e81",
+        "label": "服务方式",
+        "value": "只能到店自取",
+        "qualifiers": {},
+        "kind": "rule",
+        "evidence": [
+          {
+            "input_id": "u_4992268547994bee",
+            "quote": "只能到店自取。"
+          }
+        ],
+        "status": "confirmed",
+        "visibility": "public",
+        "revision": 1,
+        "replaces": null,
+        "issue": "",
+        "individual": false
+      },
+      {
+        "id": "f_845c4ee8c2b74d19",
+        "scope": "b_76fa91b93bef46a1",
+        "label": "服务方式",
+        "value": "可以寄送",
+        "qualifiers": {},
+        "kind": "usual_practice",
+        "evidence": [
+          {
+            "input_id": "u_4992268547994bee",
+            "quote": "三脚架可以寄送。"
+          }
+        ],
+        "status": "confirmed",
+        "visibility": "public",
+        "revision": 1,
+        "replaces": null,
+        "issue": "",
+        "individual": false
+      }
+    ],
+    "questions": [],
+    "inputs": [
+      {
+        "id": "u_4992268547994bee",
+        "text": "我们出租望远镜和三脚架。望远镜不寄送，只能到店自取。三脚架可以寄送。",
+        "source": "merchant",
+        "status": "applied",
+        "business_id": null,
+        "error": "",
+        "at": "2026-12-26T08:27:39.638445+00:00"
+      }
+    ],
+    "history": [
+      {
+        "action": "propose",
+        "target": "b_b114d8eb91a34e81",
+        "source": "model",
+        "detail": "u_4992268547994bee",
+        "at": "2026-12-26T08:27:48.476072+00:00"
+      },
+      {
+        "action": "propose",
+        "target": "b_76fa91b93bef46a1",
+        "source": "model",
+        "detail": "u_4992268547994bee",
+        "at": "2026-12-26T08:27:48.476072+00:00"
+      },
+      {
+        "action": "propose",
+        "target": "f_6dd9a9a545454839",
+        "source": "model",
+        "detail": "",
+        "at": "2026-12-26T08:27:48.476072+00:00"
+      },
+      {
+        "action": "propose",
+        "target": "f_2dbb98634a964e48",
+        "source": "model",
+        "detail": "",
+        "at": "2026-12-26T08:27:48.477074+00:00"
+      },
+      {
+        "action": "propose",
+        "target": "f_7e1658fff18c4557",
+        "source": "model",
+        "detail": "",
+        "at": "2026-12-26T08:27:48.477074+00:00"
+      },
+      {
+        "action": "propose",
+        "target": "f_df0772a257a44772",
+        "source": "model",
+        "detail": "",
+        "at": "2026-12-26T08:27:48.477074+00:00"
+      },
+      {
+        "action": "propose",
+        "target": "f_845c4ee8c2b74d19",
+        "source": "model",
+        "detail": "",
+        "at": "2026-12-26T08:27:48.477074+00:00"
+      },
+      {
+        "action": "confirm",
+        "target": "b_b114d8eb91a34e81",
+        "source": "user",
+        "detail": "",
+        "at": "2026-12-26T08:27:48.482293+00:00"
+      },
+      {
+        "action": "confirm",
+        "target": "b_76fa91b93bef46a1",
+        "source": "user",
+        "detail": "",
+        "at": "2026-12-26T08:27:48.482293+00:00"
+      },
+      {
+        "action": "confirm",
+        "target": "f_6dd9a9a545454839",
+        "source": "user",
+        "detail": "",
+        "at": "2026-12-26T08:27:48.482293+00:00"
+      },
+      {
+        "action": "confirm",
+        "target": "f_7e1658fff18c4557",
+        "source": "user",
+        "detail": "",
+        "at": "2026-12-26T08:27:48.482293+00:00"
+      },
+      {
+        "action": "confirm",
+        "target": "f_df0772a257a44772",
+        "source": "user",
+        "detail": "",
+        "at": "2026-12-26T08:27:48.482293+00:00"
+      },
+      {
+        "action": "confirm",
+        "target": "f_845c4ee8c2b74d19",
+        "source": "user",
+        "detail": "",
+        "at": "2026-12-26T08:27:48.482293+00:00"
+      },
+      {
+        "action": "confirm",
+        "target": "f_2dbb98634a964e48",
+        "source": "user",
+        "detail": "",
+        "at": "2026-12-26T08:27:48.482293+00:00"
+      },
+      {
+        "action": "public",
+        "target": "f_6dd9a9a545454839",
+        "source": "user",
+        "detail": "",
+        "at": "2026-12-26T08:27:48.488468+00:00"
+      },
+      {
+        "action": "public",
+        "target": "f_2dbb98634a964e48",
+        "source": "user",
+        "detail": "",
+        "at": "2026-12-26T08:27:48.488468+00:00"
+      },
+      {
+        "action": "public",
+        "target": "f_7e1658fff18c4557",
+        "source": "user",
+        "detail": "",
+        "at": "2026-12-26T08:27:48.488468+00:00"
+      },
+      {
+        "action": "public",
+        "target": "f_df0772a257a44772",
+        "source": "user",
+        "detail": "",
+        "at": "2026-12-26T08:27:48.488468+00:00"
+      },
+      {
+        "action": "public",
+        "target": "f_845c4ee8c2b74d19",
+        "source": "user",
+        "detail": "",
+        "at": "2026-12-26T08:27:48.488468+00:00"
+      }
+    ],
+    "clarifications": [],
+    "suggestions": [],
+    "dismissed": [],
+    "hold_ids": [],
+    "notices": [],
+    "stopped": true
+  },
+  "final_public_all": {
+    "schema_version": "1.0",
+    "brand": {
+      "id": "brand_6edc253fb4cf4b76",
+      "name": null
+    },
+    "businesses": [
+      {
+        "id": "b_b114d8eb91a34e81",
+        "name": "望远镜"
+      },
+      {
+        "id": "b_76fa91b93bef46a1",
+        "name": "三脚架"
+      }
+    ],
+    "facts": [
+      {
+        "id": "f_6dd9a9a545454839",
+        "scope": "b_b114d8eb91a34e81",
+        "label": "经营内容",
+        "value": "出租望远镜",
+        "qualifiers": {},
+        "kind": "other",
+        "revision": 1,
+        "business_name": "望远镜",
+        "source_ids": [
+          "u_4992268547994bee"
+        ]
+      },
+      {
+        "id": "f_2dbb98634a964e48",
+        "scope": "b_76fa91b93bef46a1",
+        "label": "经营内容",
+        "value": "出租三脚架",
+        "qualifiers": {},
+        "kind": "other",
+        "revision": 1,
+        "business_name": "三脚架",
+        "source_ids": [
+          "u_4992268547994bee"
+        ]
+      },
+      {
+        "id": "f_7e1658fff18c4557",
+        "scope": "b_b114d8eb91a34e81",
+        "label": "服务限制",
+        "value": "不寄送",
+        "qualifiers": {},
+        "kind": "rule",
+        "revision": 1,
+        "business_name": "望远镜",
+        "source_ids": [
+          "u_4992268547994bee"
+        ]
+      },
+      {
+        "id": "f_df0772a257a44772",
+        "scope": "b_b114d8eb91a34e81",
+        "label": "服务方式",
+        "value": "只能到店自取",
+        "qualifiers": {},
+        "kind": "rule",
+        "revision": 1,
+        "business_name": "望远镜",
+        "source_ids": [
+          "u_4992268547994bee"
+        ]
+      },
+      {
+        "id": "f_845c4ee8c2b74d19",
+        "scope": "b_76fa91b93bef46a1",
+        "label": "服务方式",
+        "value": "可以寄送",
+        "qualifiers": {},
+        "kind": "usual_practice",
+        "revision": 1,
+        "business_name": "三脚架",
+        "source_ids": [
+          "u_4992268547994bee"
+        ]
+      }
+    ],
+    "questions": []
+  },
+  "final_public_brand_only": {
+    "schema_version": "1.0",
+    "brand": {
+      "id": "brand_6edc253fb4cf4b76",
+      "name": null
+    },
+    "businesses": [],
+    "facts": [],
+    "questions": []
+  },
+  "final_public_by_business": {
+    "b_b114d8eb91a34e81": {
+      "name": "望远镜",
+      "pack": {
+        "schema_version": "1.0",
+        "brand": {
+          "id": "brand_6edc253fb4cf4b76",
+          "name": null
+        },
+        "businesses": [
+          {
+            "id": "b_b114d8eb91a34e81",
+            "name": "望远镜"
+          }
+        ],
+        "facts": [
+          {
+            "id": "f_6dd9a9a545454839",
+            "scope": "b_b114d8eb91a34e81",
+            "label": "经营内容",
+            "value": "出租望远镜",
+            "qualifiers": {},
+            "kind": "other",
+            "revision": 1,
+            "business_name": "望远镜",
+            "source_ids": [
+              "u_4992268547994bee"
+            ]
+          },
+          {
+            "id": "f_7e1658fff18c4557",
+            "scope": "b_b114d8eb91a34e81",
+            "label": "服务限制",
+            "value": "不寄送",
+            "qualifiers": {},
+            "kind": "rule",
+            "revision": 1,
+            "business_name": "望远镜",
+            "source_ids": [
+              "u_4992268547994bee"
+            ]
+          },
+          {
+            "id": "f_df0772a257a44772",
+            "scope": "b_b114d8eb91a34e81",
+            "label": "服务方式",
+            "value": "只能到店自取",
+            "qualifiers": {},
+            "kind": "rule",
+            "revision": 1,
+            "business_name": "望远镜",
+            "source_ids": [
+              "u_4992268547994bee"
+            ]
+          }
+        ],
+        "questions": []
+      }
+    },
+    "b_76fa91b93bef46a1": {
+      "name": "三脚架",
+      "pack": {
+        "schema_version": "1.0",
+        "brand": {
+          "id": "brand_6edc253fb4cf4b76",
+          "name": null
+        },
+        "businesses": [
+          {
+            "id": "b_76fa91b93bef46a1",
+            "name": "三脚架"
+          }
+        ],
+        "facts": [
+          {
+            "id": "f_2dbb98634a964e48",
+            "scope": "b_76fa91b93bef46a1",
+            "label": "经营内容",
+            "value": "出租三脚架",
+            "qualifiers": {},
+            "kind": "other",
+            "revision": 1,
+            "business_name": "三脚架",
+            "source_ids": [
+              "u_4992268547994bee"
+            ]
+          },
+          {
+            "id": "f_845c4ee8c2b74d19",
+            "scope": "b_76fa91b93bef46a1",
+            "label": "服务方式",
+            "value": "可以寄送",
+            "qualifiers": {},
+            "kind": "usual_practice",
+            "revision": 1,
+            "business_name": "三脚架",
+            "source_ids": [
+              "u_4992268547994bee"
+            ]
+          }
+        ],
+        "questions": []
+      }
+    }
+  },
+  "review_mode": "fictional_scripted_consent_not_human_validation"
+}

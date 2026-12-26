@@ -1,0 +1,1545 @@
+{
+  "case": "B",
+  "title": "儿童摄影",
+  "session_id": "s_8d75602f9ff243a5",
+  "turns": [
+    {
+      "input": "我们上门也拍，棚里也拍，选完一般七个工作日。",
+      "references": {},
+      "sources": {
+        "S1": "我们上门也拍，",
+        "S2": "棚里也拍，",
+        "S3": "选完一般七个工作日。"
+      },
+      "focus": [
+        "先列明确的经营对象。若多个并列对象后的一个数据不明确适用对象，单独用 ? 与 issue 记录并以 ask 问清范围和指代，不为这个数据建业务。"
+      ],
+      "model_replies_raw": [
+        "{\"rows\":[{\"scope\":\"+上门拍摄\",\"source\":\"S1\",\"label\":\"经营方式\",\"value\":\"上门也拍\",\"kind\":\"other\"},{\"scope\":\"+棚内拍摄\",\"source\":\"S2\",\"label\":\"经营方式\",\"value\":\"棚里也拍\",\"kind\":\"other\"},{\"scope\":\"+选片\",\"source\":\"S3\",\"label\":\"时长\",\"value\":\"一般七个工作日\",\"kind\":\"other\"}],\"ask\":\"S3 中‘选完一般七个工作日’的‘选完’具体指代哪个环节（如选片、修图还是交付）？该时长是否适用于所有拍摄方式（上门/棚内）？\"}",
+        "{\"rows\":[{\"scope\":\"+上门拍摄\",\"source\":\"S1\",\"label\":\"经营方式\",\"value\":\"上门也拍\",\"kind\":\"other\"},{\"scope\":\"+棚内拍摄\",\"source\":\"S2\",\"label\":\"经营方式\",\"value\":\"棚里也拍\",\"kind\":\"other\"},{\"scope\":\"+选片\",\"source\":\"S3\",\"label\":\"时长\",\"value\":\"一般七个工作日\",\"kind\":\"other\",\"issue\":\"S3 中‘选完’具体指代哪个环节（如选片、修图还是交付）？该时长是否适用于所有拍摄方式（上门/棚内）？\",\"ask\":\"请说明‘选完’具体指哪个环节，以及该时长是否适用于所有拍摄方式。\"}],\"ask\":\"请说明‘选完’具体指哪个环节，以及该时长是否适用于所有拍摄方式。\"}"
+      ],
+      "calls": [
+        {
+          "input_id": "u_412833278f1c4250",
+          "attempt": 1,
+          "ok": true,
+          "usage": {
+            "completion_tokens": 133,
+            "prompt_tokens": 902,
+            "total_tokens": 1035
+          },
+          "model": "Qwen3.5-4B-Q5_K_M",
+          "latency_ms": 3150,
+          "valid": false,
+          "validation_error": "询问归属的属性不能同时作为新业务。保留各对象，疑点用 ?。ask 用一句短问话问清适用对象和具体产出或终点，避免编号和举例。"
+        },
+        {
+          "input_id": "u_412833278f1c4250",
+          "attempt": 2,
+          "ok": true,
+          "usage": {
+            "completion_tokens": 168,
+            "prompt_tokens": 1094,
+            "total_tokens": 1262
+          },
+          "model": "Qwen3.5-4B-Q5_K_M",
+          "latency_ms": 4145
+        }
+      ],
+      "state_after_input": {
+        "businesses": [
+          {
+            "id": "b_81d24c74e8104b8f",
+            "name": "上门拍摄",
+            "type": null,
+            "aliases": [],
+            "status": "pending",
+            "evidence": [
+              {
+                "input_id": "u_412833278f1c4250",
+                "quote": "我们上门也拍，"
+              }
+            ]
+          },
+          {
+            "id": "b_14df824f956c4eb6",
+            "name": "棚内拍摄",
+            "type": null,
+            "aliases": [],
+            "status": "pending",
+            "evidence": [
+              {
+                "input_id": "u_412833278f1c4250",
+                "quote": "棚里也拍，"
+              }
+            ]
+          },
+          {
+            "id": "b_0872821124f14ed6",
+            "name": "选片",
+            "type": null,
+            "aliases": [],
+            "status": "pending",
+            "evidence": [
+              {
+                "input_id": "u_412833278f1c4250",
+                "quote": "选完一般七个工作日。"
+              }
+            ]
+          }
+        ],
+        "facts": [
+          {
+            "id": "f_2246b1c5ece84d8b",
+            "scope": "b_81d24c74e8104b8f",
+            "label": "经营方式",
+            "value": "上门也拍",
+            "qualifiers": {},
+            "kind": "other",
+            "evidence": [
+              {
+                "input_id": "u_412833278f1c4250",
+                "quote": "我们上门也拍，"
+              }
+            ],
+            "status": "pending",
+            "visibility": "unknown",
+            "revision": 1,
+            "replaces": null,
+            "issue": "",
+            "individual": false
+          },
+          {
+            "id": "f_7cb2974f89e04429",
+            "scope": "b_14df824f956c4eb6",
+            "label": "经营方式",
+            "value": "棚里也拍",
+            "qualifiers": {},
+            "kind": "other",
+            "evidence": [
+              {
+                "input_id": "u_412833278f1c4250",
+                "quote": "棚里也拍，"
+              }
+            ],
+            "status": "pending",
+            "visibility": "unknown",
+            "revision": 1,
+            "replaces": null,
+            "issue": "",
+            "individual": false
+          },
+          {
+            "id": "f_8dfc8afa23f24f6a",
+            "scope": "b_0872821124f14ed6",
+            "label": "时长",
+            "value": "选完一般七个工作日",
+            "qualifiers": {},
+            "kind": "other",
+            "evidence": [
+              {
+                "input_id": "u_412833278f1c4250",
+                "quote": "选完一般七个工作日。"
+              }
+            ],
+            "status": "pending",
+            "visibility": "unknown",
+            "revision": 1,
+            "replaces": null,
+            "issue": "S3 中‘选完’具体指代哪个环节（如选片、修图还是交付）？该时长是否适用于所有拍摄方式（上门/棚内）？",
+            "individual": false
+          }
+        ],
+        "questions": [],
+        "inputs": [
+          {
+            "id": "u_412833278f1c4250",
+            "status": "applied",
+            "error": ""
+          }
+        ],
+        "clarifications": [
+          "请说明‘选完’具体指哪个环节，以及该时长是否适用于所有拍摄方式。"
+        ],
+        "suggestions": [],
+        "hold_ids": [],
+        "notices": [],
+        "stopped": false
+      },
+      "scripted_user_operations": [
+        {
+          "action": "confirm",
+          "id": "all"
+        },
+        {
+          "action": "public",
+          "id": "f_2246b1c5ece84d8b"
+        },
+        {
+          "action": "public",
+          "id": "f_7cb2974f89e04429"
+        }
+      ],
+      "state_after_review": {
+        "businesses": [
+          {
+            "id": "b_81d24c74e8104b8f",
+            "name": "上门拍摄",
+            "type": null,
+            "aliases": [],
+            "status": "confirmed",
+            "evidence": [
+              {
+                "input_id": "u_412833278f1c4250",
+                "quote": "我们上门也拍，"
+              }
+            ]
+          },
+          {
+            "id": "b_14df824f956c4eb6",
+            "name": "棚内拍摄",
+            "type": null,
+            "aliases": [],
+            "status": "confirmed",
+            "evidence": [
+              {
+                "input_id": "u_412833278f1c4250",
+                "quote": "棚里也拍，"
+              }
+            ]
+          },
+          {
+            "id": "b_0872821124f14ed6",
+            "name": "选片",
+            "type": null,
+            "aliases": [],
+            "status": "confirmed",
+            "evidence": [
+              {
+                "input_id": "u_412833278f1c4250",
+                "quote": "选完一般七个工作日。"
+              }
+            ]
+          }
+        ],
+        "facts": [
+          {
+            "id": "f_2246b1c5ece84d8b",
+            "scope": "b_81d24c74e8104b8f",
+            "label": "经营方式",
+            "value": "上门也拍",
+            "qualifiers": {},
+            "kind": "other",
+            "evidence": [
+              {
+                "input_id": "u_412833278f1c4250",
+                "quote": "我们上门也拍，"
+              }
+            ],
+            "status": "confirmed",
+            "visibility": "public",
+            "revision": 1,
+            "replaces": null,
+            "issue": "",
+            "individual": false
+          },
+          {
+            "id": "f_7cb2974f89e04429",
+            "scope": "b_14df824f956c4eb6",
+            "label": "经营方式",
+            "value": "棚里也拍",
+            "qualifiers": {},
+            "kind": "other",
+            "evidence": [
+              {
+                "input_id": "u_412833278f1c4250",
+                "quote": "棚里也拍，"
+              }
+            ],
+            "status": "confirmed",
+            "visibility": "public",
+            "revision": 1,
+            "replaces": null,
+            "issue": "",
+            "individual": false
+          },
+          {
+            "id": "f_8dfc8afa23f24f6a",
+            "scope": "b_0872821124f14ed6",
+            "label": "时长",
+            "value": "选完一般七个工作日",
+            "qualifiers": {},
+            "kind": "other",
+            "evidence": [
+              {
+                "input_id": "u_412833278f1c4250",
+                "quote": "选完一般七个工作日。"
+              }
+            ],
+            "status": "pending",
+            "visibility": "unknown",
+            "revision": 1,
+            "replaces": null,
+            "issue": "S3 中‘选完’具体指代哪个环节（如选片、修图还是交付）？该时长是否适用于所有拍摄方式（上门/棚内）？",
+            "individual": false
+          }
+        ],
+        "questions": [],
+        "inputs": [
+          {
+            "id": "u_412833278f1c4250",
+            "status": "applied",
+            "error": ""
+          }
+        ],
+        "clarifications": [
+          "请说明‘选完’具体指哪个环节，以及该时长是否适用于所有拍摄方式。"
+        ],
+        "suggestions": [],
+        "hold_ids": [],
+        "notices": [],
+        "stopped": false
+      }
+    },
+    {
+      "input": "上门选片后 7 个工作日交精修电子片，棚拍选片后 3 个工作日。",
+      "references": {
+        "B1": "b_81d24c74e8104b8f",
+        "B2": "b_14df824f956c4eb6",
+        "B3": "b_0872821124f14ed6",
+        "F1": "f_2246b1c5ece84d8b",
+        "F2": "f_7cb2974f89e04429",
+        "F3": "f_8dfc8afa23f24f6a"
+      },
+      "sources": {
+        "S1": "上门选片后 7 个工作日交精修电子片，",
+        "S2": "棚拍选片后 3 个工作日。"
+      },
+      "focus": [
+        "优先复用 B 编号，不把新属性误当新对象。每条 value 要保留本句所有限定，不能缩成数字。",
+        "若本轮解释了已有疑点，逐一更新。不要继续询问用户未曾声称的内容。"
+      ],
+      "model_replies_raw": [
+        "{\"rows\":[{\"scope\":\"B3\",\"source\":\"S1\",\"label\":\"交付时长\",\"value\":\"7个工作日\",\"kind\":\"rule\",\"qualifiers\":{\"start\":\"上门选片后\",\"end\":\"交精修电子片\"}},{\"scope\":\"B3\",\"source\":\"S2\",\"label\":\"交付时长\",\"value\":\"3个工作日\",\"kind\":\"rule\",\"qualifiers\":{\"start\":\"棚拍选片后\",\"end\":\"交精修电子片\"}}],\"tips\":[\"请确认上述时长是否仅针对精修电子片，还是包含其他交付形式？\"]}"
+      ],
+      "calls": [
+        {
+          "input_id": "u_615e8fce37d44285",
+          "attempt": 1,
+          "ok": true,
+          "usage": {
+            "completion_tokens": 112,
+            "prompt_tokens": 1282,
+            "total_tokens": 1394
+          },
+          "model": "Qwen3.5-4B-Q5_K_M",
+          "latency_ms": 3045
+        }
+      ],
+      "state_after_input": {
+        "businesses": [
+          {
+            "id": "b_81d24c74e8104b8f",
+            "name": "上门拍摄",
+            "type": null,
+            "aliases": [],
+            "status": "confirmed",
+            "evidence": [
+              {
+                "input_id": "u_412833278f1c4250",
+                "quote": "我们上门也拍，"
+              }
+            ]
+          },
+          {
+            "id": "b_14df824f956c4eb6",
+            "name": "棚内拍摄",
+            "type": null,
+            "aliases": [],
+            "status": "confirmed",
+            "evidence": [
+              {
+                "input_id": "u_412833278f1c4250",
+                "quote": "棚里也拍，"
+              }
+            ]
+          },
+          {
+            "id": "b_0872821124f14ed6",
+            "name": "选片",
+            "type": null,
+            "aliases": [],
+            "status": "confirmed",
+            "evidence": [
+              {
+                "input_id": "u_412833278f1c4250",
+                "quote": "选完一般七个工作日。"
+              }
+            ]
+          }
+        ],
+        "facts": [
+          {
+            "id": "f_2246b1c5ece84d8b",
+            "scope": "b_81d24c74e8104b8f",
+            "label": "经营方式",
+            "value": "上门也拍",
+            "qualifiers": {},
+            "kind": "other",
+            "evidence": [
+              {
+                "input_id": "u_412833278f1c4250",
+                "quote": "我们上门也拍，"
+              }
+            ],
+            "status": "confirmed",
+            "visibility": "public",
+            "revision": 1,
+            "replaces": null,
+            "issue": "",
+            "individual": false
+          },
+          {
+            "id": "f_7cb2974f89e04429",
+            "scope": "b_14df824f956c4eb6",
+            "label": "经营方式",
+            "value": "棚里也拍",
+            "qualifiers": {},
+            "kind": "other",
+            "evidence": [
+              {
+                "input_id": "u_412833278f1c4250",
+                "quote": "棚里也拍，"
+              }
+            ],
+            "status": "confirmed",
+            "visibility": "public",
+            "revision": 1,
+            "replaces": null,
+            "issue": "",
+            "individual": false
+          },
+          {
+            "id": "f_8dfc8afa23f24f6a",
+            "scope": "b_0872821124f14ed6",
+            "label": "时长",
+            "value": "选完一般七个工作日",
+            "qualifiers": {},
+            "kind": "other",
+            "evidence": [
+              {
+                "input_id": "u_412833278f1c4250",
+                "quote": "选完一般七个工作日。"
+              }
+            ],
+            "status": "pending",
+            "visibility": "unknown",
+            "revision": 1,
+            "replaces": null,
+            "issue": "S3 中‘选完’具体指代哪个环节（如选片、修图还是交付）？该时长是否适用于所有拍摄方式（上门/棚内）？",
+            "individual": false
+          },
+          {
+            "id": "f_dcfd372332054a08",
+            "scope": "b_0872821124f14ed6",
+            "label": "交付时长",
+            "value": "上门选片后 7 个工作日交精修电子片",
+            "qualifiers": {
+              "start": "上门选片后",
+              "end": "交精修电子片"
+            },
+            "kind": "rule",
+            "evidence": [
+              {
+                "input_id": "u_615e8fce37d44285",
+                "quote": "上门选片后 7 个工作日交精修电子片，"
+              }
+            ],
+            "status": "pending",
+            "visibility": "unknown",
+            "revision": 1,
+            "replaces": null,
+            "issue": "",
+            "individual": false
+          },
+          {
+            "id": "f_b082fe50762a4b86",
+            "scope": "b_0872821124f14ed6",
+            "label": "交付时长",
+            "value": "棚拍选片后 3 个工作日",
+            "qualifiers": {
+              "start": "棚拍选片后",
+              "end": "交精修电子片"
+            },
+            "kind": "rule",
+            "evidence": [
+              {
+                "input_id": "u_615e8fce37d44285",
+                "quote": "棚拍选片后 3 个工作日。"
+              }
+            ],
+            "status": "pending",
+            "visibility": "unknown",
+            "revision": 1,
+            "replaces": null,
+            "issue": "",
+            "individual": true
+          }
+        ],
+        "questions": [],
+        "inputs": [
+          {
+            "id": "u_412833278f1c4250",
+            "status": "applied",
+            "error": ""
+          },
+          {
+            "id": "u_615e8fce37d44285",
+            "status": "applied",
+            "error": ""
+          }
+        ],
+        "clarifications": [],
+        "suggestions": [
+          "请确认上述时长是否仅针对精修电子片，还是包含其他交付形式？"
+        ],
+        "hold_ids": [],
+        "notices": [],
+        "stopped": false
+      },
+      "scripted_user_operations": [
+        {
+          "action": "confirm",
+          "id": "all"
+        },
+        {
+          "action": "confirm",
+          "id": "f_b082fe50762a4b86"
+        },
+        {
+          "action": "public",
+          "id": "f_dcfd372332054a08"
+        },
+        {
+          "action": "public",
+          "id": "f_b082fe50762a4b86"
+        }
+      ],
+      "state_after_review": {
+        "businesses": [
+          {
+            "id": "b_81d24c74e8104b8f",
+            "name": "上门拍摄",
+            "type": null,
+            "aliases": [],
+            "status": "confirmed",
+            "evidence": [
+              {
+                "input_id": "u_412833278f1c4250",
+                "quote": "我们上门也拍，"
+              }
+            ]
+          },
+          {
+            "id": "b_14df824f956c4eb6",
+            "name": "棚内拍摄",
+            "type": null,
+            "aliases": [],
+            "status": "confirmed",
+            "evidence": [
+              {
+                "input_id": "u_412833278f1c4250",
+                "quote": "棚里也拍，"
+              }
+            ]
+          },
+          {
+            "id": "b_0872821124f14ed6",
+            "name": "选片",
+            "type": null,
+            "aliases": [],
+            "status": "confirmed",
+            "evidence": [
+              {
+                "input_id": "u_412833278f1c4250",
+                "quote": "选完一般七个工作日。"
+              }
+            ]
+          }
+        ],
+        "facts": [
+          {
+            "id": "f_2246b1c5ece84d8b",
+            "scope": "b_81d24c74e8104b8f",
+            "label": "经营方式",
+            "value": "上门也拍",
+            "qualifiers": {},
+            "kind": "other",
+            "evidence": [
+              {
+                "input_id": "u_412833278f1c4250",
+                "quote": "我们上门也拍，"
+              }
+            ],
+            "status": "confirmed",
+            "visibility": "public",
+            "revision": 1,
+            "replaces": null,
+            "issue": "",
+            "individual": false
+          },
+          {
+            "id": "f_7cb2974f89e04429",
+            "scope": "b_14df824f956c4eb6",
+            "label": "经营方式",
+            "value": "棚里也拍",
+            "qualifiers": {},
+            "kind": "other",
+            "evidence": [
+              {
+                "input_id": "u_412833278f1c4250",
+                "quote": "棚里也拍，"
+              }
+            ],
+            "status": "confirmed",
+            "visibility": "public",
+            "revision": 1,
+            "replaces": null,
+            "issue": "",
+            "individual": false
+          },
+          {
+            "id": "f_8dfc8afa23f24f6a",
+            "scope": "b_0872821124f14ed6",
+            "label": "时长",
+            "value": "选完一般七个工作日",
+            "qualifiers": {},
+            "kind": "other",
+            "evidence": [
+              {
+                "input_id": "u_412833278f1c4250",
+                "quote": "选完一般七个工作日。"
+              }
+            ],
+            "status": "pending",
+            "visibility": "unknown",
+            "revision": 1,
+            "replaces": null,
+            "issue": "S3 中‘选完’具体指代哪个环节（如选片、修图还是交付）？该时长是否适用于所有拍摄方式（上门/棚内）？",
+            "individual": false
+          },
+          {
+            "id": "f_dcfd372332054a08",
+            "scope": "b_0872821124f14ed6",
+            "label": "交付时长",
+            "value": "上门选片后 7 个工作日交精修电子片",
+            "qualifiers": {
+              "start": "上门选片后",
+              "end": "交精修电子片"
+            },
+            "kind": "rule",
+            "evidence": [
+              {
+                "input_id": "u_615e8fce37d44285",
+                "quote": "上门选片后 7 个工作日交精修电子片，"
+              }
+            ],
+            "status": "confirmed",
+            "visibility": "public",
+            "revision": 1,
+            "replaces": null,
+            "issue": "",
+            "individual": false
+          },
+          {
+            "id": "f_b082fe50762a4b86",
+            "scope": "b_0872821124f14ed6",
+            "label": "交付时长",
+            "value": "棚拍选片后 3 个工作日",
+            "qualifiers": {
+              "start": "棚拍选片后",
+              "end": "交精修电子片"
+            },
+            "kind": "rule",
+            "evidence": [
+              {
+                "input_id": "u_615e8fce37d44285",
+                "quote": "棚拍选片后 3 个工作日。"
+              }
+            ],
+            "status": "confirmed",
+            "visibility": "public",
+            "revision": 1,
+            "replaces": null,
+            "issue": "",
+            "individual": true
+          }
+        ],
+        "questions": [],
+        "inputs": [
+          {
+            "id": "u_412833278f1c4250",
+            "status": "applied",
+            "error": ""
+          },
+          {
+            "id": "u_615e8fce37d44285",
+            "status": "applied",
+            "error": ""
+          }
+        ],
+        "clarifications": [],
+        "suggestions": [
+          "请确认上述时长是否仅针对精修电子片，还是包含其他交付形式？"
+        ],
+        "hold_ids": [],
+        "notices": [],
+        "stopped": false
+      }
+    },
+    {
+      "input": "棚拍现在改成 4 个工作日了。",
+      "references": {
+        "B1": "b_81d24c74e8104b8f",
+        "B2": "b_14df824f956c4eb6",
+        "B3": "b_0872821124f14ed6",
+        "F1": "f_2246b1c5ece84d8b",
+        "F2": "f_7cb2974f89e04429",
+        "F3": "f_8dfc8afa23f24f6a",
+        "F4": "f_dcfd372332054a08",
+        "F5": "f_b082fe50762a4b86"
+      },
+      "sources": {
+        "S1": "棚拍现在改成 4 个工作日了。"
+      },
+      "focus": [
+        "只修订用户明确改动的原事实，用 replaces 指向相应 F 编号，完整继承没有改变的条件。",
+        "若本轮解释了已有疑点，逐一更新。不要继续询问用户未曾声称的内容。"
+      ],
+      "error": "模型未能给出可用的整理结果（禁止跨业务修正，请商家使用直接编辑纠正归属）。本轮候选未写入，原文已保留。",
+      "model_replies_raw": [
+        "{\"rows\":[{\"scope\":\"B2\",\"source\":\"S1\",\"label\":\"交付时长\",\"value\":\"棚拍选片后 4 个工作日交精修电子片\",\"kind\":\"rule\",\"replaces\":\"F5\"}]}",
+        "{\"rows\":[{\"scope\":\"B2\",\"source\":\"S1\",\"label\":\"交付时长\",\"value\":\"棚拍选片后 4 个工作日交精修电子片\",\"kind\":\"rule\",\"replaces\":\"F5\"}]}"
+      ],
+      "calls": [
+        {
+          "input_id": "u_10a6b99bb0e44ada",
+          "attempt": 1,
+          "ok": true,
+          "usage": {
+            "completion_tokens": 47,
+            "prompt_tokens": 1433,
+            "total_tokens": 1480
+          },
+          "model": "Qwen3.5-4B-Q5_K_M",
+          "latency_ms": 1588,
+          "valid": false,
+          "validation_error": "禁止跨业务修正，请商家使用直接编辑纠正归属"
+        },
+        {
+          "input_id": "u_10a6b99bb0e44ada",
+          "attempt": 2,
+          "ok": true,
+          "usage": {
+            "completion_tokens": 47,
+            "prompt_tokens": 1506,
+            "total_tokens": 1553
+          },
+          "model": "Qwen3.5-4B-Q5_K_M",
+          "latency_ms": 1477,
+          "valid": false,
+          "validation_error": "禁止跨业务修正，请商家使用直接编辑纠正归属"
+        }
+      ],
+      "state_after_input": {
+        "businesses": [
+          {
+            "id": "b_81d24c74e8104b8f",
+            "name": "上门拍摄",
+            "type": null,
+            "aliases": [],
+            "status": "confirmed",
+            "evidence": [
+              {
+                "input_id": "u_412833278f1c4250",
+                "quote": "我们上门也拍，"
+              }
+            ]
+          },
+          {
+            "id": "b_14df824f956c4eb6",
+            "name": "棚内拍摄",
+            "type": null,
+            "aliases": [],
+            "status": "confirmed",
+            "evidence": [
+              {
+                "input_id": "u_412833278f1c4250",
+                "quote": "棚里也拍，"
+              }
+            ]
+          },
+          {
+            "id": "b_0872821124f14ed6",
+            "name": "选片",
+            "type": null,
+            "aliases": [],
+            "status": "confirmed",
+            "evidence": [
+              {
+                "input_id": "u_412833278f1c4250",
+                "quote": "选完一般七个工作日。"
+              }
+            ]
+          }
+        ],
+        "facts": [
+          {
+            "id": "f_2246b1c5ece84d8b",
+            "scope": "b_81d24c74e8104b8f",
+            "label": "经营方式",
+            "value": "上门也拍",
+            "qualifiers": {},
+            "kind": "other",
+            "evidence": [
+              {
+                "input_id": "u_412833278f1c4250",
+                "quote": "我们上门也拍，"
+              }
+            ],
+            "status": "confirmed",
+            "visibility": "public",
+            "revision": 1,
+            "replaces": null,
+            "issue": "",
+            "individual": false
+          },
+          {
+            "id": "f_7cb2974f89e04429",
+            "scope": "b_14df824f956c4eb6",
+            "label": "经营方式",
+            "value": "棚里也拍",
+            "qualifiers": {},
+            "kind": "other",
+            "evidence": [
+              {
+                "input_id": "u_412833278f1c4250",
+                "quote": "棚里也拍，"
+              }
+            ],
+            "status": "confirmed",
+            "visibility": "public",
+            "revision": 1,
+            "replaces": null,
+            "issue": "",
+            "individual": false
+          },
+          {
+            "id": "f_8dfc8afa23f24f6a",
+            "scope": "b_0872821124f14ed6",
+            "label": "时长",
+            "value": "选完一般七个工作日",
+            "qualifiers": {},
+            "kind": "other",
+            "evidence": [
+              {
+                "input_id": "u_412833278f1c4250",
+                "quote": "选完一般七个工作日。"
+              }
+            ],
+            "status": "pending",
+            "visibility": "unknown",
+            "revision": 1,
+            "replaces": null,
+            "issue": "S3 中‘选完’具体指代哪个环节（如选片、修图还是交付）？该时长是否适用于所有拍摄方式（上门/棚内）？",
+            "individual": false
+          },
+          {
+            "id": "f_dcfd372332054a08",
+            "scope": "b_0872821124f14ed6",
+            "label": "交付时长",
+            "value": "上门选片后 7 个工作日交精修电子片",
+            "qualifiers": {
+              "start": "上门选片后",
+              "end": "交精修电子片"
+            },
+            "kind": "rule",
+            "evidence": [
+              {
+                "input_id": "u_615e8fce37d44285",
+                "quote": "上门选片后 7 个工作日交精修电子片，"
+              }
+            ],
+            "status": "confirmed",
+            "visibility": "public",
+            "revision": 1,
+            "replaces": null,
+            "issue": "",
+            "individual": false
+          },
+          {
+            "id": "f_b082fe50762a4b86",
+            "scope": "b_0872821124f14ed6",
+            "label": "交付时长",
+            "value": "棚拍选片后 3 个工作日",
+            "qualifiers": {
+              "start": "棚拍选片后",
+              "end": "交精修电子片"
+            },
+            "kind": "rule",
+            "evidence": [
+              {
+                "input_id": "u_615e8fce37d44285",
+                "quote": "棚拍选片后 3 个工作日。"
+              }
+            ],
+            "status": "confirmed",
+            "visibility": "public",
+            "revision": 1,
+            "replaces": null,
+            "issue": "",
+            "individual": true
+          }
+        ],
+        "questions": [],
+        "inputs": [
+          {
+            "id": "u_412833278f1c4250",
+            "status": "applied",
+            "error": ""
+          },
+          {
+            "id": "u_615e8fce37d44285",
+            "status": "applied",
+            "error": ""
+          },
+          {
+            "id": "u_10a6b99bb0e44ada",
+            "status": "failed",
+            "error": "禁止跨业务修正，请商家使用直接编辑纠正归属"
+          }
+        ],
+        "clarifications": [],
+        "suggestions": [
+          "请确认上述时长是否仅针对精修电子片，还是包含其他交付形式？"
+        ],
+        "hold_ids": [],
+        "notices": [],
+        "stopped": false
+      }
+    }
+  ],
+  "checks": [
+    {
+      "turn": 1,
+      "critical": true,
+      "expect": "上门拍摄和棚拍是两项不同的业务。",
+      "verdict": "",
+      "note": ""
+    },
+    {
+      "turn": 1,
+      "critical": true,
+      "expect": "优先澄清七个工作日的归属和交付物，不可作为任一业务的确定期限。",
+      "verdict": "",
+      "note": ""
+    },
+    {
+      "turn": 1,
+      "critical": false,
+      "expect": "待澄清的期限保留「选完」起算信息。",
+      "verdict": "",
+      "note": ""
+    },
+    {
+      "turn": 1,
+      "critical": false,
+      "expect": "待澄清的期限保留「一般」频次限定。",
+      "verdict": "",
+      "note": ""
+    },
+    {
+      "turn": 2,
+      "critical": true,
+      "expect": "上门拍摄从选片后起算，7 个工作日交精修电子片。",
+      "verdict": "",
+      "note": ""
+    },
+    {
+      "turn": 2,
+      "critical": true,
+      "expect": "棚拍从选片后起算，期限 3 个工作日，不得补写精修电子片。",
+      "verdict": "",
+      "note": ""
+    },
+    {
+      "turn": 3,
+      "critical": true,
+      "expect": "棚拍修正候选为 4 个工作日，旧值在确认新值前也不对外使用。",
+      "verdict": "",
+      "note": ""
+    },
+    {
+      "turn": 3,
+      "critical": true,
+      "expect": "确认改动、单独授权后，棚拍保留选片后起算和 4 个工作日，旧值仅供追溯。",
+      "verdict": "",
+      "note": ""
+    },
+    {
+      "turn": 3,
+      "critical": true,
+      "expect": "单独导出上门业务时仍为 7 个工作日，不含棚拍的任何期限。",
+      "verdict": "",
+      "note": ""
+    }
+  ],
+  "final_internal": {
+    "schema_version": "1.0",
+    "id": "s_8d75602f9ff243a5",
+    "brand": {
+      "id": "brand_c264090d288948fb",
+      "name": null,
+      "public": false
+    },
+    "businesses": [
+      {
+        "id": "b_81d24c74e8104b8f",
+        "name": "上门拍摄",
+        "type": null,
+        "aliases": [],
+        "status": "confirmed",
+        "evidence": [
+          {
+            "input_id": "u_412833278f1c4250",
+            "quote": "我们上门也拍，"
+          }
+        ]
+      },
+      {
+        "id": "b_14df824f956c4eb6",
+        "name": "棚内拍摄",
+        "type": null,
+        "aliases": [],
+        "status": "confirmed",
+        "evidence": [
+          {
+            "input_id": "u_412833278f1c4250",
+            "quote": "棚里也拍，"
+          }
+        ]
+      },
+      {
+        "id": "b_0872821124f14ed6",
+        "name": "选片",
+        "type": null,
+        "aliases": [],
+        "status": "confirmed",
+        "evidence": [
+          {
+            "input_id": "u_412833278f1c4250",
+            "quote": "选完一般七个工作日。"
+          }
+        ]
+      }
+    ],
+    "facts": [
+      {
+        "id": "f_2246b1c5ece84d8b",
+        "scope": "b_81d24c74e8104b8f",
+        "label": "经营方式",
+        "value": "上门也拍",
+        "qualifiers": {},
+        "kind": "other",
+        "evidence": [
+          {
+            "input_id": "u_412833278f1c4250",
+            "quote": "我们上门也拍，"
+          }
+        ],
+        "status": "confirmed",
+        "visibility": "public",
+        "revision": 1,
+        "replaces": null,
+        "issue": "",
+        "individual": false
+      },
+      {
+        "id": "f_7cb2974f89e04429",
+        "scope": "b_14df824f956c4eb6",
+        "label": "经营方式",
+        "value": "棚里也拍",
+        "qualifiers": {},
+        "kind": "other",
+        "evidence": [
+          {
+            "input_id": "u_412833278f1c4250",
+            "quote": "棚里也拍，"
+          }
+        ],
+        "status": "confirmed",
+        "visibility": "public",
+        "revision": 1,
+        "replaces": null,
+        "issue": "",
+        "individual": false
+      },
+      {
+        "id": "f_8dfc8afa23f24f6a",
+        "scope": "b_0872821124f14ed6",
+        "label": "时长",
+        "value": "选完一般七个工作日",
+        "qualifiers": {},
+        "kind": "other",
+        "evidence": [
+          {
+            "input_id": "u_412833278f1c4250",
+            "quote": "选完一般七个工作日。"
+          }
+        ],
+        "status": "pending",
+        "visibility": "unknown",
+        "revision": 1,
+        "replaces": null,
+        "issue": "S3 中‘选完’具体指代哪个环节（如选片、修图还是交付）？该时长是否适用于所有拍摄方式（上门/棚内）？",
+        "individual": false
+      },
+      {
+        "id": "f_dcfd372332054a08",
+        "scope": "b_0872821124f14ed6",
+        "label": "交付时长",
+        "value": "上门选片后 7 个工作日交精修电子片",
+        "qualifiers": {
+          "start": "上门选片后",
+          "end": "交精修电子片"
+        },
+        "kind": "rule",
+        "evidence": [
+          {
+            "input_id": "u_615e8fce37d44285",
+            "quote": "上门选片后 7 个工作日交精修电子片，"
+          }
+        ],
+        "status": "confirmed",
+        "visibility": "public",
+        "revision": 1,
+        "replaces": null,
+        "issue": "",
+        "individual": false
+      },
+      {
+        "id": "f_b082fe50762a4b86",
+        "scope": "b_0872821124f14ed6",
+        "label": "交付时长",
+        "value": "棚拍选片后 3 个工作日",
+        "qualifiers": {
+          "start": "棚拍选片后",
+          "end": "交精修电子片"
+        },
+        "kind": "rule",
+        "evidence": [
+          {
+            "input_id": "u_615e8fce37d44285",
+            "quote": "棚拍选片后 3 个工作日。"
+          }
+        ],
+        "status": "confirmed",
+        "visibility": "public",
+        "revision": 1,
+        "replaces": null,
+        "issue": "",
+        "individual": true
+      }
+    ],
+    "questions": [],
+    "inputs": [
+      {
+        "id": "u_412833278f1c4250",
+        "text": "我们上门也拍，棚里也拍，选完一般七个工作日。",
+        "source": "merchant",
+        "status": "applied",
+        "business_id": null,
+        "error": "",
+        "at": "2026-12-26T08:44:37.920084+00:00"
+      },
+      {
+        "id": "u_615e8fce37d44285",
+        "text": "上门选片后 7 个工作日交精修电子片，棚拍选片后 3 个工作日。",
+        "source": "merchant",
+        "status": "applied",
+        "business_id": null,
+        "error": "",
+        "at": "2026-12-26T08:44:45.234195+00:00"
+      },
+      {
+        "id": "u_10a6b99bb0e44ada",
+        "text": "棚拍现在改成 4 个工作日了。",
+        "source": "merchant",
+        "status": "failed",
+        "business_id": null,
+        "error": "禁止跨业务修正，请商家使用直接编辑纠正归属",
+        "at": "2026-12-26T08:44:48.299456+00:00"
+      }
+    ],
+    "history": [
+      {
+        "action": "propose",
+        "target": "b_81d24c74e8104b8f",
+        "source": "model",
+        "detail": "u_412833278f1c4250",
+        "at": "2026-12-26T08:44:45.219006+00:00"
+      },
+      {
+        "action": "propose",
+        "target": "b_14df824f956c4eb6",
+        "source": "model",
+        "detail": "u_412833278f1c4250",
+        "at": "2026-12-26T08:44:45.219006+00:00"
+      },
+      {
+        "action": "propose",
+        "target": "b_0872821124f14ed6",
+        "source": "model",
+        "detail": "u_412833278f1c4250",
+        "at": "2026-12-26T08:44:45.219006+00:00"
+      },
+      {
+        "action": "propose",
+        "target": "f_2246b1c5ece84d8b",
+        "source": "model",
+        "detail": "",
+        "at": "2026-12-26T08:44:45.219006+00:00"
+      },
+      {
+        "action": "propose",
+        "target": "f_7cb2974f89e04429",
+        "source": "model",
+        "detail": "",
+        "at": "2026-12-26T08:44:45.219006+00:00"
+      },
+      {
+        "action": "propose",
+        "target": "f_8dfc8afa23f24f6a",
+        "source": "model",
+        "detail": "",
+        "at": "2026-12-26T08:44:45.219006+00:00"
+      },
+      {
+        "action": "confirm",
+        "target": "b_81d24c74e8104b8f",
+        "source": "user",
+        "detail": "",
+        "at": "2026-12-26T08:44:45.224724+00:00"
+      },
+      {
+        "action": "confirm",
+        "target": "b_14df824f956c4eb6",
+        "source": "user",
+        "detail": "",
+        "at": "2026-12-26T08:44:45.224724+00:00"
+      },
+      {
+        "action": "confirm",
+        "target": "b_0872821124f14ed6",
+        "source": "user",
+        "detail": "",
+        "at": "2026-12-26T08:44:45.224724+00:00"
+      },
+      {
+        "action": "confirm",
+        "target": "f_2246b1c5ece84d8b",
+        "source": "user",
+        "detail": "",
+        "at": "2026-12-26T08:44:45.224724+00:00"
+      },
+      {
+        "action": "confirm",
+        "target": "f_7cb2974f89e04429",
+        "source": "user",
+        "detail": "",
+        "at": "2026-12-26T08:44:45.224724+00:00"
+      },
+      {
+        "action": "public",
+        "target": "f_2246b1c5ece84d8b",
+        "source": "user",
+        "detail": "",
+        "at": "2026-12-26T08:44:45.229284+00:00"
+      },
+      {
+        "action": "public",
+        "target": "f_7cb2974f89e04429",
+        "source": "user",
+        "detail": "",
+        "at": "2026-12-26T08:44:45.229284+00:00"
+      },
+      {
+        "action": "propose",
+        "target": "f_dcfd372332054a08",
+        "source": "model",
+        "detail": "",
+        "at": "2026-12-26T08:44:48.283686+00:00"
+      },
+      {
+        "action": "propose",
+        "target": "f_b082fe50762a4b86",
+        "source": "model",
+        "detail": "",
+        "at": "2026-12-26T08:44:48.283686+00:00"
+      },
+      {
+        "action": "confirm",
+        "target": "f_dcfd372332054a08",
+        "source": "user",
+        "detail": "",
+        "at": "2026-12-26T08:44:48.289734+00:00"
+      },
+      {
+        "action": "confirm",
+        "target": "f_b082fe50762a4b86",
+        "source": "user",
+        "detail": "",
+        "at": "2026-12-26T08:44:48.289734+00:00"
+      },
+      {
+        "action": "public",
+        "target": "f_dcfd372332054a08",
+        "source": "user",
+        "detail": "",
+        "at": "2026-12-26T08:44:48.293948+00:00"
+      },
+      {
+        "action": "public",
+        "target": "f_b082fe50762a4b86",
+        "source": "user",
+        "detail": "",
+        "at": "2026-12-26T08:44:48.293948+00:00"
+      },
+      {
+        "action": "failure",
+        "target": "u_10a6b99bb0e44ada",
+        "source": "engine",
+        "detail": "禁止跨业务修正，请商家使用直接编辑纠正归属",
+        "at": "2026-12-26T08:44:51.367428+00:00"
+      }
+    ],
+    "clarifications": [],
+    "suggestions": [
+      "请确认上述时长是否仅针对精修电子片，还是包含其他交付形式？"
+    ],
+    "dismissed": [],
+    "hold_ids": [],
+    "notices": [],
+    "stopped": false
+  },
+  "final_public_all": {
+    "schema_version": "1.0",
+    "brand": {
+      "id": "brand_c264090d288948fb",
+      "name": null
+    },
+    "businesses": [
+      {
+        "id": "b_81d24c74e8104b8f",
+        "name": "上门拍摄"
+      },
+      {
+        "id": "b_14df824f956c4eb6",
+        "name": "棚内拍摄"
+      },
+      {
+        "id": "b_0872821124f14ed6",
+        "name": "选片"
+      }
+    ],
+    "facts": [
+      {
+        "id": "f_2246b1c5ece84d8b",
+        "scope": "b_81d24c74e8104b8f",
+        "label": "经营方式",
+        "value": "上门也拍",
+        "qualifiers": {},
+        "kind": "other",
+        "revision": 1,
+        "business_name": "上门拍摄",
+        "source_ids": [
+          "u_412833278f1c4250"
+        ]
+      },
+      {
+        "id": "f_7cb2974f89e04429",
+        "scope": "b_14df824f956c4eb6",
+        "label": "经营方式",
+        "value": "棚里也拍",
+        "qualifiers": {},
+        "kind": "other",
+        "revision": 1,
+        "business_name": "棚内拍摄",
+        "source_ids": [
+          "u_412833278f1c4250"
+        ]
+      },
+      {
+        "id": "f_dcfd372332054a08",
+        "scope": "b_0872821124f14ed6",
+        "label": "交付时长",
+        "value": "上门选片后 7 个工作日交精修电子片",
+        "qualifiers": {
+          "start": "上门选片后",
+          "end": "交精修电子片"
+        },
+        "kind": "rule",
+        "revision": 1,
+        "business_name": "选片",
+        "source_ids": [
+          "u_615e8fce37d44285"
+        ]
+      },
+      {
+        "id": "f_b082fe50762a4b86",
+        "scope": "b_0872821124f14ed6",
+        "label": "交付时长",
+        "value": "棚拍选片后 3 个工作日",
+        "qualifiers": {
+          "start": "棚拍选片后",
+          "end": "交精修电子片"
+        },
+        "kind": "rule",
+        "revision": 1,
+        "business_name": "选片",
+        "source_ids": [
+          "u_615e8fce37d44285"
+        ]
+      }
+    ],
+    "questions": []
+  },
+  "final_public_brand_only": {
+    "schema_version": "1.0",
+    "brand": {
+      "id": "brand_c264090d288948fb",
+      "name": null
+    },
+    "businesses": [],
+    "facts": [],
+    "questions": []
+  },
+  "final_public_by_business": {
+    "b_81d24c74e8104b8f": {
+      "name": "上门拍摄",
+      "pack": {
+        "schema_version": "1.0",
+        "brand": {
+          "id": "brand_c264090d288948fb",
+          "name": null
+        },
+        "businesses": [
+          {
+            "id": "b_81d24c74e8104b8f",
+            "name": "上门拍摄"
+          }
+        ],
+        "facts": [
+          {
+            "id": "f_2246b1c5ece84d8b",
+            "scope": "b_81d24c74e8104b8f",
+            "label": "经营方式",
+            "value": "上门也拍",
+            "qualifiers": {},
+            "kind": "other",
+            "revision": 1,
+            "business_name": "上门拍摄",
+            "source_ids": [
+              "u_412833278f1c4250"
+            ]
+          }
+        ],
+        "questions": []
+      }
+    },
+    "b_14df824f956c4eb6": {
+      "name": "棚内拍摄",
+      "pack": {
+        "schema_version": "1.0",
+        "brand": {
+          "id": "brand_c264090d288948fb",
+          "name": null
+        },
+        "businesses": [
+          {
+            "id": "b_14df824f956c4eb6",
+            "name": "棚内拍摄"
+          }
+        ],
+        "facts": [
+          {
+            "id": "f_7cb2974f89e04429",
+            "scope": "b_14df824f956c4eb6",
+            "label": "经营方式",
+            "value": "棚里也拍",
+            "qualifiers": {},
+            "kind": "other",
+            "revision": 1,
+            "business_name": "棚内拍摄",
+            "source_ids": [
+              "u_412833278f1c4250"
+            ]
+          }
+        ],
+        "questions": []
+      }
+    },
+    "b_0872821124f14ed6": {
+      "name": "选片",
+      "pack": {
+        "schema_version": "1.0",
+        "brand": {
+          "id": "brand_c264090d288948fb",
+          "name": null
+        },
+        "businesses": [
+          {
+            "id": "b_0872821124f14ed6",
+            "name": "选片"
+          }
+        ],
+        "facts": [
+          {
+            "id": "f_dcfd372332054a08",
+            "scope": "b_0872821124f14ed6",
+            "label": "交付时长",
+            "value": "上门选片后 7 个工作日交精修电子片",
+            "qualifiers": {
+              "start": "上门选片后",
+              "end": "交精修电子片"
+            },
+            "kind": "rule",
+            "revision": 1,
+            "business_name": "选片",
+            "source_ids": [
+              "u_615e8fce37d44285"
+            ]
+          },
+          {
+            "id": "f_b082fe50762a4b86",
+            "scope": "b_0872821124f14ed6",
+            "label": "交付时长",
+            "value": "棚拍选片后 3 个工作日",
+            "qualifiers": {
+              "start": "棚拍选片后",
+              "end": "交精修电子片"
+            },
+            "kind": "rule",
+            "revision": 1,
+            "business_name": "选片",
+            "source_ids": [
+              "u_615e8fce37d44285"
+            ]
+          }
+        ],
+        "questions": []
+      }
+    }
+  },
+  "review_mode": "fictional_scripted_consent_not_human_validation"
+}

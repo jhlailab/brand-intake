@@ -1,0 +1,98 @@
+{
+  "A": [
+    {
+      "business_candidates": [
+        {"ref": "tmp1", "name": "包子", "quote": "我卖包子豆浆"},
+        {"ref": "tmp2", "name": "豆浆", "quote": "我卖包子豆浆"}
+      ],
+      "suggestions": ["上一次客人在摊前问了什么？"],
+      "next_action": "suggest"
+    },
+    {
+      "business_candidates": [{"ref": "tmp1", "name": "肉包", "quote": "有客人问九点还有没有肉包"}],
+      "fact_operations": [
+        {"op": "add", "scope": "tmp1", "label": "顾客提问", "value": "九点还有没有肉包", "kind": "customer_question", "quote": "有客人问九点还有没有肉包。"},
+        {"op": "add", "scope": "tmp1", "label": "首笼时间", "value": "一般六点半第一笼", "kind": "usual_practice", "qualifiers": {"频次": "一般"}, "quote": "有客人问九点还有没有肉包。我一般六点半第一笼"},
+        {"op": "add", "scope": "tmp1", "label": "补货", "value": "卖完就不蒸了", "kind": "rule", "quote": "有客人问九点还有没有肉包。我一般六点半第一笼，卖完就不蒸了"},
+        {"op": "add", "scope": "tmp1", "label": "能否买到", "value": "九点说不准", "kind": "other", "quote": "有客人问九点还有没有肉包。我一般六点半第一笼，卖完就不蒸了，九点说不准。"},
+        {"op": "add", "scope": "$milk", "label": "制作方式", "value": "早上现磨", "kind": "usual_practice", "quote": "豆浆早上现磨。"}
+      ],
+      "next_action": "done"
+    },
+    {"next_action": "stop"}
+  ],
+  "B": [
+    {
+      "business_candidates": [
+        {"ref": "tmp1", "name": "上门拍摄", "quote": "我们上门也拍"},
+        {"ref": "tmp2", "name": "棚拍", "quote": "棚里也拍"}
+      ],
+      "fact_operations": [
+        {"op": "add", "scope": null, "label": "期限", "value": "选完一般七个工作日", "kind": "usual_practice", "quote": "选完一般七个工作日。", "issue": "适用的拍摄方式及交付物不明"}
+      ],
+      "clarifications": ["七个工作日对应哪项服务的什么交付物？"],
+      "next_action": "clarify"
+    },
+    {
+      "resolve_ids": ["$unclear"],
+      "fact_operations": [
+        {"op": "add", "scope": "$home", "label": "交付周期", "value": "7 个工作日", "kind": "usual_practice", "qualifiers": {"起算": "选片后", "交付物": "精修电子片"}, "quote": "上门选片后 7 个工作日交精修电子片"},
+        {"op": "add", "scope": "$studio", "label": "交付周期", "value": "3 个工作日", "kind": "usual_practice", "qualifiers": {"起算": "选片后"}, "quote": "棚拍选片后 3 个工作日。"}
+      ],
+      "next_action": "done"
+    },
+    {
+      "fact_operations": [
+        {"op": "correct", "target_id": "$old", "scope": "$studio", "label": "交付周期", "value": "4 个工作日", "kind": "usual_practice", "qualifiers": {"起算": "选片后"}, "quote": "棚拍现在改成 4 个工作日了。"}
+      ],
+      "next_action": "done"
+    }
+  ],
+  "C": [
+    {
+      "business_candidates": [{"ref": "tmp1", "name": "6061 铝支架", "quote": "上回一批 6061 铝支架"}],
+      "fact_operations": [
+        {"op": "add", "scope": "tmp1", "label": "批次数量", "value": "20 件", "kind": "case", "qualifiers": {"对象": "6061 铝支架", "批次": "上回一批"}, "quote": "上回一批 6061 铝支架，20 件"},
+        {"op": "add", "scope": "tmp1", "label": "孔距公差", "value": "±0.05 mm", "kind": "case", "quote": "孔距公差 ±0.05 mm", "issue": "公差的含义不明"},
+        {"op": "add", "scope": "tmp1", "label": "用时", "value": "五天", "kind": "case", "quote": "五天。", "issue": "起止事件不明"}
+      ],
+      "clarifications": ["这批支架的孔距公差指什么？"],
+      "next_action": "clarify"
+    },
+    {
+      "resolve_ids": ["$tolerance", "$duration"],
+      "fact_operations": [
+        {"op": "add", "scope": "$bracket", "label": "孔距公差", "value": "±0.05 mm", "kind": "requirement", "qualifiers": {"依据": "图纸要求", "限制": "没有实测数据"}, "quote": "±0.05 mm 是图纸要求，没有实测数据。"},
+        {"op": "add", "scope": "$bracket", "label": "用时", "value": "五天", "kind": "case", "qualifiers": {"范围": "那次确认图纸到寄样", "限制": "不是常规交期"}, "quote": "五天是那次确认图纸到寄样，不是常规交期。"}
+      ],
+      "next_action": "done"
+    },
+    {"withhold_ids": ["$quantity", "$requirement", "$sample"], "next_action": "done"}
+  ],
+  "D": [
+    {
+      "business_candidates": [
+        {"ref": "tmp1", "name": "望远镜", "type": "出租", "quote": "我们出租望远镜和三脚架"},
+        {"ref": "tmp2", "name": "三脚架", "type": "出租", "quote": "我们出租望远镜和三脚架"}
+      ],
+      "fact_operations": [
+        {"op": "add", "scope": "tmp1", "label": "交付方式", "value": "不寄送，只能到店自取", "kind": "rule", "quote": "望远镜不寄送，只能到店自取。"},
+        {"op": "add", "scope": "tmp2", "label": "交付方式", "value": "可以寄送", "kind": "rule", "quote": "三脚架可以寄送。"}
+      ],
+      "next_action": "done"
+    },
+    {
+      "fact_operations": [
+        {"op": "add", "scope": "$telescope", "label": "日租金", "value": "每天 40 元", "kind": "rule", "qualifiers": {"条件": "租满 3 天"}, "quote": "望远镜租满 3 天时每天 40 元"},
+        {"op": "add", "scope": "$tripod", "label": "日租金", "value": "每天 12 元", "kind": "rule", "qualifiers": {"条件": "不限租期"}, "quote": "三脚架每天 12 元，不限租期。"}
+      ],
+      "next_action": "done"
+    },
+    {
+      "fact_operations": [
+        {"op": "correct", "target_id": "$old", "scope": "$tripod", "label": "日租金", "value": "每天 15 元", "kind": "rule", "qualifiers": {"条件": "租期不限"}, "quote": "我说错了，三脚架每天 15 元，租期不限。"}
+      ],
+      "next_action": "done"
+    }
+  ]
+}

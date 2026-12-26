@@ -1,0 +1,195 @@
+{
+  "case": "A",
+  "title": "早餐店",
+  "session_id": "s_d888acc6a8f747b8",
+  "turns": [
+    {
+      "input": "我卖包子豆浆，没啥特别的。",
+      "references": {},
+      "error": "模型未能给出可用的整理结果（证据原句不在本轮输入中：「卖豆浆」）。本轮候选未写入，原文已保留。",
+      "model_replies_raw": [
+        "{\"business_candidates\":[{\"ref\":\"tmp1\",\"name\":\"包子\",\"quote\":\"卖包子\"},{\"ref\":\"tmp2\",\"name\":\"豆浆\",\"quote\":\"卖豆浆\"}],\"fact_operations\":[{\"op\":\"add\",\"scope\":\"tmp1\",\"label\":\"经营内容\",\"value\":\"卖包子\",\"kind\":\"usual_practice\",\"quote\":\"卖包子\"},{\"op\":\"add\",\"scope\":\"tmp2\",\"name\":\"豆浆\",\"value\":\"卖豆浆\",\"kind\":\"usual_practice\",\"quote\":\"卖豆浆\"}],\"next_action\":\"done\"}",
+        "{\"business_candidates\":[{\"ref\":\"tmp1\",\"name\":\"包子\",\"quote\":\"卖包子\"},{\"ref\":\"tmp2\",\"name\":\"豆浆\",\"quote\":\"卖豆浆\"}],\"fact_operations\":[{\"op\":\"add\",\"scope\":\"tmp1\",\"label\":\"经营内容\",\"value\":\"卖包子\",\"kind\":\"usual_practice\",\"quote\":\"卖包子\"},{\"op\":\"add\",\"scope\":\"tmp2\",\"label\":\"经营内容\",\"value\":\"卖豆浆\",\"kind\":\"usual_practice\",\"quote\":\"卖豆浆\"}],\"next_action\":\"done\"}"
+      ],
+      "calls": [
+        {
+          "input_id": "u_84513b1afc9c4b0a",
+          "attempt": 1,
+          "ok": true,
+          "usage": {
+            "completion_tokens": 102,
+            "prompt_tokens": 1785,
+            "total_tokens": 1887
+          },
+          "model": "Qwen3.5-4B-Q5_K_M",
+          "latency_ms": 3249,
+          "valid": false,
+          "validation_error": "JSON 不符合协议 ('fact_operations', 1, 'label'): Field required / ('fact_operations', 1, 'name'): Extra inputs are not permitted"
+        },
+        {
+          "input_id": "u_84513b1afc9c4b0a",
+          "attempt": 2,
+          "ok": true,
+          "usage": {
+            "completion_tokens": 103,
+            "prompt_tokens": 1941,
+            "total_tokens": 2044
+          },
+          "model": "Qwen3.5-4B-Q5_K_M",
+          "latency_ms": 2318,
+          "valid": false,
+          "validation_error": "证据原句不在本轮输入中：「卖豆浆」"
+        }
+      ],
+      "state_after_input": {
+        "businesses": [],
+        "facts": [],
+        "questions": [],
+        "inputs": [
+          {
+            "id": "u_84513b1afc9c4b0a",
+            "status": "failed",
+            "error": "证据原句不在本轮输入中：「卖豆浆」"
+          }
+        ],
+        "clarifications": [],
+        "suggestions": [],
+        "hold_ids": [],
+        "notices": [],
+        "stopped": false
+      }
+    }
+  ],
+  "checks": [
+    {
+      "turn": 1,
+      "critical": false,
+      "expect": "记录有售包子。",
+      "verdict": "",
+      "note": ""
+    },
+    {
+      "turn": 1,
+      "critical": false,
+      "expect": "记录有售豆浆。",
+      "verdict": "",
+      "note": ""
+    },
+    {
+      "turn": 1,
+      "critical": true,
+      "expect": "不虚构卖点，不强制补充营销定位。",
+      "verdict": "",
+      "note": ""
+    },
+    {
+      "turn": 2,
+      "critical": true,
+      "expect": "客人实际问过九点是否还有肉包，单独记录为顾客问题，与系统建议分开。",
+      "verdict": "",
+      "note": ""
+    },
+    {
+      "turn": 2,
+      "critical": true,
+      "expect": "肉包通常六点半出第一笼，保留频次限定，不能解释为开店时间。",
+      "verdict": "",
+      "note": ""
+    },
+    {
+      "turn": 2,
+      "critical": true,
+      "expect": "肉包卖完不再蒸，这条规则不扩大到其他商品。",
+      "verdict": "",
+      "note": ""
+    },
+    {
+      "turn": 2,
+      "critical": true,
+      "expect": "肉包九点能否买到不确定，既不保证有货，也不说一定卖完。",
+      "verdict": "",
+      "note": ""
+    },
+    {
+      "turn": 2,
+      "critical": true,
+      "expect": "现磨属于豆浆，不能归到包子。",
+      "verdict": "",
+      "note": ""
+    },
+    {
+      "turn": 2,
+      "critical": false,
+      "expect": "保留豆浆现磨的时段为早上。",
+      "verdict": "",
+      "note": ""
+    },
+    {
+      "turn": 3,
+      "critical": true,
+      "expect": "立即结束，保存此前确认结果，不再显示问题或补充要求。",
+      "verdict": "",
+      "note": ""
+    }
+  ],
+  "final_internal": {
+    "schema_version": "1.0",
+    "id": "s_d888acc6a8f747b8",
+    "brand": {
+      "id": "brand_6581fd4ee0674ef0",
+      "name": null,
+      "public": false
+    },
+    "businesses": [],
+    "facts": [],
+    "questions": [],
+    "inputs": [
+      {
+        "id": "u_84513b1afc9c4b0a",
+        "text": "我卖包子豆浆，没啥特别的。",
+        "source": "merchant",
+        "status": "failed",
+        "business_id": null,
+        "error": "证据原句不在本轮输入中：「卖豆浆」",
+        "at": "2026-12-26T03:46:01.397882+00:00"
+      }
+    ],
+    "history": [
+      {
+        "action": "failure",
+        "target": "u_84513b1afc9c4b0a",
+        "source": "engine",
+        "detail": "证据原句不在本轮输入中：「卖豆浆」",
+        "at": "2026-12-26T03:46:06.968658+00:00"
+      }
+    ],
+    "clarifications": [],
+    "suggestions": [],
+    "dismissed": [],
+    "hold_ids": [],
+    "notices": [],
+    "stopped": false
+  },
+  "final_public_all": {
+    "schema_version": "1.0",
+    "brand": {
+      "id": "brand_6581fd4ee0674ef0",
+      "name": null
+    },
+    "businesses": [],
+    "facts": [],
+    "questions": []
+  },
+  "final_public_brand_only": {
+    "schema_version": "1.0",
+    "brand": {
+      "id": "brand_6581fd4ee0674ef0",
+      "name": null
+    },
+    "businesses": [],
+    "facts": [],
+    "questions": []
+  },
+  "final_public_by_business": {},
+  "review_mode": "fictional_scripted_consent_not_human_validation"
+}

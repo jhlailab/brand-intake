@@ -1,0 +1,29 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "action": {
+      "enum": [
+        "confirm",
+        "reject",
+        "delete",
+        "public",
+        "private",
+        "unknown"
+      ],
+      "title": "Action",
+      "type": "string"
+    },
+    "id": {
+      "maxLength": 240,
+      "minLength": 1,
+      "title": "Id",
+      "type": "string"
+    }
+  },
+  "required": [
+    "action",
+    "id"
+  ],
+  "title": "Decision",
+  "type": "object"
+}

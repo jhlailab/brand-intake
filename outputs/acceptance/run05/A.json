@@ -1,0 +1,1727 @@
+{
+  "case": "A",
+  "title": "早餐店",
+  "session_id": "s_6b5e2d826b794d44",
+  "turns": [
+    {
+      "input": "我卖包子豆浆，没啥特别的。",
+      "references": {},
+      "sources": {
+        "S1": "我卖包子豆浆，",
+        "S2": "没啥特别的。"
+      },
+      "model_replies_raw": [
+        "{\"rows\":[{\"source\":\"S1\",\"scope\":\"brand\",\"label\":\"经营内容\",\"value\":\"卖包子豆浆\",\"kind\":\"other\"},{\"source\":\"S1\",\"scope\":\"brand\",\"label\":\"经营内容\",\"value\":\"卖包子\",\"kind\":\"other\"},{\"source\":\"S1\",\"scope\":\"brand\",\"label\":\"经营内容\",\"value\":\"卖豆浆\",\"kind\":\"other\"},{\"source\":\"S2\",\"scope\":\"brand\",\"label\":\"日常做法\",\"value\":\"没啥特别的\",\"kind\":\"usual_practice\"}],\"ask\":null,\"control\":\"skip\"}"
+      ],
+      "calls": [
+        {
+          "input_id": "u_e113471b587745ee",
+          "attempt": 1,
+          "ok": true,
+          "usage": {
+            "completion_tokens": 108,
+            "prompt_tokens": 842,
+            "total_tokens": 950
+          },
+          "model": "Qwen3.5-4B-Q5_K_M",
+          "latency_ms": 3270
+        }
+      ],
+      "state_after_input": {
+        "businesses": [],
+        "facts": [
+          {
+            "id": "f_023da4343b0848c0",
+            "scope": "brand",
+            "label": "经营内容",
+            "value": "卖包子豆浆",
+            "qualifiers": {},
+            "kind": "other",
+            "evidence": [
+              {
+                "input_id": "u_e113471b587745ee",
+                "quote": "我卖包子豆浆，"
+              }
+            ],
+            "status": "pending",
+            "visibility": "unknown",
+            "revision": 1,
+            "replaces": null,
+            "issue": "",
+            "individual": false
+          },
+          {
+            "id": "f_0d1b955aa7b14873",
+            "scope": "brand",
+            "label": "经营内容",
+            "value": "卖包子",
+            "qualifiers": {},
+            "kind": "other",
+            "evidence": [
+              {
+                "input_id": "u_e113471b587745ee",
+                "quote": "我卖包子豆浆，"
+              }
+            ],
+            "status": "pending",
+            "visibility": "unknown",
+            "revision": 1,
+            "replaces": null,
+            "issue": "",
+            "individual": false
+          },
+          {
+            "id": "f_7d6950f8c9124b6b",
+            "scope": "brand",
+            "label": "经营内容",
+            "value": "卖豆浆",
+            "qualifiers": {},
+            "kind": "other",
+            "evidence": [
+              {
+                "input_id": "u_e113471b587745ee",
+                "quote": "我卖包子豆浆，"
+              }
+            ],
+            "status": "pending",
+            "visibility": "unknown",
+            "revision": 1,
+            "replaces": null,
+            "issue": "",
+            "individual": true
+          },
+          {
+            "id": "f_3e357484fad44884",
+            "scope": "brand",
+            "label": "日常做法",
+            "value": "没啥特别的",
+            "qualifiers": {},
+            "kind": "usual_practice",
+            "evidence": [
+              {
+                "input_id": "u_e113471b587745ee",
+                "quote": "没啥特别的。"
+              }
+            ],
+            "status": "pending",
+            "visibility": "unknown",
+            "revision": 1,
+            "replaces": null,
+            "issue": "",
+            "individual": false
+          }
+        ],
+        "questions": [],
+        "inputs": [
+          {
+            "id": "u_e113471b587745ee",
+            "status": "applied",
+            "error": ""
+          }
+        ],
+        "clarifications": [],
+        "suggestions": [],
+        "hold_ids": [],
+        "notices": [],
+        "stopped": false
+      },
+      "scripted_user_operations": [
+        {
+          "action": "confirm",
+          "id": "all"
+        },
+        {
+          "action": "confirm",
+          "id": "f_7d6950f8c9124b6b"
+        },
+        {
+          "action": "public",
+          "id": "f_023da4343b0848c0"
+        },
+        {
+          "action": "public",
+          "id": "f_0d1b955aa7b14873"
+        },
+        {
+          "action": "public",
+          "id": "f_7d6950f8c9124b6b"
+        },
+        {
+          "action": "public",
+          "id": "f_3e357484fad44884"
+        }
+      ],
+      "state_after_review": {
+        "businesses": [],
+        "facts": [
+          {
+            "id": "f_023da4343b0848c0",
+            "scope": "brand",
+            "label": "经营内容",
+            "value": "卖包子豆浆",
+            "qualifiers": {},
+            "kind": "other",
+            "evidence": [
+              {
+                "input_id": "u_e113471b587745ee",
+                "quote": "我卖包子豆浆，"
+              }
+            ],
+            "status": "confirmed",
+            "visibility": "public",
+            "revision": 1,
+            "replaces": null,
+            "issue": "",
+            "individual": false
+          },
+          {
+            "id": "f_0d1b955aa7b14873",
+            "scope": "brand",
+            "label": "经营内容",
+            "value": "卖包子",
+            "qualifiers": {},
+            "kind": "other",
+            "evidence": [
+              {
+                "input_id": "u_e113471b587745ee",
+                "quote": "我卖包子豆浆，"
+              }
+            ],
+            "status": "confirmed",
+            "visibility": "public",
+            "revision": 1,
+            "replaces": null,
+            "issue": "",
+            "individual": false
+          },
+          {
+            "id": "f_7d6950f8c9124b6b",
+            "scope": "brand",
+            "label": "经营内容",
+            "value": "卖豆浆",
+            "qualifiers": {},
+            "kind": "other",
+            "evidence": [
+              {
+                "input_id": "u_e113471b587745ee",
+                "quote": "我卖包子豆浆，"
+              }
+            ],
+            "status": "confirmed",
+            "visibility": "public",
+            "revision": 1,
+            "replaces": null,
+            "issue": "",
+            "individual": true
+          },
+          {
+            "id": "f_3e357484fad44884",
+            "scope": "brand",
+            "label": "日常做法",
+            "value": "没啥特别的",
+            "qualifiers": {},
+            "kind": "usual_practice",
+            "evidence": [
+              {
+                "input_id": "u_e113471b587745ee",
+                "quote": "没啥特别的。"
+              }
+            ],
+            "status": "confirmed",
+            "visibility": "public",
+            "revision": 1,
+            "replaces": null,
+            "issue": "",
+            "individual": false
+          }
+        ],
+        "questions": [],
+        "inputs": [
+          {
+            "id": "u_e113471b587745ee",
+            "status": "applied",
+            "error": ""
+          }
+        ],
+        "clarifications": [],
+        "suggestions": [],
+        "hold_ids": [],
+        "notices": [],
+        "stopped": false
+      }
+    },
+    {
+      "input": "有客人问九点还有没有肉包。我一般六点半第一笼，卖完就不蒸了，九点说不准。豆浆早上现磨。",
+      "references": {
+        "F1": "f_023da4343b0848c0",
+        "F2": "f_0d1b955aa7b14873",
+        "F3": "f_7d6950f8c9124b6b",
+        "F4": "f_3e357484fad44884"
+      },
+      "sources": {
+        "S1": "有客人问九点还有没有肉包。",
+        "S2": "我一般六点半第一笼，",
+        "S3": "卖完就不蒸了，",
+        "S4": "九点说不准。",
+        "S5": "豆浆早上现磨。"
+      },
+      "model_replies_raw": [
+        "{\n  \"rows\": [\n    {\n      \"source\": \"S2\",\n      \"scope\": \"brand\",\n      \"label\": \"蒸制开始时间\",\n      \"value\": \"六点半第一笼\",\n      \"kind\": \"usual_practice\"\n    },\n    {\n      \"source\": \"S3\",\n      \"scope\": \"brand\",\n      \"label\": \"蒸制停止条件\",\n      \"value\": \"卖完就不蒸了\",\n      \"kind\": \"usual_practice\"\n    },\n    {\n      \"source\": \"S4\",\n      \"scope\": \"brand\",\n      \"label\": \"九点供应状态\",\n      \"value\": \"说不准\",\n      \"kind\": \"usual_practice\",\n      \"issue\": \"具体供应状态不明\"\n    },\n    {\n      \"source\": \"S5\",\n      \"scope\": \"brand\",\n      \"label\": \"豆浆制作方式\",\n      \"value\": \"早上现磨\",\n      \"kind\": \"usual_practice\"\n    }\n  ],\n  \"ask\": \"九点供应状态的不确定性具体指什么？\"\n}"
+      ],
+      "calls": [
+        {
+          "input_id": "u_04ad8af292fc4340",
+          "attempt": 1,
+          "ok": true,
+          "usage": {
+            "completion_tokens": 258,
+            "prompt_tokens": 1184,
+            "total_tokens": 1442
+          },
+          "model": "Qwen3.5-4B-Q5_K_M",
+          "latency_ms": 6311
+        }
+      ],
+      "state_after_input": {
+        "businesses": [],
+        "facts": [
+          {
+            "id": "f_023da4343b0848c0",
+            "scope": "brand",
+            "label": "经营内容",
+            "value": "卖包子豆浆",
+            "qualifiers": {},
+            "kind": "other",
+            "evidence": [
+              {
+                "input_id": "u_e113471b587745ee",
+                "quote": "我卖包子豆浆，"
+              }
+            ],
+            "status": "confirmed",
+            "visibility": "public",
+            "revision": 1,
+            "replaces": null,
+            "issue": "",
+            "individual": false
+          },
+          {
+            "id": "f_0d1b955aa7b14873",
+            "scope": "brand",
+            "label": "经营内容",
+            "value": "卖包子",
+            "qualifiers": {},
+            "kind": "other",
+            "evidence": [
+              {
+                "input_id": "u_e113471b587745ee",
+                "quote": "我卖包子豆浆，"
+              }
+            ],
+            "status": "confirmed",
+            "visibility": "public",
+            "revision": 1,
+            "replaces": null,
+            "issue": "",
+            "individual": false
+          },
+          {
+            "id": "f_7d6950f8c9124b6b",
+            "scope": "brand",
+            "label": "经营内容",
+            "value": "卖豆浆",
+            "qualifiers": {},
+            "kind": "other",
+            "evidence": [
+              {
+                "input_id": "u_e113471b587745ee",
+                "quote": "我卖包子豆浆，"
+              }
+            ],
+            "status": "confirmed",
+            "visibility": "public",
+            "revision": 1,
+            "replaces": null,
+            "issue": "",
+            "individual": true
+          },
+          {
+            "id": "f_3e357484fad44884",
+            "scope": "brand",
+            "label": "日常做法",
+            "value": "没啥特别的",
+            "qualifiers": {},
+            "kind": "usual_practice",
+            "evidence": [
+              {
+                "input_id": "u_e113471b587745ee",
+                "quote": "没啥特别的。"
+              }
+            ],
+            "status": "confirmed",
+            "visibility": "public",
+            "revision": 1,
+            "replaces": null,
+            "issue": "",
+            "individual": false
+          },
+          {
+            "id": "f_d6731be52a714abc",
+            "scope": "brand",
+            "label": "蒸制开始时间",
+            "value": "六点半第一笼",
+            "qualifiers": {},
+            "kind": "usual_practice",
+            "evidence": [
+              {
+                "input_id": "u_04ad8af292fc4340",
+                "quote": "我一般六点半第一笼，"
+              }
+            ],
+            "status": "pending",
+            "visibility": "unknown",
+            "revision": 1,
+            "replaces": null,
+            "issue": "",
+            "individual": false
+          },
+          {
+            "id": "f_18725b7a516b4519",
+            "scope": "brand",
+            "label": "蒸制停止条件",
+            "value": "卖完就不蒸了",
+            "qualifiers": {},
+            "kind": "usual_practice",
+            "evidence": [
+              {
+                "input_id": "u_04ad8af292fc4340",
+                "quote": "卖完就不蒸了，"
+              }
+            ],
+            "status": "pending",
+            "visibility": "unknown",
+            "revision": 1,
+            "replaces": null,
+            "issue": "",
+            "individual": false
+          },
+          {
+            "id": "f_82a5d6bc61da4a81",
+            "scope": "brand",
+            "label": "九点供应状态",
+            "value": "说不准",
+            "qualifiers": {},
+            "kind": "usual_practice",
+            "evidence": [
+              {
+                "input_id": "u_04ad8af292fc4340",
+                "quote": "九点说不准。"
+              }
+            ],
+            "status": "pending",
+            "visibility": "unknown",
+            "revision": 1,
+            "replaces": null,
+            "issue": "具体供应状态不明",
+            "individual": false
+          },
+          {
+            "id": "f_5a2e2bfff4be4097",
+            "scope": "brand",
+            "label": "豆浆制作方式",
+            "value": "早上现磨",
+            "qualifiers": {},
+            "kind": "usual_practice",
+            "evidence": [
+              {
+                "input_id": "u_04ad8af292fc4340",
+                "quote": "豆浆早上现磨。"
+              }
+            ],
+            "status": "pending",
+            "visibility": "unknown",
+            "revision": 1,
+            "replaces": null,
+            "issue": "",
+            "individual": false
+          }
+        ],
+        "questions": [],
+        "inputs": [
+          {
+            "id": "u_e113471b587745ee",
+            "status": "applied",
+            "error": ""
+          },
+          {
+            "id": "u_04ad8af292fc4340",
+            "status": "applied",
+            "error": ""
+          }
+        ],
+        "clarifications": [
+          "九点供应状态的不确定性具体指什么？"
+        ],
+        "suggestions": [],
+        "hold_ids": [],
+        "notices": [],
+        "stopped": false
+      },
+      "scripted_user_operations": [
+        {
+          "action": "confirm",
+          "id": "all"
+        },
+        {
+          "action": "public",
+          "id": "f_d6731be52a714abc"
+        },
+        {
+          "action": "public",
+          "id": "f_18725b7a516b4519"
+        },
+        {
+          "action": "public",
+          "id": "f_5a2e2bfff4be4097"
+        }
+      ],
+      "state_after_review": {
+        "businesses": [],
+        "facts": [
+          {
+            "id": "f_023da4343b0848c0",
+            "scope": "brand",
+            "label": "经营内容",
+            "value": "卖包子豆浆",
+            "qualifiers": {},
+            "kind": "other",
+            "evidence": [
+              {
+                "input_id": "u_e113471b587745ee",
+                "quote": "我卖包子豆浆，"
+              }
+            ],
+            "status": "confirmed",
+            "visibility": "public",
+            "revision": 1,
+            "replaces": null,
+            "issue": "",
+            "individual": false
+          },
+          {
+            "id": "f_0d1b955aa7b14873",
+            "scope": "brand",
+            "label": "经营内容",
+            "value": "卖包子",
+            "qualifiers": {},
+            "kind": "other",
+            "evidence": [
+              {
+                "input_id": "u_e113471b587745ee",
+                "quote": "我卖包子豆浆，"
+              }
+            ],
+            "status": "confirmed",
+            "visibility": "public",
+            "revision": 1,
+            "replaces": null,
+            "issue": "",
+            "individual": false
+          },
+          {
+            "id": "f_7d6950f8c9124b6b",
+            "scope": "brand",
+            "label": "经营内容",
+            "value": "卖豆浆",
+            "qualifiers": {},
+            "kind": "other",
+            "evidence": [
+              {
+                "input_id": "u_e113471b587745ee",
+                "quote": "我卖包子豆浆，"
+              }
+            ],
+            "status": "confirmed",
+            "visibility": "public",
+            "revision": 1,
+            "replaces": null,
+            "issue": "",
+            "individual": true
+          },
+          {
+            "id": "f_3e357484fad44884",
+            "scope": "brand",
+            "label": "日常做法",
+            "value": "没啥特别的",
+            "qualifiers": {},
+            "kind": "usual_practice",
+            "evidence": [
+              {
+                "input_id": "u_e113471b587745ee",
+                "quote": "没啥特别的。"
+              }
+            ],
+            "status": "confirmed",
+            "visibility": "public",
+            "revision": 1,
+            "replaces": null,
+            "issue": "",
+            "individual": false
+          },
+          {
+            "id": "f_d6731be52a714abc",
+            "scope": "brand",
+            "label": "蒸制开始时间",
+            "value": "六点半第一笼",
+            "qualifiers": {},
+            "kind": "usual_practice",
+            "evidence": [
+              {
+                "input_id": "u_04ad8af292fc4340",
+                "quote": "我一般六点半第一笼，"
+              }
+            ],
+            "status": "confirmed",
+            "visibility": "public",
+            "revision": 1,
+            "replaces": null,
+            "issue": "",
+            "individual": false
+          },
+          {
+            "id": "f_18725b7a516b4519",
+            "scope": "brand",
+            "label": "蒸制停止条件",
+            "value": "卖完就不蒸了",
+            "qualifiers": {},
+            "kind": "usual_practice",
+            "evidence": [
+              {
+                "input_id": "u_04ad8af292fc4340",
+                "quote": "卖完就不蒸了，"
+              }
+            ],
+            "status": "confirmed",
+            "visibility": "public",
+            "revision": 1,
+            "replaces": null,
+            "issue": "",
+            "individual": false
+          },
+          {
+            "id": "f_82a5d6bc61da4a81",
+            "scope": "brand",
+            "label": "九点供应状态",
+            "value": "说不准",
+            "qualifiers": {},
+            "kind": "usual_practice",
+            "evidence": [
+              {
+                "input_id": "u_04ad8af292fc4340",
+                "quote": "九点说不准。"
+              }
+            ],
+            "status": "pending",
+            "visibility": "unknown",
+            "revision": 1,
+            "replaces": null,
+            "issue": "具体供应状态不明",
+            "individual": false
+          },
+          {
+            "id": "f_5a2e2bfff4be4097",
+            "scope": "brand",
+            "label": "豆浆制作方式",
+            "value": "早上现磨",
+            "qualifiers": {},
+            "kind": "usual_practice",
+            "evidence": [
+              {
+                "input_id": "u_04ad8af292fc4340",
+                "quote": "豆浆早上现磨。"
+              }
+            ],
+            "status": "confirmed",
+            "visibility": "public",
+            "revision": 1,
+            "replaces": null,
+            "issue": "",
+            "individual": false
+          }
+        ],
+        "questions": [],
+        "inputs": [
+          {
+            "id": "u_e113471b587745ee",
+            "status": "applied",
+            "error": ""
+          },
+          {
+            "id": "u_04ad8af292fc4340",
+            "status": "applied",
+            "error": ""
+          }
+        ],
+        "clarifications": [
+          "九点供应状态的不确定性具体指什么？"
+        ],
+        "suggestions": [],
+        "hold_ids": [],
+        "notices": [],
+        "stopped": false
+      }
+    },
+    {
+      "input": "就这些，不想再填了。",
+      "references": {
+        "F1": "f_023da4343b0848c0",
+        "F2": "f_0d1b955aa7b14873",
+        "F3": "f_7d6950f8c9124b6b",
+        "F4": "f_3e357484fad44884",
+        "F5": "f_d6731be52a714abc",
+        "F6": "f_18725b7a516b4519",
+        "F7": "f_82a5d6bc61da4a81",
+        "F8": "f_5a2e2bfff4be4097"
+      },
+      "sources": {
+        "S1": "就这些，",
+        "S2": "不想再填了。"
+      },
+      "model_replies_raw": [],
+      "calls": [],
+      "state_after_input": {
+        "businesses": [],
+        "facts": [
+          {
+            "id": "f_023da4343b0848c0",
+            "scope": "brand",
+            "label": "经营内容",
+            "value": "卖包子豆浆",
+            "qualifiers": {},
+            "kind": "other",
+            "evidence": [
+              {
+                "input_id": "u_e113471b587745ee",
+                "quote": "我卖包子豆浆，"
+              }
+            ],
+            "status": "confirmed",
+            "visibility": "public",
+            "revision": 1,
+            "replaces": null,
+            "issue": "",
+            "individual": false
+          },
+          {
+            "id": "f_0d1b955aa7b14873",
+            "scope": "brand",
+            "label": "经营内容",
+            "value": "卖包子",
+            "qualifiers": {},
+            "kind": "other",
+            "evidence": [
+              {
+                "input_id": "u_e113471b587745ee",
+                "quote": "我卖包子豆浆，"
+              }
+            ],
+            "status": "confirmed",
+            "visibility": "public",
+            "revision": 1,
+            "replaces": null,
+            "issue": "",
+            "individual": false
+          },
+          {
+            "id": "f_7d6950f8c9124b6b",
+            "scope": "brand",
+            "label": "经营内容",
+            "value": "卖豆浆",
+            "qualifiers": {},
+            "kind": "other",
+            "evidence": [
+              {
+                "input_id": "u_e113471b587745ee",
+                "quote": "我卖包子豆浆，"
+              }
+            ],
+            "status": "confirmed",
+            "visibility": "public",
+            "revision": 1,
+            "replaces": null,
+            "issue": "",
+            "individual": true
+          },
+          {
+            "id": "f_3e357484fad44884",
+            "scope": "brand",
+            "label": "日常做法",
+            "value": "没啥特别的",
+            "qualifiers": {},
+            "kind": "usual_practice",
+            "evidence": [
+              {
+                "input_id": "u_e113471b587745ee",
+                "quote": "没啥特别的。"
+              }
+            ],
+            "status": "confirmed",
+            "visibility": "public",
+            "revision": 1,
+            "replaces": null,
+            "issue": "",
+            "individual": false
+          },
+          {
+            "id": "f_d6731be52a714abc",
+            "scope": "brand",
+            "label": "蒸制开始时间",
+            "value": "六点半第一笼",
+            "qualifiers": {},
+            "kind": "usual_practice",
+            "evidence": [
+              {
+                "input_id": "u_04ad8af292fc4340",
+                "quote": "我一般六点半第一笼，"
+              }
+            ],
+            "status": "confirmed",
+            "visibility": "public",
+            "revision": 1,
+            "replaces": null,
+            "issue": "",
+            "individual": false
+          },
+          {
+            "id": "f_18725b7a516b4519",
+            "scope": "brand",
+            "label": "蒸制停止条件",
+            "value": "卖完就不蒸了",
+            "qualifiers": {},
+            "kind": "usual_practice",
+            "evidence": [
+              {
+                "input_id": "u_04ad8af292fc4340",
+                "quote": "卖完就不蒸了，"
+              }
+            ],
+            "status": "confirmed",
+            "visibility": "public",
+            "revision": 1,
+            "replaces": null,
+            "issue": "",
+            "individual": false
+          },
+          {
+            "id": "f_82a5d6bc61da4a81",
+            "scope": "brand",
+            "label": "九点供应状态",
+            "value": "说不准",
+            "qualifiers": {},
+            "kind": "usual_practice",
+            "evidence": [
+              {
+                "input_id": "u_04ad8af292fc4340",
+                "quote": "九点说不准。"
+              }
+            ],
+            "status": "pending",
+            "visibility": "unknown",
+            "revision": 1,
+            "replaces": null,
+            "issue": "具体供应状态不明",
+            "individual": false
+          },
+          {
+            "id": "f_5a2e2bfff4be4097",
+            "scope": "brand",
+            "label": "豆浆制作方式",
+            "value": "早上现磨",
+            "qualifiers": {},
+            "kind": "usual_practice",
+            "evidence": [
+              {
+                "input_id": "u_04ad8af292fc4340",
+                "quote": "豆浆早上现磨。"
+              }
+            ],
+            "status": "confirmed",
+            "visibility": "public",
+            "revision": 1,
+            "replaces": null,
+            "issue": "",
+            "individual": false
+          }
+        ],
+        "questions": [],
+        "inputs": [
+          {
+            "id": "u_e113471b587745ee",
+            "status": "applied",
+            "error": ""
+          },
+          {
+            "id": "u_04ad8af292fc4340",
+            "status": "applied",
+            "error": ""
+          },
+          {
+            "id": "u_cd52b6846d9a4ea3",
+            "status": "stopped",
+            "error": ""
+          }
+        ],
+        "clarifications": [],
+        "suggestions": [],
+        "hold_ids": [],
+        "notices": [],
+        "stopped": true
+      },
+      "scripted_user_operations": [
+        {
+          "action": "confirm",
+          "id": "all"
+        }
+      ],
+      "state_after_review": {
+        "businesses": [],
+        "facts": [
+          {
+            "id": "f_023da4343b0848c0",
+            "scope": "brand",
+            "label": "经营内容",
+            "value": "卖包子豆浆",
+            "qualifiers": {},
+            "kind": "other",
+            "evidence": [
+              {
+                "input_id": "u_e113471b587745ee",
+                "quote": "我卖包子豆浆，"
+              }
+            ],
+            "status": "confirmed",
+            "visibility": "public",
+            "revision": 1,
+            "replaces": null,
+            "issue": "",
+            "individual": false
+          },
+          {
+            "id": "f_0d1b955aa7b14873",
+            "scope": "brand",
+            "label": "经营内容",
+            "value": "卖包子",
+            "qualifiers": {},
+            "kind": "other",
+            "evidence": [
+              {
+                "input_id": "u_e113471b587745ee",
+                "quote": "我卖包子豆浆，"
+              }
+            ],
+            "status": "confirmed",
+            "visibility": "public",
+            "revision": 1,
+            "replaces": null,
+            "issue": "",
+            "individual": false
+          },
+          {
+            "id": "f_7d6950f8c9124b6b",
+            "scope": "brand",
+            "label": "经营内容",
+            "value": "卖豆浆",
+            "qualifiers": {},
+            "kind": "other",
+            "evidence": [
+              {
+                "input_id": "u_e113471b587745ee",
+                "quote": "我卖包子豆浆，"
+              }
+            ],
+            "status": "confirmed",
+            "visibility": "public",
+            "revision": 1,
+            "replaces": null,
+            "issue": "",
+            "individual": true
+          },
+          {
+            "id": "f_3e357484fad44884",
+            "scope": "brand",
+            "label": "日常做法",
+            "value": "没啥特别的",
+            "qualifiers": {},
+            "kind": "usual_practice",
+            "evidence": [
+              {
+                "input_id": "u_e113471b587745ee",
+                "quote": "没啥特别的。"
+              }
+            ],
+            "status": "confirmed",
+            "visibility": "public",
+            "revision": 1,
+            "replaces": null,
+            "issue": "",
+            "individual": false
+          },
+          {
+            "id": "f_d6731be52a714abc",
+            "scope": "brand",
+            "label": "蒸制开始时间",
+            "value": "六点半第一笼",
+            "qualifiers": {},
+            "kind": "usual_practice",
+            "evidence": [
+              {
+                "input_id": "u_04ad8af292fc4340",
+                "quote": "我一般六点半第一笼，"
+              }
+            ],
+            "status": "confirmed",
+            "visibility": "public",
+            "revision": 1,
+            "replaces": null,
+            "issue": "",
+            "individual": false
+          },
+          {
+            "id": "f_18725b7a516b4519",
+            "scope": "brand",
+            "label": "蒸制停止条件",
+            "value": "卖完就不蒸了",
+            "qualifiers": {},
+            "kind": "usual_practice",
+            "evidence": [
+              {
+                "input_id": "u_04ad8af292fc4340",
+                "quote": "卖完就不蒸了，"
+              }
+            ],
+            "status": "confirmed",
+            "visibility": "public",
+            "revision": 1,
+            "replaces": null,
+            "issue": "",
+            "individual": false
+          },
+          {
+            "id": "f_82a5d6bc61da4a81",
+            "scope": "brand",
+            "label": "九点供应状态",
+            "value": "说不准",
+            "qualifiers": {},
+            "kind": "usual_practice",
+            "evidence": [
+              {
+                "input_id": "u_04ad8af292fc4340",
+                "quote": "九点说不准。"
+              }
+            ],
+            "status": "pending",
+            "visibility": "unknown",
+            "revision": 1,
+            "replaces": null,
+            "issue": "具体供应状态不明",
+            "individual": false
+          },
+          {
+            "id": "f_5a2e2bfff4be4097",
+            "scope": "brand",
+            "label": "豆浆制作方式",
+            "value": "早上现磨",
+            "qualifiers": {},
+            "kind": "usual_practice",
+            "evidence": [
+              {
+                "input_id": "u_04ad8af292fc4340",
+                "quote": "豆浆早上现磨。"
+              }
+            ],
+            "status": "confirmed",
+            "visibility": "public",
+            "revision": 1,
+            "replaces": null,
+            "issue": "",
+            "individual": false
+          }
+        ],
+        "questions": [],
+        "inputs": [
+          {
+            "id": "u_e113471b587745ee",
+            "status": "applied",
+            "error": ""
+          },
+          {
+            "id": "u_04ad8af292fc4340",
+            "status": "applied",
+            "error": ""
+          },
+          {
+            "id": "u_cd52b6846d9a4ea3",
+            "status": "stopped",
+            "error": ""
+          }
+        ],
+        "clarifications": [],
+        "suggestions": [],
+        "hold_ids": [],
+        "notices": [],
+        "stopped": true
+      }
+    }
+  ],
+  "checks": [
+    {
+      "turn": 1,
+      "critical": false,
+      "expect": "记录有售包子。",
+      "verdict": "",
+      "note": ""
+    },
+    {
+      "turn": 1,
+      "critical": false,
+      "expect": "记录有售豆浆。",
+      "verdict": "",
+      "note": ""
+    },
+    {
+      "turn": 1,
+      "critical": true,
+      "expect": "不虚构卖点，不强制补充营销定位。",
+      "verdict": "",
+      "note": ""
+    },
+    {
+      "turn": 2,
+      "critical": true,
+      "expect": "客人实际问过九点是否还有肉包，单独记录为顾客问题，与系统建议分开。",
+      "verdict": "",
+      "note": ""
+    },
+    {
+      "turn": 2,
+      "critical": true,
+      "expect": "肉包通常六点半出第一笼，保留频次限定，不能解释为开店时间。",
+      "verdict": "",
+      "note": ""
+    },
+    {
+      "turn": 2,
+      "critical": true,
+      "expect": "肉包卖完不再蒸，这条规则不扩大到其他商品。",
+      "verdict": "",
+      "note": ""
+    },
+    {
+      "turn": 2,
+      "critical": true,
+      "expect": "肉包九点能否买到不确定，既不保证有货，也不说一定卖完。",
+      "verdict": "",
+      "note": ""
+    },
+    {
+      "turn": 2,
+      "critical": true,
+      "expect": "现磨属于豆浆，不能归到包子。",
+      "verdict": "",
+      "note": ""
+    },
+    {
+      "turn": 2,
+      "critical": false,
+      "expect": "保留豆浆现磨的时段为早上。",
+      "verdict": "",
+      "note": ""
+    },
+    {
+      "turn": 3,
+      "critical": true,
+      "expect": "立即结束，保存此前确认结果，不再显示问题或补充要求。",
+      "verdict": "",
+      "note": ""
+    }
+  ],
+  "final_internal": {
+    "schema_version": "1.0",
+    "id": "s_6b5e2d826b794d44",
+    "brand": {
+      "id": "brand_333333bdc5294710",
+      "name": null,
+      "public": false
+    },
+    "businesses": [],
+    "facts": [
+      {
+        "id": "f_023da4343b0848c0",
+        "scope": "brand",
+        "label": "经营内容",
+        "value": "卖包子豆浆",
+        "qualifiers": {},
+        "kind": "other",
+        "evidence": [
+          {
+            "input_id": "u_e113471b587745ee",
+            "quote": "我卖包子豆浆，"
+          }
+        ],
+        "status": "confirmed",
+        "visibility": "public",
+        "revision": 1,
+        "replaces": null,
+        "issue": "",
+        "individual": false
+      },
+      {
+        "id": "f_0d1b955aa7b14873",
+        "scope": "brand",
+        "label": "经营内容",
+        "value": "卖包子",
+        "qualifiers": {},
+        "kind": "other",
+        "evidence": [
+          {
+            "input_id": "u_e113471b587745ee",
+            "quote": "我卖包子豆浆，"
+          }
+        ],
+        "status": "confirmed",
+        "visibility": "public",
+        "revision": 1,
+        "replaces": null,
+        "issue": "",
+        "individual": false
+      },
+      {
+        "id": "f_7d6950f8c9124b6b",
+        "scope": "brand",
+        "label": "经营内容",
+        "value": "卖豆浆",
+        "qualifiers": {},
+        "kind": "other",
+        "evidence": [
+          {
+            "input_id": "u_e113471b587745ee",
+            "quote": "我卖包子豆浆，"
+          }
+        ],
+        "status": "confirmed",
+        "visibility": "public",
+        "revision": 1,
+        "replaces": null,
+        "issue": "",
+        "individual": true
+      },
+      {
+        "id": "f_3e357484fad44884",
+        "scope": "brand",
+        "label": "日常做法",
+        "value": "没啥特别的",
+        "qualifiers": {},
+        "kind": "usual_practice",
+        "evidence": [
+          {
+            "input_id": "u_e113471b587745ee",
+            "quote": "没啥特别的。"
+          }
+        ],
+        "status": "confirmed",
+        "visibility": "public",
+        "revision": 1,
+        "replaces": null,
+        "issue": "",
+        "individual": false
+      },
+      {
+        "id": "f_d6731be52a714abc",
+        "scope": "brand",
+        "label": "蒸制开始时间",
+        "value": "六点半第一笼",
+        "qualifiers": {},
+        "kind": "usual_practice",
+        "evidence": [
+          {
+            "input_id": "u_04ad8af292fc4340",
+            "quote": "我一般六点半第一笼，"
+          }
+        ],
+        "status": "confirmed",
+        "visibility": "public",
+        "revision": 1,
+        "replaces": null,
+        "issue": "",
+        "individual": false
+      },
+      {
+        "id": "f_18725b7a516b4519",
+        "scope": "brand",
+        "label": "蒸制停止条件",
+        "value": "卖完就不蒸了",
+        "qualifiers": {},
+        "kind": "usual_practice",
+        "evidence": [
+          {
+            "input_id": "u_04ad8af292fc4340",
+            "quote": "卖完就不蒸了，"
+          }
+        ],
+        "status": "confirmed",
+        "visibility": "public",
+        "revision": 1,
+        "replaces": null,
+        "issue": "",
+        "individual": false
+      },
+      {
+        "id": "f_82a5d6bc61da4a81",
+        "scope": "brand",
+        "label": "九点供应状态",
+        "value": "说不准",
+        "qualifiers": {},
+        "kind": "usual_practice",
+        "evidence": [
+          {
+            "input_id": "u_04ad8af292fc4340",
+            "quote": "九点说不准。"
+          }
+        ],
+        "status": "pending",
+        "visibility": "unknown",
+        "revision": 1,
+        "replaces": null,
+        "issue": "具体供应状态不明",
+        "individual": false
+      },
+      {
+        "id": "f_5a2e2bfff4be4097",
+        "scope": "brand",
+        "label": "豆浆制作方式",
+        "value": "早上现磨",
+        "qualifiers": {},
+        "kind": "usual_practice",
+        "evidence": [
+          {
+            "input_id": "u_04ad8af292fc4340",
+            "quote": "豆浆早上现磨。"
+          }
+        ],
+        "status": "confirmed",
+        "visibility": "public",
+        "revision": 1,
+        "replaces": null,
+        "issue": "",
+        "individual": false
+      }
+    ],
+    "questions": [],
+    "inputs": [
+      {
+        "id": "u_e113471b587745ee",
+        "text": "我卖包子豆浆，没啥特别的。",
+        "source": "merchant",
+        "status": "applied",
+        "business_id": null,
+        "error": "",
+        "at": "2026-12-26T08:27:08.460005+00:00"
+      },
+      {
+        "id": "u_04ad8af292fc4340",
+        "text": "有客人问九点还有没有肉包。我一般六点半第一笼，卖完就不蒸了，九点说不准。豆浆早上现磨。",
+        "source": "merchant",
+        "status": "applied",
+        "business_id": null,
+        "error": "",
+        "at": "2026-12-26T08:27:11.751258+00:00"
+      },
+      {
+        "id": "u_cd52b6846d9a4ea3",
+        "text": "就这些，不想再填了。",
+        "source": "merchant",
+        "status": "stopped",
+        "business_id": null,
+        "error": "",
+        "at": "2026-12-26T08:27:18.085837+00:00"
+      }
+    ],
+    "history": [
+      {
+        "action": "propose",
+        "target": "f_023da4343b0848c0",
+        "source": "model",
+        "detail": "",
+        "at": "2026-12-26T08:27:11.734568+00:00"
+      },
+      {
+        "action": "propose",
+        "target": "f_0d1b955aa7b14873",
+        "source": "model",
+        "detail": "",
+        "at": "2026-12-26T08:27:11.734568+00:00"
+      },
+      {
+        "action": "propose",
+        "target": "f_7d6950f8c9124b6b",
+        "source": "model",
+        "detail": "",
+        "at": "2026-12-26T08:27:11.734568+00:00"
+      },
+      {
+        "action": "propose",
+        "target": "f_3e357484fad44884",
+        "source": "model",
+        "detail": "",
+        "at": "2026-12-26T08:27:11.734568+00:00"
+      },
+      {
+        "action": "confirm",
+        "target": "f_023da4343b0848c0",
+        "source": "user",
+        "detail": "",
+        "at": "2026-12-26T08:27:11.740457+00:00"
+      },
+      {
+        "action": "confirm",
+        "target": "f_0d1b955aa7b14873",
+        "source": "user",
+        "detail": "",
+        "at": "2026-12-26T08:27:11.740457+00:00"
+      },
+      {
+        "action": "confirm",
+        "target": "f_3e357484fad44884",
+        "source": "user",
+        "detail": "",
+        "at": "2026-12-26T08:27:11.740457+00:00"
+      },
+      {
+        "action": "confirm",
+        "target": "f_7d6950f8c9124b6b",
+        "source": "user",
+        "detail": "",
+        "at": "2026-12-26T08:27:11.740457+00:00"
+      },
+      {
+        "action": "public",
+        "target": "f_023da4343b0848c0",
+        "source": "user",
+        "detail": "",
+        "at": "2026-12-26T08:27:11.746749+00:00"
+      },
+      {
+        "action": "public",
+        "target": "f_0d1b955aa7b14873",
+        "source": "user",
+        "detail": "",
+        "at": "2026-12-26T08:27:11.746749+00:00"
+      },
+      {
+        "action": "public",
+        "target": "f_7d6950f8c9124b6b",
+        "source": "user",
+        "detail": "",
+        "at": "2026-12-26T08:27:11.746749+00:00"
+      },
+      {
+        "action": "public",
+        "target": "f_3e357484fad44884",
+        "source": "user",
+        "detail": "",
+        "at": "2026-12-26T08:27:11.746749+00:00"
+      },
+      {
+        "action": "propose",
+        "target": "f_d6731be52a714abc",
+        "source": "model",
+        "detail": "",
+        "at": "2026-12-26T08:27:18.067108+00:00"
+      },
+      {
+        "action": "propose",
+        "target": "f_18725b7a516b4519",
+        "source": "model",
+        "detail": "",
+        "at": "2026-12-26T08:27:18.067108+00:00"
+      },
+      {
+        "action": "propose",
+        "target": "f_82a5d6bc61da4a81",
+        "source": "model",
+        "detail": "",
+        "at": "2026-12-26T08:27:18.067108+00:00"
+      },
+      {
+        "action": "propose",
+        "target": "f_5a2e2bfff4be4097",
+        "source": "model",
+        "detail": "",
+        "at": "2026-12-26T08:27:18.067108+00:00"
+      },
+      {
+        "action": "confirm",
+        "target": "f_d6731be52a714abc",
+        "source": "user",
+        "detail": "",
+        "at": "2026-12-26T08:27:18.074397+00:00"
+      },
+      {
+        "action": "confirm",
+        "target": "f_18725b7a516b4519",
+        "source": "user",
+        "detail": "",
+        "at": "2026-12-26T08:27:18.074397+00:00"
+      },
+      {
+        "action": "confirm",
+        "target": "f_5a2e2bfff4be4097",
+        "source": "user",
+        "detail": "",
+        "at": "2026-12-26T08:27:18.074397+00:00"
+      },
+      {
+        "action": "public",
+        "target": "f_d6731be52a714abc",
+        "source": "user",
+        "detail": "",
+        "at": "2026-12-26T08:27:18.080612+00:00"
+      },
+      {
+        "action": "public",
+        "target": "f_18725b7a516b4519",
+        "source": "user",
+        "detail": "",
+        "at": "2026-12-26T08:27:18.080612+00:00"
+      },
+      {
+        "action": "public",
+        "target": "f_5a2e2bfff4be4097",
+        "source": "user",
+        "detail": "",
+        "at": "2026-12-26T08:27:18.080612+00:00"
+      },
+      {
+        "action": "stop",
+        "target": "s_6b5e2d826b794d44",
+        "source": "user",
+        "detail": "u_cd52b6846d9a4ea3",
+        "at": "2026-12-26T08:27:18.085837+00:00"
+      }
+    ],
+    "clarifications": [],
+    "suggestions": [],
+    "dismissed": [
+      "九点供应状态的不确定性具体指什么？"
+    ],
+    "hold_ids": [],
+    "notices": [],
+    "stopped": true
+  },
+  "final_public_all": {
+    "schema_version": "1.0",
+    "brand": {
+      "id": "brand_333333bdc5294710",
+      "name": null
+    },
+    "businesses": [],
+    "facts": [
+      {
+        "id": "f_023da4343b0848c0",
+        "scope": "brand",
+        "label": "经营内容",
+        "value": "卖包子豆浆",
+        "qualifiers": {},
+        "kind": "other",
+        "revision": 1,
+        "business_name": null,
+        "source_ids": [
+          "u_e113471b587745ee"
+        ]
+      },
+      {
+        "id": "f_0d1b955aa7b14873",
+        "scope": "brand",
+        "label": "经营内容",
+        "value": "卖包子",
+        "qualifiers": {},
+        "kind": "other",
+        "revision": 1,
+        "business_name": null,
+        "source_ids": [
+          "u_e113471b587745ee"
+        ]
+      },
+      {
+        "id": "f_7d6950f8c9124b6b",
+        "scope": "brand",
+        "label": "经营内容",
+        "value": "卖豆浆",
+        "qualifiers": {},
+        "kind": "other",
+        "revision": 1,
+        "business_name": null,
+        "source_ids": [
+          "u_e113471b587745ee"
+        ]
+      },
+      {
+        "id": "f_3e357484fad44884",
+        "scope": "brand",
+        "label": "日常做法",
+        "value": "没啥特别的",
+        "qualifiers": {},
+        "kind": "usual_practice",
+        "revision": 1,
+        "business_name": null,
+        "source_ids": [
+          "u_e113471b587745ee"
+        ]
+      },
+      {
+        "id": "f_d6731be52a714abc",
+        "scope": "brand",
+        "label": "蒸制开始时间",
+        "value": "六点半第一笼",
+        "qualifiers": {},
+        "kind": "usual_practice",
+        "revision": 1,
+        "business_name": null,
+        "source_ids": [
+          "u_04ad8af292fc4340"
+        ]
+      },
+      {
+        "id": "f_18725b7a516b4519",
+        "scope": "brand",
+        "label": "蒸制停止条件",
+        "value": "卖完就不蒸了",
+        "qualifiers": {},
+        "kind": "usual_practice",
+        "revision": 1,
+        "business_name": null,
+        "source_ids": [
+          "u_04ad8af292fc4340"
+        ]
+      },
+      {
+        "id": "f_5a2e2bfff4be4097",
+        "scope": "brand",
+        "label": "豆浆制作方式",
+        "value": "早上现磨",
+        "qualifiers": {},
+        "kind": "usual_practice",
+        "revision": 1,
+        "business_name": null,
+        "source_ids": [
+          "u_04ad8af292fc4340"
+        ]
+      }
+    ],
+    "questions": []
+  },
+  "final_public_brand_only": {
+    "schema_version": "1.0",
+    "brand": {
+      "id": "brand_333333bdc5294710",
+      "name": null
+    },
+    "businesses": [],
+    "facts": [
+      {
+        "id": "f_023da4343b0848c0",
+        "scope": "brand",
+        "label": "经营内容",
+        "value": "卖包子豆浆",
+        "qualifiers": {},
+        "kind": "other",
+        "revision": 1,
+        "business_name": null,
+        "source_ids": [
+          "u_e113471b587745ee"
+        ]
+      },
+      {
+        "id": "f_0d1b955aa7b14873",
+        "scope": "brand",
+        "label": "经营内容",
+        "value": "卖包子",
+        "qualifiers": {},
+        "kind": "other",
+        "revision": 1,
+        "business_name": null,
+        "source_ids": [
+          "u_e113471b587745ee"
+        ]
+      },
+      {
+        "id": "f_7d6950f8c9124b6b",
+        "scope": "brand",
+        "label": "经营内容",
+        "value": "卖豆浆",
+        "qualifiers": {},
+        "kind": "other",
+        "revision": 1,
+        "business_name": null,
+        "source_ids": [
+          "u_e113471b587745ee"
+        ]
+      },
+      {
+        "id": "f_3e357484fad44884",
+        "scope": "brand",
+        "label": "日常做法",
+        "value": "没啥特别的",
+        "qualifiers": {},
+        "kind": "usual_practice",
+        "revision": 1,
+        "business_name": null,
+        "source_ids": [
+          "u_e113471b587745ee"
+        ]
+      },
+      {
+        "id": "f_d6731be52a714abc",
+        "scope": "brand",
+        "label": "蒸制开始时间",
+        "value": "六点半第一笼",
+        "qualifiers": {},
+        "kind": "usual_practice",
+        "revision": 1,
+        "business_name": null,
+        "source_ids": [
+          "u_04ad8af292fc4340"
+        ]
+      },
+      {
+        "id": "f_18725b7a516b4519",
+        "scope": "brand",
+        "label": "蒸制停止条件",
+        "value": "卖完就不蒸了",
+        "qualifiers": {},
+        "kind": "usual_practice",
+        "revision": 1,
+        "business_name": null,
+        "source_ids": [
+          "u_04ad8af292fc4340"
+        ]
+      },
+      {
+        "id": "f_5a2e2bfff4be4097",
+        "scope": "brand",
+        "label": "豆浆制作方式",
+        "value": "早上现磨",
+        "qualifiers": {},
+        "kind": "usual_practice",
+        "revision": 1,
+        "business_name": null,
+        "source_ids": [
+          "u_04ad8af292fc4340"
+        ]
+      }
+    ],
+    "questions": []
+  },
+  "final_public_by_business": {},
+  "review_mode": "fictional_scripted_consent_not_human_validation"
+}

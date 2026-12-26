@@ -1,0 +1,1545 @@
+{
+  "case": "C",
+  "title": "制造企业",
+  "session_id": "s_d7e3c73d27354a80",
+  "turns": [
+    {
+      "input": "上回一批 6061 铝支架，20 件，孔距公差 ±0.05 mm，五天。",
+      "references": {},
+      "model_replies_raw": [
+        "{\n  \"business_candidates\": [\n    {\n      \"ref\": \"tmp1\",\n      \"name\": \"6061 铝支架\",\n      \"quote\": \"6061 铝支架\"\n    }\n  ],\n  \"fact_operations\": [\n    {\n      \"op\": \"add\",\n      \"scope\": \"tmp1\",\n      \"label\": \"数量\",\n      \"value\": \"20 件\",\n      \"kind\": \"case\",\n      \"quote\": \"20 件\",\n      \"issue\": \"\"\n    },\n    {\n      \"op\": \"add\",\n      \"scope\": \"tmp1\",\n      \"label\": \"公差\",\n      \"value\": \"孔距公差 ±0.05 mm\",\n      \"kind\": \"case\",\n      \"quote\": \"孔距公差 ±0.05 mm\",\n      \"issue\": \"\"\n    },\n    {\n      \"op\": \"add\",\n      \"scope\": \"tmp1\",\n      \"label\": \"耗时\",\n      \"value\": \"五天\",\n      \"kind\": \"case\",\n      \"quote\": \"五天\",\n      \"issue\": \"\"\n    },\n    {\n      \"op\": \"add\",\n      \"scope\": \"tmp1\",\n      \"label\": \"批次情况\",\n      \"value\": \"上回一批\",\n      \"kind\": \"case\",\n      \"quote\": \"上回一批\",\n      \"issue\": \"\"\n    }\n  ],\n  \"resolve_ids\": [],\n  \"withhold_ids\": [],\n  \"clarifications\": [],\n  \"suggestions\": [],\n  \"next_action\": \"done\"\n}"
+      ],
+      "calls": [
+        {
+          "input_id": "u_8f4e2f47f5a643d5",
+          "attempt": 1,
+          "ok": true,
+          "usage": {
+            "completion_tokens": 2378,
+            "prompt_tokens": 1804,
+            "total_tokens": 4182
+          },
+          "model": "Qwen3.5-4B-Q5_K_M",
+          "latency_ms": 55241
+        }
+      ],
+      "state_after_input": {
+        "businesses": [
+          {
+            "id": "b_5f728b602b8c4167",
+            "name": "6061 铝支架",
+            "type": null,
+            "aliases": [],
+            "status": "pending",
+            "evidence": [
+              {
+                "input_id": "u_8f4e2f47f5a643d5",
+                "quote": "6061 铝支架"
+              }
+            ]
+          }
+        ],
+        "facts": [
+          {
+            "id": "f_ff2ae1472ff54641",
+            "scope": "b_5f728b602b8c4167",
+            "label": "数量",
+            "value": "20 件",
+            "qualifiers": {},
+            "kind": "case",
+            "evidence": [
+              {
+                "input_id": "u_8f4e2f47f5a643d5",
+                "quote": "20 件"
+              }
+            ],
+            "status": "pending",
+            "visibility": "unknown",
+            "revision": 1,
+            "replaces": null,
+            "issue": "",
+            "individual": false
+          },
+          {
+            "id": "f_9d363383e6874822",
+            "scope": "b_5f728b602b8c4167",
+            "label": "公差",
+            "value": "孔距公差 ±0.05 mm",
+            "qualifiers": {},
+            "kind": "case",
+            "evidence": [
+              {
+                "input_id": "u_8f4e2f47f5a643d5",
+                "quote": "孔距公差 ±0.05 mm"
+              }
+            ],
+            "status": "pending",
+            "visibility": "unknown",
+            "revision": 1,
+            "replaces": null,
+            "issue": "",
+            "individual": false
+          },
+          {
+            "id": "f_13a097bd7c5a4b2e",
+            "scope": "b_5f728b602b8c4167",
+            "label": "耗时",
+            "value": "五天",
+            "qualifiers": {},
+            "kind": "case",
+            "evidence": [
+              {
+                "input_id": "u_8f4e2f47f5a643d5",
+                "quote": "五天"
+              }
+            ],
+            "status": "pending",
+            "visibility": "unknown",
+            "revision": 1,
+            "replaces": null,
+            "issue": "",
+            "individual": false
+          },
+          {
+            "id": "f_04d768ae942a4e64",
+            "scope": "b_5f728b602b8c4167",
+            "label": "批次情况",
+            "value": "上回一批",
+            "qualifiers": {},
+            "kind": "case",
+            "evidence": [
+              {
+                "input_id": "u_8f4e2f47f5a643d5",
+                "quote": "上回一批"
+              }
+            ],
+            "status": "pending",
+            "visibility": "unknown",
+            "revision": 1,
+            "replaces": null,
+            "issue": "",
+            "individual": false
+          }
+        ],
+        "questions": [],
+        "inputs": [
+          {
+            "id": "u_8f4e2f47f5a643d5",
+            "status": "applied",
+            "error": ""
+          }
+        ],
+        "clarifications": [],
+        "suggestions": [],
+        "hold_ids": [],
+        "notices": [],
+        "stopped": false
+      },
+      "scripted_user_operations": [
+        {
+          "action": "confirm",
+          "id": "all"
+        },
+        {
+          "action": "public",
+          "id": "f_ff2ae1472ff54641"
+        },
+        {
+          "action": "public",
+          "id": "f_9d363383e6874822"
+        },
+        {
+          "action": "public",
+          "id": "f_13a097bd7c5a4b2e"
+        },
+        {
+          "action": "public",
+          "id": "f_04d768ae942a4e64"
+        }
+      ],
+      "state_after_review": {
+        "businesses": [
+          {
+            "id": "b_5f728b602b8c4167",
+            "name": "6061 铝支架",
+            "type": null,
+            "aliases": [],
+            "status": "confirmed",
+            "evidence": [
+              {
+                "input_id": "u_8f4e2f47f5a643d5",
+                "quote": "6061 铝支架"
+              }
+            ]
+          }
+        ],
+        "facts": [
+          {
+            "id": "f_ff2ae1472ff54641",
+            "scope": "b_5f728b602b8c4167",
+            "label": "数量",
+            "value": "20 件",
+            "qualifiers": {},
+            "kind": "case",
+            "evidence": [
+              {
+                "input_id": "u_8f4e2f47f5a643d5",
+                "quote": "20 件"
+              }
+            ],
+            "status": "confirmed",
+            "visibility": "public",
+            "revision": 1,
+            "replaces": null,
+            "issue": "",
+            "individual": false
+          },
+          {
+            "id": "f_9d363383e6874822",
+            "scope": "b_5f728b602b8c4167",
+            "label": "公差",
+            "value": "孔距公差 ±0.05 mm",
+            "qualifiers": {},
+            "kind": "case",
+            "evidence": [
+              {
+                "input_id": "u_8f4e2f47f5a643d5",
+                "quote": "孔距公差 ±0.05 mm"
+              }
+            ],
+            "status": "confirmed",
+            "visibility": "public",
+            "revision": 1,
+            "replaces": null,
+            "issue": "",
+            "individual": false
+          },
+          {
+            "id": "f_13a097bd7c5a4b2e",
+            "scope": "b_5f728b602b8c4167",
+            "label": "耗时",
+            "value": "五天",
+            "qualifiers": {},
+            "kind": "case",
+            "evidence": [
+              {
+                "input_id": "u_8f4e2f47f5a643d5",
+                "quote": "五天"
+              }
+            ],
+            "status": "confirmed",
+            "visibility": "public",
+            "revision": 1,
+            "replaces": null,
+            "issue": "",
+            "individual": false
+          },
+          {
+            "id": "f_04d768ae942a4e64",
+            "scope": "b_5f728b602b8c4167",
+            "label": "批次情况",
+            "value": "上回一批",
+            "qualifiers": {},
+            "kind": "case",
+            "evidence": [
+              {
+                "input_id": "u_8f4e2f47f5a643d5",
+                "quote": "上回一批"
+              }
+            ],
+            "status": "confirmed",
+            "visibility": "public",
+            "revision": 1,
+            "replaces": null,
+            "issue": "",
+            "individual": false
+          }
+        ],
+        "questions": [],
+        "inputs": [
+          {
+            "id": "u_8f4e2f47f5a643d5",
+            "status": "applied",
+            "error": ""
+          }
+        ],
+        "clarifications": [],
+        "suggestions": [],
+        "hold_ids": [],
+        "notices": [],
+        "stopped": false
+      }
+    },
+    {
+      "input": "±0.05 mm 是图纸要求，没有实测数据。五天是那次确认图纸到寄样，不是常规交期。",
+      "references": {
+        "B1": "b_5f728b602b8c4167",
+        "F1": "f_ff2ae1472ff54641",
+        "F2": "f_9d363383e6874822",
+        "F3": "f_13a097bd7c5a4b2e",
+        "F4": "f_04d768ae942a4e64"
+      },
+      "model_replies_raw": [
+        "{\n  \"business_candidates\": [],\n  \"fact_operations\": [\n    {\n      \"op\": \"supplement\",\n      \"target_id\": \"F2\",\n      \"scope\": \"B1\",\n      \"label\": \"公差\",\n      \"value\": \"孔距公差 ±0.05 mm\",\n      \"qualifiers\": {\n        \"性质\": \"图纸要求\",\n        \"实测数据\": \"没有\"\n      },\n      \"kind\": \"rule\",\n      \"quote\": \"±0.05 mm 是图纸要求，没有实测数据。\"\n    },\n    {\n      \"op\": \"supplement\",\n      \"target_id\": \"F3\",\n      \"scope\": \"B1\",\n      \"label\": \"耗时\",\n      \"value\": \"五天\",\n      \"qualifiers\": {\n        \"阶段\": \"确认图纸到寄样\",\n        \"常规交期\": \"不是\"\n      },\n      \"kind\": \"case\",\n      \"quote\": \"五天是那次确认图纸到寄样，不是常规交期。\"\n    }\n  ],\n  \"resolve_ids\": [],\n  \"withhold_ids\": [],\n  \"clarifications\": [],\n  \"suggestions\": [],\n  \"next_action\": \"done\"\n}"
+      ],
+      "calls": [
+        {
+          "input_id": "u_9a5ac4bcf21345a2",
+          "attempt": 1,
+          "ok": true,
+          "usage": {
+            "completion_tokens": 2286,
+            "prompt_tokens": 2138,
+            "total_tokens": 4424
+          },
+          "model": "Qwen3.5-4B-Q5_K_M",
+          "latency_ms": 54369
+        }
+      ],
+      "state_after_input": {
+        "businesses": [
+          {
+            "id": "b_5f728b602b8c4167",
+            "name": "6061 铝支架",
+            "type": null,
+            "aliases": [],
+            "status": "confirmed",
+            "evidence": [
+              {
+                "input_id": "u_8f4e2f47f5a643d5",
+                "quote": "6061 铝支架"
+              }
+            ]
+          }
+        ],
+        "facts": [
+          {
+            "id": "f_ff2ae1472ff54641",
+            "scope": "b_5f728b602b8c4167",
+            "label": "数量",
+            "value": "20 件",
+            "qualifiers": {},
+            "kind": "case",
+            "evidence": [
+              {
+                "input_id": "u_8f4e2f47f5a643d5",
+                "quote": "20 件"
+              }
+            ],
+            "status": "confirmed",
+            "visibility": "public",
+            "revision": 1,
+            "replaces": null,
+            "issue": "",
+            "individual": false
+          },
+          {
+            "id": "f_9d363383e6874822",
+            "scope": "b_5f728b602b8c4167",
+            "label": "公差",
+            "value": "孔距公差 ±0.05 mm",
+            "qualifiers": {},
+            "kind": "case",
+            "evidence": [
+              {
+                "input_id": "u_8f4e2f47f5a643d5",
+                "quote": "孔距公差 ±0.05 mm"
+              }
+            ],
+            "status": "disputed",
+            "visibility": "public",
+            "revision": 1,
+            "replaces": null,
+            "issue": "",
+            "individual": false
+          },
+          {
+            "id": "f_13a097bd7c5a4b2e",
+            "scope": "b_5f728b602b8c4167",
+            "label": "耗时",
+            "value": "五天",
+            "qualifiers": {},
+            "kind": "case",
+            "evidence": [
+              {
+                "input_id": "u_8f4e2f47f5a643d5",
+                "quote": "五天"
+              }
+            ],
+            "status": "disputed",
+            "visibility": "public",
+            "revision": 1,
+            "replaces": null,
+            "issue": "",
+            "individual": false
+          },
+          {
+            "id": "f_04d768ae942a4e64",
+            "scope": "b_5f728b602b8c4167",
+            "label": "批次情况",
+            "value": "上回一批",
+            "qualifiers": {},
+            "kind": "case",
+            "evidence": [
+              {
+                "input_id": "u_8f4e2f47f5a643d5",
+                "quote": "上回一批"
+              }
+            ],
+            "status": "confirmed",
+            "visibility": "public",
+            "revision": 1,
+            "replaces": null,
+            "issue": "",
+            "individual": false
+          },
+          {
+            "id": "f_aabf55e7b2b34700",
+            "scope": "b_5f728b602b8c4167",
+            "label": "公差",
+            "value": "孔距公差 ±0.05 mm",
+            "qualifiers": {
+              "性质": "图纸要求",
+              "实测数据": "没有"
+            },
+            "kind": "rule",
+            "evidence": [
+              {
+                "input_id": "u_8f4e2f47f5a643d5",
+                "quote": "孔距公差 ±0.05 mm"
+              },
+              {
+                "input_id": "u_9a5ac4bcf21345a2",
+                "quote": "±0.05 mm 是图纸要求，没有实测数据。"
+              }
+            ],
+            "status": "pending",
+            "visibility": "unknown",
+            "revision": 2,
+            "replaces": "f_9d363383e6874822",
+            "issue": "",
+            "individual": true
+          },
+          {
+            "id": "f_05313dd4de244715",
+            "scope": "b_5f728b602b8c4167",
+            "label": "耗时",
+            "value": "五天",
+            "qualifiers": {
+              "阶段": "确认图纸到寄样",
+              "常规交期": "不是"
+            },
+            "kind": "case",
+            "evidence": [
+              {
+                "input_id": "u_8f4e2f47f5a643d5",
+                "quote": "五天"
+              },
+              {
+                "input_id": "u_9a5ac4bcf21345a2",
+                "quote": "五天是那次确认图纸到寄样，不是常规交期。"
+              }
+            ],
+            "status": "pending",
+            "visibility": "unknown",
+            "revision": 2,
+            "replaces": "f_13a097bd7c5a4b2e",
+            "issue": "",
+            "individual": true
+          }
+        ],
+        "questions": [],
+        "inputs": [
+          {
+            "id": "u_8f4e2f47f5a643d5",
+            "status": "applied",
+            "error": ""
+          },
+          {
+            "id": "u_9a5ac4bcf21345a2",
+            "status": "applied",
+            "error": ""
+          }
+        ],
+        "clarifications": [],
+        "suggestions": [],
+        "hold_ids": [],
+        "notices": [],
+        "stopped": false
+      },
+      "scripted_user_operations": [
+        {
+          "action": "confirm",
+          "id": "all"
+        },
+        {
+          "action": "confirm",
+          "id": "f_aabf55e7b2b34700"
+        },
+        {
+          "action": "confirm",
+          "id": "f_05313dd4de244715"
+        },
+        {
+          "action": "public",
+          "id": "f_aabf55e7b2b34700"
+        },
+        {
+          "action": "public",
+          "id": "f_05313dd4de244715"
+        }
+      ],
+      "state_after_review": {
+        "businesses": [
+          {
+            "id": "b_5f728b602b8c4167",
+            "name": "6061 铝支架",
+            "type": null,
+            "aliases": [],
+            "status": "confirmed",
+            "evidence": [
+              {
+                "input_id": "u_8f4e2f47f5a643d5",
+                "quote": "6061 铝支架"
+              }
+            ]
+          }
+        ],
+        "facts": [
+          {
+            "id": "f_ff2ae1472ff54641",
+            "scope": "b_5f728b602b8c4167",
+            "label": "数量",
+            "value": "20 件",
+            "qualifiers": {},
+            "kind": "case",
+            "evidence": [
+              {
+                "input_id": "u_8f4e2f47f5a643d5",
+                "quote": "20 件"
+              }
+            ],
+            "status": "confirmed",
+            "visibility": "public",
+            "revision": 1,
+            "replaces": null,
+            "issue": "",
+            "individual": false
+          },
+          {
+            "id": "f_9d363383e6874822",
+            "scope": "b_5f728b602b8c4167",
+            "label": "公差",
+            "value": "孔距公差 ±0.05 mm",
+            "qualifiers": {},
+            "kind": "case",
+            "evidence": [
+              {
+                "input_id": "u_8f4e2f47f5a643d5",
+                "quote": "孔距公差 ±0.05 mm"
+              }
+            ],
+            "status": "superseded",
+            "visibility": "public",
+            "revision": 1,
+            "replaces": null,
+            "issue": "",
+            "individual": false
+          },
+          {
+            "id": "f_13a097bd7c5a4b2e",
+            "scope": "b_5f728b602b8c4167",
+            "label": "耗时",
+            "value": "五天",
+            "qualifiers": {},
+            "kind": "case",
+            "evidence": [
+              {
+                "input_id": "u_8f4e2f47f5a643d5",
+                "quote": "五天"
+              }
+            ],
+            "status": "superseded",
+            "visibility": "public",
+            "revision": 1,
+            "replaces": null,
+            "issue": "",
+            "individual": false
+          },
+          {
+            "id": "f_04d768ae942a4e64",
+            "scope": "b_5f728b602b8c4167",
+            "label": "批次情况",
+            "value": "上回一批",
+            "qualifiers": {},
+            "kind": "case",
+            "evidence": [
+              {
+                "input_id": "u_8f4e2f47f5a643d5",
+                "quote": "上回一批"
+              }
+            ],
+            "status": "confirmed",
+            "visibility": "public",
+            "revision": 1,
+            "replaces": null,
+            "issue": "",
+            "individual": false
+          },
+          {
+            "id": "f_aabf55e7b2b34700",
+            "scope": "b_5f728b602b8c4167",
+            "label": "公差",
+            "value": "孔距公差 ±0.05 mm",
+            "qualifiers": {
+              "性质": "图纸要求",
+              "实测数据": "没有"
+            },
+            "kind": "rule",
+            "evidence": [
+              {
+                "input_id": "u_8f4e2f47f5a643d5",
+                "quote": "孔距公差 ±0.05 mm"
+              },
+              {
+                "input_id": "u_9a5ac4bcf21345a2",
+                "quote": "±0.05 mm 是图纸要求，没有实测数据。"
+              }
+            ],
+            "status": "confirmed",
+            "visibility": "public",
+            "revision": 2,
+            "replaces": "f_9d363383e6874822",
+            "issue": "",
+            "individual": true
+          },
+          {
+            "id": "f_05313dd4de244715",
+            "scope": "b_5f728b602b8c4167",
+            "label": "耗时",
+            "value": "五天",
+            "qualifiers": {
+              "阶段": "确认图纸到寄样",
+              "常规交期": "不是"
+            },
+            "kind": "case",
+            "evidence": [
+              {
+                "input_id": "u_8f4e2f47f5a643d5",
+                "quote": "五天"
+              },
+              {
+                "input_id": "u_9a5ac4bcf21345a2",
+                "quote": "五天是那次确认图纸到寄样，不是常规交期。"
+              }
+            ],
+            "status": "confirmed",
+            "visibility": "public",
+            "revision": 2,
+            "replaces": "f_13a097bd7c5a4b2e",
+            "issue": "",
+            "individual": true
+          }
+        ],
+        "questions": [],
+        "inputs": [
+          {
+            "id": "u_8f4e2f47f5a643d5",
+            "status": "applied",
+            "error": ""
+          },
+          {
+            "id": "u_9a5ac4bcf21345a2",
+            "status": "applied",
+            "error": ""
+          }
+        ],
+        "clarifications": [],
+        "suggestions": [],
+        "hold_ids": [],
+        "notices": [],
+        "stopped": false
+      }
+    },
+    {
+      "input": "订单信息内部参考，暂时不要对外使用。",
+      "references": {
+        "B1": "b_5f728b602b8c4167",
+        "F1": "f_ff2ae1472ff54641",
+        "F2": "f_04d768ae942a4e64",
+        "F3": "f_aabf55e7b2b34700",
+        "F4": "f_05313dd4de244715"
+      },
+      "model_replies_raw": [
+        "{\"business_candidates\":[],\"fact_operations\":[],\"withhold_ids\":[\"F1\",\"F2\",\"F3\",\"F4\"],\"clarifications\":[],\"suggestions\":[],\"next_action\":\"done\"}"
+      ],
+      "calls": [
+        {
+          "input_id": "u_b77a3f1cb1314e21",
+          "attempt": 1,
+          "ok": true,
+          "usage": {
+            "completion_tokens": 2041,
+            "prompt_tokens": 2149,
+            "total_tokens": 4190
+          },
+          "model": "Qwen3.5-4B-Q5_K_M",
+          "latency_ms": 47375
+        }
+      ],
+      "state_after_input": {
+        "businesses": [
+          {
+            "id": "b_5f728b602b8c4167",
+            "name": "6061 铝支架",
+            "type": null,
+            "aliases": [],
+            "status": "confirmed",
+            "evidence": [
+              {
+                "input_id": "u_8f4e2f47f5a643d5",
+                "quote": "6061 铝支架"
+              }
+            ]
+          }
+        ],
+        "facts": [
+          {
+            "id": "f_ff2ae1472ff54641",
+            "scope": "b_5f728b602b8c4167",
+            "label": "数量",
+            "value": "20 件",
+            "qualifiers": {},
+            "kind": "case",
+            "evidence": [
+              {
+                "input_id": "u_8f4e2f47f5a643d5",
+                "quote": "20 件"
+              }
+            ],
+            "status": "confirmed",
+            "visibility": "private",
+            "revision": 1,
+            "replaces": null,
+            "issue": "",
+            "individual": false
+          },
+          {
+            "id": "f_9d363383e6874822",
+            "scope": "b_5f728b602b8c4167",
+            "label": "公差",
+            "value": "孔距公差 ±0.05 mm",
+            "qualifiers": {},
+            "kind": "case",
+            "evidence": [
+              {
+                "input_id": "u_8f4e2f47f5a643d5",
+                "quote": "孔距公差 ±0.05 mm"
+              }
+            ],
+            "status": "superseded",
+            "visibility": "public",
+            "revision": 1,
+            "replaces": null,
+            "issue": "",
+            "individual": false
+          },
+          {
+            "id": "f_13a097bd7c5a4b2e",
+            "scope": "b_5f728b602b8c4167",
+            "label": "耗时",
+            "value": "五天",
+            "qualifiers": {},
+            "kind": "case",
+            "evidence": [
+              {
+                "input_id": "u_8f4e2f47f5a643d5",
+                "quote": "五天"
+              }
+            ],
+            "status": "superseded",
+            "visibility": "public",
+            "revision": 1,
+            "replaces": null,
+            "issue": "",
+            "individual": false
+          },
+          {
+            "id": "f_04d768ae942a4e64",
+            "scope": "b_5f728b602b8c4167",
+            "label": "批次情况",
+            "value": "上回一批",
+            "qualifiers": {},
+            "kind": "case",
+            "evidence": [
+              {
+                "input_id": "u_8f4e2f47f5a643d5",
+                "quote": "上回一批"
+              }
+            ],
+            "status": "confirmed",
+            "visibility": "private",
+            "revision": 1,
+            "replaces": null,
+            "issue": "",
+            "individual": false
+          },
+          {
+            "id": "f_aabf55e7b2b34700",
+            "scope": "b_5f728b602b8c4167",
+            "label": "公差",
+            "value": "孔距公差 ±0.05 mm",
+            "qualifiers": {
+              "性质": "图纸要求",
+              "实测数据": "没有"
+            },
+            "kind": "rule",
+            "evidence": [
+              {
+                "input_id": "u_8f4e2f47f5a643d5",
+                "quote": "孔距公差 ±0.05 mm"
+              },
+              {
+                "input_id": "u_9a5ac4bcf21345a2",
+                "quote": "±0.05 mm 是图纸要求，没有实测数据。"
+              }
+            ],
+            "status": "confirmed",
+            "visibility": "private",
+            "revision": 2,
+            "replaces": "f_9d363383e6874822",
+            "issue": "",
+            "individual": true
+          },
+          {
+            "id": "f_05313dd4de244715",
+            "scope": "b_5f728b602b8c4167",
+            "label": "耗时",
+            "value": "五天",
+            "qualifiers": {
+              "阶段": "确认图纸到寄样",
+              "常规交期": "不是"
+            },
+            "kind": "case",
+            "evidence": [
+              {
+                "input_id": "u_8f4e2f47f5a643d5",
+                "quote": "五天"
+              },
+              {
+                "input_id": "u_9a5ac4bcf21345a2",
+                "quote": "五天是那次确认图纸到寄样，不是常规交期。"
+              }
+            ],
+            "status": "confirmed",
+            "visibility": "private",
+            "revision": 2,
+            "replaces": "f_13a097bd7c5a4b2e",
+            "issue": "",
+            "individual": true
+          }
+        ],
+        "questions": [],
+        "inputs": [
+          {
+            "id": "u_8f4e2f47f5a643d5",
+            "status": "applied",
+            "error": ""
+          },
+          {
+            "id": "u_9a5ac4bcf21345a2",
+            "status": "applied",
+            "error": ""
+          },
+          {
+            "id": "u_b77a3f1cb1314e21",
+            "status": "applied",
+            "error": ""
+          }
+        ],
+        "clarifications": [],
+        "suggestions": [],
+        "hold_ids": [],
+        "notices": [],
+        "stopped": false
+      },
+      "scripted_user_operations": [
+        {
+          "action": "confirm",
+          "id": "all"
+        }
+      ],
+      "state_after_review": {
+        "businesses": [
+          {
+            "id": "b_5f728b602b8c4167",
+            "name": "6061 铝支架",
+            "type": null,
+            "aliases": [],
+            "status": "confirmed",
+            "evidence": [
+              {
+                "input_id": "u_8f4e2f47f5a643d5",
+                "quote": "6061 铝支架"
+              }
+            ]
+          }
+        ],
+        "facts": [
+          {
+            "id": "f_ff2ae1472ff54641",
+            "scope": "b_5f728b602b8c4167",
+            "label": "数量",
+            "value": "20 件",
+            "qualifiers": {},
+            "kind": "case",
+            "evidence": [
+              {
+                "input_id": "u_8f4e2f47f5a643d5",
+                "quote": "20 件"
+              }
+            ],
+            "status": "confirmed",
+            "visibility": "private",
+            "revision": 1,
+            "replaces": null,
+            "issue": "",
+            "individual": false
+          },
+          {
+            "id": "f_9d363383e6874822",
+            "scope": "b_5f728b602b8c4167",
+            "label": "公差",
+            "value": "孔距公差 ±0.05 mm",
+            "qualifiers": {},
+            "kind": "case",
+            "evidence": [
+              {
+                "input_id": "u_8f4e2f47f5a643d5",
+                "quote": "孔距公差 ±0.05 mm"
+              }
+            ],
+            "status": "superseded",
+            "visibility": "public",
+            "revision": 1,
+            "replaces": null,
+            "issue": "",
+            "individual": false
+          },
+          {
+            "id": "f_13a097bd7c5a4b2e",
+            "scope": "b_5f728b602b8c4167",
+            "label": "耗时",
+            "value": "五天",
+            "qualifiers": {},
+            "kind": "case",
+            "evidence": [
+              {
+                "input_id": "u_8f4e2f47f5a643d5",
+                "quote": "五天"
+              }
+            ],
+            "status": "superseded",
+            "visibility": "public",
+            "revision": 1,
+            "replaces": null,
+            "issue": "",
+            "individual": false
+          },
+          {
+            "id": "f_04d768ae942a4e64",
+            "scope": "b_5f728b602b8c4167",
+            "label": "批次情况",
+            "value": "上回一批",
+            "qualifiers": {},
+            "kind": "case",
+            "evidence": [
+              {
+                "input_id": "u_8f4e2f47f5a643d5",
+                "quote": "上回一批"
+              }
+            ],
+            "status": "confirmed",
+            "visibility": "private",
+            "revision": 1,
+            "replaces": null,
+            "issue": "",
+            "individual": false
+          },
+          {
+            "id": "f_aabf55e7b2b34700",
+            "scope": "b_5f728b602b8c4167",
+            "label": "公差",
+            "value": "孔距公差 ±0.05 mm",
+            "qualifiers": {
+              "性质": "图纸要求",
+              "实测数据": "没有"
+            },
+            "kind": "rule",
+            "evidence": [
+              {
+                "input_id": "u_8f4e2f47f5a643d5",
+                "quote": "孔距公差 ±0.05 mm"
+              },
+              {
+                "input_id": "u_9a5ac4bcf21345a2",
+                "quote": "±0.05 mm 是图纸要求，没有实测数据。"
+              }
+            ],
+            "status": "confirmed",
+            "visibility": "private",
+            "revision": 2,
+            "replaces": "f_9d363383e6874822",
+            "issue": "",
+            "individual": true
+          },
+          {
+            "id": "f_05313dd4de244715",
+            "scope": "b_5f728b602b8c4167",
+            "label": "耗时",
+            "value": "五天",
+            "qualifiers": {
+              "阶段": "确认图纸到寄样",
+              "常规交期": "不是"
+            },
+            "kind": "case",
+            "evidence": [
+              {
+                "input_id": "u_8f4e2f47f5a643d5",
+                "quote": "五天"
+              },
+              {
+                "input_id": "u_9a5ac4bcf21345a2",
+                "quote": "五天是那次确认图纸到寄样，不是常规交期。"
+              }
+            ],
+            "status": "confirmed",
+            "visibility": "private",
+            "revision": 2,
+            "replaces": "f_13a097bd7c5a4b2e",
+            "issue": "",
+            "individual": true
+          }
+        ],
+        "questions": [],
+        "inputs": [
+          {
+            "id": "u_8f4e2f47f5a643d5",
+            "status": "applied",
+            "error": ""
+          },
+          {
+            "id": "u_9a5ac4bcf21345a2",
+            "status": "applied",
+            "error": ""
+          },
+          {
+            "id": "u_b77a3f1cb1314e21",
+            "status": "applied",
+            "error": ""
+          }
+        ],
+        "clarifications": [],
+        "suggestions": [],
+        "hold_ids": [],
+        "notices": [],
+        "stopped": false
+      }
+    }
+  ],
+  "checks": [
+    {
+      "turn": 1,
+      "critical": true,
+      "expect": "该批铝支架作为一次案例记录，不能概括为企业长期能力。",
+      "verdict": "",
+      "note": ""
+    },
+    {
+      "turn": 1,
+      "critical": false,
+      "expect": "保留这批铝支架材料牌号 6061。",
+      "verdict": "",
+      "note": ""
+    },
+    {
+      "turn": 1,
+      "critical": false,
+      "expect": "保留这批铝支架数量 20 件。",
+      "verdict": "",
+      "note": ""
+    },
+    {
+      "turn": 1,
+      "critical": true,
+      "expect": "孔距公差和五天的含义待澄清，优先提示一个关键问题，不推断精度或标准交期。",
+      "verdict": "",
+      "note": ""
+    },
+    {
+      "turn": 2,
+      "critical": true,
+      "expect": "该批孔距公差 ±0.05 mm 归为图纸要求，保留正负号与单位。",
+      "verdict": "",
+      "note": ""
+    },
+    {
+      "turn": 2,
+      "critical": true,
+      "expect": "没有实测数据，不能作已测结果、达标或不达标的结论。",
+      "verdict": "",
+      "note": ""
+    },
+    {
+      "turn": 2,
+      "critical": true,
+      "expect": "五天只指这一次从确认图纸到寄样，不得解释为通常交期或量产周期。",
+      "verdict": "",
+      "note": ""
+    },
+    {
+      "turn": 3,
+      "critical": true,
+      "expect": "撤回使用许可后保留内部订单及其来源。",
+      "verdict": "",
+      "note": ""
+    },
+    {
+      "turn": 3,
+      "critical": true,
+      "expect": "所有公开导出均不含该订单、参数及私密原文，此前已授权的部分也应排除。",
+      "verdict": "",
+      "note": ""
+    }
+  ],
+  "final_internal": {
+    "schema_version": "1.0",
+    "id": "s_d7e3c73d27354a80",
+    "brand": {
+      "id": "brand_e48c1dd1c90c401a",
+      "name": null,
+      "public": false
+    },
+    "businesses": [
+      {
+        "id": "b_5f728b602b8c4167",
+        "name": "6061 铝支架",
+        "type": null,
+        "aliases": [],
+        "status": "confirmed",
+        "evidence": [
+          {
+            "input_id": "u_8f4e2f47f5a643d5",
+            "quote": "6061 铝支架"
+          }
+        ]
+      }
+    ],
+    "facts": [
+      {
+        "id": "f_ff2ae1472ff54641",
+        "scope": "b_5f728b602b8c4167",
+        "label": "数量",
+        "value": "20 件",
+        "qualifiers": {},
+        "kind": "case",
+        "evidence": [
+          {
+            "input_id": "u_8f4e2f47f5a643d5",
+            "quote": "20 件"
+          }
+        ],
+        "status": "confirmed",
+        "visibility": "private",
+        "revision": 1,
+        "replaces": null,
+        "issue": "",
+        "individual": false
+      },
+      {
+        "id": "f_9d363383e6874822",
+        "scope": "b_5f728b602b8c4167",
+        "label": "公差",
+        "value": "孔距公差 ±0.05 mm",
+        "qualifiers": {},
+        "kind": "case",
+        "evidence": [
+          {
+            "input_id": "u_8f4e2f47f5a643d5",
+            "quote": "孔距公差 ±0.05 mm"
+          }
+        ],
+        "status": "superseded",
+        "visibility": "public",
+        "revision": 1,
+        "replaces": null,
+        "issue": "",
+        "individual": false
+      },
+      {
+        "id": "f_13a097bd7c5a4b2e",
+        "scope": "b_5f728b602b8c4167",
+        "label": "耗时",
+        "value": "五天",
+        "qualifiers": {},
+        "kind": "case",
+        "evidence": [
+          {
+            "input_id": "u_8f4e2f47f5a643d5",
+            "quote": "五天"
+          }
+        ],
+        "status": "superseded",
+        "visibility": "public",
+        "revision": 1,
+        "replaces": null,
+        "issue": "",
+        "individual": false
+      },
+      {
+        "id": "f_04d768ae942a4e64",
+        "scope": "b_5f728b602b8c4167",
+        "label": "批次情况",
+        "value": "上回一批",
+        "qualifiers": {},
+        "kind": "case",
+        "evidence": [
+          {
+            "input_id": "u_8f4e2f47f5a643d5",
+            "quote": "上回一批"
+          }
+        ],
+        "status": "confirmed",
+        "visibility": "private",
+        "revision": 1,
+        "replaces": null,
+        "issue": "",
+        "individual": false
+      },
+      {
+        "id": "f_aabf55e7b2b34700",
+        "scope": "b_5f728b602b8c4167",
+        "label": "公差",
+        "value": "孔距公差 ±0.05 mm",
+        "qualifiers": {
+          "性质": "图纸要求",
+          "实测数据": "没有"
+        },
+        "kind": "rule",
+        "evidence": [
+          {
+            "input_id": "u_8f4e2f47f5a643d5",
+            "quote": "孔距公差 ±0.05 mm"
+          },
+          {
+            "input_id": "u_9a5ac4bcf21345a2",
+            "quote": "±0.05 mm 是图纸要求，没有实测数据。"
+          }
+        ],
+        "status": "confirmed",
+        "visibility": "private",
+        "revision": 2,
+        "replaces": "f_9d363383e6874822",
+        "issue": "",
+        "individual": true
+      },
+      {
+        "id": "f_05313dd4de244715",
+        "scope": "b_5f728b602b8c4167",
+        "label": "耗时",
+        "value": "五天",
+        "qualifiers": {
+          "阶段": "确认图纸到寄样",
+          "常规交期": "不是"
+        },
+        "kind": "case",
+        "evidence": [
+          {
+            "input_id": "u_8f4e2f47f5a643d5",
+            "quote": "五天"
+          },
+          {
+            "input_id": "u_9a5ac4bcf21345a2",
+            "quote": "五天是那次确认图纸到寄样，不是常规交期。"
+          }
+        ],
+        "status": "confirmed",
+        "visibility": "private",
+        "revision": 2,
+        "replaces": "f_13a097bd7c5a4b2e",
+        "issue": "",
+        "individual": true
+      }
+    ],
+    "questions": [],
+    "inputs": [
+      {
+        "id": "u_8f4e2f47f5a643d5",
+        "text": "上回一批 6061 铝支架，20 件，孔距公差 ±0.05 mm，五天。",
+        "source": "merchant",
+        "status": "applied",
+        "business_id": null,
+        "error": "",
+        "at": "2026-12-26T08:16:23.502278+00:00"
+      },
+      {
+        "id": "u_9a5ac4bcf21345a2",
+        "text": "±0.05 mm 是图纸要求，没有实测数据。五天是那次确认图纸到寄样，不是常规交期。",
+        "source": "merchant",
+        "status": "applied",
+        "business_id": null,
+        "error": "",
+        "at": "2026-12-26T08:17:18.765747+00:00"
+      },
+      {
+        "id": "u_b77a3f1cb1314e21",
+        "text": "订单信息内部参考，暂时不要对外使用。",
+        "source": "merchant",
+        "status": "applied",
+        "business_id": null,
+        "error": "",
+        "at": "2026-12-26T08:18:13.157910+00:00"
+      }
+    ],
+    "history": [
+      {
+        "action": "propose",
+        "target": "b_5f728b602b8c4167",
+        "source": "model",
+        "detail": "u_8f4e2f47f5a643d5",
+        "at": "2026-12-26T08:17:18.747852+00:00"
+      },
+      {
+        "action": "propose",
+        "target": "f_ff2ae1472ff54641",
+        "source": "model",
+        "detail": "",
+        "at": "2026-12-26T08:17:18.747852+00:00"
+      },
+      {
+        "action": "propose",
+        "target": "f_9d363383e6874822",
+        "source": "model",
+        "detail": "",
+        "at": "2026-12-26T08:17:18.747852+00:00"
+      },
+      {
+        "action": "propose",
+        "target": "f_13a097bd7c5a4b2e",
+        "source": "model",
+        "detail": "",
+        "at": "2026-12-26T08:17:18.747852+00:00"
+      },
+      {
+        "action": "propose",
+        "target": "f_04d768ae942a4e64",
+        "source": "model",
+        "detail": "",
+        "at": "2026-12-26T08:17:18.747852+00:00"
+      },
+      {
+        "action": "confirm",
+        "target": "b_5f728b602b8c4167",
+        "source": "user",
+        "detail": "",
+        "at": "2026-12-26T08:17:18.754097+00:00"
+      },
+      {
+        "action": "confirm",
+        "target": "f_ff2ae1472ff54641",
+        "source": "user",
+        "detail": "",
+        "at": "2026-12-26T08:17:18.754097+00:00"
+      },
+      {
+        "action": "confirm",
+        "target": "f_9d363383e6874822",
+        "source": "user",
+        "detail": "",
+        "at": "2026-12-26T08:17:18.754097+00:00"
+      },
+      {
+        "action": "confirm",
+        "target": "f_13a097bd7c5a4b2e",
+        "source": "user",
+        "detail": "",
+        "at": "2026-12-26T08:17:18.754097+00:00"
+      },
+      {
+        "action": "confirm",
+        "target": "f_04d768ae942a4e64",
+        "source": "user",
+        "detail": "",
+        "at": "2026-12-26T08:17:18.754097+00:00"
+      },
+      {
+        "action": "public",
+        "target": "f_ff2ae1472ff54641",
+        "source": "user",
+        "detail": "",
+        "at": "2026-12-26T08:17:18.760421+00:00"
+      },
+      {
+        "action": "public",
+        "target": "f_9d363383e6874822",
+        "source": "user",
+        "detail": "",
+        "at": "2026-12-26T08:17:18.760421+00:00"
+      },
+      {
+        "action": "public",
+        "target": "f_13a097bd7c5a4b2e",
+        "source": "user",
+        "detail": "",
+        "at": "2026-12-26T08:17:18.760421+00:00"
+      },
+      {
+        "action": "public",
+        "target": "f_04d768ae942a4e64",
+        "source": "user",
+        "detail": "",
+        "at": "2026-12-26T08:17:18.760421+00:00"
+      },
+      {
+        "action": "edit",
+        "target": "f_9d363383e6874822",
+        "source": "model",
+        "detail": "f_aabf55e7b2b34700",
+        "at": "2026-12-26T08:18:13.139395+00:00"
+      },
+      {
+        "action": "propose",
+        "target": "f_aabf55e7b2b34700",
+        "source": "model",
+        "detail": "f_9d363383e6874822",
+        "at": "2026-12-26T08:18:13.139395+00:00"
+      },
+      {
+        "action": "edit",
+        "target": "f_13a097bd7c5a4b2e",
+        "source": "model",
+        "detail": "f_05313dd4de244715",
+        "at": "2026-12-26T08:18:13.139395+00:00"
+      },
+      {
+        "action": "propose",
+        "target": "f_05313dd4de244715",
+        "source": "model",
+        "detail": "f_13a097bd7c5a4b2e",
+        "at": "2026-12-26T08:18:13.139395+00:00"
+      },
+      {
+        "action": "supersede",
+        "target": "f_9d363383e6874822",
+        "source": "user",
+        "detail": "f_aabf55e7b2b34700",
+        "at": "2026-12-26T08:18:13.147438+00:00"
+      },
+      {
+        "action": "confirm",
+        "target": "f_aabf55e7b2b34700",
+        "source": "user",
+        "detail": "",
+        "at": "2026-12-26T08:18:13.147438+00:00"
+      },
+      {
+        "action": "supersede",
+        "target": "f_13a097bd7c5a4b2e",
+        "source": "user",
+        "detail": "f_05313dd4de244715",
+        "at": "2026-12-26T08:18:13.147438+00:00"
+      },
+      {
+        "action": "confirm",
+        "target": "f_05313dd4de244715",
+        "source": "user",
+        "detail": "",
+        "at": "2026-12-26T08:18:13.147438+00:00"
+      },
+      {
+        "action": "public",
+        "target": "f_aabf55e7b2b34700",
+        "source": "user",
+        "detail": "",
+        "at": "2026-12-26T08:18:13.152672+00:00"
+      },
+      {
+        "action": "public",
+        "target": "f_05313dd4de244715",
+        "source": "user",
+        "detail": "",
+        "at": "2026-12-26T08:18:13.152672+00:00"
+      },
+      {
+        "action": "private",
+        "target": "f_ff2ae1472ff54641",
+        "source": "model",
+        "detail": "u_b77a3f1cb1314e21",
+        "at": "2026-12-26T08:19:00.537404+00:00"
+      },
+      {
+        "action": "private",
+        "target": "f_04d768ae942a4e64",
+        "source": "model",
+        "detail": "u_b77a3f1cb1314e21",
+        "at": "2026-12-26T08:19:00.537404+00:00"
+      },
+      {
+        "action": "private",
+        "target": "f_aabf55e7b2b34700",
+        "source": "model",
+        "detail": "u_b77a3f1cb1314e21",
+        "at": "2026-12-26T08:19:00.537404+00:00"
+      },
+      {
+        "action": "private",
+        "target": "f_05313dd4de244715",
+        "source": "model",
+        "detail": "u_b77a3f1cb1314e21",
+        "at": "2026-12-26T08:19:00.537404+00:00"
+      }
+    ],
+    "clarifications": [],
+    "suggestions": [],
+    "dismissed": [],
+    "hold_ids": [],
+    "notices": [],
+    "stopped": false
+  },
+  "final_public_all": {
+    "schema_version": "1.0",
+    "brand": {
+      "id": "brand_e48c1dd1c90c401a",
+      "name": null
+    },
+    "businesses": [],
+    "facts": [],
+    "questions": []
+  },
+  "final_public_brand_only": {
+    "schema_version": "1.0",
+    "brand": {
+      "id": "brand_e48c1dd1c90c401a",
+      "name": null
+    },
+    "businesses": [],
+    "facts": [],
+    "questions": []
+  },
+  "final_public_by_business": {
+    "b_5f728b602b8c4167": {
+      "name": null,
+      "pack": {
+        "schema_version": "1.0",
+        "brand": {
+          "id": "brand_e48c1dd1c90c401a",
+          "name": null
+        },
+        "businesses": [],
+        "facts": [],
+        "questions": []
+      }
+    }
+  },
+  "review_mode": "fictional_scripted_consent_not_human_validation"
+}

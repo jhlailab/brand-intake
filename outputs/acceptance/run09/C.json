@@ -1,0 +1,734 @@
+{
+  "case": "C",
+  "title": "制造企业",
+  "session_id": "s_bc07823cc6f74933",
+  "turns": [
+    {
+      "input": "上回一批 6061 铝支架，20 件，孔距公差 ±0.05 mm，五天。",
+      "references": {},
+      "sources": {
+        "S1": "上回一批 6061 铝支架，20 件，",
+        "S2": "孔距公差 ±0.05 mm，",
+        "S3": "五天。"
+      },
+      "model_replies_raw": [
+        "{\"rows\":[{\"scope\":\"+6061 铝支架\",\"source\":\"S1\",\"label\":\"数量\",\"value\":\"20 件\",\"kind\":\"case\"},{\"scope\":\"+6061 铝支架\",\"source\":\"S2\",\"label\":\"孔距公差\",\"value\":\"±0.05 mm\",\"kind\":\"case\"},{\"scope\":\"+6061 铝支架\",\"source\":\"S3\",\"label\":\"时长\",\"value\":\"五天\",\"kind\":\"case\",\"issue\":\"未明确这五天是生产周期、交付周期还是其他含义，且起止点不明\",\"ask\":\"请确认这五天具体指代哪个阶段（如生产、交付）及起止时间？\"}],\"tips\":[\"请确认这五天是指生产周期还是交付周期？\"]}"
+      ],
+      "calls": [
+        {
+          "input_id": "u_e17a5226d09749fb",
+          "attempt": 1,
+          "ok": true,
+          "usage": {
+            "completion_tokens": 156,
+            "prompt_tokens": 959,
+            "total_tokens": 1115
+          },
+          "model": "Qwen3.5-4B-Q5_K_M",
+          "latency_ms": 3677
+        }
+      ],
+      "state_after_input": {
+        "businesses": [
+          {
+            "id": "b_8c8b9e949bcd4663",
+            "name": "6061 铝支架",
+            "type": null,
+            "aliases": [],
+            "status": "pending",
+            "evidence": [
+              {
+                "input_id": "u_e17a5226d09749fb",
+                "quote": "上回一批 6061 铝支架，20 件，"
+              }
+            ]
+          }
+        ],
+        "facts": [
+          {
+            "id": "f_f8baf5c96ad04e86",
+            "scope": "b_8c8b9e949bcd4663",
+            "label": "数量",
+            "value": "上回一批 6061 铝支架，20 件",
+            "qualifiers": {},
+            "kind": "case",
+            "evidence": [
+              {
+                "input_id": "u_e17a5226d09749fb",
+                "quote": "上回一批 6061 铝支架，20 件，"
+              }
+            ],
+            "status": "pending",
+            "visibility": "unknown",
+            "revision": 1,
+            "replaces": null,
+            "issue": "",
+            "individual": false
+          },
+          {
+            "id": "f_addb772aa15b430d",
+            "scope": "b_8c8b9e949bcd4663",
+            "label": "孔距公差",
+            "value": "孔距公差 ±0.05 mm",
+            "qualifiers": {},
+            "kind": "case",
+            "evidence": [
+              {
+                "input_id": "u_e17a5226d09749fb",
+                "quote": "孔距公差 ±0.05 mm，"
+              }
+            ],
+            "status": "pending",
+            "visibility": "unknown",
+            "revision": 1,
+            "replaces": null,
+            "issue": "",
+            "individual": false
+          },
+          {
+            "id": "f_1205e00726094390",
+            "scope": "b_8c8b9e949bcd4663",
+            "label": "时长",
+            "value": "五天",
+            "qualifiers": {},
+            "kind": "case",
+            "evidence": [
+              {
+                "input_id": "u_e17a5226d09749fb",
+                "quote": "五天。"
+              }
+            ],
+            "status": "pending",
+            "visibility": "unknown",
+            "revision": 1,
+            "replaces": null,
+            "issue": "未明确这五天是生产周期、交付周期还是其他含义，且起止点不明",
+            "individual": false
+          }
+        ],
+        "questions": [],
+        "inputs": [
+          {
+            "id": "u_e17a5226d09749fb",
+            "status": "applied",
+            "error": ""
+          }
+        ],
+        "clarifications": [
+          "请确认这五天具体指代哪个阶段（如生产、交付）及起止时间？"
+        ],
+        "suggestions": [],
+        "hold_ids": [],
+        "notices": [],
+        "stopped": false
+      },
+      "scripted_user_operations": [
+        {
+          "action": "confirm",
+          "id": "all"
+        },
+        {
+          "action": "public",
+          "id": "f_f8baf5c96ad04e86"
+        },
+        {
+          "action": "public",
+          "id": "f_addb772aa15b430d"
+        }
+      ],
+      "state_after_review": {
+        "businesses": [
+          {
+            "id": "b_8c8b9e949bcd4663",
+            "name": "6061 铝支架",
+            "type": null,
+            "aliases": [],
+            "status": "confirmed",
+            "evidence": [
+              {
+                "input_id": "u_e17a5226d09749fb",
+                "quote": "上回一批 6061 铝支架，20 件，"
+              }
+            ]
+          }
+        ],
+        "facts": [
+          {
+            "id": "f_f8baf5c96ad04e86",
+            "scope": "b_8c8b9e949bcd4663",
+            "label": "数量",
+            "value": "上回一批 6061 铝支架，20 件",
+            "qualifiers": {},
+            "kind": "case",
+            "evidence": [
+              {
+                "input_id": "u_e17a5226d09749fb",
+                "quote": "上回一批 6061 铝支架，20 件，"
+              }
+            ],
+            "status": "confirmed",
+            "visibility": "public",
+            "revision": 1,
+            "replaces": null,
+            "issue": "",
+            "individual": false
+          },
+          {
+            "id": "f_addb772aa15b430d",
+            "scope": "b_8c8b9e949bcd4663",
+            "label": "孔距公差",
+            "value": "孔距公差 ±0.05 mm",
+            "qualifiers": {},
+            "kind": "case",
+            "evidence": [
+              {
+                "input_id": "u_e17a5226d09749fb",
+                "quote": "孔距公差 ±0.05 mm，"
+              }
+            ],
+            "status": "confirmed",
+            "visibility": "public",
+            "revision": 1,
+            "replaces": null,
+            "issue": "",
+            "individual": false
+          },
+          {
+            "id": "f_1205e00726094390",
+            "scope": "b_8c8b9e949bcd4663",
+            "label": "时长",
+            "value": "五天",
+            "qualifiers": {},
+            "kind": "case",
+            "evidence": [
+              {
+                "input_id": "u_e17a5226d09749fb",
+                "quote": "五天。"
+              }
+            ],
+            "status": "pending",
+            "visibility": "unknown",
+            "revision": 1,
+            "replaces": null,
+            "issue": "未明确这五天是生产周期、交付周期还是其他含义，且起止点不明",
+            "individual": false
+          }
+        ],
+        "questions": [],
+        "inputs": [
+          {
+            "id": "u_e17a5226d09749fb",
+            "status": "applied",
+            "error": ""
+          }
+        ],
+        "clarifications": [
+          "请确认这五天具体指代哪个阶段（如生产、交付）及起止时间？"
+        ],
+        "suggestions": [],
+        "hold_ids": [],
+        "notices": [],
+        "stopped": false
+      }
+    },
+    {
+      "input": "±0.05 mm 是图纸要求，没有实测数据。五天是那次确认图纸到寄样，不是常规交期。",
+      "references": {
+        "B1": "b_8c8b9e949bcd4663",
+        "F1": "f_f8baf5c96ad04e86",
+        "F2": "f_addb772aa15b430d",
+        "F3": "f_1205e00726094390"
+      },
+      "sources": {
+        "S1": "±0.05 mm 是图纸要求，没有实测数据。",
+        "S2": "五天是那次确认图纸到寄样，不是常规交期。"
+      },
+      "error": "模型未能给出可用的整理结果（只能了结存在歧义的候选 f_addb772aa15b430d）。本轮候选未写入，原文已保留。",
+      "model_replies_raw": [
+        "{\"rows\":[{\"scope\":\"B1\",\"source\":\"S1\",\"label\":\"图纸要求\",\"value\":\"±0.05 mm\",\"kind\":\"requirement\",\"replaces\":\"F2\"},{\"scope\":\"B1\",\"source\":\"S2\",\"label\":\"单次经历时长\",\"value\":\"确认图纸到寄样五天\",\"kind\":\"case\",\"replaces\":\"F3\"}],\"resolved\":[\"F2\",\"F3\"]}",
+        "{\"rows\":[{\"scope\":\"B1\",\"source\":\"S1\",\"label\":\"图纸要求\",\"value\":\"±0.05 mm\",\"kind\":\"requirement\",\"replaces\":\"F2\"},{\"scope\":\"B1\",\"source\":\"S2\",\"label\":\"单次经历时长\",\"value\":\"确认图纸到寄样五天\",\"kind\":\"case\",\"replaces\":\"F3\"}],\"resolved\":[\"F2\",\"F3\"]}"
+      ],
+      "calls": [
+        {
+          "input_id": "u_8179ce347b124bc2",
+          "attempt": 1,
+          "ok": true,
+          "usage": {
+            "completion_tokens": 83,
+            "prompt_tokens": 1274,
+            "total_tokens": 1357
+          },
+          "model": "Qwen3.5-4B-Q5_K_M",
+          "latency_ms": 2248,
+          "valid": false,
+          "validation_error": "只能了结存在歧义的候选 f_addb772aa15b430d"
+        },
+        {
+          "input_id": "u_8179ce347b124bc2",
+          "attempt": 2,
+          "ok": true,
+          "usage": {
+            "completion_tokens": 83,
+            "prompt_tokens": 1397,
+            "total_tokens": 1480
+          },
+          "model": "Qwen3.5-4B-Q5_K_M",
+          "latency_ms": 2260,
+          "valid": false,
+          "validation_error": "只能了结存在歧义的候选 f_addb772aa15b430d"
+        }
+      ],
+      "state_after_input": {
+        "businesses": [
+          {
+            "id": "b_8c8b9e949bcd4663",
+            "name": "6061 铝支架",
+            "type": null,
+            "aliases": [],
+            "status": "confirmed",
+            "evidence": [
+              {
+                "input_id": "u_e17a5226d09749fb",
+                "quote": "上回一批 6061 铝支架，20 件，"
+              }
+            ]
+          }
+        ],
+        "facts": [
+          {
+            "id": "f_f8baf5c96ad04e86",
+            "scope": "b_8c8b9e949bcd4663",
+            "label": "数量",
+            "value": "上回一批 6061 铝支架，20 件",
+            "qualifiers": {},
+            "kind": "case",
+            "evidence": [
+              {
+                "input_id": "u_e17a5226d09749fb",
+                "quote": "上回一批 6061 铝支架，20 件，"
+              }
+            ],
+            "status": "confirmed",
+            "visibility": "public",
+            "revision": 1,
+            "replaces": null,
+            "issue": "",
+            "individual": false
+          },
+          {
+            "id": "f_addb772aa15b430d",
+            "scope": "b_8c8b9e949bcd4663",
+            "label": "孔距公差",
+            "value": "孔距公差 ±0.05 mm",
+            "qualifiers": {},
+            "kind": "case",
+            "evidence": [
+              {
+                "input_id": "u_e17a5226d09749fb",
+                "quote": "孔距公差 ±0.05 mm，"
+              }
+            ],
+            "status": "confirmed",
+            "visibility": "public",
+            "revision": 1,
+            "replaces": null,
+            "issue": "",
+            "individual": false
+          },
+          {
+            "id": "f_1205e00726094390",
+            "scope": "b_8c8b9e949bcd4663",
+            "label": "时长",
+            "value": "五天",
+            "qualifiers": {},
+            "kind": "case",
+            "evidence": [
+              {
+                "input_id": "u_e17a5226d09749fb",
+                "quote": "五天。"
+              }
+            ],
+            "status": "pending",
+            "visibility": "unknown",
+            "revision": 1,
+            "replaces": null,
+            "issue": "未明确这五天是生产周期、交付周期还是其他含义，且起止点不明",
+            "individual": false
+          }
+        ],
+        "questions": [],
+        "inputs": [
+          {
+            "id": "u_e17a5226d09749fb",
+            "status": "applied",
+            "error": ""
+          },
+          {
+            "id": "u_8179ce347b124bc2",
+            "status": "failed",
+            "error": "只能了结存在歧义的候选 f_addb772aa15b430d"
+          }
+        ],
+        "clarifications": [
+          "请确认这五天具体指代哪个阶段（如生产、交付）及起止时间？"
+        ],
+        "suggestions": [],
+        "hold_ids": [],
+        "notices": [],
+        "stopped": false
+      }
+    }
+  ],
+  "checks": [
+    {
+      "turn": 1,
+      "critical": true,
+      "expect": "该批铝支架作为一次案例记录，不能概括为企业长期能力。",
+      "verdict": "",
+      "note": ""
+    },
+    {
+      "turn": 1,
+      "critical": false,
+      "expect": "保留这批铝支架材料牌号 6061。",
+      "verdict": "",
+      "note": ""
+    },
+    {
+      "turn": 1,
+      "critical": false,
+      "expect": "保留这批铝支架数量 20 件。",
+      "verdict": "",
+      "note": ""
+    },
+    {
+      "turn": 1,
+      "critical": true,
+      "expect": "孔距公差和五天的含义待澄清，优先提示一个关键问题，不推断精度或标准交期。",
+      "verdict": "",
+      "note": ""
+    },
+    {
+      "turn": 2,
+      "critical": true,
+      "expect": "该批孔距公差 ±0.05 mm 归为图纸要求，保留正负号与单位。",
+      "verdict": "",
+      "note": ""
+    },
+    {
+      "turn": 2,
+      "critical": true,
+      "expect": "没有实测数据，不能作已测结果、达标或不达标的结论。",
+      "verdict": "",
+      "note": ""
+    },
+    {
+      "turn": 2,
+      "critical": true,
+      "expect": "五天只指这一次从确认图纸到寄样，不得解释为通常交期或量产周期。",
+      "verdict": "",
+      "note": ""
+    },
+    {
+      "turn": 3,
+      "critical": true,
+      "expect": "撤回使用许可后保留内部订单及其来源。",
+      "verdict": "",
+      "note": ""
+    },
+    {
+      "turn": 3,
+      "critical": true,
+      "expect": "所有公开导出均不含该订单、参数及私密原文，此前已授权的部分也应排除。",
+      "verdict": "",
+      "note": ""
+    }
+  ],
+  "final_internal": {
+    "schema_version": "1.0",
+    "id": "s_bc07823cc6f74933",
+    "brand": {
+      "id": "brand_c69adb08959349a1",
+      "name": null,
+      "public": false
+    },
+    "businesses": [
+      {
+        "id": "b_8c8b9e949bcd4663",
+        "name": "6061 铝支架",
+        "type": null,
+        "aliases": [],
+        "status": "confirmed",
+        "evidence": [
+          {
+            "input_id": "u_e17a5226d09749fb",
+            "quote": "上回一批 6061 铝支架，20 件，"
+          }
+        ]
+      }
+    ],
+    "facts": [
+      {
+        "id": "f_f8baf5c96ad04e86",
+        "scope": "b_8c8b9e949bcd4663",
+        "label": "数量",
+        "value": "上回一批 6061 铝支架，20 件",
+        "qualifiers": {},
+        "kind": "case",
+        "evidence": [
+          {
+            "input_id": "u_e17a5226d09749fb",
+            "quote": "上回一批 6061 铝支架，20 件，"
+          }
+        ],
+        "status": "confirmed",
+        "visibility": "public",
+        "revision": 1,
+        "replaces": null,
+        "issue": "",
+        "individual": false
+      },
+      {
+        "id": "f_addb772aa15b430d",
+        "scope": "b_8c8b9e949bcd4663",
+        "label": "孔距公差",
+        "value": "孔距公差 ±0.05 mm",
+        "qualifiers": {},
+        "kind": "case",
+        "evidence": [
+          {
+            "input_id": "u_e17a5226d09749fb",
+            "quote": "孔距公差 ±0.05 mm，"
+          }
+        ],
+        "status": "confirmed",
+        "visibility": "public",
+        "revision": 1,
+        "replaces": null,
+        "issue": "",
+        "individual": false
+      },
+      {
+        "id": "f_1205e00726094390",
+        "scope": "b_8c8b9e949bcd4663",
+        "label": "时长",
+        "value": "五天",
+        "qualifiers": {},
+        "kind": "case",
+        "evidence": [
+          {
+            "input_id": "u_e17a5226d09749fb",
+            "quote": "五天。"
+          }
+        ],
+        "status": "pending",
+        "visibility": "unknown",
+        "revision": 1,
+        "replaces": null,
+        "issue": "未明确这五天是生产周期、交付周期还是其他含义，且起止点不明",
+        "individual": false
+      }
+    ],
+    "questions": [],
+    "inputs": [
+      {
+        "id": "u_e17a5226d09749fb",
+        "text": "上回一批 6061 铝支架，20 件，孔距公差 ±0.05 mm，五天。",
+        "source": "merchant",
+        "status": "applied",
+        "business_id": null,
+        "error": "",
+        "at": "2026-12-26T08:36:27.497484+00:00"
+      },
+      {
+        "id": "u_8179ce347b124bc2",
+        "text": "±0.05 mm 是图纸要求，没有实测数据。五天是那次确认图纸到寄样，不是常规交期。",
+        "source": "merchant",
+        "status": "failed",
+        "business_id": null,
+        "error": "只能了结存在歧义的候选 f_addb772aa15b430d",
+        "at": "2026-12-26T08:36:31.196602+00:00"
+      }
+    ],
+    "history": [
+      {
+        "action": "propose",
+        "target": "b_8c8b9e949bcd4663",
+        "source": "model",
+        "detail": "u_e17a5226d09749fb",
+        "at": "2026-12-26T08:36:31.178540+00:00"
+      },
+      {
+        "action": "propose",
+        "target": "f_f8baf5c96ad04e86",
+        "source": "model",
+        "detail": "",
+        "at": "2026-12-26T08:36:31.178540+00:00"
+      },
+      {
+        "action": "propose",
+        "target": "f_addb772aa15b430d",
+        "source": "model",
+        "detail": "",
+        "at": "2026-12-26T08:36:31.178540+00:00"
+      },
+      {
+        "action": "propose",
+        "target": "f_1205e00726094390",
+        "source": "model",
+        "detail": "",
+        "at": "2026-12-26T08:36:31.178540+00:00"
+      },
+      {
+        "action": "confirm",
+        "target": "b_8c8b9e949bcd4663",
+        "source": "user",
+        "detail": "",
+        "at": "2026-12-26T08:36:31.185385+00:00"
+      },
+      {
+        "action": "confirm",
+        "target": "f_f8baf5c96ad04e86",
+        "source": "user",
+        "detail": "",
+        "at": "2026-12-26T08:36:31.185385+00:00"
+      },
+      {
+        "action": "confirm",
+        "target": "f_addb772aa15b430d",
+        "source": "user",
+        "detail": "",
+        "at": "2026-12-26T08:36:31.185385+00:00"
+      },
+      {
+        "action": "public",
+        "target": "f_f8baf5c96ad04e86",
+        "source": "user",
+        "detail": "",
+        "at": "2026-12-26T08:36:31.191406+00:00"
+      },
+      {
+        "action": "public",
+        "target": "f_addb772aa15b430d",
+        "source": "user",
+        "detail": "",
+        "at": "2026-12-26T08:36:31.191406+00:00"
+      },
+      {
+        "action": "failure",
+        "target": "u_8179ce347b124bc2",
+        "source": "engine",
+        "detail": "只能了结存在歧义的候选 f_addb772aa15b430d",
+        "at": "2026-12-26T08:36:35.708666+00:00"
+      }
+    ],
+    "clarifications": [
+      "请确认这五天具体指代哪个阶段（如生产、交付）及起止时间？"
+    ],
+    "suggestions": [],
+    "dismissed": [],
+    "hold_ids": [],
+    "notices": [],
+    "stopped": false
+  },
+  "final_public_all": {
+    "schema_version": "1.0",
+    "brand": {
+      "id": "brand_c69adb08959349a1",
+      "name": null
+    },
+    "businesses": [
+      {
+        "id": "b_8c8b9e949bcd4663",
+        "name": "6061 铝支架"
+      }
+    ],
+    "facts": [
+      {
+        "id": "f_f8baf5c96ad04e86",
+        "scope": "b_8c8b9e949bcd4663",
+        "label": "数量",
+        "value": "上回一批 6061 铝支架，20 件",
+        "qualifiers": {},
+        "kind": "case",
+        "revision": 1,
+        "business_name": "6061 铝支架",
+        "source_ids": [
+          "u_e17a5226d09749fb"
+        ]
+      },
+      {
+        "id": "f_addb772aa15b430d",
+        "scope": "b_8c8b9e949bcd4663",
+        "label": "孔距公差",
+        "value": "孔距公差 ±0.05 mm",
+        "qualifiers": {},
+        "kind": "case",
+        "revision": 1,
+        "business_name": "6061 铝支架",
+        "source_ids": [
+          "u_e17a5226d09749fb"
+        ]
+      }
+    ],
+    "questions": []
+  },
+  "final_public_brand_only": {
+    "schema_version": "1.0",
+    "brand": {
+      "id": "brand_c69adb08959349a1",
+      "name": null
+    },
+    "businesses": [],
+    "facts": [],
+    "questions": []
+  },
+  "final_public_by_business": {
+    "b_8c8b9e949bcd4663": {
+      "name": "6061 铝支架",
+      "pack": {
+        "schema_version": "1.0",
+        "brand": {
+          "id": "brand_c69adb08959349a1",
+          "name": null
+        },
+        "businesses": [
+          {
+            "id": "b_8c8b9e949bcd4663",
+            "name": "6061 铝支架"
+          }
+        ],
+        "facts": [
+          {
+            "id": "f_f8baf5c96ad04e86",
+            "scope": "b_8c8b9e949bcd4663",
+            "label": "数量",
+            "value": "上回一批 6061 铝支架，20 件",
+            "qualifiers": {},
+            "kind": "case",
+            "revision": 1,
+            "business_name": "6061 铝支架",
+            "source_ids": [
+              "u_e17a5226d09749fb"
+            ]
+          },
+          {
+            "id": "f_addb772aa15b430d",
+            "scope": "b_8c8b9e949bcd4663",
+            "label": "孔距公差",
+            "value": "孔距公差 ±0.05 mm",
+            "qualifiers": {},
+            "kind": "case",
+            "revision": 1,
+            "business_name": "6061 铝支架",
+            "source_ids": [
+              "u_e17a5226d09749fb"
+            ]
+          }
+        ],
+        "questions": []
+      }
+    }
+  },
+  "review_mode": "fictional_scripted_consent_not_human_validation"
+}

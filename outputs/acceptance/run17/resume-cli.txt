@@ -1,0 +1,114 @@
+写一句真实业务情况，或输入序号操作。自然语言会提交给配置的模型。
+手动录入可用 /business 和 /add。/help 查看帮助，/quit 保存退出。
+
+未命名品牌（品牌名仅内部） · 会话 s_3f40341828cc4045
+【已确认档案】
+[1] b_5135dc2a40024d1a  业务 · 阳台绿植换盆
+[2] b_39c6d831c97f401d  业务 · 寄养
+[3] f_eb90351edc3b4853  阳台绿植换盆 · 经营方式  换盆  [其他 / 允许公开 / v1]
+[4] f_89599eb7b55f41e6  寄养 · 经营方式  寄养  [其他 / 允许公开 / v1]
+[5] f_60fbb5b82428481e  寄养 · 经营方式  按周结算  [其他 / 允许公开 / v1]
+[6] f_add0279d46ba4264  阳台绿植换盆 · 经营方式  换盆不用自带盆了  [其他 / 允许公开 / v2]  修订 f_e52aa487952143d9
+[7] f_c042ddd41ad8445e  阳台绿植换盆 · 经营方式  可以在店里选  [其他 / 允许公开 / v1]
+【待确认候选】
+暂无
+资料 > 
+未命名品牌（品牌名仅内部） · 会话 s_3f40341828cc4045
+【已确认档案】
+[1] b_5135dc2a40024d1a  业务 · 阳台绿植换盆
+[2] b_39c6d831c97f401d  业务 · 寄养
+[3] f_eb90351edc3b4853  阳台绿植换盆 · 经营方式  换盆  [其他 / 允许公开 / v1]
+[4] f_89599eb7b55f41e6  寄养 · 经营方式  寄养  [其他 / 允许公开 / v1]
+[5] f_60fbb5b82428481e  寄养 · 经营方式  按周结算  [其他 / 允许公开 / v1]
+[6] f_add0279d46ba4264  阳台绿植换盆 · 经营方式  换盆不用自带盆了  [其他 / 允许公开 / v2]  修订 f_e52aa487952143d9
+[7] f_c042ddd41ad8445e  阳台绿植换盆 · 经营方式  可以在店里选  [其他 / 允许公开 / v1]
+【待确认候选】
+暂无
+资料 > {
+  "schema_version": "1.0",
+  "brand": {
+    "id": "brand_a42d877d75544cd7",
+    "name": null
+  },
+  "businesses": [
+    {
+      "id": "b_5135dc2a40024d1a",
+      "name": "阳台绿植换盆"
+    },
+    {
+      "id": "b_39c6d831c97f401d",
+      "name": "寄养"
+    }
+  ],
+  "facts": [
+    {
+      "id": "f_eb90351edc3b4853",
+      "scope": "b_5135dc2a40024d1a",
+      "label": "经营方式",
+      "value": "换盆",
+      "qualifiers": {},
+      "kind": "other",
+      "revision": 1,
+      "business_name": "阳台绿植换盆",
+      "source_ids": [
+        "u_0aef9fe5123149f0"
+      ]
+    },
+    {
+      "id": "f_89599eb7b55f41e6",
+      "scope": "b_39c6d831c97f401d",
+      "label": "经营方式",
+      "value": "寄养",
+      "qualifiers": {},
+      "kind": "other",
+      "revision": 1,
+      "business_name": "寄养",
+      "source_ids": [
+        "u_0aef9fe5123149f0"
+      ]
+    },
+    {
+      "id": "f_60fbb5b82428481e",
+      "scope": "b_39c6d831c97f401d",
+      "label": "经营方式",
+      "value": "按周结算",
+      "qualifiers": {},
+      "kind": "other",
+      "revision": 1,
+      "business_name": "寄养",
+      "source_ids": [
+        "u_e8fe32e0894a4cb4"
+      ]
+    },
+    {
+      "id": "f_add0279d46ba4264",
+      "scope": "b_5135dc2a40024d1a",
+      "label": "经营方式",
+      "value": "换盆不用自带盆了",
+      "qualifiers": {},
+      "kind": "other",
+      "revision": 2,
+      "business_name": "阳台绿植换盆",
+      "source_ids": [
+        "u_e8fe32e0894a4cb4",
+        "u_60567b54f4ec43b4"
+      ]
+    },
+    {
+      "id": "f_c042ddd41ad8445e",
+      "scope": "b_5135dc2a40024d1a",
+      "label": "经营方式",
+      "value": "可以在店里选",
+      "qualifiers": {},
+      "kind": "other",
+      "revision": 1,
+      "business_name": "阳台绿植换盆",
+      "source_ids": [
+        "u_60567b54f4ec43b4"
+      ]
+    }
+  ],
+  "questions": []
+}
+已写入 data/example\exports\public-af59ddf7a1854f73a24ce0d4b0632ae2.json
+资料 > 会话已保存。恢复请用 --session s_3f40341828cc4045，保持相同的数据目录。

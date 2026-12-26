@@ -1,0 +1,4 @@
+outputs\offline\A.json  offline scripted replay OK, real API calls: 0
+outputs\offline\B.json  offline scripted replay OK, real API calls: 0
+outputs\offline\C.json  offline scripted replay OK, real API calls: 0
+outputs\offline\D.json  offline scripted replay OK, real API calls: 0

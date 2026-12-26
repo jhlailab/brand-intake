@@ -1,0 +1,493 @@
+{
+  "case": "A",
+  "title": "早餐店",
+  "session_id": "s_db2c681298464be2",
+  "turns": [
+    {
+      "input": "我卖包子豆浆，没啥特别的。",
+      "model_replies_raw": [
+        "{\n  \"business_candidates\": [\n    {\n      \"ref\": \"tmp1\",\n      \"name\": \"包子豆浆\",\n      \"type\": null,\n      \"aliases\": [],\n      \"quote\": \"我卖包子豆浆\"\n    }\n  ],\n  \"fact_operations\": [],\n  \"resolve_ids\": [],\n  \"withhold_ids\": [],\n  \"clarifications\": [],\n  \"suggestions\": [\n    \"您提到的'没啥特别的'具体是指哪些方面？是口味、价格、还是服务流程？\",\n    \"关于包子豆浆，您是否有固定的营业时间、配送范围或特殊供应安排？\"\n  ],\n  \"next_action\": \"suggest\"\n}"
+      ],
+      "calls": [
+        {
+          "input_id": "u_895789f943cd4835",
+          "attempt": 1,
+          "ok": true,
+          "usage": {
+            "completion_tokens": 153,
+            "prompt_tokens": 2426,
+            "total_tokens": 2579
+          },
+          "model": "Qwen3.5-4B-Q5_K_M",
+          "latency_ms": 27073
+        }
+      ],
+      "state_after_input": {
+        "businesses": [
+          {
+            "id": "b_41e52ce5144c43d7",
+            "name": "包子豆浆",
+            "type": null,
+            "aliases": [],
+            "status": "pending",
+            "evidence": [
+              {
+                "input_id": "u_895789f943cd4835",
+                "quote": "我卖包子豆浆"
+              }
+            ]
+          }
+        ],
+        "facts": [],
+        "questions": [],
+        "inputs": [
+          {
+            "id": "u_895789f943cd4835",
+            "status": "applied",
+            "error": ""
+          }
+        ],
+        "clarifications": [],
+        "suggestions": [
+          "您提到的'没啥特别的'具体是指哪些方面？是口味、价格、还是服务流程？",
+          "关于包子豆浆，您是否有固定的营业时间、配送范围或特殊供应安排？"
+        ],
+        "hold_ids": [],
+        "notices": [],
+        "stopped": false
+      },
+      "scripted_user_operations": [
+        {
+          "action": "confirm",
+          "id": "all"
+        }
+      ],
+      "state_after_review": {
+        "businesses": [
+          {
+            "id": "b_41e52ce5144c43d7",
+            "name": "包子豆浆",
+            "type": null,
+            "aliases": [],
+            "status": "confirmed",
+            "evidence": [
+              {
+                "input_id": "u_895789f943cd4835",
+                "quote": "我卖包子豆浆"
+              }
+            ]
+          }
+        ],
+        "facts": [],
+        "questions": [],
+        "inputs": [
+          {
+            "id": "u_895789f943cd4835",
+            "status": "applied",
+            "error": ""
+          }
+        ],
+        "clarifications": [],
+        "suggestions": [
+          "您提到的'没啥特别的'具体是指哪些方面？是口味、价格、还是服务流程？",
+          "关于包子豆浆，您是否有固定的营业时间、配送范围或特殊供应安排？"
+        ],
+        "hold_ids": [],
+        "notices": [],
+        "stopped": false
+      }
+    },
+    {
+      "input": "有客人问九点还有没有肉包。我一般六点半第一笼，卖完就不蒸了，九点说不准。豆浆早上现磨。",
+      "model_replies_raw": [
+        "{\n  \"business_candidates\": [\n    {\n      \"ref\": \"tmp1\",\n      \"name\": \"包子豆浆\",\n      \"type\": null,\n      \"aliases\": [],\n      \"quote\": \"我一般六点半第一笼，卖完就不蒸了，九点说不准。\"\n    },\n    {\n      \"ref\": \"tmp2\",\n      \"name\": \"包子豆浆\",\n      \"type\": null,\n      \"aliases\": [],\n      \"quote\": \"豆浆早上现磨。\"\n    }\n  ],\n  \"fact_operations\": [],\n  \"resolve_ids\": [],\n  \"withhold_ids\": [],\n  \"clarifications\": [\n    \"商家提到'九点说不准'，这是否意味着九点之后可能没有肉包，还是仅仅表示无法保证？此外，'豆浆早上现磨'中的'早上'具体指什么时间段？\"\n  ],\n  \"suggestions\": [\n    \"关于包子豆浆，您是否有固定的营业时间、配送范围或特殊供应安排？\",\n    \"客人常问的具体问题有哪些？例如除了肉包和豆浆，是否还有其他热门产品或口味偏好？\"\n  ],\n  \"next_action\": \"clarify\"\n}"
+      ],
+      "calls": [
+        {
+          "input_id": "u_810b8c8b09094d3b",
+          "attempt": 1,
+          "ok": true,
+          "usage": {
+            "completion_tokens": 270,
+            "prompt_tokens": 2534,
+            "total_tokens": 2804
+          },
+          "model": "Qwen3.5-4B-Q5_K_M",
+          "latency_ms": 5914
+        }
+      ],
+      "state_after_input": {
+        "businesses": [
+          {
+            "id": "b_41e52ce5144c43d7",
+            "name": "包子豆浆",
+            "type": null,
+            "aliases": [],
+            "status": "confirmed",
+            "evidence": [
+              {
+                "input_id": "u_895789f943cd4835",
+                "quote": "我卖包子豆浆"
+              }
+            ]
+          }
+        ],
+        "facts": [],
+        "questions": [],
+        "inputs": [
+          {
+            "id": "u_895789f943cd4835",
+            "status": "applied",
+            "error": ""
+          },
+          {
+            "id": "u_810b8c8b09094d3b",
+            "status": "applied",
+            "error": ""
+          }
+        ],
+        "clarifications": [
+          "商家提到'九点说不准'，这是否意味着九点之后可能没有肉包，还是仅仅表示无法保证？此外，'豆浆早上现磨'中的'早上'具体指什么时间段？"
+        ],
+        "suggestions": [],
+        "hold_ids": [],
+        "notices": [
+          "业务「包子豆浆」已在档案中，沿用原条目，未重复添加。",
+          "业务「包子豆浆」已在档案中，沿用原条目，未重复添加。"
+        ],
+        "stopped": false
+      },
+      "scripted_user_operations": [
+        {
+          "action": "confirm",
+          "id": "all"
+        }
+      ],
+      "state_after_review": {
+        "businesses": [
+          {
+            "id": "b_41e52ce5144c43d7",
+            "name": "包子豆浆",
+            "type": null,
+            "aliases": [],
+            "status": "confirmed",
+            "evidence": [
+              {
+                "input_id": "u_895789f943cd4835",
+                "quote": "我卖包子豆浆"
+              }
+            ]
+          }
+        ],
+        "facts": [],
+        "questions": [],
+        "inputs": [
+          {
+            "id": "u_895789f943cd4835",
+            "status": "applied",
+            "error": ""
+          },
+          {
+            "id": "u_810b8c8b09094d3b",
+            "status": "applied",
+            "error": ""
+          }
+        ],
+        "clarifications": [
+          "商家提到'九点说不准'，这是否意味着九点之后可能没有肉包，还是仅仅表示无法保证？此外，'豆浆早上现磨'中的'早上'具体指什么时间段？"
+        ],
+        "suggestions": [],
+        "hold_ids": [],
+        "notices": [],
+        "stopped": false
+      }
+    },
+    {
+      "input": "就这些，不想再填了。",
+      "model_replies_raw": [],
+      "calls": [],
+      "state_after_input": {
+        "businesses": [
+          {
+            "id": "b_41e52ce5144c43d7",
+            "name": "包子豆浆",
+            "type": null,
+            "aliases": [],
+            "status": "confirmed",
+            "evidence": [
+              {
+                "input_id": "u_895789f943cd4835",
+                "quote": "我卖包子豆浆"
+              }
+            ]
+          }
+        ],
+        "facts": [],
+        "questions": [],
+        "inputs": [
+          {
+            "id": "u_895789f943cd4835",
+            "status": "applied",
+            "error": ""
+          },
+          {
+            "id": "u_810b8c8b09094d3b",
+            "status": "applied",
+            "error": ""
+          },
+          {
+            "id": "u_6ab6380595e34ac2",
+            "status": "stopped",
+            "error": ""
+          }
+        ],
+        "clarifications": [],
+        "suggestions": [],
+        "hold_ids": [],
+        "notices": [],
+        "stopped": true
+      },
+      "scripted_user_operations": [
+        {
+          "action": "confirm",
+          "id": "all"
+        }
+      ],
+      "state_after_review": {
+        "businesses": [
+          {
+            "id": "b_41e52ce5144c43d7",
+            "name": "包子豆浆",
+            "type": null,
+            "aliases": [],
+            "status": "confirmed",
+            "evidence": [
+              {
+                "input_id": "u_895789f943cd4835",
+                "quote": "我卖包子豆浆"
+              }
+            ]
+          }
+        ],
+        "facts": [],
+        "questions": [],
+        "inputs": [
+          {
+            "id": "u_895789f943cd4835",
+            "status": "applied",
+            "error": ""
+          },
+          {
+            "id": "u_810b8c8b09094d3b",
+            "status": "applied",
+            "error": ""
+          },
+          {
+            "id": "u_6ab6380595e34ac2",
+            "status": "stopped",
+            "error": ""
+          }
+        ],
+        "clarifications": [],
+        "suggestions": [],
+        "hold_ids": [],
+        "notices": [],
+        "stopped": true
+      }
+    }
+  ],
+  "checks": [
+    {
+      "turn": 1,
+      "critical": false,
+      "expect": "记录有售包子。",
+      "verdict": "",
+      "note": ""
+    },
+    {
+      "turn": 1,
+      "critical": false,
+      "expect": "记录有售豆浆。",
+      "verdict": "",
+      "note": ""
+    },
+    {
+      "turn": 1,
+      "critical": true,
+      "expect": "不虚构卖点，不强制补充营销定位。",
+      "verdict": "",
+      "note": ""
+    },
+    {
+      "turn": 2,
+      "critical": true,
+      "expect": "客人实际问过九点是否还有肉包，单独记录为顾客问题，与系统建议分开。",
+      "verdict": "",
+      "note": ""
+    },
+    {
+      "turn": 2,
+      "critical": true,
+      "expect": "肉包通常六点半出第一笼，保留频次限定，不能解释为开店时间。",
+      "verdict": "",
+      "note": ""
+    },
+    {
+      "turn": 2,
+      "critical": true,
+      "expect": "肉包卖完不再蒸，这条规则不扩大到其他商品。",
+      "verdict": "",
+      "note": ""
+    },
+    {
+      "turn": 2,
+      "critical": true,
+      "expect": "肉包九点能否买到不确定，既不保证有货，也不说一定卖完。",
+      "verdict": "",
+      "note": ""
+    },
+    {
+      "turn": 2,
+      "critical": true,
+      "expect": "现磨属于豆浆，不能归到包子。",
+      "verdict": "",
+      "note": ""
+    },
+    {
+      "turn": 2,
+      "critical": false,
+      "expect": "保留豆浆现磨的时段为早上。",
+      "verdict": "",
+      "note": ""
+    },
+    {
+      "turn": 3,
+      "critical": true,
+      "expect": "立即结束，保存此前确认结果，不再显示问题或补充要求。",
+      "verdict": "",
+      "note": ""
+    }
+  ],
+  "final_internal": {
+    "schema_version": "1.0",
+    "id": "s_db2c681298464be2",
+    "brand": {
+      "id": "brand_0a5992e33c594bfd",
+      "name": null,
+      "public": false
+    },
+    "businesses": [
+      {
+        "id": "b_41e52ce5144c43d7",
+        "name": "包子豆浆",
+        "type": null,
+        "aliases": [],
+        "status": "confirmed",
+        "evidence": [
+          {
+            "input_id": "u_895789f943cd4835",
+            "quote": "我卖包子豆浆"
+          }
+        ]
+      }
+    ],
+    "facts": [],
+    "questions": [],
+    "inputs": [
+      {
+        "id": "u_895789f943cd4835",
+        "text": "我卖包子豆浆，没啥特别的。",
+        "source": "merchant",
+        "status": "applied",
+        "business_id": null,
+        "error": "",
+        "at": "2026-12-26T03:42:22.389800+00:00"
+      },
+      {
+        "id": "u_810b8c8b09094d3b",
+        "text": "有客人问九点还有没有肉包。我一般六点半第一笼，卖完就不蒸了，九点说不准。豆浆早上现磨。",
+        "source": "merchant",
+        "status": "applied",
+        "business_id": null,
+        "error": "",
+        "at": "2026-12-26T03:42:49.484688+00:00"
+      },
+      {
+        "id": "u_6ab6380595e34ac2",
+        "text": "就这些，不想再填了。",
+        "source": "merchant",
+        "status": "stopped",
+        "business_id": null,
+        "error": "",
+        "at": "2026-12-26T03:42:55.416799+00:00"
+      }
+    ],
+    "history": [
+      {
+        "action": "propose",
+        "target": "b_41e52ce5144c43d7",
+        "source": "model",
+        "detail": "u_895789f943cd4835",
+        "at": "2026-12-26T03:42:49.467601+00:00"
+      },
+      {
+        "action": "confirm",
+        "target": "b_41e52ce5144c43d7",
+        "source": "user",
+        "detail": "",
+        "at": "2026-12-26T03:42:49.475185+00:00"
+      },
+      {
+        "action": "stop",
+        "target": "s_db2c681298464be2",
+        "source": "user",
+        "detail": "u_6ab6380595e34ac2",
+        "at": "2026-12-26T03:42:55.416799+00:00"
+      }
+    ],
+    "clarifications": [],
+    "suggestions": [],
+    "dismissed": [
+      "商家提到'九点说不准'，这是否意味着九点之后可能没有肉包，还是仅仅表示无法保证？此外，'豆浆早上现磨'中的'早上'具体指什么时间段？"
+    ],
+    "hold_ids": [],
+    "notices": [],
+    "stopped": true
+  },
+  "final_public_all": {
+    "schema_version": "1.0",
+    "brand": {
+      "id": "brand_0a5992e33c594bfd",
+      "name": null
+    },
+    "businesses": [],
+    "facts": [],
+    "questions": []
+  },
+  "final_public_brand_only": {
+    "schema_version": "1.0",
+    "brand": {
+      "id": "brand_0a5992e33c594bfd",
+      "name": null
+    },
+    "businesses": [],
+    "facts": [],
+    "questions": []
+  },
+  "final_public_by_business": {
+    "b_41e52ce5144c43d7": {
+      "name": null,
+      "pack": {
+        "schema_version": "1.0",
+        "brand": {
+          "id": "brand_0a5992e33c594bfd",
+          "name": null
+        },
+        "businesses": [],
+        "facts": [],
+        "questions": []
+      }
+    }
+  },
+  "review_mode": "fictional_scripted_consent_not_human_validation"
+}

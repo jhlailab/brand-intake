@@ -1,0 +1,199 @@
+{
+  "case": "A",
+  "title": "早餐店",
+  "session_id": "s_bc68999ffb57453b",
+  "turns": [
+    {
+      "input": "我卖包子豆浆，没啥特别的。",
+      "references": {},
+      "sources": {
+        "S1": "我卖包子豆浆，",
+        "S2": "没啥特别的。"
+      },
+      "error": "模型未能给出可用的整理结果（输出不是符合约定结构的 JSON）。本轮候选未写入，原文已保留。",
+      "model_replies_raw": [
+        "{\"rows\":[{\"scope\":\"包子\",\"source\":\"S1\",\"label\":\"经营内容\",\"value\":\"卖包子\",\"kind\":\"other\"},{\"scope\":\"豆浆\",\"source\":\"S1\",\"label\":\"经营内容\",\"value\":\"卖豆浆\",\"kind\":\"other\"}],\"tips\":[\"您提到的“没啥特别的”是指口味、价格还是其他方面？\"]}",
+        "{\"rows\":[{\"scope\":\"包子\",\"source\":\"S1\",\"label\":\"经营内容\",\"value\":\"卖包子\",\"kind\":\"other\"},{\"scope\":\"豆浆\",\"source\":\"S1\",\"label\":\"经营内容\",\"value\":\"卖豆浆\",\"kind\":\"other\"}]}"
+      ],
+      "calls": [
+        {
+          "input_id": "u_9415c80a004e48d9",
+          "attempt": 1,
+          "ok": true,
+          "usage": {
+            "completion_tokens": 68,
+            "prompt_tokens": 835,
+            "total_tokens": 903
+          },
+          "model": "Qwen3.5-4B-Q5_K_M",
+          "latency_ms": 2392,
+          "valid": false,
+          "validation_error": "输出不是符合约定结构的 JSON"
+        },
+        {
+          "input_id": "u_9415c80a004e48d9",
+          "attempt": 2,
+          "ok": true,
+          "usage": {
+            "completion_tokens": 51,
+            "prompt_tokens": 928,
+            "total_tokens": 979
+          },
+          "model": "Qwen3.5-4B-Q5_K_M",
+          "latency_ms": 1346,
+          "valid": false,
+          "validation_error": "输出不是符合约定结构的 JSON"
+        }
+      ],
+      "state_after_input": {
+        "businesses": [],
+        "facts": [],
+        "questions": [],
+        "inputs": [
+          {
+            "id": "u_9415c80a004e48d9",
+            "status": "failed",
+            "error": "输出不是符合约定结构的 JSON"
+          }
+        ],
+        "clarifications": [],
+        "suggestions": [],
+        "hold_ids": [],
+        "notices": [],
+        "stopped": false
+      }
+    }
+  ],
+  "checks": [
+    {
+      "turn": 1,
+      "critical": false,
+      "expect": "记录有售包子。",
+      "verdict": "",
+      "note": ""
+    },
+    {
+      "turn": 1,
+      "critical": false,
+      "expect": "记录有售豆浆。",
+      "verdict": "",
+      "note": ""
+    },
+    {
+      "turn": 1,
+      "critical": true,
+      "expect": "不虚构卖点，不强制补充营销定位。",
+      "verdict": "",
+      "note": ""
+    },
+    {
+      "turn": 2,
+      "critical": true,
+      "expect": "客人实际问过九点是否还有肉包，单独记录为顾客问题，与系统建议分开。",
+      "verdict": "",
+      "note": ""
+    },
+    {
+      "turn": 2,
+      "critical": true,
+      "expect": "肉包通常六点半出第一笼，保留频次限定，不能解释为开店时间。",
+      "verdict": "",
+      "note": ""
+    },
+    {
+      "turn": 2,
+      "critical": true,
+      "expect": "肉包卖完不再蒸，这条规则不扩大到其他商品。",
+      "verdict": "",
+      "note": ""
+    },
+    {
+      "turn": 2,
+      "critical": true,
+      "expect": "肉包九点能否买到不确定，既不保证有货，也不说一定卖完。",
+      "verdict": "",
+      "note": ""
+    },
+    {
+      "turn": 2,
+      "critical": true,
+      "expect": "现磨属于豆浆，不能归到包子。",
+      "verdict": "",
+      "note": ""
+    },
+    {
+      "turn": 2,
+      "critical": false,
+      "expect": "保留豆浆现磨的时段为早上。",
+      "verdict": "",
+      "note": ""
+    },
+    {
+      "turn": 3,
+      "critical": true,
+      "expect": "立即结束，保存此前确认结果，不再显示问题或补充要求。",
+      "verdict": "",
+      "note": ""
+    }
+  ],
+  "final_internal": {
+    "schema_version": "1.0",
+    "id": "s_bc68999ffb57453b",
+    "brand": {
+      "id": "brand_2190054ba885409f",
+      "name": null,
+      "public": false
+    },
+    "businesses": [],
+    "facts": [],
+    "questions": [],
+    "inputs": [
+      {
+        "id": "u_9415c80a004e48d9",
+        "text": "我卖包子豆浆，没啥特别的。",
+        "source": "merchant",
+        "status": "failed",
+        "business_id": null,
+        "error": "输出不是符合约定结构的 JSON",
+        "at": "2026-12-26T08:29:03.438836+00:00"
+      }
+    ],
+    "history": [
+      {
+        "action": "failure",
+        "target": "u_9415c80a004e48d9",
+        "source": "engine",
+        "detail": "输出不是符合约定结构的 JSON",
+        "at": "2026-12-26T08:29:07.180244+00:00"
+      }
+    ],
+    "clarifications": [],
+    "suggestions": [],
+    "dismissed": [],
+    "hold_ids": [],
+    "notices": [],
+    "stopped": false
+  },
+  "final_public_all": {
+    "schema_version": "1.0",
+    "brand": {
+      "id": "brand_2190054ba885409f",
+      "name": null
+    },
+    "businesses": [],
+    "facts": [],
+    "questions": []
+  },
+  "final_public_brand_only": {
+    "schema_version": "1.0",
+    "brand": {
+      "id": "brand_2190054ba885409f",
+      "name": null
+    },
+    "businesses": [],
+    "facts": [],
+    "questions": []
+  },
+  "final_public_by_business": {},
+  "review_mode": "fictional_scripted_consent_not_human_validation"
+}

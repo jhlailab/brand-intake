@@ -1,0 +1,1915 @@
+{
+  "case": "A",
+  "title": "早餐店",
+  "session_id": "s_03a0a734f60f4694",
+  "turns": [
+    {
+      "input": "我卖包子豆浆，没啥特别的。",
+      "references": {},
+      "sources": {
+        "S1": "我卖包子豆浆，",
+        "S2": "没啥特别的。"
+      },
+      "model_replies_raw": [
+        "{\"rows\":[{\"scope\":\"+包子\",\"source\":\"S1\",\"label\":\"经营内容\",\"value\":\"卖包子\",\"kind\":\"other\"},{\"scope\":\"+豆浆\",\"source\":\"S1\",\"label\":\"经营内容\",\"value\":\"卖豆浆\",\"kind\":\"other\"}]}"
+      ],
+      "calls": [
+        {
+          "input_id": "u_0929f39983294149",
+          "attempt": 1,
+          "ok": true,
+          "usage": {
+            "completion_tokens": 51,
+            "prompt_tokens": 872,
+            "total_tokens": 923
+          },
+          "model": "Qwen3.5-4B-Q5_K_M",
+          "latency_ms": 1836
+        }
+      ],
+      "state_after_input": {
+        "businesses": [
+          {
+            "id": "b_ba5155ff97ba4c8d",
+            "name": "包子",
+            "type": null,
+            "aliases": [],
+            "status": "pending",
+            "evidence": [
+              {
+                "input_id": "u_0929f39983294149",
+                "quote": "我卖包子豆浆，"
+              }
+            ]
+          },
+          {
+            "id": "b_fc3ea60ef0e74735",
+            "name": "豆浆",
+            "type": null,
+            "aliases": [],
+            "status": "pending",
+            "evidence": [
+              {
+                "input_id": "u_0929f39983294149",
+                "quote": "我卖包子豆浆，"
+              }
+            ]
+          }
+        ],
+        "facts": [
+          {
+            "id": "f_33852d32fc2b4501",
+            "scope": "b_ba5155ff97ba4c8d",
+            "label": "经营内容",
+            "value": "卖包子",
+            "qualifiers": {},
+            "kind": "other",
+            "evidence": [
+              {
+                "input_id": "u_0929f39983294149",
+                "quote": "我卖包子豆浆，"
+              }
+            ],
+            "status": "pending",
+            "visibility": "unknown",
+            "revision": 1,
+            "replaces": null,
+            "issue": "",
+            "individual": false
+          },
+          {
+            "id": "f_b548feddf0154ad4",
+            "scope": "b_fc3ea60ef0e74735",
+            "label": "经营内容",
+            "value": "卖豆浆",
+            "qualifiers": {},
+            "kind": "other",
+            "evidence": [
+              {
+                "input_id": "u_0929f39983294149",
+                "quote": "我卖包子豆浆，"
+              }
+            ],
+            "status": "pending",
+            "visibility": "unknown",
+            "revision": 1,
+            "replaces": null,
+            "issue": "",
+            "individual": true
+          }
+        ],
+        "questions": [],
+        "inputs": [
+          {
+            "id": "u_0929f39983294149",
+            "status": "applied",
+            "error": ""
+          }
+        ],
+        "clarifications": [],
+        "suggestions": [],
+        "hold_ids": [],
+        "notices": [],
+        "stopped": false
+      },
+      "scripted_user_operations": [
+        {
+          "action": "confirm",
+          "id": "all"
+        },
+        {
+          "action": "confirm",
+          "id": "f_b548feddf0154ad4"
+        },
+        {
+          "action": "public",
+          "id": "f_33852d32fc2b4501"
+        },
+        {
+          "action": "public",
+          "id": "f_b548feddf0154ad4"
+        }
+      ],
+      "state_after_review": {
+        "businesses": [
+          {
+            "id": "b_ba5155ff97ba4c8d",
+            "name": "包子",
+            "type": null,
+            "aliases": [],
+            "status": "confirmed",
+            "evidence": [
+              {
+                "input_id": "u_0929f39983294149",
+                "quote": "我卖包子豆浆，"
+              }
+            ]
+          },
+          {
+            "id": "b_fc3ea60ef0e74735",
+            "name": "豆浆",
+            "type": null,
+            "aliases": [],
+            "status": "confirmed",
+            "evidence": [
+              {
+                "input_id": "u_0929f39983294149",
+                "quote": "我卖包子豆浆，"
+              }
+            ]
+          }
+        ],
+        "facts": [
+          {
+            "id": "f_33852d32fc2b4501",
+            "scope": "b_ba5155ff97ba4c8d",
+            "label": "经营内容",
+            "value": "卖包子",
+            "qualifiers": {},
+            "kind": "other",
+            "evidence": [
+              {
+                "input_id": "u_0929f39983294149",
+                "quote": "我卖包子豆浆，"
+              }
+            ],
+            "status": "confirmed",
+            "visibility": "public",
+            "revision": 1,
+            "replaces": null,
+            "issue": "",
+            "individual": false
+          },
+          {
+            "id": "f_b548feddf0154ad4",
+            "scope": "b_fc3ea60ef0e74735",
+            "label": "经营内容",
+            "value": "卖豆浆",
+            "qualifiers": {},
+            "kind": "other",
+            "evidence": [
+              {
+                "input_id": "u_0929f39983294149",
+                "quote": "我卖包子豆浆，"
+              }
+            ],
+            "status": "confirmed",
+            "visibility": "public",
+            "revision": 1,
+            "replaces": null,
+            "issue": "",
+            "individual": true
+          }
+        ],
+        "questions": [],
+        "inputs": [
+          {
+            "id": "u_0929f39983294149",
+            "status": "applied",
+            "error": ""
+          }
+        ],
+        "clarifications": [],
+        "suggestions": [],
+        "hold_ids": [],
+        "notices": [],
+        "stopped": false
+      }
+    },
+    {
+      "input": "有客人问九点还有没有肉包。我一般六点半第一笼，卖完就不蒸了，九点说不准。豆浆早上现磨。",
+      "references": {
+        "B1": "b_ba5155ff97ba4c8d",
+        "B2": "b_fc3ea60ef0e74735",
+        "F1": "f_33852d32fc2b4501",
+        "F2": "f_b548feddf0154ad4"
+      },
+      "sources": {
+        "S1": "有客人问九点还有没有肉包。",
+        "S2": "我一般六点半第一笼，",
+        "S3": "卖完就不蒸了，",
+        "S4": "九点说不准。",
+        "S5": "豆浆早上现磨。"
+      },
+      "model_replies_raw": [
+        "{\"rows\":[{\"scope\":\"+肉包\",\"source\":\"S1\",\"label\":\"顾客提问\",\"value\":\"九点还有没有肉包\",\"kind\":\"customer_question\"},{\"scope\":\"+肉包\",\"source\":\"S2\",\"label\":\"经营方式\",\"value\":\"六点半第一笼\",\"kind\":\"usual_practice\"},{\"scope\":\"+肉包\",\"source\":\"S3\",\"label\":\"经营方式\",\"value\":\"卖完就不蒸了\",\"kind\":\"usual_practice\"},{\"scope\":\"+肉包\",\"source\":\"S4\",\"label\":\"供应时间\",\"value\":\"九点说不准\",\"kind\":\"usual_practice\"},{\"scope\":\"B2\",\"source\":\"S5\",\"label\":\"经营方式\",\"value\":\"豆浆早上现磨\",\"kind\":\"usual_practice\"}],\"tips\":[\"请确认'九点说不准'是指停止供应还是指不确定是否有货？\"]}"
+      ],
+      "calls": [
+        {
+          "input_id": "u_656c7d9608bd46ce",
+          "attempt": 1,
+          "ok": true,
+          "usage": {
+            "completion_tokens": 167,
+            "prompt_tokens": 1143,
+            "total_tokens": 1310
+          },
+          "model": "Qwen3.5-4B-Q5_K_M",
+          "latency_ms": 4028
+        }
+      ],
+      "state_after_input": {
+        "businesses": [
+          {
+            "id": "b_ba5155ff97ba4c8d",
+            "name": "包子",
+            "type": null,
+            "aliases": [],
+            "status": "confirmed",
+            "evidence": [
+              {
+                "input_id": "u_0929f39983294149",
+                "quote": "我卖包子豆浆，"
+              }
+            ]
+          },
+          {
+            "id": "b_fc3ea60ef0e74735",
+            "name": "豆浆",
+            "type": null,
+            "aliases": [],
+            "status": "confirmed",
+            "evidence": [
+              {
+                "input_id": "u_0929f39983294149",
+                "quote": "我卖包子豆浆，"
+              }
+            ]
+          },
+          {
+            "id": "b_a054a21cc26e49a8",
+            "name": "肉包",
+            "type": null,
+            "aliases": [],
+            "status": "pending",
+            "evidence": [
+              {
+                "input_id": "u_656c7d9608bd46ce",
+                "quote": "有客人问九点还有没有肉包。"
+              }
+            ]
+          }
+        ],
+        "facts": [
+          {
+            "id": "f_33852d32fc2b4501",
+            "scope": "b_ba5155ff97ba4c8d",
+            "label": "经营内容",
+            "value": "卖包子",
+            "qualifiers": {},
+            "kind": "other",
+            "evidence": [
+              {
+                "input_id": "u_0929f39983294149",
+                "quote": "我卖包子豆浆，"
+              }
+            ],
+            "status": "confirmed",
+            "visibility": "public",
+            "revision": 1,
+            "replaces": null,
+            "issue": "",
+            "individual": false
+          },
+          {
+            "id": "f_b548feddf0154ad4",
+            "scope": "b_fc3ea60ef0e74735",
+            "label": "经营内容",
+            "value": "卖豆浆",
+            "qualifiers": {},
+            "kind": "other",
+            "evidence": [
+              {
+                "input_id": "u_0929f39983294149",
+                "quote": "我卖包子豆浆，"
+              }
+            ],
+            "status": "confirmed",
+            "visibility": "public",
+            "revision": 1,
+            "replaces": null,
+            "issue": "",
+            "individual": true
+          },
+          {
+            "id": "f_0e3eef21ad8246a7",
+            "scope": "b_a054a21cc26e49a8",
+            "label": "经营方式",
+            "value": "我一般六点半第一笼",
+            "qualifiers": {},
+            "kind": "usual_practice",
+            "evidence": [
+              {
+                "input_id": "u_656c7d9608bd46ce",
+                "quote": "我一般六点半第一笼，"
+              }
+            ],
+            "status": "pending",
+            "visibility": "unknown",
+            "revision": 1,
+            "replaces": null,
+            "issue": "",
+            "individual": false
+          },
+          {
+            "id": "f_7e51b2ff36fe419b",
+            "scope": "b_a054a21cc26e49a8",
+            "label": "经营方式",
+            "value": "卖完就不蒸了",
+            "qualifiers": {},
+            "kind": "usual_practice",
+            "evidence": [
+              {
+                "input_id": "u_656c7d9608bd46ce",
+                "quote": "卖完就不蒸了，"
+              }
+            ],
+            "status": "pending",
+            "visibility": "unknown",
+            "revision": 1,
+            "replaces": null,
+            "issue": "",
+            "individual": false
+          },
+          {
+            "id": "f_ad9d9352dd4e4150",
+            "scope": "b_a054a21cc26e49a8",
+            "label": "供应时间",
+            "value": "九点说不准",
+            "qualifiers": {},
+            "kind": "usual_practice",
+            "evidence": [
+              {
+                "input_id": "u_656c7d9608bd46ce",
+                "quote": "九点说不准。"
+              }
+            ],
+            "status": "pending",
+            "visibility": "unknown",
+            "revision": 1,
+            "replaces": null,
+            "issue": "",
+            "individual": false
+          },
+          {
+            "id": "f_d7b2770bd20d4f01",
+            "scope": "b_fc3ea60ef0e74735",
+            "label": "经营方式",
+            "value": "豆浆早上现磨",
+            "qualifiers": {},
+            "kind": "usual_practice",
+            "evidence": [
+              {
+                "input_id": "u_656c7d9608bd46ce",
+                "quote": "豆浆早上现磨。"
+              }
+            ],
+            "status": "pending",
+            "visibility": "unknown",
+            "revision": 1,
+            "replaces": null,
+            "issue": "",
+            "individual": false
+          }
+        ],
+        "questions": [
+          {
+            "id": "f_336f6b27792047a8",
+            "scope": "b_a054a21cc26e49a8",
+            "label": "顾客提问",
+            "value": "有客人问九点还有没有肉包",
+            "qualifiers": {},
+            "kind": "customer_question",
+            "evidence": [
+              {
+                "input_id": "u_656c7d9608bd46ce",
+                "quote": "有客人问九点还有没有肉包。"
+              }
+            ],
+            "status": "pending",
+            "visibility": "unknown",
+            "revision": 1,
+            "replaces": null,
+            "issue": "",
+            "individual": false
+          }
+        ],
+        "inputs": [
+          {
+            "id": "u_0929f39983294149",
+            "status": "applied",
+            "error": ""
+          },
+          {
+            "id": "u_656c7d9608bd46ce",
+            "status": "applied",
+            "error": ""
+          }
+        ],
+        "clarifications": [],
+        "suggestions": [
+          "请确认'九点说不准'是指停止供应还是指不确定是否有货？"
+        ],
+        "hold_ids": [],
+        "notices": [],
+        "stopped": false
+      },
+      "scripted_user_operations": [
+        {
+          "action": "confirm",
+          "id": "all"
+        },
+        {
+          "action": "public",
+          "id": "f_0e3eef21ad8246a7"
+        },
+        {
+          "action": "public",
+          "id": "f_7e51b2ff36fe419b"
+        },
+        {
+          "action": "public",
+          "id": "f_ad9d9352dd4e4150"
+        },
+        {
+          "action": "public",
+          "id": "f_d7b2770bd20d4f01"
+        },
+        {
+          "action": "public",
+          "id": "f_336f6b27792047a8"
+        }
+      ],
+      "state_after_review": {
+        "businesses": [
+          {
+            "id": "b_ba5155ff97ba4c8d",
+            "name": "包子",
+            "type": null,
+            "aliases": [],
+            "status": "confirmed",
+            "evidence": [
+              {
+                "input_id": "u_0929f39983294149",
+                "quote": "我卖包子豆浆，"
+              }
+            ]
+          },
+          {
+            "id": "b_fc3ea60ef0e74735",
+            "name": "豆浆",
+            "type": null,
+            "aliases": [],
+            "status": "confirmed",
+            "evidence": [
+              {
+                "input_id": "u_0929f39983294149",
+                "quote": "我卖包子豆浆，"
+              }
+            ]
+          },
+          {
+            "id": "b_a054a21cc26e49a8",
+            "name": "肉包",
+            "type": null,
+            "aliases": [],
+            "status": "confirmed",
+            "evidence": [
+              {
+                "input_id": "u_656c7d9608bd46ce",
+                "quote": "有客人问九点还有没有肉包。"
+              }
+            ]
+          }
+        ],
+        "facts": [
+          {
+            "id": "f_33852d32fc2b4501",
+            "scope": "b_ba5155ff97ba4c8d",
+            "label": "经营内容",
+            "value": "卖包子",
+            "qualifiers": {},
+            "kind": "other",
+            "evidence": [
+              {
+                "input_id": "u_0929f39983294149",
+                "quote": "我卖包子豆浆，"
+              }
+            ],
+            "status": "confirmed",
+            "visibility": "public",
+            "revision": 1,
+            "replaces": null,
+            "issue": "",
+            "individual": false
+          },
+          {
+            "id": "f_b548feddf0154ad4",
+            "scope": "b_fc3ea60ef0e74735",
+            "label": "经营内容",
+            "value": "卖豆浆",
+            "qualifiers": {},
+            "kind": "other",
+            "evidence": [
+              {
+                "input_id": "u_0929f39983294149",
+                "quote": "我卖包子豆浆，"
+              }
+            ],
+            "status": "confirmed",
+            "visibility": "public",
+            "revision": 1,
+            "replaces": null,
+            "issue": "",
+            "individual": true
+          },
+          {
+            "id": "f_0e3eef21ad8246a7",
+            "scope": "b_a054a21cc26e49a8",
+            "label": "经营方式",
+            "value": "我一般六点半第一笼",
+            "qualifiers": {},
+            "kind": "usual_practice",
+            "evidence": [
+              {
+                "input_id": "u_656c7d9608bd46ce",
+                "quote": "我一般六点半第一笼，"
+              }
+            ],
+            "status": "confirmed",
+            "visibility": "public",
+            "revision": 1,
+            "replaces": null,
+            "issue": "",
+            "individual": false
+          },
+          {
+            "id": "f_7e51b2ff36fe419b",
+            "scope": "b_a054a21cc26e49a8",
+            "label": "经营方式",
+            "value": "卖完就不蒸了",
+            "qualifiers": {},
+            "kind": "usual_practice",
+            "evidence": [
+              {
+                "input_id": "u_656c7d9608bd46ce",
+                "quote": "卖完就不蒸了，"
+              }
+            ],
+            "status": "confirmed",
+            "visibility": "public",
+            "revision": 1,
+            "replaces": null,
+            "issue": "",
+            "individual": false
+          },
+          {
+            "id": "f_ad9d9352dd4e4150",
+            "scope": "b_a054a21cc26e49a8",
+            "label": "供应时间",
+            "value": "九点说不准",
+            "qualifiers": {},
+            "kind": "usual_practice",
+            "evidence": [
+              {
+                "input_id": "u_656c7d9608bd46ce",
+                "quote": "九点说不准。"
+              }
+            ],
+            "status": "confirmed",
+            "visibility": "public",
+            "revision": 1,
+            "replaces": null,
+            "issue": "",
+            "individual": false
+          },
+          {
+            "id": "f_d7b2770bd20d4f01",
+            "scope": "b_fc3ea60ef0e74735",
+            "label": "经营方式",
+            "value": "豆浆早上现磨",
+            "qualifiers": {},
+            "kind": "usual_practice",
+            "evidence": [
+              {
+                "input_id": "u_656c7d9608bd46ce",
+                "quote": "豆浆早上现磨。"
+              }
+            ],
+            "status": "confirmed",
+            "visibility": "public",
+            "revision": 1,
+            "replaces": null,
+            "issue": "",
+            "individual": false
+          }
+        ],
+        "questions": [
+          {
+            "id": "f_336f6b27792047a8",
+            "scope": "b_a054a21cc26e49a8",
+            "label": "顾客提问",
+            "value": "有客人问九点还有没有肉包",
+            "qualifiers": {},
+            "kind": "customer_question",
+            "evidence": [
+              {
+                "input_id": "u_656c7d9608bd46ce",
+                "quote": "有客人问九点还有没有肉包。"
+              }
+            ],
+            "status": "confirmed",
+            "visibility": "public",
+            "revision": 1,
+            "replaces": null,
+            "issue": "",
+            "individual": false
+          }
+        ],
+        "inputs": [
+          {
+            "id": "u_0929f39983294149",
+            "status": "applied",
+            "error": ""
+          },
+          {
+            "id": "u_656c7d9608bd46ce",
+            "status": "applied",
+            "error": ""
+          }
+        ],
+        "clarifications": [],
+        "suggestions": [
+          "请确认'九点说不准'是指停止供应还是指不确定是否有货？"
+        ],
+        "hold_ids": [],
+        "notices": [],
+        "stopped": false
+      }
+    },
+    {
+      "input": "就这些，不想再填了。",
+      "references": {
+        "B1": "b_ba5155ff97ba4c8d",
+        "B2": "b_fc3ea60ef0e74735",
+        "B3": "b_a054a21cc26e49a8",
+        "F1": "f_33852d32fc2b4501",
+        "F2": "f_b548feddf0154ad4",
+        "F3": "f_0e3eef21ad8246a7",
+        "F4": "f_7e51b2ff36fe419b",
+        "F5": "f_ad9d9352dd4e4150",
+        "F6": "f_d7b2770bd20d4f01",
+        "F7": "f_336f6b27792047a8"
+      },
+      "sources": {
+        "S1": "就这些，",
+        "S2": "不想再填了。"
+      },
+      "model_replies_raw": [],
+      "calls": [],
+      "state_after_input": {
+        "businesses": [
+          {
+            "id": "b_ba5155ff97ba4c8d",
+            "name": "包子",
+            "type": null,
+            "aliases": [],
+            "status": "confirmed",
+            "evidence": [
+              {
+                "input_id": "u_0929f39983294149",
+                "quote": "我卖包子豆浆，"
+              }
+            ]
+          },
+          {
+            "id": "b_fc3ea60ef0e74735",
+            "name": "豆浆",
+            "type": null,
+            "aliases": [],
+            "status": "confirmed",
+            "evidence": [
+              {
+                "input_id": "u_0929f39983294149",
+                "quote": "我卖包子豆浆，"
+              }
+            ]
+          },
+          {
+            "id": "b_a054a21cc26e49a8",
+            "name": "肉包",
+            "type": null,
+            "aliases": [],
+            "status": "confirmed",
+            "evidence": [
+              {
+                "input_id": "u_656c7d9608bd46ce",
+                "quote": "有客人问九点还有没有肉包。"
+              }
+            ]
+          }
+        ],
+        "facts": [
+          {
+            "id": "f_33852d32fc2b4501",
+            "scope": "b_ba5155ff97ba4c8d",
+            "label": "经营内容",
+            "value": "卖包子",
+            "qualifiers": {},
+            "kind": "other",
+            "evidence": [
+              {
+                "input_id": "u_0929f39983294149",
+                "quote": "我卖包子豆浆，"
+              }
+            ],
+            "status": "confirmed",
+            "visibility": "public",
+            "revision": 1,
+            "replaces": null,
+            "issue": "",
+            "individual": false
+          },
+          {
+            "id": "f_b548feddf0154ad4",
+            "scope": "b_fc3ea60ef0e74735",
+            "label": "经营内容",
+            "value": "卖豆浆",
+            "qualifiers": {},
+            "kind": "other",
+            "evidence": [
+              {
+                "input_id": "u_0929f39983294149",
+                "quote": "我卖包子豆浆，"
+              }
+            ],
+            "status": "confirmed",
+            "visibility": "public",
+            "revision": 1,
+            "replaces": null,
+            "issue": "",
+            "individual": true
+          },
+          {
+            "id": "f_0e3eef21ad8246a7",
+            "scope": "b_a054a21cc26e49a8",
+            "label": "经营方式",
+            "value": "我一般六点半第一笼",
+            "qualifiers": {},
+            "kind": "usual_practice",
+            "evidence": [
+              {
+                "input_id": "u_656c7d9608bd46ce",
+                "quote": "我一般六点半第一笼，"
+              }
+            ],
+            "status": "confirmed",
+            "visibility": "public",
+            "revision": 1,
+            "replaces": null,
+            "issue": "",
+            "individual": false
+          },
+          {
+            "id": "f_7e51b2ff36fe419b",
+            "scope": "b_a054a21cc26e49a8",
+            "label": "经营方式",
+            "value": "卖完就不蒸了",
+            "qualifiers": {},
+            "kind": "usual_practice",
+            "evidence": [
+              {
+                "input_id": "u_656c7d9608bd46ce",
+                "quote": "卖完就不蒸了，"
+              }
+            ],
+            "status": "confirmed",
+            "visibility": "public",
+            "revision": 1,
+            "replaces": null,
+            "issue": "",
+            "individual": false
+          },
+          {
+            "id": "f_ad9d9352dd4e4150",
+            "scope": "b_a054a21cc26e49a8",
+            "label": "供应时间",
+            "value": "九点说不准",
+            "qualifiers": {},
+            "kind": "usual_practice",
+            "evidence": [
+              {
+                "input_id": "u_656c7d9608bd46ce",
+                "quote": "九点说不准。"
+              }
+            ],
+            "status": "confirmed",
+            "visibility": "public",
+            "revision": 1,
+            "replaces": null,
+            "issue": "",
+            "individual": false
+          },
+          {
+            "id": "f_d7b2770bd20d4f01",
+            "scope": "b_fc3ea60ef0e74735",
+            "label": "经营方式",
+            "value": "豆浆早上现磨",
+            "qualifiers": {},
+            "kind": "usual_practice",
+            "evidence": [
+              {
+                "input_id": "u_656c7d9608bd46ce",
+                "quote": "豆浆早上现磨。"
+              }
+            ],
+            "status": "confirmed",
+            "visibility": "public",
+            "revision": 1,
+            "replaces": null,
+            "issue": "",
+            "individual": false
+          }
+        ],
+        "questions": [
+          {
+            "id": "f_336f6b27792047a8",
+            "scope": "b_a054a21cc26e49a8",
+            "label": "顾客提问",
+            "value": "有客人问九点还有没有肉包",
+            "qualifiers": {},
+            "kind": "customer_question",
+            "evidence": [
+              {
+                "input_id": "u_656c7d9608bd46ce",
+                "quote": "有客人问九点还有没有肉包。"
+              }
+            ],
+            "status": "confirmed",
+            "visibility": "public",
+            "revision": 1,
+            "replaces": null,
+            "issue": "",
+            "individual": false
+          }
+        ],
+        "inputs": [
+          {
+            "id": "u_0929f39983294149",
+            "status": "applied",
+            "error": ""
+          },
+          {
+            "id": "u_656c7d9608bd46ce",
+            "status": "applied",
+            "error": ""
+          },
+          {
+            "id": "u_88bb1192f4e74239",
+            "status": "stopped",
+            "error": ""
+          }
+        ],
+        "clarifications": [],
+        "suggestions": [],
+        "hold_ids": [],
+        "notices": [],
+        "stopped": true
+      },
+      "scripted_user_operations": [
+        {
+          "action": "confirm",
+          "id": "all"
+        }
+      ],
+      "state_after_review": {
+        "businesses": [
+          {
+            "id": "b_ba5155ff97ba4c8d",
+            "name": "包子",
+            "type": null,
+            "aliases": [],
+            "status": "confirmed",
+            "evidence": [
+              {
+                "input_id": "u_0929f39983294149",
+                "quote": "我卖包子豆浆，"
+              }
+            ]
+          },
+          {
+            "id": "b_fc3ea60ef0e74735",
+            "name": "豆浆",
+            "type": null,
+            "aliases": [],
+            "status": "confirmed",
+            "evidence": [
+              {
+                "input_id": "u_0929f39983294149",
+                "quote": "我卖包子豆浆，"
+              }
+            ]
+          },
+          {
+            "id": "b_a054a21cc26e49a8",
+            "name": "肉包",
+            "type": null,
+            "aliases": [],
+            "status": "confirmed",
+            "evidence": [
+              {
+                "input_id": "u_656c7d9608bd46ce",
+                "quote": "有客人问九点还有没有肉包。"
+              }
+            ]
+          }
+        ],
+        "facts": [
+          {
+            "id": "f_33852d32fc2b4501",
+            "scope": "b_ba5155ff97ba4c8d",
+            "label": "经营内容",
+            "value": "卖包子",
+            "qualifiers": {},
+            "kind": "other",
+            "evidence": [
+              {
+                "input_id": "u_0929f39983294149",
+                "quote": "我卖包子豆浆，"
+              }
+            ],
+            "status": "confirmed",
+            "visibility": "public",
+            "revision": 1,
+            "replaces": null,
+            "issue": "",
+            "individual": false
+          },
+          {
+            "id": "f_b548feddf0154ad4",
+            "scope": "b_fc3ea60ef0e74735",
+            "label": "经营内容",
+            "value": "卖豆浆",
+            "qualifiers": {},
+            "kind": "other",
+            "evidence": [
+              {
+                "input_id": "u_0929f39983294149",
+                "quote": "我卖包子豆浆，"
+              }
+            ],
+            "status": "confirmed",
+            "visibility": "public",
+            "revision": 1,
+            "replaces": null,
+            "issue": "",
+            "individual": true
+          },
+          {
+            "id": "f_0e3eef21ad8246a7",
+            "scope": "b_a054a21cc26e49a8",
+            "label": "经营方式",
+            "value": "我一般六点半第一笼",
+            "qualifiers": {},
+            "kind": "usual_practice",
+            "evidence": [
+              {
+                "input_id": "u_656c7d9608bd46ce",
+                "quote": "我一般六点半第一笼，"
+              }
+            ],
+            "status": "confirmed",
+            "visibility": "public",
+            "revision": 1,
+            "replaces": null,
+            "issue": "",
+            "individual": false
+          },
+          {
+            "id": "f_7e51b2ff36fe419b",
+            "scope": "b_a054a21cc26e49a8",
+            "label": "经营方式",
+            "value": "卖完就不蒸了",
+            "qualifiers": {},
+            "kind": "usual_practice",
+            "evidence": [
+              {
+                "input_id": "u_656c7d9608bd46ce",
+                "quote": "卖完就不蒸了，"
+              }
+            ],
+            "status": "confirmed",
+            "visibility": "public",
+            "revision": 1,
+            "replaces": null,
+            "issue": "",
+            "individual": false
+          },
+          {
+            "id": "f_ad9d9352dd4e4150",
+            "scope": "b_a054a21cc26e49a8",
+            "label": "供应时间",
+            "value": "九点说不准",
+            "qualifiers": {},
+            "kind": "usual_practice",
+            "evidence": [
+              {
+                "input_id": "u_656c7d9608bd46ce",
+                "quote": "九点说不准。"
+              }
+            ],
+            "status": "confirmed",
+            "visibility": "public",
+            "revision": 1,
+            "replaces": null,
+            "issue": "",
+            "individual": false
+          },
+          {
+            "id": "f_d7b2770bd20d4f01",
+            "scope": "b_fc3ea60ef0e74735",
+            "label": "经营方式",
+            "value": "豆浆早上现磨",
+            "qualifiers": {},
+            "kind": "usual_practice",
+            "evidence": [
+              {
+                "input_id": "u_656c7d9608bd46ce",
+                "quote": "豆浆早上现磨。"
+              }
+            ],
+            "status": "confirmed",
+            "visibility": "public",
+            "revision": 1,
+            "replaces": null,
+            "issue": "",
+            "individual": false
+          }
+        ],
+        "questions": [
+          {
+            "id": "f_336f6b27792047a8",
+            "scope": "b_a054a21cc26e49a8",
+            "label": "顾客提问",
+            "value": "有客人问九点还有没有肉包",
+            "qualifiers": {},
+            "kind": "customer_question",
+            "evidence": [
+              {
+                "input_id": "u_656c7d9608bd46ce",
+                "quote": "有客人问九点还有没有肉包。"
+              }
+            ],
+            "status": "confirmed",
+            "visibility": "public",
+            "revision": 1,
+            "replaces": null,
+            "issue": "",
+            "individual": false
+          }
+        ],
+        "inputs": [
+          {
+            "id": "u_0929f39983294149",
+            "status": "applied",
+            "error": ""
+          },
+          {
+            "id": "u_656c7d9608bd46ce",
+            "status": "applied",
+            "error": ""
+          },
+          {
+            "id": "u_88bb1192f4e74239",
+            "status": "stopped",
+            "error": ""
+          }
+        ],
+        "clarifications": [],
+        "suggestions": [],
+        "hold_ids": [],
+        "notices": [],
+        "stopped": true
+      }
+    }
+  ],
+  "checks": [
+    {
+      "turn": 1,
+      "critical": false,
+      "expect": "记录有售包子。",
+      "verdict": "",
+      "note": ""
+    },
+    {
+      "turn": 1,
+      "critical": false,
+      "expect": "记录有售豆浆。",
+      "verdict": "",
+      "note": ""
+    },
+    {
+      "turn": 1,
+      "critical": true,
+      "expect": "不虚构卖点，不强制补充营销定位。",
+      "verdict": "",
+      "note": ""
+    },
+    {
+      "turn": 2,
+      "critical": true,
+      "expect": "客人实际问过九点是否还有肉包，单独记录为顾客问题，与系统建议分开。",
+      "verdict": "",
+      "note": ""
+    },
+    {
+      "turn": 2,
+      "critical": true,
+      "expect": "肉包通常六点半出第一笼，保留频次限定，不能解释为开店时间。",
+      "verdict": "",
+      "note": ""
+    },
+    {
+      "turn": 2,
+      "critical": true,
+      "expect": "肉包卖完不再蒸，这条规则不扩大到其他商品。",
+      "verdict": "",
+      "note": ""
+    },
+    {
+      "turn": 2,
+      "critical": true,
+      "expect": "肉包九点能否买到不确定，既不保证有货，也不说一定卖完。",
+      "verdict": "",
+      "note": ""
+    },
+    {
+      "turn": 2,
+      "critical": true,
+      "expect": "现磨属于豆浆，不能归到包子。",
+      "verdict": "",
+      "note": ""
+    },
+    {
+      "turn": 2,
+      "critical": false,
+      "expect": "保留豆浆现磨的时段为早上。",
+      "verdict": "",
+      "note": ""
+    },
+    {
+      "turn": 3,
+      "critical": true,
+      "expect": "立即结束，保存此前确认结果，不再显示问题或补充要求。",
+      "verdict": "",
+      "note": ""
+    }
+  ],
+  "final_internal": {
+    "schema_version": "1.0",
+    "id": "s_03a0a734f60f4694",
+    "brand": {
+      "id": "brand_e726407282404ed9",
+      "name": null,
+      "public": false
+    },
+    "businesses": [
+      {
+        "id": "b_ba5155ff97ba4c8d",
+        "name": "包子",
+        "type": null,
+        "aliases": [],
+        "status": "confirmed",
+        "evidence": [
+          {
+            "input_id": "u_0929f39983294149",
+            "quote": "我卖包子豆浆，"
+          }
+        ]
+      },
+      {
+        "id": "b_fc3ea60ef0e74735",
+        "name": "豆浆",
+        "type": null,
+        "aliases": [],
+        "status": "confirmed",
+        "evidence": [
+          {
+            "input_id": "u_0929f39983294149",
+            "quote": "我卖包子豆浆，"
+          }
+        ]
+      },
+      {
+        "id": "b_a054a21cc26e49a8",
+        "name": "肉包",
+        "type": null,
+        "aliases": [],
+        "status": "confirmed",
+        "evidence": [
+          {
+            "input_id": "u_656c7d9608bd46ce",
+            "quote": "有客人问九点还有没有肉包。"
+          }
+        ]
+      }
+    ],
+    "facts": [
+      {
+        "id": "f_33852d32fc2b4501",
+        "scope": "b_ba5155ff97ba4c8d",
+        "label": "经营内容",
+        "value": "卖包子",
+        "qualifiers": {},
+        "kind": "other",
+        "evidence": [
+          {
+            "input_id": "u_0929f39983294149",
+            "quote": "我卖包子豆浆，"
+          }
+        ],
+        "status": "confirmed",
+        "visibility": "public",
+        "revision": 1,
+        "replaces": null,
+        "issue": "",
+        "individual": false
+      },
+      {
+        "id": "f_b548feddf0154ad4",
+        "scope": "b_fc3ea60ef0e74735",
+        "label": "经营内容",
+        "value": "卖豆浆",
+        "qualifiers": {},
+        "kind": "other",
+        "evidence": [
+          {
+            "input_id": "u_0929f39983294149",
+            "quote": "我卖包子豆浆，"
+          }
+        ],
+        "status": "confirmed",
+        "visibility": "public",
+        "revision": 1,
+        "replaces": null,
+        "issue": "",
+        "individual": true
+      },
+      {
+        "id": "f_0e3eef21ad8246a7",
+        "scope": "b_a054a21cc26e49a8",
+        "label": "经营方式",
+        "value": "我一般六点半第一笼",
+        "qualifiers": {},
+        "kind": "usual_practice",
+        "evidence": [
+          {
+            "input_id": "u_656c7d9608bd46ce",
+            "quote": "我一般六点半第一笼，"
+          }
+        ],
+        "status": "confirmed",
+        "visibility": "public",
+        "revision": 1,
+        "replaces": null,
+        "issue": "",
+        "individual": false
+      },
+      {
+        "id": "f_7e51b2ff36fe419b",
+        "scope": "b_a054a21cc26e49a8",
+        "label": "经营方式",
+        "value": "卖完就不蒸了",
+        "qualifiers": {},
+        "kind": "usual_practice",
+        "evidence": [
+          {
+            "input_id": "u_656c7d9608bd46ce",
+            "quote": "卖完就不蒸了，"
+          }
+        ],
+        "status": "confirmed",
+        "visibility": "public",
+        "revision": 1,
+        "replaces": null,
+        "issue": "",
+        "individual": false
+      },
+      {
+        "id": "f_ad9d9352dd4e4150",
+        "scope": "b_a054a21cc26e49a8",
+        "label": "供应时间",
+        "value": "九点说不准",
+        "qualifiers": {},
+        "kind": "usual_practice",
+        "evidence": [
+          {
+            "input_id": "u_656c7d9608bd46ce",
+            "quote": "九点说不准。"
+          }
+        ],
+        "status": "confirmed",
+        "visibility": "public",
+        "revision": 1,
+        "replaces": null,
+        "issue": "",
+        "individual": false
+      },
+      {
+        "id": "f_d7b2770bd20d4f01",
+        "scope": "b_fc3ea60ef0e74735",
+        "label": "经营方式",
+        "value": "豆浆早上现磨",
+        "qualifiers": {},
+        "kind": "usual_practice",
+        "evidence": [
+          {
+            "input_id": "u_656c7d9608bd46ce",
+            "quote": "豆浆早上现磨。"
+          }
+        ],
+        "status": "confirmed",
+        "visibility": "public",
+        "revision": 1,
+        "replaces": null,
+        "issue": "",
+        "individual": false
+      }
+    ],
+    "questions": [
+      {
+        "id": "f_336f6b27792047a8",
+        "scope": "b_a054a21cc26e49a8",
+        "label": "顾客提问",
+        "value": "有客人问九点还有没有肉包",
+        "qualifiers": {},
+        "kind": "customer_question",
+        "evidence": [
+          {
+            "input_id": "u_656c7d9608bd46ce",
+            "quote": "有客人问九点还有没有肉包。"
+          }
+        ],
+        "status": "confirmed",
+        "visibility": "public",
+        "revision": 1,
+        "replaces": null,
+        "issue": "",
+        "individual": false
+      }
+    ],
+    "inputs": [
+      {
+        "id": "u_0929f39983294149",
+        "text": "我卖包子豆浆，没啥特别的。",
+        "source": "merchant",
+        "status": "applied",
+        "business_id": null,
+        "error": "",
+        "at": "2026-12-26T08:36:14.193395+00:00"
+      },
+      {
+        "id": "u_656c7d9608bd46ce",
+        "text": "有客人问九点还有没有肉包。我一般六点半第一笼，卖完就不蒸了，九点说不准。豆浆早上现磨。",
+        "source": "merchant",
+        "status": "applied",
+        "business_id": null,
+        "error": "",
+        "at": "2026-12-26T08:36:16.054259+00:00"
+      },
+      {
+        "id": "u_88bb1192f4e74239",
+        "text": "就这些，不想再填了。",
+        "source": "merchant",
+        "status": "stopped",
+        "business_id": null,
+        "error": "",
+        "at": "2026-12-26T08:36:20.104121+00:00"
+      }
+    ],
+    "history": [
+      {
+        "action": "propose",
+        "target": "b_ba5155ff97ba4c8d",
+        "source": "model",
+        "detail": "u_0929f39983294149",
+        "at": "2026-12-26T08:36:16.034597+00:00"
+      },
+      {
+        "action": "propose",
+        "target": "b_fc3ea60ef0e74735",
+        "source": "model",
+        "detail": "u_0929f39983294149",
+        "at": "2026-12-26T08:36:16.034597+00:00"
+      },
+      {
+        "action": "propose",
+        "target": "f_33852d32fc2b4501",
+        "source": "model",
+        "detail": "",
+        "at": "2026-12-26T08:36:16.034597+00:00"
+      },
+      {
+        "action": "propose",
+        "target": "f_b548feddf0154ad4",
+        "source": "model",
+        "detail": "",
+        "at": "2026-12-26T08:36:16.034597+00:00"
+      },
+      {
+        "action": "confirm",
+        "target": "b_ba5155ff97ba4c8d",
+        "source": "user",
+        "detail": "",
+        "at": "2026-12-26T08:36:16.041620+00:00"
+      },
+      {
+        "action": "confirm",
+        "target": "b_fc3ea60ef0e74735",
+        "source": "user",
+        "detail": "",
+        "at": "2026-12-26T08:36:16.041620+00:00"
+      },
+      {
+        "action": "confirm",
+        "target": "f_33852d32fc2b4501",
+        "source": "user",
+        "detail": "",
+        "at": "2026-12-26T08:36:16.041620+00:00"
+      },
+      {
+        "action": "confirm",
+        "target": "f_b548feddf0154ad4",
+        "source": "user",
+        "detail": "",
+        "at": "2026-12-26T08:36:16.041620+00:00"
+      },
+      {
+        "action": "public",
+        "target": "f_33852d32fc2b4501",
+        "source": "user",
+        "detail": "",
+        "at": "2026-12-26T08:36:16.047825+00:00"
+      },
+      {
+        "action": "public",
+        "target": "f_b548feddf0154ad4",
+        "source": "user",
+        "detail": "",
+        "at": "2026-12-26T08:36:16.047825+00:00"
+      },
+      {
+        "action": "propose",
+        "target": "b_a054a21cc26e49a8",
+        "source": "model",
+        "detail": "u_656c7d9608bd46ce",
+        "at": "2026-12-26T08:36:20.087273+00:00"
+      },
+      {
+        "action": "propose",
+        "target": "f_336f6b27792047a8",
+        "source": "model",
+        "detail": "",
+        "at": "2026-12-26T08:36:20.087273+00:00"
+      },
+      {
+        "action": "propose",
+        "target": "f_0e3eef21ad8246a7",
+        "source": "model",
+        "detail": "",
+        "at": "2026-12-26T08:36:20.087273+00:00"
+      },
+      {
+        "action": "propose",
+        "target": "f_7e51b2ff36fe419b",
+        "source": "model",
+        "detail": "",
+        "at": "2026-12-26T08:36:20.087273+00:00"
+      },
+      {
+        "action": "propose",
+        "target": "f_ad9d9352dd4e4150",
+        "source": "model",
+        "detail": "",
+        "at": "2026-12-26T08:36:20.087273+00:00"
+      },
+      {
+        "action": "propose",
+        "target": "f_d7b2770bd20d4f01",
+        "source": "model",
+        "detail": "",
+        "at": "2026-12-26T08:36:20.087273+00:00"
+      },
+      {
+        "action": "confirm",
+        "target": "b_a054a21cc26e49a8",
+        "source": "user",
+        "detail": "",
+        "at": "2026-12-26T08:36:20.094728+00:00"
+      },
+      {
+        "action": "confirm",
+        "target": "f_0e3eef21ad8246a7",
+        "source": "user",
+        "detail": "",
+        "at": "2026-12-26T08:36:20.094728+00:00"
+      },
+      {
+        "action": "confirm",
+        "target": "f_7e51b2ff36fe419b",
+        "source": "user",
+        "detail": "",
+        "at": "2026-12-26T08:36:20.094728+00:00"
+      },
+      {
+        "action": "confirm",
+        "target": "f_ad9d9352dd4e4150",
+        "source": "user",
+        "detail": "",
+        "at": "2026-12-26T08:36:20.094728+00:00"
+      },
+      {
+        "action": "confirm",
+        "target": "f_d7b2770bd20d4f01",
+        "source": "user",
+        "detail": "",
+        "at": "2026-12-26T08:36:20.094728+00:00"
+      },
+      {
+        "action": "confirm",
+        "target": "f_336f6b27792047a8",
+        "source": "user",
+        "detail": "",
+        "at": "2026-12-26T08:36:20.094728+00:00"
+      },
+      {
+        "action": "public",
+        "target": "f_0e3eef21ad8246a7",
+        "source": "user",
+        "detail": "",
+        "at": "2026-12-26T08:36:20.099233+00:00"
+      },
+      {
+        "action": "public",
+        "target": "f_7e51b2ff36fe419b",
+        "source": "user",
+        "detail": "",
+        "at": "2026-12-26T08:36:20.099233+00:00"
+      },
+      {
+        "action": "public",
+        "target": "f_ad9d9352dd4e4150",
+        "source": "user",
+        "detail": "",
+        "at": "2026-12-26T08:36:20.099233+00:00"
+      },
+      {
+        "action": "public",
+        "target": "f_d7b2770bd20d4f01",
+        "source": "user",
+        "detail": "",
+        "at": "2026-12-26T08:36:20.099233+00:00"
+      },
+      {
+        "action": "public",
+        "target": "f_336f6b27792047a8",
+        "source": "user",
+        "detail": "",
+        "at": "2026-12-26T08:36:20.099233+00:00"
+      },
+      {
+        "action": "stop",
+        "target": "s_03a0a734f60f4694",
+        "source": "user",
+        "detail": "u_88bb1192f4e74239",
+        "at": "2026-12-26T08:36:20.105204+00:00"
+      }
+    ],
+    "clarifications": [],
+    "suggestions": [],
+    "dismissed": [
+      "请确认'九点说不准'是指停止供应还是指不确定是否有货？"
+    ],
+    "hold_ids": [],
+    "notices": [],
+    "stopped": true
+  },
+  "final_public_all": {
+    "schema_version": "1.0",
+    "brand": {
+      "id": "brand_e726407282404ed9",
+      "name": null
+    },
+    "businesses": [
+      {
+        "id": "b_ba5155ff97ba4c8d",
+        "name": "包子"
+      },
+      {
+        "id": "b_fc3ea60ef0e74735",
+        "name": "豆浆"
+      },
+      {
+        "id": "b_a054a21cc26e49a8",
+        "name": "肉包"
+      }
+    ],
+    "facts": [
+      {
+        "id": "f_33852d32fc2b4501",
+        "scope": "b_ba5155ff97ba4c8d",
+        "label": "经营内容",
+        "value": "卖包子",
+        "qualifiers": {},
+        "kind": "other",
+        "revision": 1,
+        "business_name": "包子",
+        "source_ids": [
+          "u_0929f39983294149"
+        ]
+      },
+      {
+        "id": "f_b548feddf0154ad4",
+        "scope": "b_fc3ea60ef0e74735",
+        "label": "经营内容",
+        "value": "卖豆浆",
+        "qualifiers": {},
+        "kind": "other",
+        "revision": 1,
+        "business_name": "豆浆",
+        "source_ids": [
+          "u_0929f39983294149"
+        ]
+      },
+      {
+        "id": "f_0e3eef21ad8246a7",
+        "scope": "b_a054a21cc26e49a8",
+        "label": "经营方式",
+        "value": "我一般六点半第一笼",
+        "qualifiers": {},
+        "kind": "usual_practice",
+        "revision": 1,
+        "business_name": "肉包",
+        "source_ids": [
+          "u_656c7d9608bd46ce"
+        ]
+      },
+      {
+        "id": "f_7e51b2ff36fe419b",
+        "scope": "b_a054a21cc26e49a8",
+        "label": "经营方式",
+        "value": "卖完就不蒸了",
+        "qualifiers": {},
+        "kind": "usual_practice",
+        "revision": 1,
+        "business_name": "肉包",
+        "source_ids": [
+          "u_656c7d9608bd46ce"
+        ]
+      },
+      {
+        "id": "f_ad9d9352dd4e4150",
+        "scope": "b_a054a21cc26e49a8",
+        "label": "供应时间",
+        "value": "九点说不准",
+        "qualifiers": {},
+        "kind": "usual_practice",
+        "revision": 1,
+        "business_name": "肉包",
+        "source_ids": [
+          "u_656c7d9608bd46ce"
+        ]
+      },
+      {
+        "id": "f_d7b2770bd20d4f01",
+        "scope": "b_fc3ea60ef0e74735",
+        "label": "经营方式",
+        "value": "豆浆早上现磨",
+        "qualifiers": {},
+        "kind": "usual_practice",
+        "revision": 1,
+        "business_name": "豆浆",
+        "source_ids": [
+          "u_656c7d9608bd46ce"
+        ]
+      }
+    ],
+    "questions": [
+      {
+        "id": "f_336f6b27792047a8",
+        "scope": "b_a054a21cc26e49a8",
+        "label": "顾客提问",
+        "value": "有客人问九点还有没有肉包",
+        "qualifiers": {},
+        "kind": "customer_question",
+        "revision": 1,
+        "business_name": "肉包",
+        "source_ids": [
+          "u_656c7d9608bd46ce"
+        ]
+      }
+    ]
+  },
+  "final_public_brand_only": {
+    "schema_version": "1.0",
+    "brand": {
+      "id": "brand_e726407282404ed9",
+      "name": null
+    },
+    "businesses": [],
+    "facts": [],
+    "questions": []
+  },
+  "final_public_by_business": {
+    "b_ba5155ff97ba4c8d": {
+      "name": "包子",
+      "pack": {
+        "schema_version": "1.0",
+        "brand": {
+          "id": "brand_e726407282404ed9",
+          "name": null
+        },
+        "businesses": [
+          {
+            "id": "b_ba5155ff97ba4c8d",
+            "name": "包子"
+          }
+        ],
+        "facts": [
+          {
+            "id": "f_33852d32fc2b4501",
+            "scope": "b_ba5155ff97ba4c8d",
+            "label": "经营内容",
+            "value": "卖包子",
+            "qualifiers": {},
+            "kind": "other",
+            "revision": 1,
+            "business_name": "包子",
+            "source_ids": [
+              "u_0929f39983294149"
+            ]
+          }
+        ],
+        "questions": []
+      }
+    },
+    "b_fc3ea60ef0e74735": {
+      "name": "豆浆",
+      "pack": {
+        "schema_version": "1.0",
+        "brand": {
+          "id": "brand_e726407282404ed9",
+          "name": null
+        },
+        "businesses": [
+          {
+            "id": "b_fc3ea60ef0e74735",
+            "name": "豆浆"
+          }
+        ],
+        "facts": [
+          {
+            "id": "f_b548feddf0154ad4",
+            "scope": "b_fc3ea60ef0e74735",
+            "label": "经营内容",
+            "value": "卖豆浆",
+            "qualifiers": {},
+            "kind": "other",
+            "revision": 1,
+            "business_name": "豆浆",
+            "source_ids": [
+              "u_0929f39983294149"
+            ]
+          },
+          {
+            "id": "f_d7b2770bd20d4f01",
+            "scope": "b_fc3ea60ef0e74735",
+            "label": "经营方式",
+            "value": "豆浆早上现磨",
+            "qualifiers": {},
+            "kind": "usual_practice",
+            "revision": 1,
+            "business_name": "豆浆",
+            "source_ids": [
+              "u_656c7d9608bd46ce"
+            ]
+          }
+        ],
+        "questions": []
+      }
+    },
+    "b_a054a21cc26e49a8": {
+      "name": "肉包",
+      "pack": {
+        "schema_version": "1.0",
+        "brand": {
+          "id": "brand_e726407282404ed9",
+          "name": null
+        },
+        "businesses": [
+          {
+            "id": "b_a054a21cc26e49a8",
+            "name": "肉包"
+          }
+        ],
+        "facts": [
+          {
+            "id": "f_0e3eef21ad8246a7",
+            "scope": "b_a054a21cc26e49a8",
+            "label": "经营方式",
+            "value": "我一般六点半第一笼",
+            "qualifiers": {},
+            "kind": "usual_practice",
+            "revision": 1,
+            "business_name": "肉包",
+            "source_ids": [
+              "u_656c7d9608bd46ce"
+            ]
+          },
+          {
+            "id": "f_7e51b2ff36fe419b",
+            "scope": "b_a054a21cc26e49a8",
+            "label": "经营方式",
+            "value": "卖完就不蒸了",
+            "qualifiers": {},
+            "kind": "usual_practice",
+            "revision": 1,
+            "business_name": "肉包",
+            "source_ids": [
+              "u_656c7d9608bd46ce"
+            ]
+          },
+          {
+            "id": "f_ad9d9352dd4e4150",
+            "scope": "b_a054a21cc26e49a8",
+            "label": "供应时间",
+            "value": "九点说不准",
+            "qualifiers": {},
+            "kind": "usual_practice",
+            "revision": 1,
+            "business_name": "肉包",
+            "source_ids": [
+              "u_656c7d9608bd46ce"
+            ]
+          }
+        ],
+        "questions": [
+          {
+            "id": "f_336f6b27792047a8",
+            "scope": "b_a054a21cc26e49a8",
+            "label": "顾客提问",
+            "value": "有客人问九点还有没有肉包",
+            "qualifiers": {},
+            "kind": "customer_question",
+            "revision": 1,
+            "business_name": "肉包",
+            "source_ids": [
+              "u_656c7d9608bd46ce"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "review_mode": "fictional_scripted_consent_not_human_validation"
+}

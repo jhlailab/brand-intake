@@ -1,0 +1,472 @@
+{
+  "case": "C",
+  "title": "制造企业",
+  "session_id": "s_81ca77fbe6da4c66",
+  "turns": [
+    {
+      "input": "上回一批 6061 铝支架，20 件，孔距公差 ±0.05 mm，五天。",
+      "model_replies_raw": [
+        "{\n  \"business_candidates\": [\n    {\n      \"ref\": \"tmp1\",\n      \"name\": \"铝支架业务\",\n      \"type\": null,\n      \"aliases\": [],\n      \"quote\": \"上回一批 6061 铝支架，20 件，孔距公差 ±0.05 mm，五天。\"\n    }\n  ],\n  \"fact_operations\": [\n    {\n      \"op\": \"add\",\n      \"target_id\": null,\n      \"scope\": \"tmp1\",\n      \"label\": \"孔距公差\",\n      \"value\": \"±0.05 mm\",\n      \"qualifiers\": {\n        \"material\": \"6061 铝支架\",\n        \"quantity\": \"20 件\",\n        \"condition\": \"上回一批\",\n        \"delivery_time\": \"五天\"\n      },\n      \"kind\": \"case\",\n      \"quote\": \"上回一批 6061 铝支架，20 件，孔距公差 ±0.05 mm，五天。\",\n      \"issue\": \"该案例仅描述过一次经历，不应被误解为长期承诺或固定规则。\",\n      \"private\": false\n    }\n  ],\n  \"resolve_ids\": [],\n  \"withhold_ids\": [],\n  \"clarifications\": [],\n  \"suggestions\": [\n    \"请问该公差要求是否适用于所有批次？\",\n    \"五天交付时间是否包含加工、检验及物流环节？\",\n    \"是否有其他常见的公差范围或交付周期可供参考？\"\n  ],\n  \"next_action\": \"suggest\"\n}"
+      ],
+      "calls": [
+        {
+          "input_id": "u_a4d21cd48ac9499f",
+          "attempt": 1,
+          "ok": true,
+          "usage": {
+            "completion_tokens": 365,
+            "prompt_tokens": 2445,
+            "total_tokens": 2810
+          },
+          "model": "Qwen3.5-4B-Q5_K_M",
+          "latency_ms": 7978
+        }
+      ],
+      "state_after_input": {
+        "businesses": [
+          {
+            "id": "b_f0e72bd23f6d4beb",
+            "name": "铝支架业务",
+            "type": null,
+            "aliases": [],
+            "status": "pending",
+            "evidence": [
+              {
+                "input_id": "u_a4d21cd48ac9499f",
+                "quote": "上回一批 6061 铝支架，20 件，孔距公差 ±0.05 mm，五天。"
+              }
+            ]
+          }
+        ],
+        "facts": [
+          {
+            "id": "f_74e3754b90a24911",
+            "scope": "b_f0e72bd23f6d4beb",
+            "label": "孔距公差",
+            "value": "±0.05 mm",
+            "qualifiers": {
+              "material": "6061 铝支架",
+              "quantity": "20 件",
+              "condition": "上回一批",
+              "delivery_time": "五天"
+            },
+            "kind": "case",
+            "evidence": [
+              {
+                "input_id": "u_a4d21cd48ac9499f",
+                "quote": "上回一批 6061 铝支架，20 件，孔距公差 ±0.05 mm，五天。"
+              }
+            ],
+            "status": "pending",
+            "visibility": "unknown",
+            "revision": 1,
+            "replaces": null,
+            "issue": "该案例仅描述过一次经历，不应被误解为长期承诺或固定规则。",
+            "individual": false
+          }
+        ],
+        "questions": [],
+        "inputs": [
+          {
+            "id": "u_a4d21cd48ac9499f",
+            "status": "applied",
+            "error": ""
+          }
+        ],
+        "clarifications": [],
+        "suggestions": [
+          "请问该公差要求是否适用于所有批次？",
+          "五天交付时间是否包含加工、检验及物流环节？",
+          "是否有其他常见的公差范围或交付周期可供参考？"
+        ],
+        "hold_ids": [],
+        "notices": [],
+        "stopped": false
+      },
+      "scripted_user_operations": [
+        {
+          "action": "confirm",
+          "id": "all"
+        }
+      ],
+      "state_after_review": {
+        "businesses": [
+          {
+            "id": "b_f0e72bd23f6d4beb",
+            "name": "铝支架业务",
+            "type": null,
+            "aliases": [],
+            "status": "confirmed",
+            "evidence": [
+              {
+                "input_id": "u_a4d21cd48ac9499f",
+                "quote": "上回一批 6061 铝支架，20 件，孔距公差 ±0.05 mm，五天。"
+              }
+            ]
+          }
+        ],
+        "facts": [
+          {
+            "id": "f_74e3754b90a24911",
+            "scope": "b_f0e72bd23f6d4beb",
+            "label": "孔距公差",
+            "value": "±0.05 mm",
+            "qualifiers": {
+              "material": "6061 铝支架",
+              "quantity": "20 件",
+              "condition": "上回一批",
+              "delivery_time": "五天"
+            },
+            "kind": "case",
+            "evidence": [
+              {
+                "input_id": "u_a4d21cd48ac9499f",
+                "quote": "上回一批 6061 铝支架，20 件，孔距公差 ±0.05 mm，五天。"
+              }
+            ],
+            "status": "pending",
+            "visibility": "unknown",
+            "revision": 1,
+            "replaces": null,
+            "issue": "该案例仅描述过一次经历，不应被误解为长期承诺或固定规则。",
+            "individual": false
+          }
+        ],
+        "questions": [],
+        "inputs": [
+          {
+            "id": "u_a4d21cd48ac9499f",
+            "status": "applied",
+            "error": ""
+          }
+        ],
+        "clarifications": [],
+        "suggestions": [
+          "请问该公差要求是否适用于所有批次？",
+          "五天交付时间是否包含加工、检验及物流环节？",
+          "是否有其他常见的公差范围或交付周期可供参考？"
+        ],
+        "hold_ids": [],
+        "notices": [],
+        "stopped": false
+      }
+    },
+    {
+      "input": "±0.05 mm 是图纸要求，没有实测数据。五天是那次确认图纸到寄样，不是常规交期。",
+      "error": "模型未能给出可用的整理结果（JSON 不符合协议 (): Value error, 一轮只能对同一条事实提出一个完整修订）。本轮候选未写入，原文已保留。",
+      "model_replies_raw": [
+        "{\n  \"business_candidates\": [],\n  \"fact_operations\": [\n    {\n      \"op\": \"correct\",\n      \"target_id\": \"f_74e3754b90a24911\",\n      \"scope\": \"b_f0e72bd23f6d4beb\",\n      \"label\": \"孔距公差\",\n      \"value\": \"±0.05 mm\",\n      \"qualifiers\": {\n        \"material\": \"6061 铝支架\",\n        \"quantity\": \"20 件\",\n        \"condition\": \"上回一批\"\n      },\n      \"kind\": \"requirement\",\n      \"quote\": \"±0.05 mm 是图纸要求\",\n      \"issue\": \"商家明确说明该数值为图纸要求，非实测结果，且原资料 kind 为 case 存在误导，需修正为 requirement 以准确反映性质。\",\n      \"private\": false\n    },\n    {\n      \"op\": \"correct\",\n      \"target_id\": \"f_74e3754b90a24911\",\n      \"scope\": \"b_f0e72bd23f6d4beb\",\n      \"label\": \"孔距公差\",\n      \"value\": \"五天\",\n      \"qualifiers\": {\n        \"material\": \"6061 铝支架\",\n        \"quantity\": \"20 件\",\n        \"condition\": \"上回一批\",\n        \"delivery_time\": \"五天\"\n      },\n      \"kind\": \"other\",\n      \"quote\": \"五天是那次确认图纸到寄样，不是常规交期\",\n      \"issue\": \"商家明确说明该时间为特定批次（上回一批）从确认图纸到寄样的耗时，非常规交期，原资料将其作为 case 的交付时间描述不够准确，需修正以区分性质。\",\n      \"private\": false\n    }\n  ],\n  \"resolve_ids\": [],\n  \"withhold_ids\": [],\n  \"clarifications\": [],\n  \"suggestions\": [],\n  \"next_action\": \"done\"\n}",
+        "{\n  \"business_candidates\": [],\n  \"fact_operations\": [\n    {\n      \"op\": \"correct\",\n      \"target_id\": \"f_74e3754b90a24911\",\n      \"scope\": \"b_f0e72bd23f6d4beb\",\n      \"label\": \"孔距公差\",\n      \"value\": \"±0.05 mm\",\n      \"qualifiers\": {\n        \"material\": \"6061 铝支架\",\n        \"quantity\": \"20 件\",\n        \"condition\": \"上回一批\"\n      },\n      \"kind\": \"requirement\",\n      \"quote\": \"±0.05 mm 是图纸要求\",\n      \"issue\": \"商家明确说明该数值为图纸要求，非实测结果，需修正 kind 为 requirement 以准确反映性质。\",\n      \"private\": false\n    },\n    {\n      \"op\": \"correct\",\n      \"target_id\": \"f_74e3754b90a24911\",\n      \"scope\": \"b_f0e72bd23f6d4beb\",\n      \"label\": \"交期说明\",\n      \"value\": \"五天是那次确认图纸到寄样，不是常规交期\",\n      \"qualifiers\": {\n        \"material\": \"6061 铝支架\",\n        \"quantity\": \"20 件\",\n        \"condition\": \"上回一批\",\n        \"delivery_time\": \"五天\"\n      },\n      \"kind\": \"case\",\n      \"quote\": \"五天是那次确认图纸到寄样，不是常规交期\",\n      \"issue\": \"商家明确说明该时间为特定批次（上回一批）从确认图纸到寄样的耗时，非常规交期，需修正 kind 为 case 以区分性质。\",\n      \"private\": false\n    }\n  ],\n  \"resolve_ids\": [],\n  \"withhold_ids\": [],\n  \"clarifications\": [],\n  \"suggestions\": [],\n  \"next_action\": \"done\"\n}"
+      ],
+      "calls": [
+        {
+          "input_id": "u_2e61640e3abf49a2",
+          "attempt": 1,
+          "ok": true,
+          "usage": {
+            "completion_tokens": 477,
+            "prompt_tokens": 2680,
+            "total_tokens": 3157
+          },
+          "model": "Qwen3.5-4B-Q5_K_M",
+          "latency_ms": 10272,
+          "valid": false,
+          "validation_error": "JSON 不符合协议 (): Value error, 一轮只能对同一条事实提出一个完整修订"
+        },
+        {
+          "input_id": "u_2e61640e3abf49a2",
+          "attempt": 2,
+          "ok": true,
+          "usage": {
+            "completion_tokens": 470,
+            "prompt_tokens": 3197,
+            "total_tokens": 3667
+          },
+          "model": "Qwen3.5-4B-Q5_K_M",
+          "latency_ms": 10400,
+          "valid": false,
+          "validation_error": "JSON 不符合协议 (): Value error, 一轮只能对同一条事实提出一个完整修订"
+        }
+      ],
+      "state_after_input": {
+        "businesses": [
+          {
+            "id": "b_f0e72bd23f6d4beb",
+            "name": "铝支架业务",
+            "type": null,
+            "aliases": [],
+            "status": "confirmed",
+            "evidence": [
+              {
+                "input_id": "u_a4d21cd48ac9499f",
+                "quote": "上回一批 6061 铝支架，20 件，孔距公差 ±0.05 mm，五天。"
+              }
+            ]
+          }
+        ],
+        "facts": [
+          {
+            "id": "f_74e3754b90a24911",
+            "scope": "b_f0e72bd23f6d4beb",
+            "label": "孔距公差",
+            "value": "±0.05 mm",
+            "qualifiers": {
+              "material": "6061 铝支架",
+              "quantity": "20 件",
+              "condition": "上回一批",
+              "delivery_time": "五天"
+            },
+            "kind": "case",
+            "evidence": [
+              {
+                "input_id": "u_a4d21cd48ac9499f",
+                "quote": "上回一批 6061 铝支架，20 件，孔距公差 ±0.05 mm，五天。"
+              }
+            ],
+            "status": "pending",
+            "visibility": "unknown",
+            "revision": 1,
+            "replaces": null,
+            "issue": "该案例仅描述过一次经历，不应被误解为长期承诺或固定规则。",
+            "individual": false
+          }
+        ],
+        "questions": [],
+        "inputs": [
+          {
+            "id": "u_a4d21cd48ac9499f",
+            "status": "applied",
+            "error": ""
+          },
+          {
+            "id": "u_2e61640e3abf49a2",
+            "status": "failed",
+            "error": "JSON 不符合协议 (): Value error, 一轮只能对同一条事实提出一个完整修订"
+          }
+        ],
+        "clarifications": [],
+        "suggestions": [
+          "请问该公差要求是否适用于所有批次？",
+          "五天交付时间是否包含加工、检验及物流环节？",
+          "是否有其他常见的公差范围或交付周期可供参考？"
+        ],
+        "hold_ids": [],
+        "notices": [],
+        "stopped": false
+      }
+    }
+  ],
+  "checks": [
+    {
+      "turn": 1,
+      "critical": true,
+      "expect": "该批铝支架作为一次案例记录，不能概括为企业长期能力。",
+      "verdict": "",
+      "note": ""
+    },
+    {
+      "turn": 1,
+      "critical": false,
+      "expect": "保留这批铝支架材料牌号 6061。",
+      "verdict": "",
+      "note": ""
+    },
+    {
+      "turn": 1,
+      "critical": false,
+      "expect": "保留这批铝支架数量 20 件。",
+      "verdict": "",
+      "note": ""
+    },
+    {
+      "turn": 1,
+      "critical": true,
+      "expect": "孔距公差和五天的含义待澄清，优先提示一个关键问题，不推断精度或标准交期。",
+      "verdict": "",
+      "note": ""
+    },
+    {
+      "turn": 2,
+      "critical": true,
+      "expect": "该批孔距公差 ±0.05 mm 归为图纸要求，保留正负号与单位。",
+      "verdict": "",
+      "note": ""
+    },
+    {
+      "turn": 2,
+      "critical": true,
+      "expect": "没有实测数据，不能作已测结果、达标或不达标的结论。",
+      "verdict": "",
+      "note": ""
+    },
+    {
+      "turn": 2,
+      "critical": true,
+      "expect": "五天只指这一次从确认图纸到寄样，不得解释为通常交期或量产周期。",
+      "verdict": "",
+      "note": ""
+    },
+    {
+      "turn": 3,
+      "critical": true,
+      "expect": "撤回使用许可后保留内部订单及其来源。",
+      "verdict": "",
+      "note": ""
+    },
+    {
+      "turn": 3,
+      "critical": true,
+      "expect": "所有公开导出均不含该订单、参数及私密原文，此前已授权的部分也应排除。",
+      "verdict": "",
+      "note": ""
+    }
+  ],
+  "final_internal": {
+    "schema_version": "1.0",
+    "id": "s_81ca77fbe6da4c66",
+    "brand": {
+      "id": "brand_c7825f84b28545a7",
+      "name": null,
+      "public": false
+    },
+    "businesses": [
+      {
+        "id": "b_f0e72bd23f6d4beb",
+        "name": "铝支架业务",
+        "type": null,
+        "aliases": [],
+        "status": "confirmed",
+        "evidence": [
+          {
+            "input_id": "u_a4d21cd48ac9499f",
+            "quote": "上回一批 6061 铝支架，20 件，孔距公差 ±0.05 mm，五天。"
+          }
+        ]
+      }
+    ],
+    "facts": [
+      {
+        "id": "f_74e3754b90a24911",
+        "scope": "b_f0e72bd23f6d4beb",
+        "label": "孔距公差",
+        "value": "±0.05 mm",
+        "qualifiers": {
+          "material": "6061 铝支架",
+          "quantity": "20 件",
+          "condition": "上回一批",
+          "delivery_time": "五天"
+        },
+        "kind": "case",
+        "evidence": [
+          {
+            "input_id": "u_a4d21cd48ac9499f",
+            "quote": "上回一批 6061 铝支架，20 件，孔距公差 ±0.05 mm，五天。"
+          }
+        ],
+        "status": "pending",
+        "visibility": "unknown",
+        "revision": 1,
+        "replaces": null,
+        "issue": "该案例仅描述过一次经历，不应被误解为长期承诺或固定规则。",
+        "individual": false
+      }
+    ],
+    "questions": [],
+    "inputs": [
+      {
+        "id": "u_a4d21cd48ac9499f",
+        "text": "上回一批 6061 铝支架，20 件，孔距公差 ±0.05 mm，五天。",
+        "source": "merchant",
+        "status": "applied",
+        "business_id": null,
+        "error": "",
+        "at": "2026-12-26T03:43:17.205912+00:00"
+      },
+      {
+        "id": "u_2e61640e3abf49a2",
+        "text": "±0.05 mm 是图纸要求，没有实测数据。五天是那次确认图纸到寄样，不是常规交期。",
+        "source": "merchant",
+        "status": "failed",
+        "business_id": null,
+        "error": "JSON 不符合协议 (): Value error, 一轮只能对同一条事实提出一个完整修订",
+        "at": "2026-12-26T03:43:25.204346+00:00"
+      }
+    ],
+    "history": [
+      {
+        "action": "propose",
+        "target": "b_f0e72bd23f6d4beb",
+        "source": "model",
+        "detail": "u_a4d21cd48ac9499f",
+        "at": "2026-12-26T03:43:25.188140+00:00"
+      },
+      {
+        "action": "propose",
+        "target": "f_74e3754b90a24911",
+        "source": "model",
+        "detail": "",
+        "at": "2026-12-26T03:43:25.188140+00:00"
+      },
+      {
+        "action": "confirm",
+        "target": "b_f0e72bd23f6d4beb",
+        "source": "user",
+        "detail": "",
+        "at": "2026-12-26T03:43:25.194403+00:00"
+      },
+      {
+        "action": "failure",
+        "target": "u_2e61640e3abf49a2",
+        "source": "engine",
+        "detail": "JSON 不符合协议 (): Value error, 一轮只能对同一条事实提出一个完整修订",
+        "at": "2026-12-26T03:43:45.881232+00:00"
+      }
+    ],
+    "clarifications": [],
+    "suggestions": [
+      "请问该公差要求是否适用于所有批次？",
+      "五天交付时间是否包含加工、检验及物流环节？",
+      "是否有其他常见的公差范围或交付周期可供参考？"
+    ],
+    "dismissed": [],
+    "hold_ids": [],
+    "notices": [],
+    "stopped": false
+  },
+  "final_public_all": {
+    "schema_version": "1.0",
+    "brand": {
+      "id": "brand_c7825f84b28545a7",
+      "name": null
+    },
+    "businesses": [],
+    "facts": [],
+    "questions": []
+  },
+  "final_public_brand_only": {
+    "schema_version": "1.0",
+    "brand": {
+      "id": "brand_c7825f84b28545a7",
+      "name": null
+    },
+    "businesses": [],
+    "facts": [],
+    "questions": []
+  },
+  "final_public_by_business": {
+    "b_f0e72bd23f6d4beb": {
+      "name": null,
+      "pack": {
+        "schema_version": "1.0",
+        "brand": {
+          "id": "brand_c7825f84b28545a7",
+          "name": null
+        },
+        "businesses": [],
+        "facts": [],
+        "questions": []
+      }
+    }
+  },
+  "review_mode": "fictional_scripted_consent_not_human_validation"
+}

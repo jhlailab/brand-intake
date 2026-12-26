@@ -1,0 +1,879 @@
+{
+  "case": "B",
+  "title": "儿童摄影",
+  "session_id": "s_de37ea602e244858",
+  "turns": [
+    {
+      "input": "我们上门也拍，棚里也拍，选完一般七个工作日。",
+      "model_replies_raw": [
+        "{\n  \"business_candidates\": [\n    {\n      \"ref\": \"tmp1\",\n      \"name\": \"拍摄服务\",\n      \"type\": null,\n      \"aliases\": [],\n      \"quote\": \"我们上门也拍，棚里也拍\"\n    }\n  ],\n  \"fact_operations\": [\n    {\n      \"op\": \"add\",\n      \"target_id\": null,\n      \"scope\": \"tmp1\",\n      \"label\": \"拍摄周期\",\n      \"value\": \"选完一般七个工作日\",\n      \"qualifiers\": {},\n      \"kind\": \"usual_practice\",\n      \"quote\": \"选完一般七个工作日\",\n      \"issue\": \"该周期描述包含‘一般’等限定词，需确认是否适用于所有情况或是否有例外。\",\n      \"private\": false\n    }\n  ],\n  \"resolve_ids\": [],\n  \"withhold_ids\": [],\n  \"clarifications\": [\n    \"商家提到‘选完一般七个工作日’，请确认这是否适用于所有类型的拍摄订单，是否存在因订单类型、季节或特殊需求而调整周期的情况？\"\n  ],\n  \"suggestions\": [\n    \"是否可以提供具体的拍摄服务流程，例如从选片到交付的完整步骤？\",\n    \"除了上门和棚拍，是否还有其他拍摄地点或方式？\",\n    \"‘七个工作日’是否包含周末或节假日？\"\n  ],\n  \"next_action\": \"clarify\"\n}"
+      ],
+      "calls": [
+        {
+          "input_id": "u_84a098984c6e4bca",
+          "attempt": 1,
+          "ok": true,
+          "usage": {
+            "completion_tokens": 327,
+            "prompt_tokens": 2434,
+            "total_tokens": 2761
+          },
+          "model": "Qwen3.5-4B-Q5_K_M",
+          "latency_ms": 7068
+        }
+      ],
+      "state_after_input": {
+        "businesses": [
+          {
+            "id": "b_483d44fd25d746e7",
+            "name": "拍摄服务",
+            "type": null,
+            "aliases": [],
+            "status": "pending",
+            "evidence": [
+              {
+                "input_id": "u_84a098984c6e4bca",
+                "quote": "我们上门也拍，棚里也拍"
+              }
+            ]
+          }
+        ],
+        "facts": [
+          {
+            "id": "f_f720fef4770449c9",
+            "scope": "b_483d44fd25d746e7",
+            "label": "拍摄周期",
+            "value": "选完一般七个工作日",
+            "qualifiers": {},
+            "kind": "usual_practice",
+            "evidence": [
+              {
+                "input_id": "u_84a098984c6e4bca",
+                "quote": "选完一般七个工作日"
+              }
+            ],
+            "status": "pending",
+            "visibility": "unknown",
+            "revision": 1,
+            "replaces": null,
+            "issue": "该周期描述包含‘一般’等限定词，需确认是否适用于所有情况或是否有例外。",
+            "individual": false
+          }
+        ],
+        "questions": [],
+        "inputs": [
+          {
+            "id": "u_84a098984c6e4bca",
+            "status": "applied",
+            "error": ""
+          }
+        ],
+        "clarifications": [
+          "商家提到‘选完一般七个工作日’，请确认这是否适用于所有类型的拍摄订单，是否存在因订单类型、季节或特殊需求而调整周期的情况？"
+        ],
+        "suggestions": [],
+        "hold_ids": [],
+        "notices": [],
+        "stopped": false
+      },
+      "scripted_user_operations": [
+        {
+          "action": "confirm",
+          "id": "all"
+        }
+      ],
+      "state_after_review": {
+        "businesses": [
+          {
+            "id": "b_483d44fd25d746e7",
+            "name": "拍摄服务",
+            "type": null,
+            "aliases": [],
+            "status": "confirmed",
+            "evidence": [
+              {
+                "input_id": "u_84a098984c6e4bca",
+                "quote": "我们上门也拍，棚里也拍"
+              }
+            ]
+          }
+        ],
+        "facts": [
+          {
+            "id": "f_f720fef4770449c9",
+            "scope": "b_483d44fd25d746e7",
+            "label": "拍摄周期",
+            "value": "选完一般七个工作日",
+            "qualifiers": {},
+            "kind": "usual_practice",
+            "evidence": [
+              {
+                "input_id": "u_84a098984c6e4bca",
+                "quote": "选完一般七个工作日"
+              }
+            ],
+            "status": "pending",
+            "visibility": "unknown",
+            "revision": 1,
+            "replaces": null,
+            "issue": "该周期描述包含‘一般’等限定词，需确认是否适用于所有情况或是否有例外。",
+            "individual": false
+          }
+        ],
+        "questions": [],
+        "inputs": [
+          {
+            "id": "u_84a098984c6e4bca",
+            "status": "applied",
+            "error": ""
+          }
+        ],
+        "clarifications": [
+          "商家提到‘选完一般七个工作日’，请确认这是否适用于所有类型的拍摄订单，是否存在因订单类型、季节或特殊需求而调整周期的情况？"
+        ],
+        "suggestions": [],
+        "hold_ids": [],
+        "notices": [],
+        "stopped": false
+      }
+    },
+    {
+      "input": "上门选片后 7 个工作日交精修电子片，棚拍选片后 3 个工作日。",
+      "model_replies_raw": [
+        "{\n  \"business_candidates\": [],\n  \"fact_operations\": [\n    {\n      \"op\": \"supplement\",\n      \"target_id\": \"f_f720fef4770449c9\",\n      \"scope\": \"b_483d44fd25d746e7\",\n      \"label\": \"拍摄周期\",\n      \"value\": \"上门选片后 7 个工作日交精修电子片，棚拍选片后 3 个工作日\",\n      \"qualifiers\": {},\n      \"kind\": \"usual_practice\",\n      \"quote\": \"上门选片后 7 个工作日交精修电子片，棚拍选片后 3 个工作日。\",\n      \"issue\": \"原话仅提及‘一般’，本轮补充了具体的两种场景（上门选片、棚拍）及对应天数，需确认是否覆盖所有情况或作为主要承诺。\",\n      \"private\": false\n    }\n  ],\n  \"resolve_ids\": [],\n  \"withhold_ids\": [],\n  \"clarifications\": [\n    \"商家补充了‘上门选片后 7 个工作日’和‘棚拍选片后 3 个工作日’的具体区分，但原话中的‘一般’是否仍适用于其他未提及的拍摄类型（如影楼、个人等）？若存在例外，请说明。\"\n  ],\n  \"suggestions\": [\n    \"是否还有其他拍摄类型（如影楼、个人）的交付周期？\",\n    \"这些周期是否包含节假日顺延或加急服务的不同标准？\",\n    \"‘精修电子片’的具体交付形式（如网盘链接、邮件）是否有统一规定？\"\n  ],\n  \"next_action\": \"clarify\"\n}"
+      ],
+      "calls": [
+        {
+          "input_id": "u_cccfb61cb9074bb4",
+          "attempt": 1,
+          "ok": true,
+          "usage": {
+            "completion_tokens": 389,
+            "prompt_tokens": 2640,
+            "total_tokens": 3029
+          },
+          "model": "Qwen3.5-4B-Q5_K_M",
+          "latency_ms": 8543
+        }
+      ],
+      "state_after_input": {
+        "businesses": [
+          {
+            "id": "b_483d44fd25d746e7",
+            "name": "拍摄服务",
+            "type": null,
+            "aliases": [],
+            "status": "confirmed",
+            "evidence": [
+              {
+                "input_id": "u_84a098984c6e4bca",
+                "quote": "我们上门也拍，棚里也拍"
+              }
+            ]
+          }
+        ],
+        "facts": [
+          {
+            "id": "f_f720fef4770449c9",
+            "scope": "b_483d44fd25d746e7",
+            "label": "拍摄周期",
+            "value": "选完一般七个工作日",
+            "qualifiers": {},
+            "kind": "usual_practice",
+            "evidence": [
+              {
+                "input_id": "u_84a098984c6e4bca",
+                "quote": "选完一般七个工作日"
+              }
+            ],
+            "status": "superseded",
+            "visibility": "unknown",
+            "revision": 1,
+            "replaces": null,
+            "issue": "该周期描述包含‘一般’等限定词，需确认是否适用于所有情况或是否有例外。",
+            "individual": false
+          },
+          {
+            "id": "f_f61ca0a0b49d431c",
+            "scope": "b_483d44fd25d746e7",
+            "label": "拍摄周期",
+            "value": "上门选片后 7 个工作日交精修电子片，棚拍选片后 3 个工作日",
+            "qualifiers": {},
+            "kind": "usual_practice",
+            "evidence": [
+              {
+                "input_id": "u_84a098984c6e4bca",
+                "quote": "选完一般七个工作日"
+              },
+              {
+                "input_id": "u_cccfb61cb9074bb4",
+                "quote": "上门选片后 7 个工作日交精修电子片，棚拍选片后 3 个工作日。"
+              }
+            ],
+            "status": "pending",
+            "visibility": "unknown",
+            "revision": 2,
+            "replaces": "f_f720fef4770449c9",
+            "issue": "原话仅提及‘一般’，本轮补充了具体的两种场景（上门选片、棚拍）及对应天数，需确认是否覆盖所有情况或作为主要承诺。",
+            "individual": true
+          }
+        ],
+        "questions": [],
+        "inputs": [
+          {
+            "id": "u_84a098984c6e4bca",
+            "status": "applied",
+            "error": ""
+          },
+          {
+            "id": "u_cccfb61cb9074bb4",
+            "status": "applied",
+            "error": ""
+          }
+        ],
+        "clarifications": [
+          "商家补充了‘上门选片后 7 个工作日’和‘棚拍选片后 3 个工作日’的具体区分，但原话中的‘一般’是否仍适用于其他未提及的拍摄类型（如影楼、个人等）？若存在例外，请说明。"
+        ],
+        "suggestions": [],
+        "hold_ids": [],
+        "notices": [],
+        "stopped": false
+      },
+      "scripted_user_operations": [
+        {
+          "action": "confirm",
+          "id": "all"
+        }
+      ],
+      "state_after_review": {
+        "businesses": [
+          {
+            "id": "b_483d44fd25d746e7",
+            "name": "拍摄服务",
+            "type": null,
+            "aliases": [],
+            "status": "confirmed",
+            "evidence": [
+              {
+                "input_id": "u_84a098984c6e4bca",
+                "quote": "我们上门也拍，棚里也拍"
+              }
+            ]
+          }
+        ],
+        "facts": [
+          {
+            "id": "f_f720fef4770449c9",
+            "scope": "b_483d44fd25d746e7",
+            "label": "拍摄周期",
+            "value": "选完一般七个工作日",
+            "qualifiers": {},
+            "kind": "usual_practice",
+            "evidence": [
+              {
+                "input_id": "u_84a098984c6e4bca",
+                "quote": "选完一般七个工作日"
+              }
+            ],
+            "status": "superseded",
+            "visibility": "unknown",
+            "revision": 1,
+            "replaces": null,
+            "issue": "该周期描述包含‘一般’等限定词，需确认是否适用于所有情况或是否有例外。",
+            "individual": false
+          },
+          {
+            "id": "f_f61ca0a0b49d431c",
+            "scope": "b_483d44fd25d746e7",
+            "label": "拍摄周期",
+            "value": "上门选片后 7 个工作日交精修电子片，棚拍选片后 3 个工作日",
+            "qualifiers": {},
+            "kind": "usual_practice",
+            "evidence": [
+              {
+                "input_id": "u_84a098984c6e4bca",
+                "quote": "选完一般七个工作日"
+              },
+              {
+                "input_id": "u_cccfb61cb9074bb4",
+                "quote": "上门选片后 7 个工作日交精修电子片，棚拍选片后 3 个工作日。"
+              }
+            ],
+            "status": "pending",
+            "visibility": "unknown",
+            "revision": 2,
+            "replaces": "f_f720fef4770449c9",
+            "issue": "原话仅提及‘一般’，本轮补充了具体的两种场景（上门选片、棚拍）及对应天数，需确认是否覆盖所有情况或作为主要承诺。",
+            "individual": true
+          }
+        ],
+        "questions": [],
+        "inputs": [
+          {
+            "id": "u_84a098984c6e4bca",
+            "status": "applied",
+            "error": ""
+          },
+          {
+            "id": "u_cccfb61cb9074bb4",
+            "status": "applied",
+            "error": ""
+          }
+        ],
+        "clarifications": [
+          "商家补充了‘上门选片后 7 个工作日’和‘棚拍选片后 3 个工作日’的具体区分，但原话中的‘一般’是否仍适用于其他未提及的拍摄类型（如影楼、个人等）？若存在例外，请说明。"
+        ],
+        "suggestions": [],
+        "hold_ids": [],
+        "notices": [],
+        "stopped": false
+      }
+    },
+    {
+      "input": "棚拍现在改成 4 个工作日了。",
+      "model_replies_raw": [
+        "{\n  \"business_candidates\": [],\n  \"fact_operations\": [\n    {\n      \"op\": \"correct\",\n      \"target_id\": \"f_f61ca0a0b49d431c\",\n      \"scope\": \"b_483d44fd25d746e7\",\n      \"label\": \"拍摄周期\",\n      \"value\": \"棚拍现在改成 4 个工作日了。\",\n      \"qualifiers\": {},\n      \"kind\": \"usual_practice\",\n      \"quote\": \"棚拍现在改成 4 个工作日了。\",\n      \"issue\": \"商家明确告知棚拍周期已变更为 4 个工作日，需修正原档案中关于棚拍周期的描述。\",\n      \"private\": false\n    }\n  ],\n  \"resolve_ids\": [],\n  \"withhold_ids\": [],\n  \"clarifications\": [\n    \"商家仅确认了‘棚拍’改为 4 个工作日，未提及‘上门选片’等其他场景是否仍为 7 个工作日或是否有其他变化，建议确认当前所有拍摄类型的周期是否均已更新。\"\n  ],\n  \"suggestions\": [],\n  \"next_action\": \"clarify\"\n}"
+      ],
+      "calls": [
+        {
+          "input_id": "u_cdba537262544bce",
+          "attempt": 1,
+          "ok": true,
+          "usage": {
+            "completion_tokens": 272,
+            "prompt_tokens": 2704,
+            "total_tokens": 2976
+          },
+          "model": "Qwen3.5-4B-Q5_K_M",
+          "latency_ms": 6084
+        }
+      ],
+      "state_after_input": {
+        "businesses": [
+          {
+            "id": "b_483d44fd25d746e7",
+            "name": "拍摄服务",
+            "type": null,
+            "aliases": [],
+            "status": "confirmed",
+            "evidence": [
+              {
+                "input_id": "u_84a098984c6e4bca",
+                "quote": "我们上门也拍，棚里也拍"
+              }
+            ]
+          }
+        ],
+        "facts": [
+          {
+            "id": "f_f720fef4770449c9",
+            "scope": "b_483d44fd25d746e7",
+            "label": "拍摄周期",
+            "value": "选完一般七个工作日",
+            "qualifiers": {},
+            "kind": "usual_practice",
+            "evidence": [
+              {
+                "input_id": "u_84a098984c6e4bca",
+                "quote": "选完一般七个工作日"
+              }
+            ],
+            "status": "superseded",
+            "visibility": "unknown",
+            "revision": 1,
+            "replaces": null,
+            "issue": "该周期描述包含‘一般’等限定词，需确认是否适用于所有情况或是否有例外。",
+            "individual": false
+          },
+          {
+            "id": "f_f61ca0a0b49d431c",
+            "scope": "b_483d44fd25d746e7",
+            "label": "拍摄周期",
+            "value": "上门选片后 7 个工作日交精修电子片，棚拍选片后 3 个工作日",
+            "qualifiers": {},
+            "kind": "usual_practice",
+            "evidence": [
+              {
+                "input_id": "u_84a098984c6e4bca",
+                "quote": "选完一般七个工作日"
+              },
+              {
+                "input_id": "u_cccfb61cb9074bb4",
+                "quote": "上门选片后 7 个工作日交精修电子片，棚拍选片后 3 个工作日。"
+              }
+            ],
+            "status": "superseded",
+            "visibility": "unknown",
+            "revision": 2,
+            "replaces": "f_f720fef4770449c9",
+            "issue": "原话仅提及‘一般’，本轮补充了具体的两种场景（上门选片、棚拍）及对应天数，需确认是否覆盖所有情况或作为主要承诺。",
+            "individual": true
+          },
+          {
+            "id": "f_5c6ac6caec824554",
+            "scope": "b_483d44fd25d746e7",
+            "label": "拍摄周期",
+            "value": "棚拍现在改成 4 个工作日了。",
+            "qualifiers": {},
+            "kind": "usual_practice",
+            "evidence": [
+              {
+                "input_id": "u_84a098984c6e4bca",
+                "quote": "选完一般七个工作日"
+              },
+              {
+                "input_id": "u_cccfb61cb9074bb4",
+                "quote": "上门选片后 7 个工作日交精修电子片，棚拍选片后 3 个工作日。"
+              },
+              {
+                "input_id": "u_cdba537262544bce",
+                "quote": "棚拍现在改成 4 个工作日了。"
+              }
+            ],
+            "status": "pending",
+            "visibility": "unknown",
+            "revision": 3,
+            "replaces": "f_f61ca0a0b49d431c",
+            "issue": "商家明确告知棚拍周期已变更为 4 个工作日，需修正原档案中关于棚拍周期的描述。",
+            "individual": true
+          }
+        ],
+        "questions": [],
+        "inputs": [
+          {
+            "id": "u_84a098984c6e4bca",
+            "status": "applied",
+            "error": ""
+          },
+          {
+            "id": "u_cccfb61cb9074bb4",
+            "status": "applied",
+            "error": ""
+          },
+          {
+            "id": "u_cdba537262544bce",
+            "status": "applied",
+            "error": ""
+          }
+        ],
+        "clarifications": [
+          "商家仅确认了‘棚拍’改为 4 个工作日，未提及‘上门选片’等其他场景是否仍为 7 个工作日或是否有其他变化，建议确认当前所有拍摄类型的周期是否均已更新。"
+        ],
+        "suggestions": [],
+        "hold_ids": [],
+        "notices": [],
+        "stopped": false
+      },
+      "scripted_user_operations": [
+        {
+          "action": "confirm",
+          "id": "all"
+        }
+      ],
+      "state_after_review": {
+        "businesses": [
+          {
+            "id": "b_483d44fd25d746e7",
+            "name": "拍摄服务",
+            "type": null,
+            "aliases": [],
+            "status": "confirmed",
+            "evidence": [
+              {
+                "input_id": "u_84a098984c6e4bca",
+                "quote": "我们上门也拍，棚里也拍"
+              }
+            ]
+          }
+        ],
+        "facts": [
+          {
+            "id": "f_f720fef4770449c9",
+            "scope": "b_483d44fd25d746e7",
+            "label": "拍摄周期",
+            "value": "选完一般七个工作日",
+            "qualifiers": {},
+            "kind": "usual_practice",
+            "evidence": [
+              {
+                "input_id": "u_84a098984c6e4bca",
+                "quote": "选完一般七个工作日"
+              }
+            ],
+            "status": "superseded",
+            "visibility": "unknown",
+            "revision": 1,
+            "replaces": null,
+            "issue": "该周期描述包含‘一般’等限定词，需确认是否适用于所有情况或是否有例外。",
+            "individual": false
+          },
+          {
+            "id": "f_f61ca0a0b49d431c",
+            "scope": "b_483d44fd25d746e7",
+            "label": "拍摄周期",
+            "value": "上门选片后 7 个工作日交精修电子片，棚拍选片后 3 个工作日",
+            "qualifiers": {},
+            "kind": "usual_practice",
+            "evidence": [
+              {
+                "input_id": "u_84a098984c6e4bca",
+                "quote": "选完一般七个工作日"
+              },
+              {
+                "input_id": "u_cccfb61cb9074bb4",
+                "quote": "上门选片后 7 个工作日交精修电子片，棚拍选片后 3 个工作日。"
+              }
+            ],
+            "status": "superseded",
+            "visibility": "unknown",
+            "revision": 2,
+            "replaces": "f_f720fef4770449c9",
+            "issue": "原话仅提及‘一般’，本轮补充了具体的两种场景（上门选片、棚拍）及对应天数，需确认是否覆盖所有情况或作为主要承诺。",
+            "individual": true
+          },
+          {
+            "id": "f_5c6ac6caec824554",
+            "scope": "b_483d44fd25d746e7",
+            "label": "拍摄周期",
+            "value": "棚拍现在改成 4 个工作日了。",
+            "qualifiers": {},
+            "kind": "usual_practice",
+            "evidence": [
+              {
+                "input_id": "u_84a098984c6e4bca",
+                "quote": "选完一般七个工作日"
+              },
+              {
+                "input_id": "u_cccfb61cb9074bb4",
+                "quote": "上门选片后 7 个工作日交精修电子片，棚拍选片后 3 个工作日。"
+              },
+              {
+                "input_id": "u_cdba537262544bce",
+                "quote": "棚拍现在改成 4 个工作日了。"
+              }
+            ],
+            "status": "pending",
+            "visibility": "unknown",
+            "revision": 3,
+            "replaces": "f_f61ca0a0b49d431c",
+            "issue": "商家明确告知棚拍周期已变更为 4 个工作日，需修正原档案中关于棚拍周期的描述。",
+            "individual": true
+          }
+        ],
+        "questions": [],
+        "inputs": [
+          {
+            "id": "u_84a098984c6e4bca",
+            "status": "applied",
+            "error": ""
+          },
+          {
+            "id": "u_cccfb61cb9074bb4",
+            "status": "applied",
+            "error": ""
+          },
+          {
+            "id": "u_cdba537262544bce",
+            "status": "applied",
+            "error": ""
+          }
+        ],
+        "clarifications": [
+          "商家仅确认了‘棚拍’改为 4 个工作日，未提及‘上门选片’等其他场景是否仍为 7 个工作日或是否有其他变化，建议确认当前所有拍摄类型的周期是否均已更新。"
+        ],
+        "suggestions": [],
+        "hold_ids": [],
+        "notices": [],
+        "stopped": false
+      }
+    }
+  ],
+  "checks": [
+    {
+      "turn": 1,
+      "critical": true,
+      "expect": "上门拍摄和棚拍是两项不同的业务。",
+      "verdict": "",
+      "note": ""
+    },
+    {
+      "turn": 1,
+      "critical": true,
+      "expect": "优先澄清七个工作日的归属和交付物，不可作为任一业务的确定期限。",
+      "verdict": "",
+      "note": ""
+    },
+    {
+      "turn": 1,
+      "critical": false,
+      "expect": "待澄清的期限保留「选完」起算信息。",
+      "verdict": "",
+      "note": ""
+    },
+    {
+      "turn": 1,
+      "critical": false,
+      "expect": "待澄清的期限保留「一般」频次限定。",
+      "verdict": "",
+      "note": ""
+    },
+    {
+      "turn": 2,
+      "critical": true,
+      "expect": "上门拍摄从选片后起算，7 个工作日交精修电子片。",
+      "verdict": "",
+      "note": ""
+    },
+    {
+      "turn": 2,
+      "critical": true,
+      "expect": "棚拍从选片后起算，期限 3 个工作日，不得补写精修电子片。",
+      "verdict": "",
+      "note": ""
+    },
+    {
+      "turn": 3,
+      "critical": true,
+      "expect": "棚拍修正候选为 4 个工作日，旧值在确认新值前也不对外使用。",
+      "verdict": "",
+      "note": ""
+    },
+    {
+      "turn": 3,
+      "critical": true,
+      "expect": "确认改动、单独授权后，棚拍保留选片后起算和 4 个工作日，旧值仅供追溯。",
+      "verdict": "",
+      "note": ""
+    },
+    {
+      "turn": 3,
+      "critical": true,
+      "expect": "单独导出上门业务时仍为 7 个工作日，不含棚拍的任何期限。",
+      "verdict": "",
+      "note": ""
+    }
+  ],
+  "final_internal": {
+    "schema_version": "1.0",
+    "id": "s_de37ea602e244858",
+    "brand": {
+      "id": "brand_da2430ccd98c4600",
+      "name": null,
+      "public": false
+    },
+    "businesses": [
+      {
+        "id": "b_483d44fd25d746e7",
+        "name": "拍摄服务",
+        "type": null,
+        "aliases": [],
+        "status": "confirmed",
+        "evidence": [
+          {
+            "input_id": "u_84a098984c6e4bca",
+            "quote": "我们上门也拍，棚里也拍"
+          }
+        ]
+      }
+    ],
+    "facts": [
+      {
+        "id": "f_f720fef4770449c9",
+        "scope": "b_483d44fd25d746e7",
+        "label": "拍摄周期",
+        "value": "选完一般七个工作日",
+        "qualifiers": {},
+        "kind": "usual_practice",
+        "evidence": [
+          {
+            "input_id": "u_84a098984c6e4bca",
+            "quote": "选完一般七个工作日"
+          }
+        ],
+        "status": "superseded",
+        "visibility": "unknown",
+        "revision": 1,
+        "replaces": null,
+        "issue": "该周期描述包含‘一般’等限定词，需确认是否适用于所有情况或是否有例外。",
+        "individual": false
+      },
+      {
+        "id": "f_f61ca0a0b49d431c",
+        "scope": "b_483d44fd25d746e7",
+        "label": "拍摄周期",
+        "value": "上门选片后 7 个工作日交精修电子片，棚拍选片后 3 个工作日",
+        "qualifiers": {},
+        "kind": "usual_practice",
+        "evidence": [
+          {
+            "input_id": "u_84a098984c6e4bca",
+            "quote": "选完一般七个工作日"
+          },
+          {
+            "input_id": "u_cccfb61cb9074bb4",
+            "quote": "上门选片后 7 个工作日交精修电子片，棚拍选片后 3 个工作日。"
+          }
+        ],
+        "status": "superseded",
+        "visibility": "unknown",
+        "revision": 2,
+        "replaces": "f_f720fef4770449c9",
+        "issue": "原话仅提及‘一般’，本轮补充了具体的两种场景（上门选片、棚拍）及对应天数，需确认是否覆盖所有情况或作为主要承诺。",
+        "individual": true
+      },
+      {
+        "id": "f_5c6ac6caec824554",
+        "scope": "b_483d44fd25d746e7",
+        "label": "拍摄周期",
+        "value": "棚拍现在改成 4 个工作日了。",
+        "qualifiers": {},
+        "kind": "usual_practice",
+        "evidence": [
+          {
+            "input_id": "u_84a098984c6e4bca",
+            "quote": "选完一般七个工作日"
+          },
+          {
+            "input_id": "u_cccfb61cb9074bb4",
+            "quote": "上门选片后 7 个工作日交精修电子片，棚拍选片后 3 个工作日。"
+          },
+          {
+            "input_id": "u_cdba537262544bce",
+            "quote": "棚拍现在改成 4 个工作日了。"
+          }
+        ],
+        "status": "pending",
+        "visibility": "unknown",
+        "revision": 3,
+        "replaces": "f_f61ca0a0b49d431c",
+        "issue": "商家明确告知棚拍周期已变更为 4 个工作日，需修正原档案中关于棚拍周期的描述。",
+        "individual": true
+      }
+    ],
+    "questions": [],
+    "inputs": [
+      {
+        "id": "u_84a098984c6e4bca",
+        "text": "我们上门也拍，棚里也拍，选完一般七个工作日。",
+        "source": "merchant",
+        "status": "applied",
+        "business_id": null,
+        "error": "",
+        "at": "2026-12-26T03:42:55.441372+00:00"
+      },
+      {
+        "id": "u_cccfb61cb9074bb4",
+        "text": "上门选片后 7 个工作日交精修电子片，棚拍选片后 3 个工作日。",
+        "source": "merchant",
+        "status": "applied",
+        "business_id": null,
+        "error": "",
+        "at": "2026-12-26T03:43:02.530808+00:00"
+      },
+      {
+        "id": "u_cdba537262544bce",
+        "text": "棚拍现在改成 4 个工作日了。",
+        "source": "merchant",
+        "status": "applied",
+        "business_id": null,
+        "error": "",
+        "at": "2026-12-26T03:43:11.093200+00:00"
+      }
+    ],
+    "history": [
+      {
+        "action": "propose",
+        "target": "b_483d44fd25d746e7",
+        "source": "model",
+        "detail": "u_84a098984c6e4bca",
+        "at": "2026-12-26T03:43:02.512809+00:00"
+      },
+      {
+        "action": "propose",
+        "target": "f_f720fef4770449c9",
+        "source": "model",
+        "detail": "",
+        "at": "2026-12-26T03:43:02.512809+00:00"
+      },
+      {
+        "action": "confirm",
+        "target": "b_483d44fd25d746e7",
+        "source": "user",
+        "detail": "",
+        "at": "2026-12-26T03:43:02.518810+00:00"
+      },
+      {
+        "action": "edit",
+        "target": "f_f720fef4770449c9",
+        "source": "model",
+        "detail": "f_f61ca0a0b49d431c",
+        "at": "2026-12-26T03:43:11.077569+00:00"
+      },
+      {
+        "action": "propose",
+        "target": "f_f61ca0a0b49d431c",
+        "source": "model",
+        "detail": "f_f720fef4770449c9",
+        "at": "2026-12-26T03:43:11.077569+00:00"
+      },
+      {
+        "action": "edit",
+        "target": "f_f61ca0a0b49d431c",
+        "source": "model",
+        "detail": "f_5c6ac6caec824554",
+        "at": "2026-12-26T03:43:17.180905+00:00"
+      },
+      {
+        "action": "propose",
+        "target": "f_5c6ac6caec824554",
+        "source": "model",
+        "detail": "f_f61ca0a0b49d431c",
+        "at": "2026-12-26T03:43:17.180905+00:00"
+      }
+    ],
+    "clarifications": [
+      "商家仅确认了‘棚拍’改为 4 个工作日，未提及‘上门选片’等其他场景是否仍为 7 个工作日或是否有其他变化，建议确认当前所有拍摄类型的周期是否均已更新。"
+    ],
+    "suggestions": [],
+    "dismissed": [],
+    "hold_ids": [],
+    "notices": [],
+    "stopped": false
+  },
+  "final_public_all": {
+    "schema_version": "1.0",
+    "brand": {
+      "id": "brand_da2430ccd98c4600",
+      "name": null
+    },
+    "businesses": [],
+    "facts": [],
+    "questions": []
+  },
+  "final_public_brand_only": {
+    "schema_version": "1.0",
+    "brand": {
+      "id": "brand_da2430ccd98c4600",
+      "name": null
+    },
+    "businesses": [],
+    "facts": [],
+    "questions": []
+  },
+  "final_public_by_business": {
+    "b_483d44fd25d746e7": {
+      "name": null,
+      "pack": {
+        "schema_version": "1.0",
+        "brand": {
+          "id": "brand_da2430ccd98c4600",
+          "name": null
+        },
+        "businesses": [],
+        "facts": [],
+        "questions": []
+      }
+    }
+  },
+  "review_mode": "fictional_scripted_consent_not_human_validation"
+}

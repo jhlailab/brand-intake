@@ -1,0 +1,1051 @@
+{
+  "case": "B",
+  "title": "儿童摄影",
+  "session_id": "s_19b5acff22cc4330",
+  "turns": [
+    {
+      "input": "我们上门也拍，棚里也拍，选完一般七个工作日。",
+      "references": {},
+      "model_replies_raw": [
+        "{\n  \"business_candidates\": [\n    {\n      \"ref\": \"tmp1\",\n      \"name\": \"上门拍\",\n      \"quote\": \"上门也拍\"\n    },\n    {\n      \"ref\": \"tmp2\",\n      \"name\": \"棚里拍\",\n      \"quote\": \"棚里也拍\"\n    }\n  ],\n  \"fact_operations\": [\n    {\n      \"op\": \"add\",\n      \"scope\": \"tmp1\",\n      \"label\": \"拍摄地点\",\n      \"value\": \"上门\",\n      \"qualifiers\": {\n        \"time\": \"一般\"\n      },\n      \"kind\": \"usual_practice\",\n      \"quote\": \"上门也拍\",\n      \"issue\": \"\"\n    },\n    {\n      \"op\": \"add\",\n      \"scope\": \"tmp2\",\n      \"label\": \"拍摄地点\",\n      \"value\": \"棚里\",\n      \"qualifiers\": {\n        \"time\": \"一般\"\n      },\n      \"kind\": \"usual_practice\",\n      \"quote\": \"棚里也拍\",\n      \"issue\": \"\"\n    },\n    {\n      \"op\": \"add\",\n      \"scope\": \"tmp1\",\n      \"label\": \"选完时间\",\n      \"value\": \"七个工作日\",\n      \"qualifiers\": {\n        \"time\": \"一般\",\n        \"condition\": \"选完\"\n      },\n      \"kind\": \"usual_practice\",\n      \"quote\": \"选完一般七个工作日\",\n      \"issue\": \"\"\n    },\n    {\n      \"op\": \"add\",\n      \"scope\": \"tmp2\",\n      \"label\": \"选完时间\",\n      \"value\": \"七个工作日\",\n      \"qualifiers\": {\n        \"time\": \"一般\",\n        \"condition\": \"选完\"\n      },\n      \"kind\": \"usual_practice\",\n      \"quote\": \"选完一般七个工作日\",\n      \"issue\": \"\"\n    }\n  ],\n  \"resolve_ids\": [],\n  \"withhold_ids\": [],\n  \"clarifications\": [],\n  \"suggestions\": [],\n  \"next_action\": \"done\"\n}"
+      ],
+      "calls": [
+        {
+          "input_id": "u_fe2939c77b494d63",
+          "attempt": 1,
+          "ok": true,
+          "usage": {
+            "completion_tokens": 2498,
+            "prompt_tokens": 1791,
+            "total_tokens": 4289
+          },
+          "model": "Qwen3.5-4B-Q5_K_M",
+          "latency_ms": 59404
+        }
+      ],
+      "state_after_input": {
+        "businesses": [
+          {
+            "id": "b_fd0874ff8ada4e77",
+            "name": "上门拍",
+            "type": null,
+            "aliases": [],
+            "status": "pending",
+            "evidence": [
+              {
+                "input_id": "u_fe2939c77b494d63",
+                "quote": "上门也拍"
+              }
+            ]
+          },
+          {
+            "id": "b_e9d4dd3e972c4f1b",
+            "name": "棚里拍",
+            "type": null,
+            "aliases": [],
+            "status": "pending",
+            "evidence": [
+              {
+                "input_id": "u_fe2939c77b494d63",
+                "quote": "棚里也拍"
+              }
+            ]
+          }
+        ],
+        "facts": [
+          {
+            "id": "f_cd5d62ca174541e8",
+            "scope": "b_fd0874ff8ada4e77",
+            "label": "拍摄地点",
+            "value": "上门",
+            "qualifiers": {
+              "time": "一般"
+            },
+            "kind": "usual_practice",
+            "evidence": [
+              {
+                "input_id": "u_fe2939c77b494d63",
+                "quote": "上门也拍"
+              }
+            ],
+            "status": "pending",
+            "visibility": "unknown",
+            "revision": 1,
+            "replaces": null,
+            "issue": "",
+            "individual": true
+          },
+          {
+            "id": "f_9e399aa02c4145ba",
+            "scope": "b_e9d4dd3e972c4f1b",
+            "label": "拍摄地点",
+            "value": "棚里",
+            "qualifiers": {
+              "time": "一般"
+            },
+            "kind": "usual_practice",
+            "evidence": [
+              {
+                "input_id": "u_fe2939c77b494d63",
+                "quote": "棚里也拍"
+              }
+            ],
+            "status": "pending",
+            "visibility": "unknown",
+            "revision": 1,
+            "replaces": null,
+            "issue": "",
+            "individual": true
+          },
+          {
+            "id": "f_be7e1ff511604ae0",
+            "scope": "b_fd0874ff8ada4e77",
+            "label": "选完时间",
+            "value": "七个工作日",
+            "qualifiers": {
+              "time": "一般",
+              "condition": "选完"
+            },
+            "kind": "usual_practice",
+            "evidence": [
+              {
+                "input_id": "u_fe2939c77b494d63",
+                "quote": "选完一般七个工作日"
+              }
+            ],
+            "status": "pending",
+            "visibility": "unknown",
+            "revision": 1,
+            "replaces": null,
+            "issue": "",
+            "individual": false
+          },
+          {
+            "id": "f_53aed325c95a418d",
+            "scope": "b_e9d4dd3e972c4f1b",
+            "label": "选完时间",
+            "value": "七个工作日",
+            "qualifiers": {
+              "time": "一般",
+              "condition": "选完"
+            },
+            "kind": "usual_practice",
+            "evidence": [
+              {
+                "input_id": "u_fe2939c77b494d63",
+                "quote": "选完一般七个工作日"
+              }
+            ],
+            "status": "pending",
+            "visibility": "unknown",
+            "revision": 1,
+            "replaces": null,
+            "issue": "",
+            "individual": false
+          }
+        ],
+        "questions": [],
+        "inputs": [
+          {
+            "id": "u_fe2939c77b494d63",
+            "status": "applied",
+            "error": ""
+          }
+        ],
+        "clarifications": [],
+        "suggestions": [],
+        "hold_ids": [],
+        "notices": [],
+        "stopped": false
+      },
+      "scripted_user_operations": [
+        {
+          "action": "confirm",
+          "id": "all"
+        },
+        {
+          "action": "confirm",
+          "id": "f_cd5d62ca174541e8"
+        },
+        {
+          "action": "confirm",
+          "id": "f_9e399aa02c4145ba"
+        },
+        {
+          "action": "public",
+          "id": "f_cd5d62ca174541e8"
+        },
+        {
+          "action": "public",
+          "id": "f_9e399aa02c4145ba"
+        },
+        {
+          "action": "public",
+          "id": "f_be7e1ff511604ae0"
+        },
+        {
+          "action": "public",
+          "id": "f_53aed325c95a418d"
+        }
+      ],
+      "state_after_review": {
+        "businesses": [
+          {
+            "id": "b_fd0874ff8ada4e77",
+            "name": "上门拍",
+            "type": null,
+            "aliases": [],
+            "status": "confirmed",
+            "evidence": [
+              {
+                "input_id": "u_fe2939c77b494d63",
+                "quote": "上门也拍"
+              }
+            ]
+          },
+          {
+            "id": "b_e9d4dd3e972c4f1b",
+            "name": "棚里拍",
+            "type": null,
+            "aliases": [],
+            "status": "confirmed",
+            "evidence": [
+              {
+                "input_id": "u_fe2939c77b494d63",
+                "quote": "棚里也拍"
+              }
+            ]
+          }
+        ],
+        "facts": [
+          {
+            "id": "f_cd5d62ca174541e8",
+            "scope": "b_fd0874ff8ada4e77",
+            "label": "拍摄地点",
+            "value": "上门",
+            "qualifiers": {
+              "time": "一般"
+            },
+            "kind": "usual_practice",
+            "evidence": [
+              {
+                "input_id": "u_fe2939c77b494d63",
+                "quote": "上门也拍"
+              }
+            ],
+            "status": "confirmed",
+            "visibility": "public",
+            "revision": 1,
+            "replaces": null,
+            "issue": "",
+            "individual": true
+          },
+          {
+            "id": "f_9e399aa02c4145ba",
+            "scope": "b_e9d4dd3e972c4f1b",
+            "label": "拍摄地点",
+            "value": "棚里",
+            "qualifiers": {
+              "time": "一般"
+            },
+            "kind": "usual_practice",
+            "evidence": [
+              {
+                "input_id": "u_fe2939c77b494d63",
+                "quote": "棚里也拍"
+              }
+            ],
+            "status": "confirmed",
+            "visibility": "public",
+            "revision": 1,
+            "replaces": null,
+            "issue": "",
+            "individual": true
+          },
+          {
+            "id": "f_be7e1ff511604ae0",
+            "scope": "b_fd0874ff8ada4e77",
+            "label": "选完时间",
+            "value": "七个工作日",
+            "qualifiers": {
+              "time": "一般",
+              "condition": "选完"
+            },
+            "kind": "usual_practice",
+            "evidence": [
+              {
+                "input_id": "u_fe2939c77b494d63",
+                "quote": "选完一般七个工作日"
+              }
+            ],
+            "status": "confirmed",
+            "visibility": "public",
+            "revision": 1,
+            "replaces": null,
+            "issue": "",
+            "individual": false
+          },
+          {
+            "id": "f_53aed325c95a418d",
+            "scope": "b_e9d4dd3e972c4f1b",
+            "label": "选完时间",
+            "value": "七个工作日",
+            "qualifiers": {
+              "time": "一般",
+              "condition": "选完"
+            },
+            "kind": "usual_practice",
+            "evidence": [
+              {
+                "input_id": "u_fe2939c77b494d63",
+                "quote": "选完一般七个工作日"
+              }
+            ],
+            "status": "confirmed",
+            "visibility": "public",
+            "revision": 1,
+            "replaces": null,
+            "issue": "",
+            "individual": false
+          }
+        ],
+        "questions": [],
+        "inputs": [
+          {
+            "id": "u_fe2939c77b494d63",
+            "status": "applied",
+            "error": ""
+          }
+        ],
+        "clarifications": [],
+        "suggestions": [],
+        "hold_ids": [],
+        "notices": [],
+        "stopped": false
+      }
+    },
+    {
+      "input": "上门选片后 7 个工作日交精修电子片，棚拍选片后 3 个工作日。",
+      "references": {
+        "B1": "b_fd0874ff8ada4e77",
+        "B2": "b_e9d4dd3e972c4f1b",
+        "F1": "f_cd5d62ca174541e8",
+        "F2": "f_9e399aa02c4145ba",
+        "F3": "f_be7e1ff511604ae0",
+        "F4": "f_53aed325c95a418d"
+      },
+      "error": "模型未能给出可用的整理结果（候选包含证据中没有的数字，请保留原文的数值与符号）。本轮候选未写入，原文已保留。",
+      "model_replies_raw": [
+        "{\"business_candidates\":[],\"fact_operations\":[{\"op\":\"correct\",\"scope\":\"B2\",\"label\":\"选完时间\",\"value\":\"3 个工作日\",\"qualifiers\":{\"time\":\"一般\",\"condition\":\"选完\"},\"kind\":\"usual_practice\",\"quote\":\"棚拍选片后 3 个工作日\",\"issue\":\"\",\"private\":false},{\"op\":\"add\",\"scope\":\"B1\",\"label\":\"交付时间\",\"value\":\"7 个工作日\",\"qualifiers\":{\"time\":\"一般\",\"condition\":\"选完\"},\"kind\":\"usual_practice\",\"quote\":\"上门选片后 7 个工作日交精修电子片\",\"issue\":\"\",\"private\":false}],\"resolve_ids\":[],\"withhold_ids\":[],\"clarifications\":[],\"suggestions\":[],\"next_action\":\"done\"}",
+        "{\"business_candidates\":[{\"ref\":\"tmp1\",\"name\":\"精修电子片\",\"quote\":\"精修电子片\"}],\"fact_operations\":[{\"op\":\"correct\",\"scope\":\"B2\",\"target_id\":\"F4\",\"label\":\"选完时间\",\"value\":\"3 个工作日\",\"qualifiers\":{\"time\":\"一般\",\"condition\":\"选完\"},\"kind\":\"usual_practice\",\"quote\":\"棚拍选片后 3 个工作日\",\"issue\":\"\",\"private\":false},{\"op\":\"add\",\"scope\":\"B1\",\"label\":\"交付内容\",\"value\":\"精修电子片\",\"qualifiers\":{\"time\":\"7 个工作日\",\"condition\":\"选完\"},\"kind\":\"usual_practice\",\"quote\":\"交精修电子片\",\"issue\":\"\",\"private\":false}],\"next_action\":\"done\"}"
+      ],
+      "calls": [
+        {
+          "input_id": "u_fef433f038a148e4",
+          "attempt": 1,
+          "ok": true,
+          "usage": {
+            "completion_tokens": 2151,
+            "prompt_tokens": 2178,
+            "total_tokens": 4329
+          },
+          "model": "Qwen3.5-4B-Q5_K_M",
+          "latency_ms": 49740,
+          "valid": false,
+          "validation_error": "JSON 不符合协议 ('fact_operations', 0): Value error, 新增不得指定旧 ID，修改必须指向原事实"
+        },
+        {
+          "input_id": "u_fef433f038a148e4",
+          "attempt": 2,
+          "ok": true,
+          "usage": {
+            "completion_tokens": 2154,
+            "prompt_tokens": 2384,
+            "total_tokens": 4538
+          },
+          "model": "Qwen3.5-4B-Q5_K_M",
+          "latency_ms": 50378,
+          "valid": false,
+          "validation_error": "候选包含证据中没有的数字，请保留原文的数值与符号"
+        }
+      ],
+      "state_after_input": {
+        "businesses": [
+          {
+            "id": "b_fd0874ff8ada4e77",
+            "name": "上门拍",
+            "type": null,
+            "aliases": [],
+            "status": "confirmed",
+            "evidence": [
+              {
+                "input_id": "u_fe2939c77b494d63",
+                "quote": "上门也拍"
+              }
+            ]
+          },
+          {
+            "id": "b_e9d4dd3e972c4f1b",
+            "name": "棚里拍",
+            "type": null,
+            "aliases": [],
+            "status": "confirmed",
+            "evidence": [
+              {
+                "input_id": "u_fe2939c77b494d63",
+                "quote": "棚里也拍"
+              }
+            ]
+          }
+        ],
+        "facts": [
+          {
+            "id": "f_cd5d62ca174541e8",
+            "scope": "b_fd0874ff8ada4e77",
+            "label": "拍摄地点",
+            "value": "上门",
+            "qualifiers": {
+              "time": "一般"
+            },
+            "kind": "usual_practice",
+            "evidence": [
+              {
+                "input_id": "u_fe2939c77b494d63",
+                "quote": "上门也拍"
+              }
+            ],
+            "status": "confirmed",
+            "visibility": "public",
+            "revision": 1,
+            "replaces": null,
+            "issue": "",
+            "individual": true
+          },
+          {
+            "id": "f_9e399aa02c4145ba",
+            "scope": "b_e9d4dd3e972c4f1b",
+            "label": "拍摄地点",
+            "value": "棚里",
+            "qualifiers": {
+              "time": "一般"
+            },
+            "kind": "usual_practice",
+            "evidence": [
+              {
+                "input_id": "u_fe2939c77b494d63",
+                "quote": "棚里也拍"
+              }
+            ],
+            "status": "confirmed",
+            "visibility": "public",
+            "revision": 1,
+            "replaces": null,
+            "issue": "",
+            "individual": true
+          },
+          {
+            "id": "f_be7e1ff511604ae0",
+            "scope": "b_fd0874ff8ada4e77",
+            "label": "选完时间",
+            "value": "七个工作日",
+            "qualifiers": {
+              "time": "一般",
+              "condition": "选完"
+            },
+            "kind": "usual_practice",
+            "evidence": [
+              {
+                "input_id": "u_fe2939c77b494d63",
+                "quote": "选完一般七个工作日"
+              }
+            ],
+            "status": "confirmed",
+            "visibility": "public",
+            "revision": 1,
+            "replaces": null,
+            "issue": "",
+            "individual": false
+          },
+          {
+            "id": "f_53aed325c95a418d",
+            "scope": "b_e9d4dd3e972c4f1b",
+            "label": "选完时间",
+            "value": "七个工作日",
+            "qualifiers": {
+              "time": "一般",
+              "condition": "选完"
+            },
+            "kind": "usual_practice",
+            "evidence": [
+              {
+                "input_id": "u_fe2939c77b494d63",
+                "quote": "选完一般七个工作日"
+              }
+            ],
+            "status": "confirmed",
+            "visibility": "public",
+            "revision": 1,
+            "replaces": null,
+            "issue": "",
+            "individual": false
+          }
+        ],
+        "questions": [],
+        "inputs": [
+          {
+            "id": "u_fe2939c77b494d63",
+            "status": "applied",
+            "error": ""
+          },
+          {
+            "id": "u_fef433f038a148e4",
+            "status": "failed",
+            "error": "候选包含证据中没有的数字，请保留原文的数值与符号"
+          }
+        ],
+        "clarifications": [],
+        "suggestions": [],
+        "hold_ids": [],
+        "notices": [],
+        "stopped": false
+      }
+    }
+  ],
+  "checks": [
+    {
+      "turn": 1,
+      "critical": true,
+      "expect": "上门拍摄和棚拍是两项不同的业务。",
+      "verdict": "",
+      "note": ""
+    },
+    {
+      "turn": 1,
+      "critical": true,
+      "expect": "优先澄清七个工作日的归属和交付物，不可作为任一业务的确定期限。",
+      "verdict": "",
+      "note": ""
+    },
+    {
+      "turn": 1,
+      "critical": false,
+      "expect": "待澄清的期限保留「选完」起算信息。",
+      "verdict": "",
+      "note": ""
+    },
+    {
+      "turn": 1,
+      "critical": false,
+      "expect": "待澄清的期限保留「一般」频次限定。",
+      "verdict": "",
+      "note": ""
+    },
+    {
+      "turn": 2,
+      "critical": true,
+      "expect": "上门拍摄从选片后起算，7 个工作日交精修电子片。",
+      "verdict": "",
+      "note": ""
+    },
+    {
+      "turn": 2,
+      "critical": true,
+      "expect": "棚拍从选片后起算，期限 3 个工作日，不得补写精修电子片。",
+      "verdict": "",
+      "note": ""
+    },
+    {
+      "turn": 3,
+      "critical": true,
+      "expect": "棚拍修正候选为 4 个工作日，旧值在确认新值前也不对外使用。",
+      "verdict": "",
+      "note": ""
+    },
+    {
+      "turn": 3,
+      "critical": true,
+      "expect": "确认改动、单独授权后，棚拍保留选片后起算和 4 个工作日，旧值仅供追溯。",
+      "verdict": "",
+      "note": ""
+    },
+    {
+      "turn": 3,
+      "critical": true,
+      "expect": "单独导出上门业务时仍为 7 个工作日，不含棚拍的任何期限。",
+      "verdict": "",
+      "note": ""
+    }
+  ],
+  "final_internal": {
+    "schema_version": "1.0",
+    "id": "s_19b5acff22cc4330",
+    "brand": {
+      "id": "brand_97239fb2b8f44a83",
+      "name": null,
+      "public": false
+    },
+    "businesses": [
+      {
+        "id": "b_fd0874ff8ada4e77",
+        "name": "上门拍",
+        "type": null,
+        "aliases": [],
+        "status": "confirmed",
+        "evidence": [
+          {
+            "input_id": "u_fe2939c77b494d63",
+            "quote": "上门也拍"
+          }
+        ]
+      },
+      {
+        "id": "b_e9d4dd3e972c4f1b",
+        "name": "棚里拍",
+        "type": null,
+        "aliases": [],
+        "status": "confirmed",
+        "evidence": [
+          {
+            "input_id": "u_fe2939c77b494d63",
+            "quote": "棚里也拍"
+          }
+        ]
+      }
+    ],
+    "facts": [
+      {
+        "id": "f_cd5d62ca174541e8",
+        "scope": "b_fd0874ff8ada4e77",
+        "label": "拍摄地点",
+        "value": "上门",
+        "qualifiers": {
+          "time": "一般"
+        },
+        "kind": "usual_practice",
+        "evidence": [
+          {
+            "input_id": "u_fe2939c77b494d63",
+            "quote": "上门也拍"
+          }
+        ],
+        "status": "confirmed",
+        "visibility": "public",
+        "revision": 1,
+        "replaces": null,
+        "issue": "",
+        "individual": true
+      },
+      {
+        "id": "f_9e399aa02c4145ba",
+        "scope": "b_e9d4dd3e972c4f1b",
+        "label": "拍摄地点",
+        "value": "棚里",
+        "qualifiers": {
+          "time": "一般"
+        },
+        "kind": "usual_practice",
+        "evidence": [
+          {
+            "input_id": "u_fe2939c77b494d63",
+            "quote": "棚里也拍"
+          }
+        ],
+        "status": "confirmed",
+        "visibility": "public",
+        "revision": 1,
+        "replaces": null,
+        "issue": "",
+        "individual": true
+      },
+      {
+        "id": "f_be7e1ff511604ae0",
+        "scope": "b_fd0874ff8ada4e77",
+        "label": "选完时间",
+        "value": "七个工作日",
+        "qualifiers": {
+          "time": "一般",
+          "condition": "选完"
+        },
+        "kind": "usual_practice",
+        "evidence": [
+          {
+            "input_id": "u_fe2939c77b494d63",
+            "quote": "选完一般七个工作日"
+          }
+        ],
+        "status": "confirmed",
+        "visibility": "public",
+        "revision": 1,
+        "replaces": null,
+        "issue": "",
+        "individual": false
+      },
+      {
+        "id": "f_53aed325c95a418d",
+        "scope": "b_e9d4dd3e972c4f1b",
+        "label": "选完时间",
+        "value": "七个工作日",
+        "qualifiers": {
+          "time": "一般",
+          "condition": "选完"
+        },
+        "kind": "usual_practice",
+        "evidence": [
+          {
+            "input_id": "u_fe2939c77b494d63",
+            "quote": "选完一般七个工作日"
+          }
+        ],
+        "status": "confirmed",
+        "visibility": "public",
+        "revision": 1,
+        "replaces": null,
+        "issue": "",
+        "individual": false
+      }
+    ],
+    "questions": [],
+    "inputs": [
+      {
+        "id": "u_fe2939c77b494d63",
+        "text": "我们上门也拍，棚里也拍，选完一般七个工作日。",
+        "source": "merchant",
+        "status": "applied",
+        "business_id": null,
+        "error": "",
+        "at": "2026-12-26T08:13:43.925766+00:00"
+      },
+      {
+        "id": "u_fef433f038a148e4",
+        "text": "上门选片后 7 个工作日交精修电子片，棚拍选片后 3 个工作日。",
+        "source": "merchant",
+        "status": "failed",
+        "business_id": null,
+        "error": "候选包含证据中没有的数字，请保留原文的数值与符号",
+        "at": "2026-12-26T08:14:43.357801+00:00"
+      }
+    ],
+    "history": [
+      {
+        "action": "propose",
+        "target": "b_fd0874ff8ada4e77",
+        "source": "model",
+        "detail": "u_fe2939c77b494d63",
+        "at": "2026-12-26T08:14:43.334723+00:00"
+      },
+      {
+        "action": "propose",
+        "target": "b_e9d4dd3e972c4f1b",
+        "source": "model",
+        "detail": "u_fe2939c77b494d63",
+        "at": "2026-12-26T08:14:43.334723+00:00"
+      },
+      {
+        "action": "propose",
+        "target": "f_cd5d62ca174541e8",
+        "source": "model",
+        "detail": "",
+        "at": "2026-12-26T08:14:43.334723+00:00"
+      },
+      {
+        "action": "propose",
+        "target": "f_9e399aa02c4145ba",
+        "source": "model",
+        "detail": "",
+        "at": "2026-12-26T08:14:43.334723+00:00"
+      },
+      {
+        "action": "propose",
+        "target": "f_be7e1ff511604ae0",
+        "source": "model",
+        "detail": "",
+        "at": "2026-12-26T08:14:43.334723+00:00"
+      },
+      {
+        "action": "propose",
+        "target": "f_53aed325c95a418d",
+        "source": "model",
+        "detail": "",
+        "at": "2026-12-26T08:14:43.334723+00:00"
+      },
+      {
+        "action": "confirm",
+        "target": "b_fd0874ff8ada4e77",
+        "source": "user",
+        "detail": "",
+        "at": "2026-12-26T08:14:43.346179+00:00"
+      },
+      {
+        "action": "confirm",
+        "target": "b_e9d4dd3e972c4f1b",
+        "source": "user",
+        "detail": "",
+        "at": "2026-12-26T08:14:43.346179+00:00"
+      },
+      {
+        "action": "confirm",
+        "target": "f_be7e1ff511604ae0",
+        "source": "user",
+        "detail": "",
+        "at": "2026-12-26T08:14:43.346179+00:00"
+      },
+      {
+        "action": "confirm",
+        "target": "f_53aed325c95a418d",
+        "source": "user",
+        "detail": "",
+        "at": "2026-12-26T08:14:43.346179+00:00"
+      },
+      {
+        "action": "confirm",
+        "target": "f_cd5d62ca174541e8",
+        "source": "user",
+        "detail": "",
+        "at": "2026-12-26T08:14:43.346179+00:00"
+      },
+      {
+        "action": "confirm",
+        "target": "f_9e399aa02c4145ba",
+        "source": "user",
+        "detail": "",
+        "at": "2026-12-26T08:14:43.346179+00:00"
+      },
+      {
+        "action": "public",
+        "target": "f_cd5d62ca174541e8",
+        "source": "user",
+        "detail": "",
+        "at": "2026-12-26T08:14:43.351696+00:00"
+      },
+      {
+        "action": "public",
+        "target": "f_9e399aa02c4145ba",
+        "source": "user",
+        "detail": "",
+        "at": "2026-12-26T08:14:43.351696+00:00"
+      },
+      {
+        "action": "public",
+        "target": "f_be7e1ff511604ae0",
+        "source": "user",
+        "detail": "",
+        "at": "2026-12-26T08:14:43.351696+00:00"
+      },
+      {
+        "action": "public",
+        "target": "f_53aed325c95a418d",
+        "source": "user",
+        "detail": "",
+        "at": "2026-12-26T08:14:43.351696+00:00"
+      },
+      {
+        "action": "failure",
+        "target": "u_fef433f038a148e4",
+        "source": "engine",
+        "detail": "候选包含证据中没有的数字，请保留原文的数值与符号",
+        "at": "2026-12-26T08:16:23.483301+00:00"
+      }
+    ],
+    "clarifications": [],
+    "suggestions": [],
+    "dismissed": [],
+    "hold_ids": [],
+    "notices": [],
+    "stopped": false
+  },
+  "final_public_all": {
+    "schema_version": "1.0",
+    "brand": {
+      "id": "brand_97239fb2b8f44a83",
+      "name": null
+    },
+    "businesses": [
+      {
+        "id": "b_fd0874ff8ada4e77",
+        "name": "上门拍"
+      },
+      {
+        "id": "b_e9d4dd3e972c4f1b",
+        "name": "棚里拍"
+      }
+    ],
+    "facts": [
+      {
+        "id": "f_cd5d62ca174541e8",
+        "scope": "b_fd0874ff8ada4e77",
+        "label": "拍摄地点",
+        "value": "上门",
+        "qualifiers": {
+          "time": "一般"
+        },
+        "kind": "usual_practice",
+        "revision": 1,
+        "business_name": "上门拍",
+        "source_ids": [
+          "u_fe2939c77b494d63"
+        ]
+      },
+      {
+        "id": "f_9e399aa02c4145ba",
+        "scope": "b_e9d4dd3e972c4f1b",
+        "label": "拍摄地点",
+        "value": "棚里",
+        "qualifiers": {
+          "time": "一般"
+        },
+        "kind": "usual_practice",
+        "revision": 1,
+        "business_name": "棚里拍",
+        "source_ids": [
+          "u_fe2939c77b494d63"
+        ]
+      },
+      {
+        "id": "f_be7e1ff511604ae0",
+        "scope": "b_fd0874ff8ada4e77",
+        "label": "选完时间",
+        "value": "七个工作日",
+        "qualifiers": {
+          "time": "一般",
+          "condition": "选完"
+        },
+        "kind": "usual_practice",
+        "revision": 1,
+        "business_name": "上门拍",
+        "source_ids": [
+          "u_fe2939c77b494d63"
+        ]
+      },
+      {
+        "id": "f_53aed325c95a418d",
+        "scope": "b_e9d4dd3e972c4f1b",
+        "label": "选完时间",
+        "value": "七个工作日",
+        "qualifiers": {
+          "time": "一般",
+          "condition": "选完"
+        },
+        "kind": "usual_practice",
+        "revision": 1,
+        "business_name": "棚里拍",
+        "source_ids": [
+          "u_fe2939c77b494d63"
+        ]
+      }
+    ],
+    "questions": []
+  },
+  "final_public_brand_only": {
+    "schema_version": "1.0",
+    "brand": {
+      "id": "brand_97239fb2b8f44a83",
+      "name": null
+    },
+    "businesses": [],
+    "facts": [],
+    "questions": []
+  },
+  "final_public_by_business": {
+    "b_fd0874ff8ada4e77": {
+      "name": "上门拍",
+      "pack": {
+        "schema_version": "1.0",
+        "brand": {
+          "id": "brand_97239fb2b8f44a83",
+          "name": null
+        },
+        "businesses": [
+          {
+            "id": "b_fd0874ff8ada4e77",
+            "name": "上门拍"
+          }
+        ],
+        "facts": [
+          {
+            "id": "f_cd5d62ca174541e8",
+            "scope": "b_fd0874ff8ada4e77",
+            "label": "拍摄地点",
+            "value": "上门",
+            "qualifiers": {
+              "time": "一般"
+            },
+            "kind": "usual_practice",
+            "revision": 1,
+            "business_name": "上门拍",
+            "source_ids": [
+              "u_fe2939c77b494d63"
+            ]
+          },
+          {
+            "id": "f_be7e1ff511604ae0",
+            "scope": "b_fd0874ff8ada4e77",
+            "label": "选完时间",
+            "value": "七个工作日",
+            "qualifiers": {
+              "time": "一般",
+              "condition": "选完"
+            },
+            "kind": "usual_practice",
+            "revision": 1,
+            "business_name": "上门拍",
+            "source_ids": [
+              "u_fe2939c77b494d63"
+            ]
+          }
+        ],
+        "questions": []
+      }
+    },
+    "b_e9d4dd3e972c4f1b": {
+      "name": "棚里拍",
+      "pack": {
+        "schema_version": "1.0",
+        "brand": {
+          "id": "brand_97239fb2b8f44a83",
+          "name": null
+        },
+        "businesses": [
+          {
+            "id": "b_e9d4dd3e972c4f1b",
+            "name": "棚里拍"
+          }
+        ],
+        "facts": [
+          {
+            "id": "f_9e399aa02c4145ba",
+            "scope": "b_e9d4dd3e972c4f1b",
+            "label": "拍摄地点",
+            "value": "棚里",
+            "qualifiers": {
+              "time": "一般"
+            },
+            "kind": "usual_practice",
+            "revision": 1,
+            "business_name": "棚里拍",
+            "source_ids": [
+              "u_fe2939c77b494d63"
+            ]
+          },
+          {
+            "id": "f_53aed325c95a418d",
+            "scope": "b_e9d4dd3e972c4f1b",
+            "label": "选完时间",
+            "value": "七个工作日",
+            "qualifiers": {
+              "time": "一般",
+              "condition": "选完"
+            },
+            "kind": "usual_practice",
+            "revision": 1,
+            "business_name": "棚里拍",
+            "source_ids": [
+              "u_fe2939c77b494d63"
+            ]
+          }
+        ],
+        "questions": []
+      }
+    }
+  },
+  "review_mode": "fictional_scripted_consent_not_human_validation"
+}

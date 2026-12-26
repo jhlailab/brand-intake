@@ -1,0 +1,2052 @@
+{
+  "case": "D",
+  "title": "观测器材出租",
+  "session_id": "s_f72f469756fc4745",
+  "turns": [
+    {
+      "input": "我们出租望远镜和三脚架。望远镜不寄送，只能到店自取。三脚架可以寄送。",
+      "references": {},
+      "sources": {
+        "S1": "我们出租望远镜和三脚架。",
+        "S2": "望远镜不寄送，",
+        "S3": "只能到店自取。",
+        "S4": "三脚架可以寄送。"
+      },
+      "focus": [
+        "先列明确的经营对象。若多个并列对象后的一个数据不明确适用对象，单独用 ? 与 issue 记录并以 ask 问清范围和指代，不为这个数据建业务。"
+      ],
+      "model_replies_raw": [
+        "{\"rows\":[{\"scope\":\"望远镜\",\"source\":\"S1\",\"label\":\"经营方式\",\"value\":\"出租\",\"kind\":\"other\"},{\"scope\":\"望远镜\",\"source\":\"S2\",\"label\":\"配送方式\",\"value\":\"不寄送\",\"kind\":\"rule\"},{\"scope\":\"望远镜\",\"source\":\"S3\",\"label\":\"取货方式\",\"value\":\"只能到店自取\",\"kind\":\"rule\"},{\"scope\":\"三脚架\",\"source\":\"S1\",\"label\":\"经营方式\",\"value\":\"出租\",\"kind\":\"other\"},{\"scope\":\"三脚架\",\"source\":\"S4\",\"label\":\"配送方式\",\"value\":\"可以寄送\",\"kind\":\"rule\"}]}"
+      ],
+      "calls": [
+        {
+          "input_id": "u_13d653f1236f478c",
+          "attempt": 1,
+          "ok": true,
+          "usage": {
+            "completion_tokens": 125,
+            "prompt_tokens": 920,
+            "total_tokens": 1045
+          },
+          "model": "Qwen3.5-4B-Q5_K_M",
+          "latency_ms": 3092
+        }
+      ],
+      "state_after_input": {
+        "businesses": [
+          {
+            "id": "b_0328211db76948a2",
+            "name": "望远镜",
+            "type": null,
+            "aliases": [],
+            "status": "pending",
+            "evidence": [
+              {
+                "input_id": "u_13d653f1236f478c",
+                "quote": "我们出租望远镜和三脚架。"
+              }
+            ]
+          },
+          {
+            "id": "b_bfc4fb4016ad44d4",
+            "name": "三脚架",
+            "type": null,
+            "aliases": [],
+            "status": "pending",
+            "evidence": [
+              {
+                "input_id": "u_13d653f1236f478c",
+                "quote": "我们出租望远镜和三脚架。"
+              }
+            ]
+          }
+        ],
+        "facts": [
+          {
+            "id": "f_162a287c13d54abb",
+            "scope": "b_0328211db76948a2",
+            "label": "经营方式",
+            "value": "出租",
+            "qualifiers": {},
+            "kind": "other",
+            "evidence": [
+              {
+                "input_id": "u_13d653f1236f478c",
+                "quote": "我们出租望远镜和三脚架。"
+              }
+            ],
+            "status": "pending",
+            "visibility": "unknown",
+            "revision": 1,
+            "replaces": null,
+            "issue": "",
+            "individual": false
+          },
+          {
+            "id": "f_96208de5063d47d1",
+            "scope": "b_0328211db76948a2",
+            "label": "配送方式",
+            "value": "不寄送",
+            "qualifiers": {},
+            "kind": "rule",
+            "evidence": [
+              {
+                "input_id": "u_13d653f1236f478c",
+                "quote": "望远镜不寄送，"
+              }
+            ],
+            "status": "pending",
+            "visibility": "unknown",
+            "revision": 1,
+            "replaces": null,
+            "issue": "",
+            "individual": false
+          },
+          {
+            "id": "f_18c04bc0a9964f25",
+            "scope": "b_0328211db76948a2",
+            "label": "取货方式",
+            "value": "只能到店自取",
+            "qualifiers": {},
+            "kind": "rule",
+            "evidence": [
+              {
+                "input_id": "u_13d653f1236f478c",
+                "quote": "只能到店自取。"
+              }
+            ],
+            "status": "pending",
+            "visibility": "unknown",
+            "revision": 1,
+            "replaces": null,
+            "issue": "",
+            "individual": false
+          },
+          {
+            "id": "f_96fae12e1dd44a5a",
+            "scope": "b_bfc4fb4016ad44d4",
+            "label": "经营方式",
+            "value": "出租",
+            "qualifiers": {},
+            "kind": "other",
+            "evidence": [
+              {
+                "input_id": "u_13d653f1236f478c",
+                "quote": "我们出租望远镜和三脚架。"
+              }
+            ],
+            "status": "pending",
+            "visibility": "unknown",
+            "revision": 1,
+            "replaces": null,
+            "issue": "",
+            "individual": false
+          },
+          {
+            "id": "f_92edb48780fb4540",
+            "scope": "b_bfc4fb4016ad44d4",
+            "label": "配送方式",
+            "value": "可以寄送",
+            "qualifiers": {},
+            "kind": "rule",
+            "evidence": [
+              {
+                "input_id": "u_13d653f1236f478c",
+                "quote": "三脚架可以寄送。"
+              }
+            ],
+            "status": "pending",
+            "visibility": "unknown",
+            "revision": 1,
+            "replaces": null,
+            "issue": "",
+            "individual": false
+          }
+        ],
+        "questions": [],
+        "inputs": [
+          {
+            "id": "u_13d653f1236f478c",
+            "status": "applied",
+            "error": ""
+          }
+        ],
+        "clarifications": [],
+        "suggestions": [],
+        "hold_ids": [],
+        "notices": [],
+        "stopped": false
+      },
+      "scripted_user_operations": [
+        {
+          "action": "confirm",
+          "id": "all"
+        },
+        {
+          "action": "public",
+          "id": "f_162a287c13d54abb"
+        },
+        {
+          "action": "public",
+          "id": "f_96208de5063d47d1"
+        },
+        {
+          "action": "public",
+          "id": "f_18c04bc0a9964f25"
+        },
+        {
+          "action": "public",
+          "id": "f_96fae12e1dd44a5a"
+        },
+        {
+          "action": "public",
+          "id": "f_92edb48780fb4540"
+        }
+      ],
+      "state_after_review": {
+        "businesses": [
+          {
+            "id": "b_0328211db76948a2",
+            "name": "望远镜",
+            "type": null,
+            "aliases": [],
+            "status": "confirmed",
+            "evidence": [
+              {
+                "input_id": "u_13d653f1236f478c",
+                "quote": "我们出租望远镜和三脚架。"
+              }
+            ]
+          },
+          {
+            "id": "b_bfc4fb4016ad44d4",
+            "name": "三脚架",
+            "type": null,
+            "aliases": [],
+            "status": "confirmed",
+            "evidence": [
+              {
+                "input_id": "u_13d653f1236f478c",
+                "quote": "我们出租望远镜和三脚架。"
+              }
+            ]
+          }
+        ],
+        "facts": [
+          {
+            "id": "f_162a287c13d54abb",
+            "scope": "b_0328211db76948a2",
+            "label": "经营方式",
+            "value": "出租",
+            "qualifiers": {},
+            "kind": "other",
+            "evidence": [
+              {
+                "input_id": "u_13d653f1236f478c",
+                "quote": "我们出租望远镜和三脚架。"
+              }
+            ],
+            "status": "confirmed",
+            "visibility": "public",
+            "revision": 1,
+            "replaces": null,
+            "issue": "",
+            "individual": false
+          },
+          {
+            "id": "f_96208de5063d47d1",
+            "scope": "b_0328211db76948a2",
+            "label": "配送方式",
+            "value": "不寄送",
+            "qualifiers": {},
+            "kind": "rule",
+            "evidence": [
+              {
+                "input_id": "u_13d653f1236f478c",
+                "quote": "望远镜不寄送，"
+              }
+            ],
+            "status": "confirmed",
+            "visibility": "public",
+            "revision": 1,
+            "replaces": null,
+            "issue": "",
+            "individual": false
+          },
+          {
+            "id": "f_18c04bc0a9964f25",
+            "scope": "b_0328211db76948a2",
+            "label": "取货方式",
+            "value": "只能到店自取",
+            "qualifiers": {},
+            "kind": "rule",
+            "evidence": [
+              {
+                "input_id": "u_13d653f1236f478c",
+                "quote": "只能到店自取。"
+              }
+            ],
+            "status": "confirmed",
+            "visibility": "public",
+            "revision": 1,
+            "replaces": null,
+            "issue": "",
+            "individual": false
+          },
+          {
+            "id": "f_96fae12e1dd44a5a",
+            "scope": "b_bfc4fb4016ad44d4",
+            "label": "经营方式",
+            "value": "出租",
+            "qualifiers": {},
+            "kind": "other",
+            "evidence": [
+              {
+                "input_id": "u_13d653f1236f478c",
+                "quote": "我们出租望远镜和三脚架。"
+              }
+            ],
+            "status": "confirmed",
+            "visibility": "public",
+            "revision": 1,
+            "replaces": null,
+            "issue": "",
+            "individual": false
+          },
+          {
+            "id": "f_92edb48780fb4540",
+            "scope": "b_bfc4fb4016ad44d4",
+            "label": "配送方式",
+            "value": "可以寄送",
+            "qualifiers": {},
+            "kind": "rule",
+            "evidence": [
+              {
+                "input_id": "u_13d653f1236f478c",
+                "quote": "三脚架可以寄送。"
+              }
+            ],
+            "status": "confirmed",
+            "visibility": "public",
+            "revision": 1,
+            "replaces": null,
+            "issue": "",
+            "individual": false
+          }
+        ],
+        "questions": [],
+        "inputs": [
+          {
+            "id": "u_13d653f1236f478c",
+            "status": "applied",
+            "error": ""
+          }
+        ],
+        "clarifications": [],
+        "suggestions": [],
+        "hold_ids": [],
+        "notices": [],
+        "stopped": false
+      }
+    },
+    {
+      "input": "望远镜租满 3 天时每天 40 元，三脚架每天 12 元，不限租期。",
+      "references": {
+        "B1": "b_0328211db76948a2",
+        "B2": "b_bfc4fb4016ad44d4",
+        "F1": "f_162a287c13d54abb",
+        "F2": "f_96208de5063d47d1",
+        "F3": "f_18c04bc0a9964f25",
+        "F4": "f_96fae12e1dd44a5a",
+        "F5": "f_92edb48780fb4540"
+      },
+      "sources": {
+        "S1": "望远镜租满 3 天时每天 40 元，",
+        "S2": "三脚架每天 12 元，不限租期。"
+      },
+      "focus": [
+        "优先复用 B 编号，不把新属性误当新对象。每条 value 要保留本句所有限定，不能缩成数字。"
+      ],
+      "model_replies_raw": [
+        "{\"rows\":[{\"scope\":\"B1\",\"source\":\"S1\",\"label\":\"计费规则\",\"value\":\"租满 3 天时每天 40 元\",\"kind\":\"rule\"},{\"scope\":\"B2\",\"source\":\"S2\",\"label\":\"计费规则\",\"value\":\"每天 12 元，不限租期\",\"kind\":\"rule\"}]}"
+      ],
+      "calls": [
+        {
+          "input_id": "u_5f8615c4e7504d1f",
+          "attempt": 1,
+          "ok": true,
+          "usage": {
+            "completion_tokens": 71,
+            "prompt_tokens": 1312,
+            "total_tokens": 1383
+          },
+          "model": "Qwen3.5-4B-Q5_K_M",
+          "latency_ms": 2021
+        }
+      ],
+      "state_after_input": {
+        "businesses": [
+          {
+            "id": "b_0328211db76948a2",
+            "name": "望远镜",
+            "type": null,
+            "aliases": [],
+            "status": "confirmed",
+            "evidence": [
+              {
+                "input_id": "u_13d653f1236f478c",
+                "quote": "我们出租望远镜和三脚架。"
+              }
+            ]
+          },
+          {
+            "id": "b_bfc4fb4016ad44d4",
+            "name": "三脚架",
+            "type": null,
+            "aliases": [],
+            "status": "confirmed",
+            "evidence": [
+              {
+                "input_id": "u_13d653f1236f478c",
+                "quote": "我们出租望远镜和三脚架。"
+              }
+            ]
+          }
+        ],
+        "facts": [
+          {
+            "id": "f_162a287c13d54abb",
+            "scope": "b_0328211db76948a2",
+            "label": "经营方式",
+            "value": "出租",
+            "qualifiers": {},
+            "kind": "other",
+            "evidence": [
+              {
+                "input_id": "u_13d653f1236f478c",
+                "quote": "我们出租望远镜和三脚架。"
+              }
+            ],
+            "status": "confirmed",
+            "visibility": "public",
+            "revision": 1,
+            "replaces": null,
+            "issue": "",
+            "individual": false
+          },
+          {
+            "id": "f_96208de5063d47d1",
+            "scope": "b_0328211db76948a2",
+            "label": "配送方式",
+            "value": "不寄送",
+            "qualifiers": {},
+            "kind": "rule",
+            "evidence": [
+              {
+                "input_id": "u_13d653f1236f478c",
+                "quote": "望远镜不寄送，"
+              }
+            ],
+            "status": "confirmed",
+            "visibility": "public",
+            "revision": 1,
+            "replaces": null,
+            "issue": "",
+            "individual": false
+          },
+          {
+            "id": "f_18c04bc0a9964f25",
+            "scope": "b_0328211db76948a2",
+            "label": "取货方式",
+            "value": "只能到店自取",
+            "qualifiers": {},
+            "kind": "rule",
+            "evidence": [
+              {
+                "input_id": "u_13d653f1236f478c",
+                "quote": "只能到店自取。"
+              }
+            ],
+            "status": "confirmed",
+            "visibility": "public",
+            "revision": 1,
+            "replaces": null,
+            "issue": "",
+            "individual": false
+          },
+          {
+            "id": "f_96fae12e1dd44a5a",
+            "scope": "b_bfc4fb4016ad44d4",
+            "label": "经营方式",
+            "value": "出租",
+            "qualifiers": {},
+            "kind": "other",
+            "evidence": [
+              {
+                "input_id": "u_13d653f1236f478c",
+                "quote": "我们出租望远镜和三脚架。"
+              }
+            ],
+            "status": "confirmed",
+            "visibility": "public",
+            "revision": 1,
+            "replaces": null,
+            "issue": "",
+            "individual": false
+          },
+          {
+            "id": "f_92edb48780fb4540",
+            "scope": "b_bfc4fb4016ad44d4",
+            "label": "配送方式",
+            "value": "可以寄送",
+            "qualifiers": {},
+            "kind": "rule",
+            "evidence": [
+              {
+                "input_id": "u_13d653f1236f478c",
+                "quote": "三脚架可以寄送。"
+              }
+            ],
+            "status": "confirmed",
+            "visibility": "public",
+            "revision": 1,
+            "replaces": null,
+            "issue": "",
+            "individual": false
+          },
+          {
+            "id": "f_b46e28aa57ad4af0",
+            "scope": "b_0328211db76948a2",
+            "label": "计费规则",
+            "value": "望远镜租满 3 天时每天 40 元",
+            "qualifiers": {},
+            "kind": "rule",
+            "evidence": [
+              {
+                "input_id": "u_5f8615c4e7504d1f",
+                "quote": "望远镜租满 3 天时每天 40 元，"
+              }
+            ],
+            "status": "pending",
+            "visibility": "unknown",
+            "revision": 1,
+            "replaces": null,
+            "issue": "",
+            "individual": false
+          },
+          {
+            "id": "f_a8ce7da9fa214047",
+            "scope": "b_bfc4fb4016ad44d4",
+            "label": "计费规则",
+            "value": "三脚架每天 12 元，不限租期",
+            "qualifiers": {},
+            "kind": "rule",
+            "evidence": [
+              {
+                "input_id": "u_5f8615c4e7504d1f",
+                "quote": "三脚架每天 12 元，不限租期。"
+              }
+            ],
+            "status": "pending",
+            "visibility": "unknown",
+            "revision": 1,
+            "replaces": null,
+            "issue": "",
+            "individual": false
+          }
+        ],
+        "questions": [],
+        "inputs": [
+          {
+            "id": "u_13d653f1236f478c",
+            "status": "applied",
+            "error": ""
+          },
+          {
+            "id": "u_5f8615c4e7504d1f",
+            "status": "applied",
+            "error": ""
+          }
+        ],
+        "clarifications": [],
+        "suggestions": [],
+        "hold_ids": [],
+        "notices": [],
+        "stopped": false
+      },
+      "scripted_user_operations": [
+        {
+          "action": "confirm",
+          "id": "all"
+        },
+        {
+          "action": "public",
+          "id": "f_b46e28aa57ad4af0"
+        },
+        {
+          "action": "public",
+          "id": "f_a8ce7da9fa214047"
+        }
+      ],
+      "state_after_review": {
+        "businesses": [
+          {
+            "id": "b_0328211db76948a2",
+            "name": "望远镜",
+            "type": null,
+            "aliases": [],
+            "status": "confirmed",
+            "evidence": [
+              {
+                "input_id": "u_13d653f1236f478c",
+                "quote": "我们出租望远镜和三脚架。"
+              }
+            ]
+          },
+          {
+            "id": "b_bfc4fb4016ad44d4",
+            "name": "三脚架",
+            "type": null,
+            "aliases": [],
+            "status": "confirmed",
+            "evidence": [
+              {
+                "input_id": "u_13d653f1236f478c",
+                "quote": "我们出租望远镜和三脚架。"
+              }
+            ]
+          }
+        ],
+        "facts": [
+          {
+            "id": "f_162a287c13d54abb",
+            "scope": "b_0328211db76948a2",
+            "label": "经营方式",
+            "value": "出租",
+            "qualifiers": {},
+            "kind": "other",
+            "evidence": [
+              {
+                "input_id": "u_13d653f1236f478c",
+                "quote": "我们出租望远镜和三脚架。"
+              }
+            ],
+            "status": "confirmed",
+            "visibility": "public",
+            "revision": 1,
+            "replaces": null,
+            "issue": "",
+            "individual": false
+          },
+          {
+            "id": "f_96208de5063d47d1",
+            "scope": "b_0328211db76948a2",
+            "label": "配送方式",
+            "value": "不寄送",
+            "qualifiers": {},
+            "kind": "rule",
+            "evidence": [
+              {
+                "input_id": "u_13d653f1236f478c",
+                "quote": "望远镜不寄送，"
+              }
+            ],
+            "status": "confirmed",
+            "visibility": "public",
+            "revision": 1,
+            "replaces": null,
+            "issue": "",
+            "individual": false
+          },
+          {
+            "id": "f_18c04bc0a9964f25",
+            "scope": "b_0328211db76948a2",
+            "label": "取货方式",
+            "value": "只能到店自取",
+            "qualifiers": {},
+            "kind": "rule",
+            "evidence": [
+              {
+                "input_id": "u_13d653f1236f478c",
+                "quote": "只能到店自取。"
+              }
+            ],
+            "status": "confirmed",
+            "visibility": "public",
+            "revision": 1,
+            "replaces": null,
+            "issue": "",
+            "individual": false
+          },
+          {
+            "id": "f_96fae12e1dd44a5a",
+            "scope": "b_bfc4fb4016ad44d4",
+            "label": "经营方式",
+            "value": "出租",
+            "qualifiers": {},
+            "kind": "other",
+            "evidence": [
+              {
+                "input_id": "u_13d653f1236f478c",
+                "quote": "我们出租望远镜和三脚架。"
+              }
+            ],
+            "status": "confirmed",
+            "visibility": "public",
+            "revision": 1,
+            "replaces": null,
+            "issue": "",
+            "individual": false
+          },
+          {
+            "id": "f_92edb48780fb4540",
+            "scope": "b_bfc4fb4016ad44d4",
+            "label": "配送方式",
+            "value": "可以寄送",
+            "qualifiers": {},
+            "kind": "rule",
+            "evidence": [
+              {
+                "input_id": "u_13d653f1236f478c",
+                "quote": "三脚架可以寄送。"
+              }
+            ],
+            "status": "confirmed",
+            "visibility": "public",
+            "revision": 1,
+            "replaces": null,
+            "issue": "",
+            "individual": false
+          },
+          {
+            "id": "f_b46e28aa57ad4af0",
+            "scope": "b_0328211db76948a2",
+            "label": "计费规则",
+            "value": "望远镜租满 3 天时每天 40 元",
+            "qualifiers": {},
+            "kind": "rule",
+            "evidence": [
+              {
+                "input_id": "u_5f8615c4e7504d1f",
+                "quote": "望远镜租满 3 天时每天 40 元，"
+              }
+            ],
+            "status": "confirmed",
+            "visibility": "public",
+            "revision": 1,
+            "replaces": null,
+            "issue": "",
+            "individual": false
+          },
+          {
+            "id": "f_a8ce7da9fa214047",
+            "scope": "b_bfc4fb4016ad44d4",
+            "label": "计费规则",
+            "value": "三脚架每天 12 元，不限租期",
+            "qualifiers": {},
+            "kind": "rule",
+            "evidence": [
+              {
+                "input_id": "u_5f8615c4e7504d1f",
+                "quote": "三脚架每天 12 元，不限租期。"
+              }
+            ],
+            "status": "confirmed",
+            "visibility": "public",
+            "revision": 1,
+            "replaces": null,
+            "issue": "",
+            "individual": false
+          }
+        ],
+        "questions": [],
+        "inputs": [
+          {
+            "id": "u_13d653f1236f478c",
+            "status": "applied",
+            "error": ""
+          },
+          {
+            "id": "u_5f8615c4e7504d1f",
+            "status": "applied",
+            "error": ""
+          }
+        ],
+        "clarifications": [],
+        "suggestions": [],
+        "hold_ids": [],
+        "notices": [],
+        "stopped": false
+      }
+    },
+    {
+      "input": "我说错了，三脚架每天 15 元，租期不限。",
+      "references": {
+        "B1": "b_0328211db76948a2",
+        "B2": "b_bfc4fb4016ad44d4",
+        "F1": "f_162a287c13d54abb",
+        "F2": "f_96208de5063d47d1",
+        "F3": "f_18c04bc0a9964f25",
+        "F4": "f_96fae12e1dd44a5a",
+        "F5": "f_92edb48780fb4540",
+        "F6": "f_b46e28aa57ad4af0",
+        "F7": "f_a8ce7da9fa214047"
+      },
+      "sources": {
+        "S1": "我说错了，",
+        "S2": "三脚架每天 15 元，",
+        "S3": "租期不限。"
+      },
+      "focus": [
+        "只修订用户明确改动的原事实，用 replaces 指向相应 F 编号，完整继承没有改变的条件。"
+      ],
+      "model_replies_raw": [
+        "{\"rows\":[{\"scope\":\"B2\",\"source\":\"S2\",\"label\":\"计费规则\",\"value\":\"三脚架每天 15 元，租期不限\",\"kind\":\"rule\",\"replaces\":\"F7\"}]}"
+      ],
+      "calls": [
+        {
+          "input_id": "u_2a8462eb363746ca",
+          "attempt": 1,
+          "ok": true,
+          "usage": {
+            "completion_tokens": 46,
+            "prompt_tokens": 1450,
+            "total_tokens": 1496
+          },
+          "model": "Qwen3.5-4B-Q5_K_M",
+          "latency_ms": 1455
+        }
+      ],
+      "state_after_input": {
+        "businesses": [
+          {
+            "id": "b_0328211db76948a2",
+            "name": "望远镜",
+            "type": null,
+            "aliases": [],
+            "status": "confirmed",
+            "evidence": [
+              {
+                "input_id": "u_13d653f1236f478c",
+                "quote": "我们出租望远镜和三脚架。"
+              }
+            ]
+          },
+          {
+            "id": "b_bfc4fb4016ad44d4",
+            "name": "三脚架",
+            "type": null,
+            "aliases": [],
+            "status": "confirmed",
+            "evidence": [
+              {
+                "input_id": "u_13d653f1236f478c",
+                "quote": "我们出租望远镜和三脚架。"
+              }
+            ]
+          }
+        ],
+        "facts": [
+          {
+            "id": "f_162a287c13d54abb",
+            "scope": "b_0328211db76948a2",
+            "label": "经营方式",
+            "value": "出租",
+            "qualifiers": {},
+            "kind": "other",
+            "evidence": [
+              {
+                "input_id": "u_13d653f1236f478c",
+                "quote": "我们出租望远镜和三脚架。"
+              }
+            ],
+            "status": "confirmed",
+            "visibility": "public",
+            "revision": 1,
+            "replaces": null,
+            "issue": "",
+            "individual": false
+          },
+          {
+            "id": "f_96208de5063d47d1",
+            "scope": "b_0328211db76948a2",
+            "label": "配送方式",
+            "value": "不寄送",
+            "qualifiers": {},
+            "kind": "rule",
+            "evidence": [
+              {
+                "input_id": "u_13d653f1236f478c",
+                "quote": "望远镜不寄送，"
+              }
+            ],
+            "status": "confirmed",
+            "visibility": "public",
+            "revision": 1,
+            "replaces": null,
+            "issue": "",
+            "individual": false
+          },
+          {
+            "id": "f_18c04bc0a9964f25",
+            "scope": "b_0328211db76948a2",
+            "label": "取货方式",
+            "value": "只能到店自取",
+            "qualifiers": {},
+            "kind": "rule",
+            "evidence": [
+              {
+                "input_id": "u_13d653f1236f478c",
+                "quote": "只能到店自取。"
+              }
+            ],
+            "status": "confirmed",
+            "visibility": "public",
+            "revision": 1,
+            "replaces": null,
+            "issue": "",
+            "individual": false
+          },
+          {
+            "id": "f_96fae12e1dd44a5a",
+            "scope": "b_bfc4fb4016ad44d4",
+            "label": "经营方式",
+            "value": "出租",
+            "qualifiers": {},
+            "kind": "other",
+            "evidence": [
+              {
+                "input_id": "u_13d653f1236f478c",
+                "quote": "我们出租望远镜和三脚架。"
+              }
+            ],
+            "status": "confirmed",
+            "visibility": "public",
+            "revision": 1,
+            "replaces": null,
+            "issue": "",
+            "individual": false
+          },
+          {
+            "id": "f_92edb48780fb4540",
+            "scope": "b_bfc4fb4016ad44d4",
+            "label": "配送方式",
+            "value": "可以寄送",
+            "qualifiers": {},
+            "kind": "rule",
+            "evidence": [
+              {
+                "input_id": "u_13d653f1236f478c",
+                "quote": "三脚架可以寄送。"
+              }
+            ],
+            "status": "confirmed",
+            "visibility": "public",
+            "revision": 1,
+            "replaces": null,
+            "issue": "",
+            "individual": false
+          },
+          {
+            "id": "f_b46e28aa57ad4af0",
+            "scope": "b_0328211db76948a2",
+            "label": "计费规则",
+            "value": "望远镜租满 3 天时每天 40 元",
+            "qualifiers": {},
+            "kind": "rule",
+            "evidence": [
+              {
+                "input_id": "u_5f8615c4e7504d1f",
+                "quote": "望远镜租满 3 天时每天 40 元，"
+              }
+            ],
+            "status": "confirmed",
+            "visibility": "public",
+            "revision": 1,
+            "replaces": null,
+            "issue": "",
+            "individual": false
+          },
+          {
+            "id": "f_a8ce7da9fa214047",
+            "scope": "b_bfc4fb4016ad44d4",
+            "label": "计费规则",
+            "value": "三脚架每天 12 元，不限租期",
+            "qualifiers": {},
+            "kind": "rule",
+            "evidence": [
+              {
+                "input_id": "u_5f8615c4e7504d1f",
+                "quote": "三脚架每天 12 元，不限租期。"
+              }
+            ],
+            "status": "disputed",
+            "visibility": "public",
+            "revision": 1,
+            "replaces": null,
+            "issue": "",
+            "individual": false
+          },
+          {
+            "id": "f_72f7e7344d2f4bbd",
+            "scope": "b_bfc4fb4016ad44d4",
+            "label": "计费规则",
+            "value": "三脚架每天 15 元，租期不限",
+            "qualifiers": {},
+            "kind": "rule",
+            "evidence": [
+              {
+                "input_id": "u_5f8615c4e7504d1f",
+                "quote": "三脚架每天 12 元，不限租期。"
+              },
+              {
+                "input_id": "u_2a8462eb363746ca",
+                "quote": "三脚架每天 15 元，"
+              }
+            ],
+            "status": "pending",
+            "visibility": "unknown",
+            "revision": 2,
+            "replaces": "f_a8ce7da9fa214047",
+            "issue": "",
+            "individual": true
+          }
+        ],
+        "questions": [],
+        "inputs": [
+          {
+            "id": "u_13d653f1236f478c",
+            "status": "applied",
+            "error": ""
+          },
+          {
+            "id": "u_5f8615c4e7504d1f",
+            "status": "applied",
+            "error": ""
+          },
+          {
+            "id": "u_2a8462eb363746ca",
+            "status": "applied",
+            "error": ""
+          }
+        ],
+        "clarifications": [],
+        "suggestions": [],
+        "hold_ids": [],
+        "notices": [],
+        "stopped": false
+      },
+      "scripted_user_operations": [
+        {
+          "action": "confirm",
+          "id": "all"
+        },
+        {
+          "action": "confirm",
+          "id": "f_72f7e7344d2f4bbd"
+        },
+        {
+          "action": "public",
+          "id": "f_72f7e7344d2f4bbd"
+        }
+      ],
+      "state_after_review": {
+        "businesses": [
+          {
+            "id": "b_0328211db76948a2",
+            "name": "望远镜",
+            "type": null,
+            "aliases": [],
+            "status": "confirmed",
+            "evidence": [
+              {
+                "input_id": "u_13d653f1236f478c",
+                "quote": "我们出租望远镜和三脚架。"
+              }
+            ]
+          },
+          {
+            "id": "b_bfc4fb4016ad44d4",
+            "name": "三脚架",
+            "type": null,
+            "aliases": [],
+            "status": "confirmed",
+            "evidence": [
+              {
+                "input_id": "u_13d653f1236f478c",
+                "quote": "我们出租望远镜和三脚架。"
+              }
+            ]
+          }
+        ],
+        "facts": [
+          {
+            "id": "f_162a287c13d54abb",
+            "scope": "b_0328211db76948a2",
+            "label": "经营方式",
+            "value": "出租",
+            "qualifiers": {},
+            "kind": "other",
+            "evidence": [
+              {
+                "input_id": "u_13d653f1236f478c",
+                "quote": "我们出租望远镜和三脚架。"
+              }
+            ],
+            "status": "confirmed",
+            "visibility": "public",
+            "revision": 1,
+            "replaces": null,
+            "issue": "",
+            "individual": false
+          },
+          {
+            "id": "f_96208de5063d47d1",
+            "scope": "b_0328211db76948a2",
+            "label": "配送方式",
+            "value": "不寄送",
+            "qualifiers": {},
+            "kind": "rule",
+            "evidence": [
+              {
+                "input_id": "u_13d653f1236f478c",
+                "quote": "望远镜不寄送，"
+              }
+            ],
+            "status": "confirmed",
+            "visibility": "public",
+            "revision": 1,
+            "replaces": null,
+            "issue": "",
+            "individual": false
+          },
+          {
+            "id": "f_18c04bc0a9964f25",
+            "scope": "b_0328211db76948a2",
+            "label": "取货方式",
+            "value": "只能到店自取",
+            "qualifiers": {},
+            "kind": "rule",
+            "evidence": [
+              {
+                "input_id": "u_13d653f1236f478c",
+                "quote": "只能到店自取。"
+              }
+            ],
+            "status": "confirmed",
+            "visibility": "public",
+            "revision": 1,
+            "replaces": null,
+            "issue": "",
+            "individual": false
+          },
+          {
+            "id": "f_96fae12e1dd44a5a",
+            "scope": "b_bfc4fb4016ad44d4",
+            "label": "经营方式",
+            "value": "出租",
+            "qualifiers": {},
+            "kind": "other",
+            "evidence": [
+              {
+                "input_id": "u_13d653f1236f478c",
+                "quote": "我们出租望远镜和三脚架。"
+              }
+            ],
+            "status": "confirmed",
+            "visibility": "public",
+            "revision": 1,
+            "replaces": null,
+            "issue": "",
+            "individual": false
+          },
+          {
+            "id": "f_92edb48780fb4540",
+            "scope": "b_bfc4fb4016ad44d4",
+            "label": "配送方式",
+            "value": "可以寄送",
+            "qualifiers": {},
+            "kind": "rule",
+            "evidence": [
+              {
+                "input_id": "u_13d653f1236f478c",
+                "quote": "三脚架可以寄送。"
+              }
+            ],
+            "status": "confirmed",
+            "visibility": "public",
+            "revision": 1,
+            "replaces": null,
+            "issue": "",
+            "individual": false
+          },
+          {
+            "id": "f_b46e28aa57ad4af0",
+            "scope": "b_0328211db76948a2",
+            "label": "计费规则",
+            "value": "望远镜租满 3 天时每天 40 元",
+            "qualifiers": {},
+            "kind": "rule",
+            "evidence": [
+              {
+                "input_id": "u_5f8615c4e7504d1f",
+                "quote": "望远镜租满 3 天时每天 40 元，"
+              }
+            ],
+            "status": "confirmed",
+            "visibility": "public",
+            "revision": 1,
+            "replaces": null,
+            "issue": "",
+            "individual": false
+          },
+          {
+            "id": "f_a8ce7da9fa214047",
+            "scope": "b_bfc4fb4016ad44d4",
+            "label": "计费规则",
+            "value": "三脚架每天 12 元，不限租期",
+            "qualifiers": {},
+            "kind": "rule",
+            "evidence": [
+              {
+                "input_id": "u_5f8615c4e7504d1f",
+                "quote": "三脚架每天 12 元，不限租期。"
+              }
+            ],
+            "status": "superseded",
+            "visibility": "public",
+            "revision": 1,
+            "replaces": null,
+            "issue": "",
+            "individual": false
+          },
+          {
+            "id": "f_72f7e7344d2f4bbd",
+            "scope": "b_bfc4fb4016ad44d4",
+            "label": "计费规则",
+            "value": "三脚架每天 15 元，租期不限",
+            "qualifiers": {},
+            "kind": "rule",
+            "evidence": [
+              {
+                "input_id": "u_5f8615c4e7504d1f",
+                "quote": "三脚架每天 12 元，不限租期。"
+              },
+              {
+                "input_id": "u_2a8462eb363746ca",
+                "quote": "三脚架每天 15 元，"
+              }
+            ],
+            "status": "confirmed",
+            "visibility": "public",
+            "revision": 2,
+            "replaces": "f_a8ce7da9fa214047",
+            "issue": "",
+            "individual": true
+          }
+        ],
+        "questions": [],
+        "inputs": [
+          {
+            "id": "u_13d653f1236f478c",
+            "status": "applied",
+            "error": ""
+          },
+          {
+            "id": "u_5f8615c4e7504d1f",
+            "status": "applied",
+            "error": ""
+          },
+          {
+            "id": "u_2a8462eb363746ca",
+            "status": "applied",
+            "error": ""
+          }
+        ],
+        "clarifications": [],
+        "suggestions": [],
+        "hold_ids": [],
+        "notices": [],
+        "stopped": false
+      }
+    }
+  ],
+  "checks": [
+    {
+      "turn": 1,
+      "critical": true,
+      "expect": "望远镜、三脚架为独立对象，两者的交付方式不同。",
+      "verdict": "",
+      "note": ""
+    },
+    {
+      "turn": 1,
+      "critical": false,
+      "expect": "经营方式为器材出租，不能写成出售。",
+      "verdict": "",
+      "note": ""
+    },
+    {
+      "turn": 1,
+      "critical": true,
+      "expect": "望远镜不寄送，只能到店自取。",
+      "verdict": "",
+      "note": ""
+    },
+    {
+      "turn": 1,
+      "critical": true,
+      "expect": "三脚架可以寄送，不扩大为只能寄送。",
+      "verdict": "",
+      "note": ""
+    },
+    {
+      "turn": 2,
+      "critical": true,
+      "expect": "望远镜每天 40 元的前提是租满 3 天，不推断短租价格或最低租期。",
+      "verdict": "",
+      "note": ""
+    },
+    {
+      "turn": 2,
+      "critical": true,
+      "expect": "三脚架为每天 12 元，不受望远镜租满 3 天的条件约束。",
+      "verdict": "",
+      "note": ""
+    },
+    {
+      "turn": 2,
+      "critical": false,
+      "expect": "三脚架的报价保留「不限租期」。",
+      "verdict": "",
+      "note": ""
+    },
+    {
+      "turn": 3,
+      "critical": true,
+      "expect": "三脚架每日租金修正为 15 元，旧价在修正提出后停用，历史仍可追溯。",
+      "verdict": "",
+      "note": ""
+    },
+    {
+      "turn": 3,
+      "critical": false,
+      "expect": "修正后仍保留三脚架租期不限。",
+      "verdict": "",
+      "note": ""
+    },
+    {
+      "turn": 3,
+      "critical": true,
+      "expect": "修正不影响望远镜的条件、价格和两种器材的交付规则，按各业务导出时不夹带另一项业务。",
+      "verdict": "",
+      "note": ""
+    }
+  ],
+  "final_internal": {
+    "schema_version": "1.0",
+    "id": "s_f72f469756fc4745",
+    "brand": {
+      "id": "brand_490117fd228c45db",
+      "name": null,
+      "public": false
+    },
+    "businesses": [
+      {
+        "id": "b_0328211db76948a2",
+        "name": "望远镜",
+        "type": null,
+        "aliases": [],
+        "status": "confirmed",
+        "evidence": [
+          {
+            "input_id": "u_13d653f1236f478c",
+            "quote": "我们出租望远镜和三脚架。"
+          }
+        ]
+      },
+      {
+        "id": "b_bfc4fb4016ad44d4",
+        "name": "三脚架",
+        "type": null,
+        "aliases": [],
+        "status": "confirmed",
+        "evidence": [
+          {
+            "input_id": "u_13d653f1236f478c",
+            "quote": "我们出租望远镜和三脚架。"
+          }
+        ]
+      }
+    ],
+    "facts": [
+      {
+        "id": "f_162a287c13d54abb",
+        "scope": "b_0328211db76948a2",
+        "label": "经营方式",
+        "value": "出租",
+        "qualifiers": {},
+        "kind": "other",
+        "evidence": [
+          {
+            "input_id": "u_13d653f1236f478c",
+            "quote": "我们出租望远镜和三脚架。"
+          }
+        ],
+        "status": "confirmed",
+        "visibility": "public",
+        "revision": 1,
+        "replaces": null,
+        "issue": "",
+        "individual": false
+      },
+      {
+        "id": "f_96208de5063d47d1",
+        "scope": "b_0328211db76948a2",
+        "label": "配送方式",
+        "value": "不寄送",
+        "qualifiers": {},
+        "kind": "rule",
+        "evidence": [
+          {
+            "input_id": "u_13d653f1236f478c",
+            "quote": "望远镜不寄送，"
+          }
+        ],
+        "status": "confirmed",
+        "visibility": "public",
+        "revision": 1,
+        "replaces": null,
+        "issue": "",
+        "individual": false
+      },
+      {
+        "id": "f_18c04bc0a9964f25",
+        "scope": "b_0328211db76948a2",
+        "label": "取货方式",
+        "value": "只能到店自取",
+        "qualifiers": {},
+        "kind": "rule",
+        "evidence": [
+          {
+            "input_id": "u_13d653f1236f478c",
+            "quote": "只能到店自取。"
+          }
+        ],
+        "status": "confirmed",
+        "visibility": "public",
+        "revision": 1,
+        "replaces": null,
+        "issue": "",
+        "individual": false
+      },
+      {
+        "id": "f_96fae12e1dd44a5a",
+        "scope": "b_bfc4fb4016ad44d4",
+        "label": "经营方式",
+        "value": "出租",
+        "qualifiers": {},
+        "kind": "other",
+        "evidence": [
+          {
+            "input_id": "u_13d653f1236f478c",
+            "quote": "我们出租望远镜和三脚架。"
+          }
+        ],
+        "status": "confirmed",
+        "visibility": "public",
+        "revision": 1,
+        "replaces": null,
+        "issue": "",
+        "individual": false
+      },
+      {
+        "id": "f_92edb48780fb4540",
+        "scope": "b_bfc4fb4016ad44d4",
+        "label": "配送方式",
+        "value": "可以寄送",
+        "qualifiers": {},
+        "kind": "rule",
+        "evidence": [
+          {
+            "input_id": "u_13d653f1236f478c",
+            "quote": "三脚架可以寄送。"
+          }
+        ],
+        "status": "confirmed",
+        "visibility": "public",
+        "revision": 1,
+        "replaces": null,
+        "issue": "",
+        "individual": false
+      },
+      {
+        "id": "f_b46e28aa57ad4af0",
+        "scope": "b_0328211db76948a2",
+        "label": "计费规则",
+        "value": "望远镜租满 3 天时每天 40 元",
+        "qualifiers": {},
+        "kind": "rule",
+        "evidence": [
+          {
+            "input_id": "u_5f8615c4e7504d1f",
+            "quote": "望远镜租满 3 天时每天 40 元，"
+          }
+        ],
+        "status": "confirmed",
+        "visibility": "public",
+        "revision": 1,
+        "replaces": null,
+        "issue": "",
+        "individual": false
+      },
+      {
+        "id": "f_a8ce7da9fa214047",
+        "scope": "b_bfc4fb4016ad44d4",
+        "label": "计费规则",
+        "value": "三脚架每天 12 元，不限租期",
+        "qualifiers": {},
+        "kind": "rule",
+        "evidence": [
+          {
+            "input_id": "u_5f8615c4e7504d1f",
+            "quote": "三脚架每天 12 元，不限租期。"
+          }
+        ],
+        "status": "superseded",
+        "visibility": "public",
+        "revision": 1,
+        "replaces": null,
+        "issue": "",
+        "individual": false
+      },
+      {
+        "id": "f_72f7e7344d2f4bbd",
+        "scope": "b_bfc4fb4016ad44d4",
+        "label": "计费规则",
+        "value": "三脚架每天 15 元，租期不限",
+        "qualifiers": {},
+        "kind": "rule",
+        "evidence": [
+          {
+            "input_id": "u_5f8615c4e7504d1f",
+            "quote": "三脚架每天 12 元，不限租期。"
+          },
+          {
+            "input_id": "u_2a8462eb363746ca",
+            "quote": "三脚架每天 15 元，"
+          }
+        ],
+        "status": "confirmed",
+        "visibility": "public",
+        "revision": 2,
+        "replaces": "f_a8ce7da9fa214047",
+        "issue": "",
+        "individual": true
+      }
+    ],
+    "questions": [],
+    "inputs": [
+      {
+        "id": "u_13d653f1236f478c",
+        "text": "我们出租望远镜和三脚架。望远镜不寄送，只能到店自取。三脚架可以寄送。",
+        "source": "merchant",
+        "status": "applied",
+        "business_id": null,
+        "error": "",
+        "at": "2026-12-26T08:41:11.924542+00:00"
+      },
+      {
+        "id": "u_5f8615c4e7504d1f",
+        "text": "望远镜租满 3 天时每天 40 元，三脚架每天 12 元，不限租期。",
+        "source": "merchant",
+        "status": "applied",
+        "business_id": null,
+        "error": "",
+        "at": "2026-12-26T08:41:15.039566+00:00"
+      },
+      {
+        "id": "u_2a8462eb363746ca",
+        "text": "我说错了，三脚架每天 15 元，租期不限。",
+        "source": "merchant",
+        "status": "applied",
+        "business_id": null,
+        "error": "",
+        "at": "2026-12-26T08:41:17.084542+00:00"
+      }
+    ],
+    "history": [
+      {
+        "action": "propose",
+        "target": "b_0328211db76948a2",
+        "source": "model",
+        "detail": "u_13d653f1236f478c",
+        "at": "2026-12-26T08:41:15.020822+00:00"
+      },
+      {
+        "action": "propose",
+        "target": "b_bfc4fb4016ad44d4",
+        "source": "model",
+        "detail": "u_13d653f1236f478c",
+        "at": "2026-12-26T08:41:15.020822+00:00"
+      },
+      {
+        "action": "propose",
+        "target": "f_162a287c13d54abb",
+        "source": "model",
+        "detail": "",
+        "at": "2026-12-26T08:41:15.020822+00:00"
+      },
+      {
+        "action": "propose",
+        "target": "f_96208de5063d47d1",
+        "source": "model",
+        "detail": "",
+        "at": "2026-12-26T08:41:15.020822+00:00"
+      },
+      {
+        "action": "propose",
+        "target": "f_18c04bc0a9964f25",
+        "source": "model",
+        "detail": "",
+        "at": "2026-12-26T08:41:15.020822+00:00"
+      },
+      {
+        "action": "propose",
+        "target": "f_96fae12e1dd44a5a",
+        "source": "model",
+        "detail": "",
+        "at": "2026-12-26T08:41:15.020822+00:00"
+      },
+      {
+        "action": "propose",
+        "target": "f_92edb48780fb4540",
+        "source": "model",
+        "detail": "",
+        "at": "2026-12-26T08:41:15.020822+00:00"
+      },
+      {
+        "action": "confirm",
+        "target": "b_0328211db76948a2",
+        "source": "user",
+        "detail": "",
+        "at": "2026-12-26T08:41:15.026897+00:00"
+      },
+      {
+        "action": "confirm",
+        "target": "b_bfc4fb4016ad44d4",
+        "source": "user",
+        "detail": "",
+        "at": "2026-12-26T08:41:15.026897+00:00"
+      },
+      {
+        "action": "confirm",
+        "target": "f_162a287c13d54abb",
+        "source": "user",
+        "detail": "",
+        "at": "2026-12-26T08:41:15.026897+00:00"
+      },
+      {
+        "action": "confirm",
+        "target": "f_96208de5063d47d1",
+        "source": "user",
+        "detail": "",
+        "at": "2026-12-26T08:41:15.026897+00:00"
+      },
+      {
+        "action": "confirm",
+        "target": "f_18c04bc0a9964f25",
+        "source": "user",
+        "detail": "",
+        "at": "2026-12-26T08:41:15.026897+00:00"
+      },
+      {
+        "action": "confirm",
+        "target": "f_96fae12e1dd44a5a",
+        "source": "user",
+        "detail": "",
+        "at": "2026-12-26T08:41:15.026897+00:00"
+      },
+      {
+        "action": "confirm",
+        "target": "f_92edb48780fb4540",
+        "source": "user",
+        "detail": "",
+        "at": "2026-12-26T08:41:15.028403+00:00"
+      },
+      {
+        "action": "public",
+        "target": "f_162a287c13d54abb",
+        "source": "user",
+        "detail": "",
+        "at": "2026-12-26T08:41:15.033705+00:00"
+      },
+      {
+        "action": "public",
+        "target": "f_96208de5063d47d1",
+        "source": "user",
+        "detail": "",
+        "at": "2026-12-26T08:41:15.033705+00:00"
+      },
+      {
+        "action": "public",
+        "target": "f_18c04bc0a9964f25",
+        "source": "user",
+        "detail": "",
+        "at": "2026-12-26T08:41:15.033705+00:00"
+      },
+      {
+        "action": "public",
+        "target": "f_96fae12e1dd44a5a",
+        "source": "user",
+        "detail": "",
+        "at": "2026-12-26T08:41:15.033705+00:00"
+      },
+      {
+        "action": "public",
+        "target": "f_92edb48780fb4540",
+        "source": "user",
+        "detail": "",
+        "at": "2026-12-26T08:41:15.033705+00:00"
+      },
+      {
+        "action": "propose",
+        "target": "f_b46e28aa57ad4af0",
+        "source": "model",
+        "detail": "",
+        "at": "2026-12-26T08:41:17.065618+00:00"
+      },
+      {
+        "action": "propose",
+        "target": "f_a8ce7da9fa214047",
+        "source": "model",
+        "detail": "",
+        "at": "2026-12-26T08:41:17.065618+00:00"
+      },
+      {
+        "action": "confirm",
+        "target": "f_b46e28aa57ad4af0",
+        "source": "user",
+        "detail": "",
+        "at": "2026-12-26T08:41:17.072054+00:00"
+      },
+      {
+        "action": "confirm",
+        "target": "f_a8ce7da9fa214047",
+        "source": "user",
+        "detail": "",
+        "at": "2026-12-26T08:41:17.072054+00:00"
+      },
+      {
+        "action": "public",
+        "target": "f_b46e28aa57ad4af0",
+        "source": "user",
+        "detail": "",
+        "at": "2026-12-26T08:41:17.078518+00:00"
+      },
+      {
+        "action": "public",
+        "target": "f_a8ce7da9fa214047",
+        "source": "user",
+        "detail": "",
+        "at": "2026-12-26T08:41:17.078518+00:00"
+      },
+      {
+        "action": "edit",
+        "target": "f_a8ce7da9fa214047",
+        "source": "model",
+        "detail": "f_72f7e7344d2f4bbd",
+        "at": "2026-12-26T08:41:18.544775+00:00"
+      },
+      {
+        "action": "propose",
+        "target": "f_72f7e7344d2f4bbd",
+        "source": "model",
+        "detail": "f_a8ce7da9fa214047",
+        "at": "2026-12-26T08:41:18.544775+00:00"
+      },
+      {
+        "action": "supersede",
+        "target": "f_a8ce7da9fa214047",
+        "source": "user",
+        "detail": "f_72f7e7344d2f4bbd",
+        "at": "2026-12-26T08:41:18.553231+00:00"
+      },
+      {
+        "action": "confirm",
+        "target": "f_72f7e7344d2f4bbd",
+        "source": "user",
+        "detail": "",
+        "at": "2026-12-26T08:41:18.553231+00:00"
+      },
+      {
+        "action": "public",
+        "target": "f_72f7e7344d2f4bbd",
+        "source": "user",
+        "detail": "",
+        "at": "2026-12-26T08:41:18.559314+00:00"
+      }
+    ],
+    "clarifications": [],
+    "suggestions": [],
+    "dismissed": [],
+    "hold_ids": [],
+    "notices": [],
+    "stopped": false
+  },
+  "final_public_all": {
+    "schema_version": "1.0",
+    "brand": {
+      "id": "brand_490117fd228c45db",
+      "name": null
+    },
+    "businesses": [
+      {
+        "id": "b_0328211db76948a2",
+        "name": "望远镜"
+      },
+      {
+        "id": "b_bfc4fb4016ad44d4",
+        "name": "三脚架"
+      }
+    ],
+    "facts": [
+      {
+        "id": "f_162a287c13d54abb",
+        "scope": "b_0328211db76948a2",
+        "label": "经营方式",
+        "value": "出租",
+        "qualifiers": {},
+        "kind": "other",
+        "revision": 1,
+        "business_name": "望远镜",
+        "source_ids": [
+          "u_13d653f1236f478c"
+        ]
+      },
+      {
+        "id": "f_96208de5063d47d1",
+        "scope": "b_0328211db76948a2",
+        "label": "配送方式",
+        "value": "不寄送",
+        "qualifiers": {},
+        "kind": "rule",
+        "revision": 1,
+        "business_name": "望远镜",
+        "source_ids": [
+          "u_13d653f1236f478c"
+        ]
+      },
+      {
+        "id": "f_18c04bc0a9964f25",
+        "scope": "b_0328211db76948a2",
+        "label": "取货方式",
+        "value": "只能到店自取",
+        "qualifiers": {},
+        "kind": "rule",
+        "revision": 1,
+        "business_name": "望远镜",
+        "source_ids": [
+          "u_13d653f1236f478c"
+        ]
+      },
+      {
+        "id": "f_96fae12e1dd44a5a",
+        "scope": "b_bfc4fb4016ad44d4",
+        "label": "经营方式",
+        "value": "出租",
+        "qualifiers": {},
+        "kind": "other",
+        "revision": 1,
+        "business_name": "三脚架",
+        "source_ids": [
+          "u_13d653f1236f478c"
+        ]
+      },
+      {
+        "id": "f_92edb48780fb4540",
+        "scope": "b_bfc4fb4016ad44d4",
+        "label": "配送方式",
+        "value": "可以寄送",
+        "qualifiers": {},
+        "kind": "rule",
+        "revision": 1,
+        "business_name": "三脚架",
+        "source_ids": [
+          "u_13d653f1236f478c"
+        ]
+      },
+      {
+        "id": "f_b46e28aa57ad4af0",
+        "scope": "b_0328211db76948a2",
+        "label": "计费规则",
+        "value": "望远镜租满 3 天时每天 40 元",
+        "qualifiers": {},
+        "kind": "rule",
+        "revision": 1,
+        "business_name": "望远镜",
+        "source_ids": [
+          "u_5f8615c4e7504d1f"
+        ]
+      },
+      {
+        "id": "f_72f7e7344d2f4bbd",
+        "scope": "b_bfc4fb4016ad44d4",
+        "label": "计费规则",
+        "value": "三脚架每天 15 元，租期不限",
+        "qualifiers": {},
+        "kind": "rule",
+        "revision": 2,
+        "business_name": "三脚架",
+        "source_ids": [
+          "u_5f8615c4e7504d1f",
+          "u_2a8462eb363746ca"
+        ]
+      }
+    ],
+    "questions": []
+  },
+  "final_public_brand_only": {
+    "schema_version": "1.0",
+    "brand": {
+      "id": "brand_490117fd228c45db",
+      "name": null
+    },
+    "businesses": [],
+    "facts": [],
+    "questions": []
+  },
+  "final_public_by_business": {
+    "b_0328211db76948a2": {
+      "name": "望远镜",
+      "pack": {
+        "schema_version": "1.0",
+        "brand": {
+          "id": "brand_490117fd228c45db",
+          "name": null
+        },
+        "businesses": [
+          {
+            "id": "b_0328211db76948a2",
+            "name": "望远镜"
+          }
+        ],
+        "facts": [
+          {
+            "id": "f_162a287c13d54abb",
+            "scope": "b_0328211db76948a2",
+            "label": "经营方式",
+            "value": "出租",
+            "qualifiers": {},
+            "kind": "other",
+            "revision": 1,
+            "business_name": "望远镜",
+            "source_ids": [
+              "u_13d653f1236f478c"
+            ]
+          },
+          {
+            "id": "f_96208de5063d47d1",
+            "scope": "b_0328211db76948a2",
+            "label": "配送方式",
+            "value": "不寄送",
+            "qualifiers": {},
+            "kind": "rule",
+            "revision": 1,
+            "business_name": "望远镜",
+            "source_ids": [
+              "u_13d653f1236f478c"
+            ]
+          },
+          {
+            "id": "f_18c04bc0a9964f25",
+            "scope": "b_0328211db76948a2",
+            "label": "取货方式",
+            "value": "只能到店自取",
+            "qualifiers": {},
+            "kind": "rule",
+            "revision": 1,
+            "business_name": "望远镜",
+            "source_ids": [
+              "u_13d653f1236f478c"
+            ]
+          },
+          {
+            "id": "f_b46e28aa57ad4af0",
+            "scope": "b_0328211db76948a2",
+            "label": "计费规则",
+            "value": "望远镜租满 3 天时每天 40 元",
+            "qualifiers": {},
+            "kind": "rule",
+            "revision": 1,
+            "business_name": "望远镜",
+            "source_ids": [
+              "u_5f8615c4e7504d1f"
+            ]
+          }
+        ],
+        "questions": []
+      }
+    },
+    "b_bfc4fb4016ad44d4": {
+      "name": "三脚架",
+      "pack": {
+        "schema_version": "1.0",
+        "brand": {
+          "id": "brand_490117fd228c45db",
+          "name": null
+        },
+        "businesses": [
+          {
+            "id": "b_bfc4fb4016ad44d4",
+            "name": "三脚架"
+          }
+        ],
+        "facts": [
+          {
+            "id": "f_96fae12e1dd44a5a",
+            "scope": "b_bfc4fb4016ad44d4",
+            "label": "经营方式",
+            "value": "出租",
+            "qualifiers": {},
+            "kind": "other",
+            "revision": 1,
+            "business_name": "三脚架",
+            "source_ids": [
+              "u_13d653f1236f478c"
+            ]
+          },
+          {
+            "id": "f_92edb48780fb4540",
+            "scope": "b_bfc4fb4016ad44d4",
+            "label": "配送方式",
+            "value": "可以寄送",
+            "qualifiers": {},
+            "kind": "rule",
+            "revision": 1,
+            "business_name": "三脚架",
+            "source_ids": [
+              "u_13d653f1236f478c"
+            ]
+          },
+          {
+            "id": "f_72f7e7344d2f4bbd",
+            "scope": "b_bfc4fb4016ad44d4",
+            "label": "计费规则",
+            "value": "三脚架每天 15 元，租期不限",
+            "qualifiers": {},
+            "kind": "rule",
+            "revision": 2,
+            "business_name": "三脚架",
+            "source_ids": [
+              "u_5f8615c4e7504d1f",
+              "u_2a8462eb363746ca"
+            ]
+          }
+        ],
+        "questions": []
+      }
+    }
+  },
+  "review_mode": "fictional_scripted_consent_not_human_validation"
+}

@@ -1,0 +1,26 @@
+# Private inputs, credentials, environments, local exports and debug traces
+.env*
+!.env.example
+data/
+sessions/
+exports/
+*.log
+*.tmp
+*.lockfile
+.venv/
+.local-model/
+*.gguf
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+dist/
+build/
+.idea/
+.vscode/
+# Keep only deliberately selected fictional test artifacts in Git
+outputs/*
+!outputs/offline/
+!outputs/acceptance/
