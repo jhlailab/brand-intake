@@ -37,6 +37,11 @@ def local_model(directory: Path):
            "--port", str(port), "--no-webui", "--no-slots", "--reasoning", "off",
            "--temp", "0", "--seed", "42", "-np", "1", "-c", "12288", "-n", "3072",
            "--no-context-shift", "--chat-template-kwargs", '{"enable_thinking":false}']
+    layers = os.environ.get("BRAND_GPU_LAYERS")
+    if layers is not None:
+        if not layers.isdecimal():
+            raise ValueError("BRAND_GPU_LAYERS 请填写非负整数或留空不设置。")
+        cmd.extend(["-ngl", layers])
     print(f"正在启动本机模型 {model}，本次不使用云端配置。", flush=True)
     process = subprocess.Popen(cmd, cwd=directory, env=env, stdin=subprocess.DEVNULL,
                                stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL,

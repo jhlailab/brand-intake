@@ -1,0 +1,3158 @@
+[
+  {
+    "action": "create",
+    "input": {
+      "id": null,
+      "version": "2b9b18cd42b3bf2f25d84659"
+    },
+    "response": {
+      "profile": {
+        "schema_version": "1.0",
+        "id": "s_e65935653b324035",
+        "brand": {
+          "id": "brand_cfb59fa28f344f11",
+          "name": null,
+          "public": false
+        },
+        "businesses": [],
+        "facts": [],
+        "questions": [],
+        "inputs": [],
+        "history": [],
+        "clarifications": [],
+        "suggestions": [],
+        "dismissed": [],
+        "hold_ids": [],
+        "notices": [],
+        "stopped": false
+      },
+      "version": "c1770c6aa1b2a9b15a84d90e",
+      "basic": {
+        "area": null,
+        "contact": null
+      }
+    }
+  },
+  {
+    "action": "basic",
+    "input": {
+      "id": "s_e65935653b324035",
+      "version": "c1770c6aa1b2a9b15a84d90e",
+      "name": "巷口早铺",
+      "area": "榕树巷口",
+      "contact": "测试用内部号码"
+    },
+    "response": {
+      "profile": {
+        "schema_version": "1.0",
+        "id": "s_e65935653b324035",
+        "brand": {
+          "id": "brand_cfb59fa28f344f11",
+          "name": "巷口早铺",
+          "public": false
+        },
+        "businesses": [],
+        "facts": [
+          {
+            "id": "f_433591d00e464db7",
+            "scope": "brand",
+            "label": "经营地区",
+            "value": "榕树巷口",
+            "qualifiers": {},
+            "kind": "other",
+            "evidence": [
+              {
+                "input_id": "u_6f0c8017c8ef42ac",
+                "quote": "{\"label\": \"经营地区\", \"scope\": \"brand\", \"value\": \"榕树巷口\"}"
+              }
+            ],
+            "status": "confirmed",
+            "visibility": "private",
+            "revision": 1,
+            "replaces": null,
+            "issue": "",
+            "individual": false
+          },
+          {
+            "id": "f_75ba11319d324231",
+            "scope": "brand",
+            "label": "联系方式",
+            "value": "测试用内部号码",
+            "qualifiers": {},
+            "kind": "other",
+            "evidence": [
+              {
+                "input_id": "u_a3b309936e2348fe",
+                "quote": "{\"label\": \"联系方式\", \"scope\": \"brand\", \"value\": \"测试用内部号码\"}"
+              }
+            ],
+            "status": "confirmed",
+            "visibility": "private",
+            "revision": 1,
+            "replaces": null,
+            "issue": "",
+            "individual": false
+          }
+        ],
+        "questions": [],
+        "inputs": [
+          {
+            "id": "u_6f0c8017c8ef42ac",
+            "text": "{\"label\": \"经营地区\", \"scope\": \"brand\", \"value\": \"榕树巷口\"}",
+            "source": "manual",
+            "status": "applied",
+            "business_id": null,
+            "question": null,
+            "error": "",
+            "at": "2026-12-26T13:38:05.401867+00:00"
+          },
+          {
+            "id": "u_a3b309936e2348fe",
+            "text": "{\"label\": \"联系方式\", \"scope\": \"brand\", \"value\": \"测试用内部号码\"}",
+            "source": "manual",
+            "status": "applied",
+            "business_id": null,
+            "question": null,
+            "error": "",
+            "at": "2026-12-26T13:38:05.401867+00:00"
+          }
+        ],
+        "history": [
+          {
+            "action": "brand",
+            "target": "s_e65935653b324035",
+            "source": "user",
+            "detail": "巷口早铺",
+            "at": "2026-12-26T13:38:05.400826+00:00"
+          },
+          {
+            "action": "propose",
+            "target": "f_433591d00e464db7",
+            "source": "user",
+            "detail": "",
+            "at": "2026-12-26T13:38:05.401867+00:00"
+          },
+          {
+            "action": "confirm",
+            "target": "f_433591d00e464db7",
+            "source": "user",
+            "detail": "",
+            "at": "2026-12-26T13:38:05.401867+00:00"
+          },
+          {
+            "action": "basic",
+            "target": "f_433591d00e464db7",
+            "source": "user",
+            "detail": "",
+            "at": "2026-12-26T13:38:05.401867+00:00"
+          },
+          {
+            "action": "private",
+            "target": "f_433591d00e464db7",
+            "source": "user",
+            "detail": "",
+            "at": "2026-12-26T13:38:05.401867+00:00"
+          },
+          {
+            "action": "propose",
+            "target": "f_75ba11319d324231",
+            "source": "user",
+            "detail": "",
+            "at": "2026-12-26T13:38:05.401867+00:00"
+          },
+          {
+            "action": "confirm",
+            "target": "f_75ba11319d324231",
+            "source": "user",
+            "detail": "",
+            "at": "2026-12-26T13:38:05.401867+00:00"
+          },
+          {
+            "action": "basic",
+            "target": "f_75ba11319d324231",
+            "source": "user",
+            "detail": "",
+            "at": "2026-12-26T13:38:05.401867+00:00"
+          },
+          {
+            "action": "private",
+            "target": "f_75ba11319d324231",
+            "source": "user",
+            "detail": "",
+            "at": "2026-12-26T13:38:05.401867+00:00"
+          }
+        ],
+        "clarifications": [],
+        "suggestions": [],
+        "dismissed": [],
+        "hold_ids": [],
+        "notices": [],
+        "stopped": false
+      },
+      "version": "aaa5704849ec0dd3d5cead0e",
+      "basic": {
+        "area": "f_433591d00e464db7",
+        "contact": "f_75ba11319d324231"
+      }
+    }
+  },
+  {
+    "action": "ingest",
+    "input": {
+      "id": "s_e65935653b324035",
+      "version": "aaa5704849ec0dd3d5cead0e",
+      "text": "我们早上就卖现磨豆浆。",
+      "scope": null,
+      "question": null
+    },
+    "response": {
+      "profile": {
+        "schema_version": "1.0",
+        "id": "s_e65935653b324035",
+        "brand": {
+          "id": "brand_cfb59fa28f344f11",
+          "name": "巷口早铺",
+          "public": false
+        },
+        "businesses": [
+          {
+            "id": "b_834dd1f520e445a1",
+            "name": "豆浆",
+            "type": null,
+            "aliases": [],
+            "status": "pending",
+            "evidence": [
+              {
+                "input_id": "u_9ff769a8ae464f3c",
+                "quote": "我们早上就卖现磨豆浆。"
+              }
+            ]
+          }
+        ],
+        "facts": [
+          {
+            "id": "f_433591d00e464db7",
+            "scope": "brand",
+            "label": "经营地区",
+            "value": "榕树巷口",
+            "qualifiers": {},
+            "kind": "other",
+            "evidence": [
+              {
+                "input_id": "u_6f0c8017c8ef42ac",
+                "quote": "{\"label\": \"经营地区\", \"scope\": \"brand\", \"value\": \"榕树巷口\"}"
+              }
+            ],
+            "status": "confirmed",
+            "visibility": "private",
+            "revision": 1,
+            "replaces": null,
+            "issue": "",
+            "individual": false
+          },
+          {
+            "id": "f_75ba11319d324231",
+            "scope": "brand",
+            "label": "联系方式",
+            "value": "测试用内部号码",
+            "qualifiers": {},
+            "kind": "other",
+            "evidence": [
+              {
+                "input_id": "u_a3b309936e2348fe",
+                "quote": "{\"label\": \"联系方式\", \"scope\": \"brand\", \"value\": \"测试用内部号码\"}"
+              }
+            ],
+            "status": "confirmed",
+            "visibility": "private",
+            "revision": 1,
+            "replaces": null,
+            "issue": "",
+            "individual": false
+          },
+          {
+            "id": "f_af01f12e45254c6c",
+            "scope": "b_834dd1f520e445a1",
+            "label": "经营方式",
+            "value": "现磨",
+            "qualifiers": {},
+            "kind": "other",
+            "evidence": [
+              {
+                "input_id": "u_9ff769a8ae464f3c",
+                "quote": "我们早上就卖现磨豆浆。"
+              }
+            ],
+            "status": "pending",
+            "visibility": "unknown",
+            "revision": 1,
+            "replaces": null,
+            "issue": "",
+            "individual": false
+          }
+        ],
+        "questions": [],
+        "inputs": [
+          {
+            "id": "u_6f0c8017c8ef42ac",
+            "text": "{\"label\": \"经营地区\", \"scope\": \"brand\", \"value\": \"榕树巷口\"}",
+            "source": "manual",
+            "status": "applied",
+            "business_id": null,
+            "question": null,
+            "error": "",
+            "at": "2026-12-26T13:38:05.401867+00:00"
+          },
+          {
+            "id": "u_a3b309936e2348fe",
+            "text": "{\"label\": \"联系方式\", \"scope\": \"brand\", \"value\": \"测试用内部号码\"}",
+            "source": "manual",
+            "status": "applied",
+            "business_id": null,
+            "question": null,
+            "error": "",
+            "at": "2026-12-26T13:38:05.401867+00:00"
+          },
+          {
+            "id": "u_9ff769a8ae464f3c",
+            "text": "我们早上就卖现磨豆浆。",
+            "source": "merchant",
+            "status": "applied",
+            "business_id": null,
+            "question": null,
+            "error": "",
+            "at": "2026-12-26T13:38:05.414974+00:00"
+          }
+        ],
+        "history": [
+          {
+            "action": "brand",
+            "target": "s_e65935653b324035",
+            "source": "user",
+            "detail": "巷口早铺",
+            "at": "2026-12-26T13:38:05.400826+00:00"
+          },
+          {
+            "action": "propose",
+            "target": "f_433591d00e464db7",
+            "source": "user",
+            "detail": "",
+            "at": "2026-12-26T13:38:05.401867+00:00"
+          },
+          {
+            "action": "confirm",
+            "target": "f_433591d00e464db7",
+            "source": "user",
+            "detail": "",
+            "at": "2026-12-26T13:38:05.401867+00:00"
+          },
+          {
+            "action": "basic",
+            "target": "f_433591d00e464db7",
+            "source": "user",
+            "detail": "",
+            "at": "2026-12-26T13:38:05.401867+00:00"
+          },
+          {
+            "action": "private",
+            "target": "f_433591d00e464db7",
+            "source": "user",
+            "detail": "",
+            "at": "2026-12-26T13:38:05.401867+00:00"
+          },
+          {
+            "action": "propose",
+            "target": "f_75ba11319d324231",
+            "source": "user",
+            "detail": "",
+            "at": "2026-12-26T13:38:05.401867+00:00"
+          },
+          {
+            "action": "confirm",
+            "target": "f_75ba11319d324231",
+            "source": "user",
+            "detail": "",
+            "at": "2026-12-26T13:38:05.401867+00:00"
+          },
+          {
+            "action": "basic",
+            "target": "f_75ba11319d324231",
+            "source": "user",
+            "detail": "",
+            "at": "2026-12-26T13:38:05.401867+00:00"
+          },
+          {
+            "action": "private",
+            "target": "f_75ba11319d324231",
+            "source": "user",
+            "detail": "",
+            "at": "2026-12-26T13:38:05.401867+00:00"
+          },
+          {
+            "action": "propose",
+            "target": "b_834dd1f520e445a1",
+            "source": "model",
+            "detail": "u_9ff769a8ae464f3c",
+            "at": "2026-12-26T13:38:10.865386+00:00"
+          },
+          {
+            "action": "propose",
+            "target": "f_af01f12e45254c6c",
+            "source": "model",
+            "detail": "",
+            "at": "2026-12-26T13:38:10.865386+00:00"
+          }
+        ],
+        "clarifications": [],
+        "suggestions": [],
+        "dismissed": [],
+        "hold_ids": [],
+        "notices": [],
+        "stopped": false
+      },
+      "version": "5cca8de2f6cd50018af8a275",
+      "basic": {
+        "area": "f_433591d00e464db7",
+        "contact": "f_75ba11319d324231"
+      },
+      "error": null,
+      "calls": [
+        {
+          "input_id": "u_9ff769a8ae464f3c",
+          "attempt": 1,
+          "ok": true,
+          "usage": {
+            "completion_tokens": 28,
+            "prompt_tokens": 931,
+            "total_tokens": 959
+          },
+          "model": "Qwen3.5-4B-Q5_K_M",
+          "latency_ms": 5444
+        }
+      ]
+    }
+  },
+  {
+    "action": "guide",
+    "input": {
+      "id": "s_e65935653b324035",
+      "version": "5cca8de2f6cd50018af8a275",
+      "scope": "b_834dd1f520e445a1",
+      "skipped": [],
+      "focus": ""
+    },
+    "response": {
+      "guide": {
+        "question": "做豆浆时，您最近一单通常用哪种豆子磨制？",
+        "scope": "b_834dd1f520e445a1",
+        "hints": [
+          "常用豆子种类",
+          "磨豆设备操作"
+        ],
+        "why": "帮助顾客确认豆浆风味来源，便于提前选择口味偏好。",
+        "usage": {
+          "completion_tokens": 79,
+          "prompt_tokens": 672,
+          "total_tokens": 751
+        },
+        "model": "Qwen3.5-4B-Q5_K_M"
+      }
+    }
+  },
+  {
+    "action": "ingest",
+    "input": {
+      "id": "s_e65935653b324035",
+      "version": "5cca8de2f6cd50018af8a275",
+      "text": "用黄豆，头一天晚上泡好，早上开门前才磨。",
+      "scope": "b_834dd1f520e445a1",
+      "question": "做豆浆时，您最近一单通常用哪种豆子磨制？"
+    },
+    "response": {
+      "profile": {
+        "schema_version": "1.0",
+        "id": "s_e65935653b324035",
+        "brand": {
+          "id": "brand_cfb59fa28f344f11",
+          "name": "巷口早铺",
+          "public": false
+        },
+        "businesses": [
+          {
+            "id": "b_834dd1f520e445a1",
+            "name": "豆浆",
+            "type": null,
+            "aliases": [],
+            "status": "pending",
+            "evidence": [
+              {
+                "input_id": "u_9ff769a8ae464f3c",
+                "quote": "我们早上就卖现磨豆浆。"
+              }
+            ]
+          }
+        ],
+        "facts": [
+          {
+            "id": "f_433591d00e464db7",
+            "scope": "brand",
+            "label": "经营地区",
+            "value": "榕树巷口",
+            "qualifiers": {},
+            "kind": "other",
+            "evidence": [
+              {
+                "input_id": "u_6f0c8017c8ef42ac",
+                "quote": "{\"label\": \"经营地区\", \"scope\": \"brand\", \"value\": \"榕树巷口\"}"
+              }
+            ],
+            "status": "confirmed",
+            "visibility": "private",
+            "revision": 1,
+            "replaces": null,
+            "issue": "",
+            "individual": false
+          },
+          {
+            "id": "f_75ba11319d324231",
+            "scope": "brand",
+            "label": "联系方式",
+            "value": "测试用内部号码",
+            "qualifiers": {},
+            "kind": "other",
+            "evidence": [
+              {
+                "input_id": "u_a3b309936e2348fe",
+                "quote": "{\"label\": \"联系方式\", \"scope\": \"brand\", \"value\": \"测试用内部号码\"}"
+              }
+            ],
+            "status": "confirmed",
+            "visibility": "private",
+            "revision": 1,
+            "replaces": null,
+            "issue": "",
+            "individual": false
+          },
+          {
+            "id": "f_af01f12e45254c6c",
+            "scope": "b_834dd1f520e445a1",
+            "label": "经营方式",
+            "value": "现磨",
+            "qualifiers": {},
+            "kind": "other",
+            "evidence": [
+              {
+                "input_id": "u_9ff769a8ae464f3c",
+                "quote": "我们早上就卖现磨豆浆。"
+              }
+            ],
+            "status": "pending",
+            "visibility": "unknown",
+            "revision": 1,
+            "replaces": null,
+            "issue": "",
+            "individual": false
+          },
+          {
+            "id": "f_67bc57e67ed74466",
+            "scope": "b_834dd1f520e445a1",
+            "label": "原料",
+            "value": "黄豆",
+            "qualifiers": {},
+            "kind": "other",
+            "evidence": [
+              {
+                "input_id": "u_220e424d7b464d86",
+                "quote": "用黄豆，"
+              }
+            ],
+            "status": "pending",
+            "visibility": "unknown",
+            "revision": 1,
+            "replaces": null,
+            "issue": "",
+            "individual": false
+          },
+          {
+            "id": "f_077409b761a44b9a",
+            "scope": "b_834dd1f520e445a1",
+            "label": "预处理方式",
+            "value": "头一天晚上泡好",
+            "qualifiers": {},
+            "kind": "usual_practice",
+            "evidence": [
+              {
+                "input_id": "u_220e424d7b464d86",
+                "quote": "头一天晚上泡好，"
+              }
+            ],
+            "status": "pending",
+            "visibility": "unknown",
+            "revision": 1,
+            "replaces": null,
+            "issue": "",
+            "individual": false
+          },
+          {
+            "id": "f_5a8a1530d3034754",
+            "scope": "b_834dd1f520e445a1",
+            "label": "加工时机",
+            "value": "早上开门前才磨",
+            "qualifiers": {},
+            "kind": "usual_practice",
+            "evidence": [
+              {
+                "input_id": "u_220e424d7b464d86",
+                "quote": "早上开门前才磨。"
+              }
+            ],
+            "status": "pending",
+            "visibility": "unknown",
+            "revision": 1,
+            "replaces": null,
+            "issue": "",
+            "individual": false
+          }
+        ],
+        "questions": [],
+        "inputs": [
+          {
+            "id": "u_6f0c8017c8ef42ac",
+            "text": "{\"label\": \"经营地区\", \"scope\": \"brand\", \"value\": \"榕树巷口\"}",
+            "source": "manual",
+            "status": "applied",
+            "business_id": null,
+            "question": null,
+            "error": "",
+            "at": "2026-12-26T13:38:05.401867+00:00"
+          },
+          {
+            "id": "u_a3b309936e2348fe",
+            "text": "{\"label\": \"联系方式\", \"scope\": \"brand\", \"value\": \"测试用内部号码\"}",
+            "source": "manual",
+            "status": "applied",
+            "business_id": null,
+            "question": null,
+            "error": "",
+            "at": "2026-12-26T13:38:05.401867+00:00"
+          },
+          {
+            "id": "u_9ff769a8ae464f3c",
+            "text": "我们早上就卖现磨豆浆。",
+            "source": "merchant",
+            "status": "applied",
+            "business_id": null,
+            "question": null,
+            "error": "",
+            "at": "2026-12-26T13:38:05.414974+00:00"
+          },
+          {
+            "id": "u_220e424d7b464d86",
+            "text": "用黄豆，头一天晚上泡好，早上开门前才磨。",
+            "source": "merchant",
+            "status": "applied",
+            "business_id": "b_834dd1f520e445a1",
+            "question": "做豆浆时，您最近一单通常用哪种豆子磨制？",
+            "error": "",
+            "at": "2026-12-26T13:40:36.941200+00:00"
+          }
+        ],
+        "history": [
+          {
+            "action": "brand",
+            "target": "s_e65935653b324035",
+            "source": "user",
+            "detail": "巷口早铺",
+            "at": "2026-12-26T13:38:05.400826+00:00"
+          },
+          {
+            "action": "propose",
+            "target": "f_433591d00e464db7",
+            "source": "user",
+            "detail": "",
+            "at": "2026-12-26T13:38:05.401867+00:00"
+          },
+          {
+            "action": "confirm",
+            "target": "f_433591d00e464db7",
+            "source": "user",
+            "detail": "",
+            "at": "2026-12-26T13:38:05.401867+00:00"
+          },
+          {
+            "action": "basic",
+            "target": "f_433591d00e464db7",
+            "source": "user",
+            "detail": "",
+            "at": "2026-12-26T13:38:05.401867+00:00"
+          },
+          {
+            "action": "private",
+            "target": "f_433591d00e464db7",
+            "source": "user",
+            "detail": "",
+            "at": "2026-12-26T13:38:05.401867+00:00"
+          },
+          {
+            "action": "propose",
+            "target": "f_75ba11319d324231",
+            "source": "user",
+            "detail": "",
+            "at": "2026-12-26T13:38:05.401867+00:00"
+          },
+          {
+            "action": "confirm",
+            "target": "f_75ba11319d324231",
+            "source": "user",
+            "detail": "",
+            "at": "2026-12-26T13:38:05.401867+00:00"
+          },
+          {
+            "action": "basic",
+            "target": "f_75ba11319d324231",
+            "source": "user",
+            "detail": "",
+            "at": "2026-12-26T13:38:05.401867+00:00"
+          },
+          {
+            "action": "private",
+            "target": "f_75ba11319d324231",
+            "source": "user",
+            "detail": "",
+            "at": "2026-12-26T13:38:05.401867+00:00"
+          },
+          {
+            "action": "propose",
+            "target": "b_834dd1f520e445a1",
+            "source": "model",
+            "detail": "u_9ff769a8ae464f3c",
+            "at": "2026-12-26T13:38:10.865386+00:00"
+          },
+          {
+            "action": "propose",
+            "target": "f_af01f12e45254c6c",
+            "source": "model",
+            "detail": "",
+            "at": "2026-12-26T13:38:10.865386+00:00"
+          },
+          {
+            "action": "propose",
+            "target": "f_67bc57e67ed74466",
+            "source": "model",
+            "detail": "",
+            "at": "2026-12-26T13:40:42.736202+00:00"
+          },
+          {
+            "action": "propose",
+            "target": "f_077409b761a44b9a",
+            "source": "model",
+            "detail": "",
+            "at": "2026-12-26T13:40:42.736202+00:00"
+          },
+          {
+            "action": "propose",
+            "target": "f_5a8a1530d3034754",
+            "source": "model",
+            "detail": "",
+            "at": "2026-12-26T13:40:42.736202+00:00"
+          }
+        ],
+        "clarifications": [],
+        "suggestions": [],
+        "dismissed": [],
+        "hold_ids": [],
+        "notices": [],
+        "stopped": false
+      },
+      "version": "65d991c8bec103e7d1fb4569",
+      "basic": {
+        "area": "f_433591d00e464db7",
+        "contact": "f_75ba11319d324231"
+      },
+      "error": null,
+      "calls": [
+        {
+          "input_id": "u_220e424d7b464d86",
+          "attempt": 1,
+          "ok": true,
+          "usage": {
+            "completion_tokens": 85,
+            "prompt_tokens": 1123,
+            "total_tokens": 1208
+          },
+          "model": "Qwen3.5-4B-Q5_K_M",
+          "latency_ms": 5790
+        }
+      ]
+    }
+  },
+  {
+    "action": "guide",
+    "input": {
+      "id": "s_e65935653b324035",
+      "version": "65d991c8bec103e7d1fb4569",
+      "scope": "b_834dd1f520e445a1",
+      "skipped": [
+        "做豆浆时，您最近一单通常用哪种豆子磨制？"
+      ],
+      "focus": ""
+    },
+    "response": {
+      "guide": {
+        "question": "最近一单现磨豆浆，您通常用豆浆机还是石磨来打？",
+        "scope": "b_834dd1f520e445a1",
+        "hints": [
+          "操作方式"
+        ],
+        "why": "帮助顾客判断店铺是传统石磨风味还是现代机器口感。",
+        "usage": {
+          "completion_tokens": 80,
+          "prompt_tokens": 795,
+          "total_tokens": 875
+        },
+        "model": "Qwen3.5-4B-Q5_K_M"
+      }
+    }
+  },
+  {
+    "action": "guide",
+    "input": {
+      "id": "s_e65935653b324035",
+      "version": "65d991c8bec103e7d1fb4569",
+      "scope": "b_834dd1f520e445a1",
+      "skipped": [
+        "做豆浆时，您最近一单通常用哪种豆子磨制？",
+        "最近一单现磨豆浆，您通常用豆浆机还是石磨来打？"
+      ],
+      "focus": ""
+    },
+    "response": {
+      "message": "没有生成合适的新问题，可以换个方向或直接补充。"
+    }
+  },
+  {
+    "action": "guide",
+    "input": {
+      "id": "s_e65935653b324035",
+      "version": "65d991c8bec103e7d1fb4569",
+      "scope": "b_834dd1f520e445a1",
+      "skipped": [
+        "做豆浆时，您最近一单通常用哪种豆子磨制？",
+        "最近一单现磨豆浆，您通常用豆浆机还是石磨来打？"
+      ],
+      "focus": ""
+    },
+    "response": {
+      "message": "没有生成合适的新问题，可以换个方向或直接补充。"
+    }
+  },
+  {
+    "action": "guide",
+    "input": {
+      "id": "s_e65935653b324035",
+      "version": "65d991c8bec103e7d1fb4569",
+      "scope": "b_834dd1f520e445a1",
+      "skipped": [
+        "做豆浆时，您最近一单通常用哪种豆子磨制？",
+        "最近一单现磨豆浆，您通常用豆浆机还是石磨来打？"
+      ],
+      "focus": ""
+    },
+    "response": {
+      "guide": {
+        "question": "最近一单现磨豆浆，您通常几点开始准备磨豆？",
+        "scope": "b_834dd1f520e445a1",
+        "hints": [],
+        "why": "帮助顾客判断豆浆是否新鲜出炉。",
+        "usage": {
+          "completion_tokens": 72,
+          "prompt_tokens": 815,
+          "total_tokens": 887
+        },
+        "model": "Qwen3.5-4B-Q5_K_M"
+      }
+    }
+  },
+  {
+    "action": "ingest",
+    "input": {
+      "id": "s_e65935653b324035",
+      "version": "65d991c8bec103e7d1fb4569",
+      "text": "早上五点半开始磨，六点开门，卖完就收摊。",
+      "scope": "b_834dd1f520e445a1",
+      "question": "最近一单现磨豆浆，您通常几点开始准备磨豆？"
+    },
+    "response": {
+      "profile": {
+        "schema_version": "1.0",
+        "id": "s_e65935653b324035",
+        "brand": {
+          "id": "brand_cfb59fa28f344f11",
+          "name": "巷口早铺",
+          "public": false
+        },
+        "businesses": [
+          {
+            "id": "b_834dd1f520e445a1",
+            "name": "豆浆",
+            "type": null,
+            "aliases": [],
+            "status": "pending",
+            "evidence": [
+              {
+                "input_id": "u_9ff769a8ae464f3c",
+                "quote": "我们早上就卖现磨豆浆。"
+              }
+            ]
+          }
+        ],
+        "facts": [
+          {
+            "id": "f_433591d00e464db7",
+            "scope": "brand",
+            "label": "经营地区",
+            "value": "榕树巷口",
+            "qualifiers": {},
+            "kind": "other",
+            "evidence": [
+              {
+                "input_id": "u_6f0c8017c8ef42ac",
+                "quote": "{\"label\": \"经营地区\", \"scope\": \"brand\", \"value\": \"榕树巷口\"}"
+              }
+            ],
+            "status": "confirmed",
+            "visibility": "private",
+            "revision": 1,
+            "replaces": null,
+            "issue": "",
+            "individual": false
+          },
+          {
+            "id": "f_75ba11319d324231",
+            "scope": "brand",
+            "label": "联系方式",
+            "value": "测试用内部号码",
+            "qualifiers": {},
+            "kind": "other",
+            "evidence": [
+              {
+                "input_id": "u_a3b309936e2348fe",
+                "quote": "{\"label\": \"联系方式\", \"scope\": \"brand\", \"value\": \"测试用内部号码\"}"
+              }
+            ],
+            "status": "confirmed",
+            "visibility": "private",
+            "revision": 1,
+            "replaces": null,
+            "issue": "",
+            "individual": false
+          },
+          {
+            "id": "f_af01f12e45254c6c",
+            "scope": "b_834dd1f520e445a1",
+            "label": "经营方式",
+            "value": "现磨",
+            "qualifiers": {},
+            "kind": "other",
+            "evidence": [
+              {
+                "input_id": "u_9ff769a8ae464f3c",
+                "quote": "我们早上就卖现磨豆浆。"
+              }
+            ],
+            "status": "pending",
+            "visibility": "unknown",
+            "revision": 1,
+            "replaces": null,
+            "issue": "",
+            "individual": false
+          },
+          {
+            "id": "f_67bc57e67ed74466",
+            "scope": "b_834dd1f520e445a1",
+            "label": "原料",
+            "value": "黄豆",
+            "qualifiers": {},
+            "kind": "other",
+            "evidence": [
+              {
+                "input_id": "u_220e424d7b464d86",
+                "quote": "用黄豆，"
+              }
+            ],
+            "status": "pending",
+            "visibility": "unknown",
+            "revision": 1,
+            "replaces": null,
+            "issue": "",
+            "individual": false
+          },
+          {
+            "id": "f_077409b761a44b9a",
+            "scope": "b_834dd1f520e445a1",
+            "label": "预处理方式",
+            "value": "头一天晚上泡好",
+            "qualifiers": {},
+            "kind": "usual_practice",
+            "evidence": [
+              {
+                "input_id": "u_220e424d7b464d86",
+                "quote": "头一天晚上泡好，"
+              }
+            ],
+            "status": "pending",
+            "visibility": "unknown",
+            "revision": 1,
+            "replaces": null,
+            "issue": "",
+            "individual": false
+          },
+          {
+            "id": "f_5a8a1530d3034754",
+            "scope": "b_834dd1f520e445a1",
+            "label": "加工时机",
+            "value": "早上开门前才磨",
+            "qualifiers": {},
+            "kind": "usual_practice",
+            "evidence": [
+              {
+                "input_id": "u_220e424d7b464d86",
+                "quote": "早上开门前才磨。"
+              }
+            ],
+            "status": "pending",
+            "visibility": "unknown",
+            "revision": 1,
+            "replaces": null,
+            "issue": "",
+            "individual": false
+          },
+          {
+            "id": "f_63bcb5e19c6c4604",
+            "scope": "b_834dd1f520e445a1",
+            "label": "开始磨豆时间",
+            "value": "早上五点半开始磨",
+            "qualifiers": {},
+            "kind": "case",
+            "evidence": [
+              {
+                "input_id": "u_9fa02c16ebc947be",
+                "quote": "早上五点半开始磨，"
+              }
+            ],
+            "status": "pending",
+            "visibility": "unknown",
+            "revision": 1,
+            "replaces": null,
+            "issue": "",
+            "individual": false
+          },
+          {
+            "id": "f_6652717097574220",
+            "scope": "b_834dd1f520e445a1",
+            "label": "开门时间",
+            "value": "六点开门",
+            "qualifiers": {},
+            "kind": "case",
+            "evidence": [
+              {
+                "input_id": "u_9fa02c16ebc947be",
+                "quote": "六点开门，"
+              }
+            ],
+            "status": "pending",
+            "visibility": "unknown",
+            "revision": 1,
+            "replaces": null,
+            "issue": "",
+            "individual": false
+          },
+          {
+            "id": "f_533b30ccc0dd4ac0",
+            "scope": "b_834dd1f520e445a1",
+            "label": "收摊条件",
+            "value": "卖完就收摊",
+            "qualifiers": {},
+            "kind": "case",
+            "evidence": [
+              {
+                "input_id": "u_9fa02c16ebc947be",
+                "quote": "卖完就收摊。"
+              }
+            ],
+            "status": "pending",
+            "visibility": "unknown",
+            "revision": 1,
+            "replaces": null,
+            "issue": "",
+            "individual": false
+          }
+        ],
+        "questions": [],
+        "inputs": [
+          {
+            "id": "u_6f0c8017c8ef42ac",
+            "text": "{\"label\": \"经营地区\", \"scope\": \"brand\", \"value\": \"榕树巷口\"}",
+            "source": "manual",
+            "status": "applied",
+            "business_id": null,
+            "question": null,
+            "error": "",
+            "at": "2026-12-26T13:38:05.401867+00:00"
+          },
+          {
+            "id": "u_a3b309936e2348fe",
+            "text": "{\"label\": \"联系方式\", \"scope\": \"brand\", \"value\": \"测试用内部号码\"}",
+            "source": "manual",
+            "status": "applied",
+            "business_id": null,
+            "question": null,
+            "error": "",
+            "at": "2026-12-26T13:38:05.401867+00:00"
+          },
+          {
+            "id": "u_9ff769a8ae464f3c",
+            "text": "我们早上就卖现磨豆浆。",
+            "source": "merchant",
+            "status": "applied",
+            "business_id": null,
+            "question": null,
+            "error": "",
+            "at": "2026-12-26T13:38:05.414974+00:00"
+          },
+          {
+            "id": "u_220e424d7b464d86",
+            "text": "用黄豆，头一天晚上泡好，早上开门前才磨。",
+            "source": "merchant",
+            "status": "applied",
+            "business_id": "b_834dd1f520e445a1",
+            "question": "做豆浆时，您最近一单通常用哪种豆子磨制？",
+            "error": "",
+            "at": "2026-12-26T13:40:36.941200+00:00"
+          },
+          {
+            "id": "u_9fa02c16ebc947be",
+            "text": "早上五点半开始磨，六点开门，卖完就收摊。",
+            "source": "merchant",
+            "status": "applied",
+            "business_id": "b_834dd1f520e445a1",
+            "question": "最近一单现磨豆浆，您通常几点开始准备磨豆？",
+            "error": "",
+            "at": "2026-12-26T13:48:13.044594+00:00"
+          }
+        ],
+        "history": [
+          {
+            "action": "brand",
+            "target": "s_e65935653b324035",
+            "source": "user",
+            "detail": "巷口早铺",
+            "at": "2026-12-26T13:38:05.400826+00:00"
+          },
+          {
+            "action": "propose",
+            "target": "f_433591d00e464db7",
+            "source": "user",
+            "detail": "",
+            "at": "2026-12-26T13:38:05.401867+00:00"
+          },
+          {
+            "action": "confirm",
+            "target": "f_433591d00e464db7",
+            "source": "user",
+            "detail": "",
+            "at": "2026-12-26T13:38:05.401867+00:00"
+          },
+          {
+            "action": "basic",
+            "target": "f_433591d00e464db7",
+            "source": "user",
+            "detail": "",
+            "at": "2026-12-26T13:38:05.401867+00:00"
+          },
+          {
+            "action": "private",
+            "target": "f_433591d00e464db7",
+            "source": "user",
+            "detail": "",
+            "at": "2026-12-26T13:38:05.401867+00:00"
+          },
+          {
+            "action": "propose",
+            "target": "f_75ba11319d324231",
+            "source": "user",
+            "detail": "",
+            "at": "2026-12-26T13:38:05.401867+00:00"
+          },
+          {
+            "action": "confirm",
+            "target": "f_75ba11319d324231",
+            "source": "user",
+            "detail": "",
+            "at": "2026-12-26T13:38:05.401867+00:00"
+          },
+          {
+            "action": "basic",
+            "target": "f_75ba11319d324231",
+            "source": "user",
+            "detail": "",
+            "at": "2026-12-26T13:38:05.401867+00:00"
+          },
+          {
+            "action": "private",
+            "target": "f_75ba11319d324231",
+            "source": "user",
+            "detail": "",
+            "at": "2026-12-26T13:38:05.401867+00:00"
+          },
+          {
+            "action": "propose",
+            "target": "b_834dd1f520e445a1",
+            "source": "model",
+            "detail": "u_9ff769a8ae464f3c",
+            "at": "2026-12-26T13:38:10.865386+00:00"
+          },
+          {
+            "action": "propose",
+            "target": "f_af01f12e45254c6c",
+            "source": "model",
+            "detail": "",
+            "at": "2026-12-26T13:38:10.865386+00:00"
+          },
+          {
+            "action": "propose",
+            "target": "f_67bc57e67ed74466",
+            "source": "model",
+            "detail": "",
+            "at": "2026-12-26T13:40:42.736202+00:00"
+          },
+          {
+            "action": "propose",
+            "target": "f_077409b761a44b9a",
+            "source": "model",
+            "detail": "",
+            "at": "2026-12-26T13:40:42.736202+00:00"
+          },
+          {
+            "action": "propose",
+            "target": "f_5a8a1530d3034754",
+            "source": "model",
+            "detail": "",
+            "at": "2026-12-26T13:40:42.736202+00:00"
+          },
+          {
+            "action": "propose",
+            "target": "f_63bcb5e19c6c4604",
+            "source": "model",
+            "detail": "",
+            "at": "2026-12-26T13:48:21.888416+00:00"
+          },
+          {
+            "action": "propose",
+            "target": "f_6652717097574220",
+            "source": "model",
+            "detail": "",
+            "at": "2026-12-26T13:48:21.888416+00:00"
+          },
+          {
+            "action": "propose",
+            "target": "f_533b30ccc0dd4ac0",
+            "source": "model",
+            "detail": "",
+            "at": "2026-12-26T13:48:21.888416+00:00"
+          }
+        ],
+        "clarifications": [],
+        "suggestions": [],
+        "dismissed": [],
+        "hold_ids": [],
+        "notices": [],
+        "stopped": false
+      },
+      "version": "6ea9f507e8ec802fa62c3f94",
+      "basic": {
+        "area": "f_433591d00e464db7",
+        "contact": "f_75ba11319d324231"
+      },
+      "error": null,
+      "calls": [
+        {
+          "input_id": "u_9fa02c16ebc947be",
+          "attempt": 1,
+          "ok": true,
+          "usage": {
+            "completion_tokens": 83,
+            "prompt_tokens": 1335,
+            "total_tokens": 1418
+          },
+          "model": "Qwen3.5-4B-Q5_K_M",
+          "latency_ms": 8836
+        }
+      ]
+    }
+  },
+  {
+    "action": "guide",
+    "input": {
+      "id": "s_e65935653b324035",
+      "version": "6ea9f507e8ec802fa62c3f94",
+      "scope": "b_834dd1f520e445a1",
+      "skipped": [
+        "做豆浆时，您最近一单通常用哪种豆子磨制？",
+        "最近一单现磨豆浆，您通常用豆浆机还是石磨来打？",
+        "最近一单现磨豆浆，您通常几点开始准备磨豆？"
+      ],
+      "focus": ""
+    },
+    "response": {
+      "guide": {
+        "question": "豆浆早上五点半开始磨，那磨好的豆浆在店里能放多久才卖？",
+        "scope": "b_834dd1f520e445a1",
+        "hints": [
+          "售卖截止时间"
+        ],
+        "why": "让顾客知道豆浆的保质期，方便他们规划购买时间。",
+        "usage": {
+          "completion_tokens": 160,
+          "prompt_tokens": 1863,
+          "total_tokens": 2023
+        },
+        "model": "Qwen3.5-4B-Q5_K_M"
+      }
+    }
+  },
+  {
+    "action": "export",
+    "input": {
+      "id": "s_e65935653b324035",
+      "version": "6ea9f507e8ec802fa62c3f94",
+      "scope": "*"
+    },
+    "response": {
+      "schema_version": "1.0",
+      "brand": {
+        "id": "brand_cfb59fa28f344f11",
+        "name": null
+      },
+      "businesses": [],
+      "facts": [],
+      "questions": []
+    }
+  },
+  {
+    "action": "review",
+    "input": {
+      "id": "s_e65935653b324035",
+      "version": "6ea9f507e8ec802fa62c3f94",
+      "operations": [
+        {
+          "action": "confirm",
+          "id": "b_834dd1f520e445a1"
+        },
+        {
+          "action": "confirm",
+          "id": "f_af01f12e45254c6c"
+        },
+        {
+          "action": "public",
+          "id": "f_af01f12e45254c6c"
+        },
+        {
+          "action": "confirm",
+          "id": "f_67bc57e67ed74466"
+        },
+        {
+          "action": "public",
+          "id": "f_67bc57e67ed74466"
+        },
+        {
+          "action": "confirm",
+          "id": "f_077409b761a44b9a"
+        },
+        {
+          "action": "public",
+          "id": "f_077409b761a44b9a"
+        },
+        {
+          "action": "confirm",
+          "id": "f_5a8a1530d3034754"
+        },
+        {
+          "action": "public",
+          "id": "f_5a8a1530d3034754"
+        },
+        {
+          "action": "confirm",
+          "id": "f_63bcb5e19c6c4604"
+        },
+        {
+          "action": "public",
+          "id": "f_63bcb5e19c6c4604"
+        },
+        {
+          "action": "confirm",
+          "id": "f_6652717097574220"
+        },
+        {
+          "action": "public",
+          "id": "f_6652717097574220"
+        },
+        {
+          "action": "confirm",
+          "id": "f_533b30ccc0dd4ac0"
+        },
+        {
+          "action": "public",
+          "id": "f_533b30ccc0dd4ac0"
+        }
+      ]
+    },
+    "response": {
+      "profile": {
+        "schema_version": "1.0",
+        "id": "s_e65935653b324035",
+        "brand": {
+          "id": "brand_cfb59fa28f344f11",
+          "name": "巷口早铺",
+          "public": false
+        },
+        "businesses": [
+          {
+            "id": "b_834dd1f520e445a1",
+            "name": "豆浆",
+            "type": null,
+            "aliases": [],
+            "status": "confirmed",
+            "evidence": [
+              {
+                "input_id": "u_9ff769a8ae464f3c",
+                "quote": "我们早上就卖现磨豆浆。"
+              }
+            ]
+          }
+        ],
+        "facts": [
+          {
+            "id": "f_433591d00e464db7",
+            "scope": "brand",
+            "label": "经营地区",
+            "value": "榕树巷口",
+            "qualifiers": {},
+            "kind": "other",
+            "evidence": [
+              {
+                "input_id": "u_6f0c8017c8ef42ac",
+                "quote": "{\"label\": \"经营地区\", \"scope\": \"brand\", \"value\": \"榕树巷口\"}"
+              }
+            ],
+            "status": "confirmed",
+            "visibility": "private",
+            "revision": 1,
+            "replaces": null,
+            "issue": "",
+            "individual": false
+          },
+          {
+            "id": "f_75ba11319d324231",
+            "scope": "brand",
+            "label": "联系方式",
+            "value": "测试用内部号码",
+            "qualifiers": {},
+            "kind": "other",
+            "evidence": [
+              {
+                "input_id": "u_a3b309936e2348fe",
+                "quote": "{\"label\": \"联系方式\", \"scope\": \"brand\", \"value\": \"测试用内部号码\"}"
+              }
+            ],
+            "status": "confirmed",
+            "visibility": "private",
+            "revision": 1,
+            "replaces": null,
+            "issue": "",
+            "individual": false
+          },
+          {
+            "id": "f_af01f12e45254c6c",
+            "scope": "b_834dd1f520e445a1",
+            "label": "经营方式",
+            "value": "现磨",
+            "qualifiers": {},
+            "kind": "other",
+            "evidence": [
+              {
+                "input_id": "u_9ff769a8ae464f3c",
+                "quote": "我们早上就卖现磨豆浆。"
+              }
+            ],
+            "status": "confirmed",
+            "visibility": "public",
+            "revision": 1,
+            "replaces": null,
+            "issue": "",
+            "individual": false
+          },
+          {
+            "id": "f_67bc57e67ed74466",
+            "scope": "b_834dd1f520e445a1",
+            "label": "原料",
+            "value": "黄豆",
+            "qualifiers": {},
+            "kind": "other",
+            "evidence": [
+              {
+                "input_id": "u_220e424d7b464d86",
+                "quote": "用黄豆，"
+              }
+            ],
+            "status": "confirmed",
+            "visibility": "public",
+            "revision": 1,
+            "replaces": null,
+            "issue": "",
+            "individual": false
+          },
+          {
+            "id": "f_077409b761a44b9a",
+            "scope": "b_834dd1f520e445a1",
+            "label": "预处理方式",
+            "value": "头一天晚上泡好",
+            "qualifiers": {},
+            "kind": "usual_practice",
+            "evidence": [
+              {
+                "input_id": "u_220e424d7b464d86",
+                "quote": "头一天晚上泡好，"
+              }
+            ],
+            "status": "confirmed",
+            "visibility": "public",
+            "revision": 1,
+            "replaces": null,
+            "issue": "",
+            "individual": false
+          },
+          {
+            "id": "f_5a8a1530d3034754",
+            "scope": "b_834dd1f520e445a1",
+            "label": "加工时机",
+            "value": "早上开门前才磨",
+            "qualifiers": {},
+            "kind": "usual_practice",
+            "evidence": [
+              {
+                "input_id": "u_220e424d7b464d86",
+                "quote": "早上开门前才磨。"
+              }
+            ],
+            "status": "confirmed",
+            "visibility": "public",
+            "revision": 1,
+            "replaces": null,
+            "issue": "",
+            "individual": false
+          },
+          {
+            "id": "f_63bcb5e19c6c4604",
+            "scope": "b_834dd1f520e445a1",
+            "label": "开始磨豆时间",
+            "value": "早上五点半开始磨",
+            "qualifiers": {},
+            "kind": "case",
+            "evidence": [
+              {
+                "input_id": "u_9fa02c16ebc947be",
+                "quote": "早上五点半开始磨，"
+              }
+            ],
+            "status": "confirmed",
+            "visibility": "public",
+            "revision": 1,
+            "replaces": null,
+            "issue": "",
+            "individual": false
+          },
+          {
+            "id": "f_6652717097574220",
+            "scope": "b_834dd1f520e445a1",
+            "label": "开门时间",
+            "value": "六点开门",
+            "qualifiers": {},
+            "kind": "case",
+            "evidence": [
+              {
+                "input_id": "u_9fa02c16ebc947be",
+                "quote": "六点开门，"
+              }
+            ],
+            "status": "confirmed",
+            "visibility": "public",
+            "revision": 1,
+            "replaces": null,
+            "issue": "",
+            "individual": false
+          },
+          {
+            "id": "f_533b30ccc0dd4ac0",
+            "scope": "b_834dd1f520e445a1",
+            "label": "收摊条件",
+            "value": "卖完就收摊",
+            "qualifiers": {},
+            "kind": "case",
+            "evidence": [
+              {
+                "input_id": "u_9fa02c16ebc947be",
+                "quote": "卖完就收摊。"
+              }
+            ],
+            "status": "confirmed",
+            "visibility": "public",
+            "revision": 1,
+            "replaces": null,
+            "issue": "",
+            "individual": false
+          }
+        ],
+        "questions": [],
+        "inputs": [
+          {
+            "id": "u_6f0c8017c8ef42ac",
+            "text": "{\"label\": \"经营地区\", \"scope\": \"brand\", \"value\": \"榕树巷口\"}",
+            "source": "manual",
+            "status": "applied",
+            "business_id": null,
+            "question": null,
+            "error": "",
+            "at": "2026-12-26T13:38:05.401867+00:00"
+          },
+          {
+            "id": "u_a3b309936e2348fe",
+            "text": "{\"label\": \"联系方式\", \"scope\": \"brand\", \"value\": \"测试用内部号码\"}",
+            "source": "manual",
+            "status": "applied",
+            "business_id": null,
+            "question": null,
+            "error": "",
+            "at": "2026-12-26T13:38:05.401867+00:00"
+          },
+          {
+            "id": "u_9ff769a8ae464f3c",
+            "text": "我们早上就卖现磨豆浆。",
+            "source": "merchant",
+            "status": "applied",
+            "business_id": null,
+            "question": null,
+            "error": "",
+            "at": "2026-12-26T13:38:05.414974+00:00"
+          },
+          {
+            "id": "u_220e424d7b464d86",
+            "text": "用黄豆，头一天晚上泡好，早上开门前才磨。",
+            "source": "merchant",
+            "status": "applied",
+            "business_id": "b_834dd1f520e445a1",
+            "question": "做豆浆时，您最近一单通常用哪种豆子磨制？",
+            "error": "",
+            "at": "2026-12-26T13:40:36.941200+00:00"
+          },
+          {
+            "id": "u_9fa02c16ebc947be",
+            "text": "早上五点半开始磨，六点开门，卖完就收摊。",
+            "source": "merchant",
+            "status": "applied",
+            "business_id": "b_834dd1f520e445a1",
+            "question": "最近一单现磨豆浆，您通常几点开始准备磨豆？",
+            "error": "",
+            "at": "2026-12-26T13:48:13.044594+00:00"
+          }
+        ],
+        "history": [
+          {
+            "action": "brand",
+            "target": "s_e65935653b324035",
+            "source": "user",
+            "detail": "巷口早铺",
+            "at": "2026-12-26T13:38:05.400826+00:00"
+          },
+          {
+            "action": "propose",
+            "target": "f_433591d00e464db7",
+            "source": "user",
+            "detail": "",
+            "at": "2026-12-26T13:38:05.401867+00:00"
+          },
+          {
+            "action": "confirm",
+            "target": "f_433591d00e464db7",
+            "source": "user",
+            "detail": "",
+            "at": "2026-12-26T13:38:05.401867+00:00"
+          },
+          {
+            "action": "basic",
+            "target": "f_433591d00e464db7",
+            "source": "user",
+            "detail": "",
+            "at": "2026-12-26T13:38:05.401867+00:00"
+          },
+          {
+            "action": "private",
+            "target": "f_433591d00e464db7",
+            "source": "user",
+            "detail": "",
+            "at": "2026-12-26T13:38:05.401867+00:00"
+          },
+          {
+            "action": "propose",
+            "target": "f_75ba11319d324231",
+            "source": "user",
+            "detail": "",
+            "at": "2026-12-26T13:38:05.401867+00:00"
+          },
+          {
+            "action": "confirm",
+            "target": "f_75ba11319d324231",
+            "source": "user",
+            "detail": "",
+            "at": "2026-12-26T13:38:05.401867+00:00"
+          },
+          {
+            "action": "basic",
+            "target": "f_75ba11319d324231",
+            "source": "user",
+            "detail": "",
+            "at": "2026-12-26T13:38:05.401867+00:00"
+          },
+          {
+            "action": "private",
+            "target": "f_75ba11319d324231",
+            "source": "user",
+            "detail": "",
+            "at": "2026-12-26T13:38:05.401867+00:00"
+          },
+          {
+            "action": "propose",
+            "target": "b_834dd1f520e445a1",
+            "source": "model",
+            "detail": "u_9ff769a8ae464f3c",
+            "at": "2026-12-26T13:38:10.865386+00:00"
+          },
+          {
+            "action": "propose",
+            "target": "f_af01f12e45254c6c",
+            "source": "model",
+            "detail": "",
+            "at": "2026-12-26T13:38:10.865386+00:00"
+          },
+          {
+            "action": "propose",
+            "target": "f_67bc57e67ed74466",
+            "source": "model",
+            "detail": "",
+            "at": "2026-12-26T13:40:42.736202+00:00"
+          },
+          {
+            "action": "propose",
+            "target": "f_077409b761a44b9a",
+            "source": "model",
+            "detail": "",
+            "at": "2026-12-26T13:40:42.736202+00:00"
+          },
+          {
+            "action": "propose",
+            "target": "f_5a8a1530d3034754",
+            "source": "model",
+            "detail": "",
+            "at": "2026-12-26T13:40:42.736202+00:00"
+          },
+          {
+            "action": "propose",
+            "target": "f_63bcb5e19c6c4604",
+            "source": "model",
+            "detail": "",
+            "at": "2026-12-26T13:48:21.888416+00:00"
+          },
+          {
+            "action": "propose",
+            "target": "f_6652717097574220",
+            "source": "model",
+            "detail": "",
+            "at": "2026-12-26T13:48:21.888416+00:00"
+          },
+          {
+            "action": "propose",
+            "target": "f_533b30ccc0dd4ac0",
+            "source": "model",
+            "detail": "",
+            "at": "2026-12-26T13:48:21.888416+00:00"
+          },
+          {
+            "action": "confirm",
+            "target": "b_834dd1f520e445a1",
+            "source": "user",
+            "detail": "",
+            "at": "2026-12-26T13:50:56.508094+00:00"
+          },
+          {
+            "action": "confirm",
+            "target": "f_af01f12e45254c6c",
+            "source": "user",
+            "detail": "",
+            "at": "2026-12-26T13:50:56.508094+00:00"
+          },
+          {
+            "action": "public",
+            "target": "f_af01f12e45254c6c",
+            "source": "user",
+            "detail": "",
+            "at": "2026-12-26T13:50:56.508094+00:00"
+          },
+          {
+            "action": "confirm",
+            "target": "f_67bc57e67ed74466",
+            "source": "user",
+            "detail": "",
+            "at": "2026-12-26T13:50:56.508094+00:00"
+          },
+          {
+            "action": "public",
+            "target": "f_67bc57e67ed74466",
+            "source": "user",
+            "detail": "",
+            "at": "2026-12-26T13:50:56.508094+00:00"
+          },
+          {
+            "action": "confirm",
+            "target": "f_077409b761a44b9a",
+            "source": "user",
+            "detail": "",
+            "at": "2026-12-26T13:50:56.508094+00:00"
+          },
+          {
+            "action": "public",
+            "target": "f_077409b761a44b9a",
+            "source": "user",
+            "detail": "",
+            "at": "2026-12-26T13:50:56.508094+00:00"
+          },
+          {
+            "action": "confirm",
+            "target": "f_5a8a1530d3034754",
+            "source": "user",
+            "detail": "",
+            "at": "2026-12-26T13:50:56.508094+00:00"
+          },
+          {
+            "action": "public",
+            "target": "f_5a8a1530d3034754",
+            "source": "user",
+            "detail": "",
+            "at": "2026-12-26T13:50:56.508094+00:00"
+          },
+          {
+            "action": "confirm",
+            "target": "f_63bcb5e19c6c4604",
+            "source": "user",
+            "detail": "",
+            "at": "2026-12-26T13:50:56.508094+00:00"
+          },
+          {
+            "action": "public",
+            "target": "f_63bcb5e19c6c4604",
+            "source": "user",
+            "detail": "",
+            "at": "2026-12-26T13:50:56.508094+00:00"
+          },
+          {
+            "action": "confirm",
+            "target": "f_6652717097574220",
+            "source": "user",
+            "detail": "",
+            "at": "2026-12-26T13:50:56.508094+00:00"
+          },
+          {
+            "action": "public",
+            "target": "f_6652717097574220",
+            "source": "user",
+            "detail": "",
+            "at": "2026-12-26T13:50:56.508094+00:00"
+          },
+          {
+            "action": "confirm",
+            "target": "f_533b30ccc0dd4ac0",
+            "source": "user",
+            "detail": "",
+            "at": "2026-12-26T13:50:56.508094+00:00"
+          },
+          {
+            "action": "public",
+            "target": "f_533b30ccc0dd4ac0",
+            "source": "user",
+            "detail": "",
+            "at": "2026-12-26T13:50:56.508094+00:00"
+          }
+        ],
+        "clarifications": [],
+        "suggestions": [],
+        "dismissed": [],
+        "hold_ids": [],
+        "notices": [],
+        "stopped": false
+      },
+      "version": "268b53973d3e144f70cc5e69",
+      "basic": {
+        "area": "f_433591d00e464db7",
+        "contact": "f_75ba11319d324231"
+      }
+    }
+  },
+  {
+    "action": "basic",
+    "input": {
+      "id": "s_e65935653b324035",
+      "version": "268b53973d3e144f70cc5e69",
+      "name_public": true
+    },
+    "response": {
+      "profile": {
+        "schema_version": "1.0",
+        "id": "s_e65935653b324035",
+        "brand": {
+          "id": "brand_cfb59fa28f344f11",
+          "name": "巷口早铺",
+          "public": true
+        },
+        "businesses": [
+          {
+            "id": "b_834dd1f520e445a1",
+            "name": "豆浆",
+            "type": null,
+            "aliases": [],
+            "status": "confirmed",
+            "evidence": [
+              {
+                "input_id": "u_9ff769a8ae464f3c",
+                "quote": "我们早上就卖现磨豆浆。"
+              }
+            ]
+          }
+        ],
+        "facts": [
+          {
+            "id": "f_433591d00e464db7",
+            "scope": "brand",
+            "label": "经营地区",
+            "value": "榕树巷口",
+            "qualifiers": {},
+            "kind": "other",
+            "evidence": [
+              {
+                "input_id": "u_6f0c8017c8ef42ac",
+                "quote": "{\"label\": \"经营地区\", \"scope\": \"brand\", \"value\": \"榕树巷口\"}"
+              }
+            ],
+            "status": "confirmed",
+            "visibility": "private",
+            "revision": 1,
+            "replaces": null,
+            "issue": "",
+            "individual": false
+          },
+          {
+            "id": "f_75ba11319d324231",
+            "scope": "brand",
+            "label": "联系方式",
+            "value": "测试用内部号码",
+            "qualifiers": {},
+            "kind": "other",
+            "evidence": [
+              {
+                "input_id": "u_a3b309936e2348fe",
+                "quote": "{\"label\": \"联系方式\", \"scope\": \"brand\", \"value\": \"测试用内部号码\"}"
+              }
+            ],
+            "status": "confirmed",
+            "visibility": "private",
+            "revision": 1,
+            "replaces": null,
+            "issue": "",
+            "individual": false
+          },
+          {
+            "id": "f_af01f12e45254c6c",
+            "scope": "b_834dd1f520e445a1",
+            "label": "经营方式",
+            "value": "现磨",
+            "qualifiers": {},
+            "kind": "other",
+            "evidence": [
+              {
+                "input_id": "u_9ff769a8ae464f3c",
+                "quote": "我们早上就卖现磨豆浆。"
+              }
+            ],
+            "status": "confirmed",
+            "visibility": "public",
+            "revision": 1,
+            "replaces": null,
+            "issue": "",
+            "individual": false
+          },
+          {
+            "id": "f_67bc57e67ed74466",
+            "scope": "b_834dd1f520e445a1",
+            "label": "原料",
+            "value": "黄豆",
+            "qualifiers": {},
+            "kind": "other",
+            "evidence": [
+              {
+                "input_id": "u_220e424d7b464d86",
+                "quote": "用黄豆，"
+              }
+            ],
+            "status": "confirmed",
+            "visibility": "public",
+            "revision": 1,
+            "replaces": null,
+            "issue": "",
+            "individual": false
+          },
+          {
+            "id": "f_077409b761a44b9a",
+            "scope": "b_834dd1f520e445a1",
+            "label": "预处理方式",
+            "value": "头一天晚上泡好",
+            "qualifiers": {},
+            "kind": "usual_practice",
+            "evidence": [
+              {
+                "input_id": "u_220e424d7b464d86",
+                "quote": "头一天晚上泡好，"
+              }
+            ],
+            "status": "confirmed",
+            "visibility": "public",
+            "revision": 1,
+            "replaces": null,
+            "issue": "",
+            "individual": false
+          },
+          {
+            "id": "f_5a8a1530d3034754",
+            "scope": "b_834dd1f520e445a1",
+            "label": "加工时机",
+            "value": "早上开门前才磨",
+            "qualifiers": {},
+            "kind": "usual_practice",
+            "evidence": [
+              {
+                "input_id": "u_220e424d7b464d86",
+                "quote": "早上开门前才磨。"
+              }
+            ],
+            "status": "confirmed",
+            "visibility": "public",
+            "revision": 1,
+            "replaces": null,
+            "issue": "",
+            "individual": false
+          },
+          {
+            "id": "f_63bcb5e19c6c4604",
+            "scope": "b_834dd1f520e445a1",
+            "label": "开始磨豆时间",
+            "value": "早上五点半开始磨",
+            "qualifiers": {},
+            "kind": "case",
+            "evidence": [
+              {
+                "input_id": "u_9fa02c16ebc947be",
+                "quote": "早上五点半开始磨，"
+              }
+            ],
+            "status": "confirmed",
+            "visibility": "public",
+            "revision": 1,
+            "replaces": null,
+            "issue": "",
+            "individual": false
+          },
+          {
+            "id": "f_6652717097574220",
+            "scope": "b_834dd1f520e445a1",
+            "label": "开门时间",
+            "value": "六点开门",
+            "qualifiers": {},
+            "kind": "case",
+            "evidence": [
+              {
+                "input_id": "u_9fa02c16ebc947be",
+                "quote": "六点开门，"
+              }
+            ],
+            "status": "confirmed",
+            "visibility": "public",
+            "revision": 1,
+            "replaces": null,
+            "issue": "",
+            "individual": false
+          },
+          {
+            "id": "f_533b30ccc0dd4ac0",
+            "scope": "b_834dd1f520e445a1",
+            "label": "收摊条件",
+            "value": "卖完就收摊",
+            "qualifiers": {},
+            "kind": "case",
+            "evidence": [
+              {
+                "input_id": "u_9fa02c16ebc947be",
+                "quote": "卖完就收摊。"
+              }
+            ],
+            "status": "confirmed",
+            "visibility": "public",
+            "revision": 1,
+            "replaces": null,
+            "issue": "",
+            "individual": false
+          }
+        ],
+        "questions": [],
+        "inputs": [
+          {
+            "id": "u_6f0c8017c8ef42ac",
+            "text": "{\"label\": \"经营地区\", \"scope\": \"brand\", \"value\": \"榕树巷口\"}",
+            "source": "manual",
+            "status": "applied",
+            "business_id": null,
+            "question": null,
+            "error": "",
+            "at": "2026-12-26T13:38:05.401867+00:00"
+          },
+          {
+            "id": "u_a3b309936e2348fe",
+            "text": "{\"label\": \"联系方式\", \"scope\": \"brand\", \"value\": \"测试用内部号码\"}",
+            "source": "manual",
+            "status": "applied",
+            "business_id": null,
+            "question": null,
+            "error": "",
+            "at": "2026-12-26T13:38:05.401867+00:00"
+          },
+          {
+            "id": "u_9ff769a8ae464f3c",
+            "text": "我们早上就卖现磨豆浆。",
+            "source": "merchant",
+            "status": "applied",
+            "business_id": null,
+            "question": null,
+            "error": "",
+            "at": "2026-12-26T13:38:05.414974+00:00"
+          },
+          {
+            "id": "u_220e424d7b464d86",
+            "text": "用黄豆，头一天晚上泡好，早上开门前才磨。",
+            "source": "merchant",
+            "status": "applied",
+            "business_id": "b_834dd1f520e445a1",
+            "question": "做豆浆时，您最近一单通常用哪种豆子磨制？",
+            "error": "",
+            "at": "2026-12-26T13:40:36.941200+00:00"
+          },
+          {
+            "id": "u_9fa02c16ebc947be",
+            "text": "早上五点半开始磨，六点开门，卖完就收摊。",
+            "source": "merchant",
+            "status": "applied",
+            "business_id": "b_834dd1f520e445a1",
+            "question": "最近一单现磨豆浆，您通常几点开始准备磨豆？",
+            "error": "",
+            "at": "2026-12-26T13:48:13.044594+00:00"
+          }
+        ],
+        "history": [
+          {
+            "action": "brand",
+            "target": "s_e65935653b324035",
+            "source": "user",
+            "detail": "巷口早铺",
+            "at": "2026-12-26T13:38:05.400826+00:00"
+          },
+          {
+            "action": "propose",
+            "target": "f_433591d00e464db7",
+            "source": "user",
+            "detail": "",
+            "at": "2026-12-26T13:38:05.401867+00:00"
+          },
+          {
+            "action": "confirm",
+            "target": "f_433591d00e464db7",
+            "source": "user",
+            "detail": "",
+            "at": "2026-12-26T13:38:05.401867+00:00"
+          },
+          {
+            "action": "basic",
+            "target": "f_433591d00e464db7",
+            "source": "user",
+            "detail": "",
+            "at": "2026-12-26T13:38:05.401867+00:00"
+          },
+          {
+            "action": "private",
+            "target": "f_433591d00e464db7",
+            "source": "user",
+            "detail": "",
+            "at": "2026-12-26T13:38:05.401867+00:00"
+          },
+          {
+            "action": "propose",
+            "target": "f_75ba11319d324231",
+            "source": "user",
+            "detail": "",
+            "at": "2026-12-26T13:38:05.401867+00:00"
+          },
+          {
+            "action": "confirm",
+            "target": "f_75ba11319d324231",
+            "source": "user",
+            "detail": "",
+            "at": "2026-12-26T13:38:05.401867+00:00"
+          },
+          {
+            "action": "basic",
+            "target": "f_75ba11319d324231",
+            "source": "user",
+            "detail": "",
+            "at": "2026-12-26T13:38:05.401867+00:00"
+          },
+          {
+            "action": "private",
+            "target": "f_75ba11319d324231",
+            "source": "user",
+            "detail": "",
+            "at": "2026-12-26T13:38:05.401867+00:00"
+          },
+          {
+            "action": "propose",
+            "target": "b_834dd1f520e445a1",
+            "source": "model",
+            "detail": "u_9ff769a8ae464f3c",
+            "at": "2026-12-26T13:38:10.865386+00:00"
+          },
+          {
+            "action": "propose",
+            "target": "f_af01f12e45254c6c",
+            "source": "model",
+            "detail": "",
+            "at": "2026-12-26T13:38:10.865386+00:00"
+          },
+          {
+            "action": "propose",
+            "target": "f_67bc57e67ed74466",
+            "source": "model",
+            "detail": "",
+            "at": "2026-12-26T13:40:42.736202+00:00"
+          },
+          {
+            "action": "propose",
+            "target": "f_077409b761a44b9a",
+            "source": "model",
+            "detail": "",
+            "at": "2026-12-26T13:40:42.736202+00:00"
+          },
+          {
+            "action": "propose",
+            "target": "f_5a8a1530d3034754",
+            "source": "model",
+            "detail": "",
+            "at": "2026-12-26T13:40:42.736202+00:00"
+          },
+          {
+            "action": "propose",
+            "target": "f_63bcb5e19c6c4604",
+            "source": "model",
+            "detail": "",
+            "at": "2026-12-26T13:48:21.888416+00:00"
+          },
+          {
+            "action": "propose",
+            "target": "f_6652717097574220",
+            "source": "model",
+            "detail": "",
+            "at": "2026-12-26T13:48:21.888416+00:00"
+          },
+          {
+            "action": "propose",
+            "target": "f_533b30ccc0dd4ac0",
+            "source": "model",
+            "detail": "",
+            "at": "2026-12-26T13:48:21.888416+00:00"
+          },
+          {
+            "action": "confirm",
+            "target": "b_834dd1f520e445a1",
+            "source": "user",
+            "detail": "",
+            "at": "2026-12-26T13:50:56.508094+00:00"
+          },
+          {
+            "action": "confirm",
+            "target": "f_af01f12e45254c6c",
+            "source": "user",
+            "detail": "",
+            "at": "2026-12-26T13:50:56.508094+00:00"
+          },
+          {
+            "action": "public",
+            "target": "f_af01f12e45254c6c",
+            "source": "user",
+            "detail": "",
+            "at": "2026-12-26T13:50:56.508094+00:00"
+          },
+          {
+            "action": "confirm",
+            "target": "f_67bc57e67ed74466",
+            "source": "user",
+            "detail": "",
+            "at": "2026-12-26T13:50:56.508094+00:00"
+          },
+          {
+            "action": "public",
+            "target": "f_67bc57e67ed74466",
+            "source": "user",
+            "detail": "",
+            "at": "2026-12-26T13:50:56.508094+00:00"
+          },
+          {
+            "action": "confirm",
+            "target": "f_077409b761a44b9a",
+            "source": "user",
+            "detail": "",
+            "at": "2026-12-26T13:50:56.508094+00:00"
+          },
+          {
+            "action": "public",
+            "target": "f_077409b761a44b9a",
+            "source": "user",
+            "detail": "",
+            "at": "2026-12-26T13:50:56.508094+00:00"
+          },
+          {
+            "action": "confirm",
+            "target": "f_5a8a1530d3034754",
+            "source": "user",
+            "detail": "",
+            "at": "2026-12-26T13:50:56.508094+00:00"
+          },
+          {
+            "action": "public",
+            "target": "f_5a8a1530d3034754",
+            "source": "user",
+            "detail": "",
+            "at": "2026-12-26T13:50:56.508094+00:00"
+          },
+          {
+            "action": "confirm",
+            "target": "f_63bcb5e19c6c4604",
+            "source": "user",
+            "detail": "",
+            "at": "2026-12-26T13:50:56.508094+00:00"
+          },
+          {
+            "action": "public",
+            "target": "f_63bcb5e19c6c4604",
+            "source": "user",
+            "detail": "",
+            "at": "2026-12-26T13:50:56.508094+00:00"
+          },
+          {
+            "action": "confirm",
+            "target": "f_6652717097574220",
+            "source": "user",
+            "detail": "",
+            "at": "2026-12-26T13:50:56.508094+00:00"
+          },
+          {
+            "action": "public",
+            "target": "f_6652717097574220",
+            "source": "user",
+            "detail": "",
+            "at": "2026-12-26T13:50:56.508094+00:00"
+          },
+          {
+            "action": "confirm",
+            "target": "f_533b30ccc0dd4ac0",
+            "source": "user",
+            "detail": "",
+            "at": "2026-12-26T13:50:56.508094+00:00"
+          },
+          {
+            "action": "public",
+            "target": "f_533b30ccc0dd4ac0",
+            "source": "user",
+            "detail": "",
+            "at": "2026-12-26T13:50:56.508094+00:00"
+          },
+          {
+            "action": "brand",
+            "target": "s_e65935653b324035",
+            "source": "user",
+            "detail": "public",
+            "at": "2026-12-26T13:50:56.520021+00:00"
+          }
+        ],
+        "clarifications": [],
+        "suggestions": [],
+        "dismissed": [],
+        "hold_ids": [],
+        "notices": [],
+        "stopped": false
+      },
+      "version": "d16372f189736771b8b61888",
+      "basic": {
+        "area": "f_433591d00e464db7",
+        "contact": "f_75ba11319d324231"
+      }
+    }
+  },
+  {
+    "action": "export",
+    "input": {
+      "id": "s_e65935653b324035",
+      "version": "d16372f189736771b8b61888",
+      "scope": "*"
+    },
+    "response": {
+      "schema_version": "1.0",
+      "brand": {
+        "id": "brand_cfb59fa28f344f11",
+        "name": "巷口早铺"
+      },
+      "businesses": [
+        {
+          "id": "b_834dd1f520e445a1",
+          "name": "豆浆"
+        }
+      ],
+      "facts": [
+        {
+          "id": "f_af01f12e45254c6c",
+          "scope": "b_834dd1f520e445a1",
+          "label": "经营方式",
+          "value": "现磨",
+          "qualifiers": {},
+          "kind": "other",
+          "revision": 1,
+          "business_name": "豆浆",
+          "source_ids": [
+            "u_9ff769a8ae464f3c"
+          ]
+        },
+        {
+          "id": "f_67bc57e67ed74466",
+          "scope": "b_834dd1f520e445a1",
+          "label": "原料",
+          "value": "黄豆",
+          "qualifiers": {},
+          "kind": "other",
+          "revision": 1,
+          "business_name": "豆浆",
+          "source_ids": [
+            "u_220e424d7b464d86"
+          ]
+        },
+        {
+          "id": "f_077409b761a44b9a",
+          "scope": "b_834dd1f520e445a1",
+          "label": "预处理方式",
+          "value": "头一天晚上泡好",
+          "qualifiers": {},
+          "kind": "usual_practice",
+          "revision": 1,
+          "business_name": "豆浆",
+          "source_ids": [
+            "u_220e424d7b464d86"
+          ]
+        },
+        {
+          "id": "f_5a8a1530d3034754",
+          "scope": "b_834dd1f520e445a1",
+          "label": "加工时机",
+          "value": "早上开门前才磨",
+          "qualifiers": {},
+          "kind": "usual_practice",
+          "revision": 1,
+          "business_name": "豆浆",
+          "source_ids": [
+            "u_220e424d7b464d86"
+          ]
+        },
+        {
+          "id": "f_63bcb5e19c6c4604",
+          "scope": "b_834dd1f520e445a1",
+          "label": "开始磨豆时间",
+          "value": "早上五点半开始磨",
+          "qualifiers": {},
+          "kind": "case",
+          "revision": 1,
+          "business_name": "豆浆",
+          "source_ids": [
+            "u_9fa02c16ebc947be"
+          ]
+        },
+        {
+          "id": "f_6652717097574220",
+          "scope": "b_834dd1f520e445a1",
+          "label": "开门时间",
+          "value": "六点开门",
+          "qualifiers": {},
+          "kind": "case",
+          "revision": 1,
+          "business_name": "豆浆",
+          "source_ids": [
+            "u_9fa02c16ebc947be"
+          ]
+        },
+        {
+          "id": "f_533b30ccc0dd4ac0",
+          "scope": "b_834dd1f520e445a1",
+          "label": "收摊条件",
+          "value": "卖完就收摊",
+          "qualifiers": {},
+          "kind": "case",
+          "revision": 1,
+          "business_name": "豆浆",
+          "source_ids": [
+            "u_9fa02c16ebc947be"
+          ]
+        }
+      ],
+      "questions": []
+    }
+  },
+  {
+    "action": "export",
+    "input": {
+      "id": "s_e65935653b324035",
+      "version": "d16372f189736771b8b61888",
+      "scope": "b_834dd1f520e445a1"
+    },
+    "response": {
+      "schema_version": "1.0",
+      "brand": {
+        "id": "brand_cfb59fa28f344f11",
+        "name": "巷口早铺"
+      },
+      "businesses": [
+        {
+          "id": "b_834dd1f520e445a1",
+          "name": "豆浆"
+        }
+      ],
+      "facts": [
+        {
+          "id": "f_af01f12e45254c6c",
+          "scope": "b_834dd1f520e445a1",
+          "label": "经营方式",
+          "value": "现磨",
+          "qualifiers": {},
+          "kind": "other",
+          "revision": 1,
+          "business_name": "豆浆",
+          "source_ids": [
+            "u_9ff769a8ae464f3c"
+          ]
+        },
+        {
+          "id": "f_67bc57e67ed74466",
+          "scope": "b_834dd1f520e445a1",
+          "label": "原料",
+          "value": "黄豆",
+          "qualifiers": {},
+          "kind": "other",
+          "revision": 1,
+          "business_name": "豆浆",
+          "source_ids": [
+            "u_220e424d7b464d86"
+          ]
+        },
+        {
+          "id": "f_077409b761a44b9a",
+          "scope": "b_834dd1f520e445a1",
+          "label": "预处理方式",
+          "value": "头一天晚上泡好",
+          "qualifiers": {},
+          "kind": "usual_practice",
+          "revision": 1,
+          "business_name": "豆浆",
+          "source_ids": [
+            "u_220e424d7b464d86"
+          ]
+        },
+        {
+          "id": "f_5a8a1530d3034754",
+          "scope": "b_834dd1f520e445a1",
+          "label": "加工时机",
+          "value": "早上开门前才磨",
+          "qualifiers": {},
+          "kind": "usual_practice",
+          "revision": 1,
+          "business_name": "豆浆",
+          "source_ids": [
+            "u_220e424d7b464d86"
+          ]
+        },
+        {
+          "id": "f_63bcb5e19c6c4604",
+          "scope": "b_834dd1f520e445a1",
+          "label": "开始磨豆时间",
+          "value": "早上五点半开始磨",
+          "qualifiers": {},
+          "kind": "case",
+          "revision": 1,
+          "business_name": "豆浆",
+          "source_ids": [
+            "u_9fa02c16ebc947be"
+          ]
+        },
+        {
+          "id": "f_6652717097574220",
+          "scope": "b_834dd1f520e445a1",
+          "label": "开门时间",
+          "value": "六点开门",
+          "qualifiers": {},
+          "kind": "case",
+          "revision": 1,
+          "business_name": "豆浆",
+          "source_ids": [
+            "u_9fa02c16ebc947be"
+          ]
+        },
+        {
+          "id": "f_533b30ccc0dd4ac0",
+          "scope": "b_834dd1f520e445a1",
+          "label": "收摊条件",
+          "value": "卖完就收摊",
+          "qualifiers": {},
+          "kind": "case",
+          "revision": 1,
+          "business_name": "豆浆",
+          "source_ids": [
+            "u_9fa02c16ebc947be"
+          ]
+        }
+      ],
+      "questions": []
+    }
+  },
+  {
+    "action": "export",
+    "input": {
+      "id": "s_e65935653b324035",
+      "version": "d16372f189736771b8b61888",
+      "purpose": "internal"
+    },
+    "response": {
+      "schema_version": "1.0",
+      "id": "s_e65935653b324035",
+      "brand": {
+        "id": "brand_cfb59fa28f344f11",
+        "name": "巷口早铺",
+        "public": true
+      },
+      "businesses": [
+        {
+          "id": "b_834dd1f520e445a1",
+          "name": "豆浆",
+          "type": null,
+          "aliases": [],
+          "status": "confirmed",
+          "evidence": [
+            {
+              "input_id": "u_9ff769a8ae464f3c",
+              "quote": "我们早上就卖现磨豆浆。"
+            }
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "id": "f_433591d00e464db7",
+          "scope": "brand",
+          "label": "经营地区",
+          "value": "榕树巷口",
+          "qualifiers": {},
+          "kind": "other",
+          "evidence": [
+            {
+              "input_id": "u_6f0c8017c8ef42ac",
+              "quote": "{\"label\": \"经营地区\", \"scope\": \"brand\", \"value\": \"榕树巷口\"}"
+            }
+          ],
+          "status": "confirmed",
+          "visibility": "private",
+          "revision": 1,
+          "replaces": null,
+          "issue": "",
+          "individual": false
+        },
+        {
+          "id": "f_75ba11319d324231",
+          "scope": "brand",
+          "label": "联系方式",
+          "value": "测试用内部号码",
+          "qualifiers": {},
+          "kind": "other",
+          "evidence": [
+            {
+              "input_id": "u_a3b309936e2348fe",
+              "quote": "{\"label\": \"联系方式\", \"scope\": \"brand\", \"value\": \"测试用内部号码\"}"
+            }
+          ],
+          "status": "confirmed",
+          "visibility": "private",
+          "revision": 1,
+          "replaces": null,
+          "issue": "",
+          "individual": false
+        },
+        {
+          "id": "f_af01f12e45254c6c",
+          "scope": "b_834dd1f520e445a1",
+          "label": "经营方式",
+          "value": "现磨",
+          "qualifiers": {},
+          "kind": "other",
+          "evidence": [
+            {
+              "input_id": "u_9ff769a8ae464f3c",
+              "quote": "我们早上就卖现磨豆浆。"
+            }
+          ],
+          "status": "confirmed",
+          "visibility": "public",
+          "revision": 1,
+          "replaces": null,
+          "issue": "",
+          "individual": false
+        },
+        {
+          "id": "f_67bc57e67ed74466",
+          "scope": "b_834dd1f520e445a1",
+          "label": "原料",
+          "value": "黄豆",
+          "qualifiers": {},
+          "kind": "other",
+          "evidence": [
+            {
+              "input_id": "u_220e424d7b464d86",
+              "quote": "用黄豆，"
+            }
+          ],
+          "status": "confirmed",
+          "visibility": "public",
+          "revision": 1,
+          "replaces": null,
+          "issue": "",
+          "individual": false
+        },
+        {
+          "id": "f_077409b761a44b9a",
+          "scope": "b_834dd1f520e445a1",
+          "label": "预处理方式",
+          "value": "头一天晚上泡好",
+          "qualifiers": {},
+          "kind": "usual_practice",
+          "evidence": [
+            {
+              "input_id": "u_220e424d7b464d86",
+              "quote": "头一天晚上泡好，"
+            }
+          ],
+          "status": "confirmed",
+          "visibility": "public",
+          "revision": 1,
+          "replaces": null,
+          "issue": "",
+          "individual": false
+        },
+        {
+          "id": "f_5a8a1530d3034754",
+          "scope": "b_834dd1f520e445a1",
+          "label": "加工时机",
+          "value": "早上开门前才磨",
+          "qualifiers": {},
+          "kind": "usual_practice",
+          "evidence": [
+            {
+              "input_id": "u_220e424d7b464d86",
+              "quote": "早上开门前才磨。"
+            }
+          ],
+          "status": "confirmed",
+          "visibility": "public",
+          "revision": 1,
+          "replaces": null,
+          "issue": "",
+          "individual": false
+        },
+        {
+          "id": "f_63bcb5e19c6c4604",
+          "scope": "b_834dd1f520e445a1",
+          "label": "开始磨豆时间",
+          "value": "早上五点半开始磨",
+          "qualifiers": {},
+          "kind": "case",
+          "evidence": [
+            {
+              "input_id": "u_9fa02c16ebc947be",
+              "quote": "早上五点半开始磨，"
+            }
+          ],
+          "status": "confirmed",
+          "visibility": "public",
+          "revision": 1,
+          "replaces": null,
+          "issue": "",
+          "individual": false
+        },
+        {
+          "id": "f_6652717097574220",
+          "scope": "b_834dd1f520e445a1",
+          "label": "开门时间",
+          "value": "六点开门",
+          "qualifiers": {},
+          "kind": "case",
+          "evidence": [
+            {
+              "input_id": "u_9fa02c16ebc947be",
+              "quote": "六点开门，"
+            }
+          ],
+          "status": "confirmed",
+          "visibility": "public",
+          "revision": 1,
+          "replaces": null,
+          "issue": "",
+          "individual": false
+        },
+        {
+          "id": "f_533b30ccc0dd4ac0",
+          "scope": "b_834dd1f520e445a1",
+          "label": "收摊条件",
+          "value": "卖完就收摊",
+          "qualifiers": {},
+          "kind": "case",
+          "evidence": [
+            {
+              "input_id": "u_9fa02c16ebc947be",
+              "quote": "卖完就收摊。"
+            }
+          ],
+          "status": "confirmed",
+          "visibility": "public",
+          "revision": 1,
+          "replaces": null,
+          "issue": "",
+          "individual": false
+        }
+      ],
+      "questions": [],
+      "inputs": [
+        {
+          "id": "u_6f0c8017c8ef42ac",
+          "text": "{\"label\": \"经营地区\", \"scope\": \"brand\", \"value\": \"榕树巷口\"}",
+          "source": "manual",
+          "status": "applied",
+          "business_id": null,
+          "question": null,
+          "error": "",
+          "at": "2026-12-26T13:38:05.401867+00:00"
+        },
+        {
+          "id": "u_a3b309936e2348fe",
+          "text": "{\"label\": \"联系方式\", \"scope\": \"brand\", \"value\": \"测试用内部号码\"}",
+          "source": "manual",
+          "status": "applied",
+          "business_id": null,
+          "question": null,
+          "error": "",
+          "at": "2026-12-26T13:38:05.401867+00:00"
+        },
+        {
+          "id": "u_9ff769a8ae464f3c",
+          "text": "我们早上就卖现磨豆浆。",
+          "source": "merchant",
+          "status": "applied",
+          "business_id": null,
+          "question": null,
+          "error": "",
+          "at": "2026-12-26T13:38:05.414974+00:00"
+        },
+        {
+          "id": "u_220e424d7b464d86",
+          "text": "用黄豆，头一天晚上泡好，早上开门前才磨。",
+          "source": "merchant",
+          "status": "applied",
+          "business_id": "b_834dd1f520e445a1",
+          "question": "做豆浆时，您最近一单通常用哪种豆子磨制？",
+          "error": "",
+          "at": "2026-12-26T13:40:36.941200+00:00"
+        },
+        {
+          "id": "u_9fa02c16ebc947be",
+          "text": "早上五点半开始磨，六点开门，卖完就收摊。",
+          "source": "merchant",
+          "status": "applied",
+          "business_id": "b_834dd1f520e445a1",
+          "question": "最近一单现磨豆浆，您通常几点开始准备磨豆？",
+          "error": "",
+          "at": "2026-12-26T13:48:13.044594+00:00"
+        }
+      ],
+      "history": [
+        {
+          "action": "brand",
+          "target": "s_e65935653b324035",
+          "source": "user",
+          "detail": "巷口早铺",
+          "at": "2026-12-26T13:38:05.400826+00:00"
+        },
+        {
+          "action": "propose",
+          "target": "f_433591d00e464db7",
+          "source": "user",
+          "detail": "",
+          "at": "2026-12-26T13:38:05.401867+00:00"
+        },
+        {
+          "action": "confirm",
+          "target": "f_433591d00e464db7",
+          "source": "user",
+          "detail": "",
+          "at": "2026-12-26T13:38:05.401867+00:00"
+        },
+        {
+          "action": "basic",
+          "target": "f_433591d00e464db7",
+          "source": "user",
+          "detail": "",
+          "at": "2026-12-26T13:38:05.401867+00:00"
+        },
+        {
+          "action": "private",
+          "target": "f_433591d00e464db7",
+          "source": "user",
+          "detail": "",
+          "at": "2026-12-26T13:38:05.401867+00:00"
+        },
+        {
+          "action": "propose",
+          "target": "f_75ba11319d324231",
+          "source": "user",
+          "detail": "",
+          "at": "2026-12-26T13:38:05.401867+00:00"
+        },
+        {
+          "action": "confirm",
+          "target": "f_75ba11319d324231",
+          "source": "user",
+          "detail": "",
+          "at": "2026-12-26T13:38:05.401867+00:00"
+        },
+        {
+          "action": "basic",
+          "target": "f_75ba11319d324231",
+          "source": "user",
+          "detail": "",
+          "at": "2026-12-26T13:38:05.401867+00:00"
+        },
+        {
+          "action": "private",
+          "target": "f_75ba11319d324231",
+          "source": "user",
+          "detail": "",
+          "at": "2026-12-26T13:38:05.401867+00:00"
+        },
+        {
+          "action": "propose",
+          "target": "b_834dd1f520e445a1",
+          "source": "model",
+          "detail": "u_9ff769a8ae464f3c",
+          "at": "2026-12-26T13:38:10.865386+00:00"
+        },
+        {
+          "action": "propose",
+          "target": "f_af01f12e45254c6c",
+          "source": "model",
+          "detail": "",
+          "at": "2026-12-26T13:38:10.865386+00:00"
+        },
+        {
+          "action": "propose",
+          "target": "f_67bc57e67ed74466",
+          "source": "model",
+          "detail": "",
+          "at": "2026-12-26T13:40:42.736202+00:00"
+        },
+        {
+          "action": "propose",
+          "target": "f_077409b761a44b9a",
+          "source": "model",
+          "detail": "",
+          "at": "2026-12-26T13:40:42.736202+00:00"
+        },
+        {
+          "action": "propose",
+          "target": "f_5a8a1530d3034754",
+          "source": "model",
+          "detail": "",
+          "at": "2026-12-26T13:40:42.736202+00:00"
+        },
+        {
+          "action": "propose",
+          "target": "f_63bcb5e19c6c4604",
+          "source": "model",
+          "detail": "",
+          "at": "2026-12-26T13:48:21.888416+00:00"
+        },
+        {
+          "action": "propose",
+          "target": "f_6652717097574220",
+          "source": "model",
+          "detail": "",
+          "at": "2026-12-26T13:48:21.888416+00:00"
+        },
+        {
+          "action": "propose",
+          "target": "f_533b30ccc0dd4ac0",
+          "source": "model",
+          "detail": "",
+          "at": "2026-12-26T13:48:21.888416+00:00"
+        },
+        {
+          "action": "confirm",
+          "target": "b_834dd1f520e445a1",
+          "source": "user",
+          "detail": "",
+          "at": "2026-12-26T13:50:56.508094+00:00"
+        },
+        {
+          "action": "confirm",
+          "target": "f_af01f12e45254c6c",
+          "source": "user",
+          "detail": "",
+          "at": "2026-12-26T13:50:56.508094+00:00"
+        },
+        {
+          "action": "public",
+          "target": "f_af01f12e45254c6c",
+          "source": "user",
+          "detail": "",
+          "at": "2026-12-26T13:50:56.508094+00:00"
+        },
+        {
+          "action": "confirm",
+          "target": "f_67bc57e67ed74466",
+          "source": "user",
+          "detail": "",
+          "at": "2026-12-26T13:50:56.508094+00:00"
+        },
+        {
+          "action": "public",
+          "target": "f_67bc57e67ed74466",
+          "source": "user",
+          "detail": "",
+          "at": "2026-12-26T13:50:56.508094+00:00"
+        },
+        {
+          "action": "confirm",
+          "target": "f_077409b761a44b9a",
+          "source": "user",
+          "detail": "",
+          "at": "2026-12-26T13:50:56.508094+00:00"
+        },
+        {
+          "action": "public",
+          "target": "f_077409b761a44b9a",
+          "source": "user",
+          "detail": "",
+          "at": "2026-12-26T13:50:56.508094+00:00"
+        },
+        {
+          "action": "confirm",
+          "target": "f_5a8a1530d3034754",
+          "source": "user",
+          "detail": "",
+          "at": "2026-12-26T13:50:56.508094+00:00"
+        },
+        {
+          "action": "public",
+          "target": "f_5a8a1530d3034754",
+          "source": "user",
+          "detail": "",
+          "at": "2026-12-26T13:50:56.508094+00:00"
+        },
+        {
+          "action": "confirm",
+          "target": "f_63bcb5e19c6c4604",
+          "source": "user",
+          "detail": "",
+          "at": "2026-12-26T13:50:56.508094+00:00"
+        },
+        {
+          "action": "public",
+          "target": "f_63bcb5e19c6c4604",
+          "source": "user",
+          "detail": "",
+          "at": "2026-12-26T13:50:56.508094+00:00"
+        },
+        {
+          "action": "confirm",
+          "target": "f_6652717097574220",
+          "source": "user",
+          "detail": "",
+          "at": "2026-12-26T13:50:56.508094+00:00"
+        },
+        {
+          "action": "public",
+          "target": "f_6652717097574220",
+          "source": "user",
+          "detail": "",
+          "at": "2026-12-26T13:50:56.508094+00:00"
+        },
+        {
+          "action": "confirm",
+          "target": "f_533b30ccc0dd4ac0",
+          "source": "user",
+          "detail": "",
+          "at": "2026-12-26T13:50:56.508094+00:00"
+        },
+        {
+          "action": "public",
+          "target": "f_533b30ccc0dd4ac0",
+          "source": "user",
+          "detail": "",
+          "at": "2026-12-26T13:50:56.508094+00:00"
+        },
+        {
+          "action": "brand",
+          "target": "s_e65935653b324035",
+          "source": "user",
+          "detail": "public",
+          "at": "2026-12-26T13:50:56.520021+00:00"
+        }
+      ],
+      "clarifications": [],
+      "suggestions": [],
+      "dismissed": [],
+      "hold_ids": [],
+      "notices": [],
+      "stopped": false
+    }
+  }
+]

@@ -1,0 +1,309 @@
+[
+  {
+    "action": "create",
+    "input": {
+      "id": null,
+      "version": "edb5147e3c98701e9ba210c0"
+    },
+    "response": {
+      "profile": {
+        "schema_version": "1.0",
+        "id": "s_e6b70beebdf04c89",
+        "brand": {
+          "id": "brand_888c74e1fde74249",
+          "name": null,
+          "public": false
+        },
+        "businesses": [],
+        "facts": [],
+        "questions": [],
+        "inputs": [],
+        "history": [],
+        "clarifications": [],
+        "suggestions": [],
+        "dismissed": [],
+        "hold_ids": [],
+        "notices": [],
+        "stopped": false
+      },
+      "version": "c5cdd657a0966e4f4d13d894",
+      "basic": {
+        "area": null,
+        "contact": null
+      }
+    }
+  },
+  {
+    "action": "basic",
+    "input": {
+      "id": "s_e6b70beebdf04c89",
+      "version": "c5cdd657a0966e4f4d13d894",
+      "name": "西岸帆船"
+    },
+    "response": {
+      "profile": {
+        "schema_version": "1.0",
+        "id": "s_e6b70beebdf04c89",
+        "brand": {
+          "id": "brand_888c74e1fde74249",
+          "name": "西岸帆船",
+          "public": false
+        },
+        "businesses": [],
+        "facts": [],
+        "questions": [],
+        "inputs": [],
+        "history": [
+          {
+            "action": "brand",
+            "target": "s_e6b70beebdf04c89",
+            "source": "user",
+            "detail": "西岸帆船",
+            "at": "2026-12-26T13:35:39.242139+00:00"
+          }
+        ],
+        "clarifications": [],
+        "suggestions": [],
+        "dismissed": [],
+        "hold_ids": [],
+        "notices": [],
+        "stopped": false
+      },
+      "version": "25889bf5bd7f0df32db8da30",
+      "basic": {
+        "area": null,
+        "contact": null
+      }
+    }
+  },
+  {
+    "action": "ingest",
+    "input": {
+      "id": "s_e6b70beebdf04c89",
+      "version": "25889bf5bd7f0df32db8da30",
+      "text": "做帆船体验课，也有帆船寄存服务。体验课要提前一天预约，寄存按月收。",
+      "scope": null,
+      "question": null
+    },
+    "response": {
+      "profile": {
+        "schema_version": "1.0",
+        "id": "s_e6b70beebdf04c89",
+        "brand": {
+          "id": "brand_888c74e1fde74249",
+          "name": "西岸帆船",
+          "public": false
+        },
+        "businesses": [
+          {
+            "id": "b_045b1b69401d46dc",
+            "name": "西岸帆船",
+            "type": null,
+            "aliases": [],
+            "status": "pending",
+            "evidence": [
+              {
+                "input_id": "u_76637e9a9ea44612",
+                "quote": "做帆船体验课，"
+              }
+            ]
+          }
+        ],
+        "facts": [
+          {
+            "id": "f_0117d32e7c214403",
+            "scope": "b_045b1b69401d46dc",
+            "label": "经营内容",
+            "value": "做帆船体验课",
+            "qualifiers": {},
+            "kind": "other",
+            "evidence": [
+              {
+                "input_id": "u_76637e9a9ea44612",
+                "quote": "做帆船体验课，"
+              }
+            ],
+            "status": "pending",
+            "visibility": "unknown",
+            "revision": 1,
+            "replaces": null,
+            "issue": "",
+            "individual": false
+          },
+          {
+            "id": "f_f813a5011aff44f5",
+            "scope": "b_045b1b69401d46dc",
+            "label": "经营内容",
+            "value": "有帆船寄存服务",
+            "qualifiers": {},
+            "kind": "other",
+            "evidence": [
+              {
+                "input_id": "u_76637e9a9ea44612",
+                "quote": "也有帆船寄存服务。"
+              }
+            ],
+            "status": "pending",
+            "visibility": "unknown",
+            "revision": 1,
+            "replaces": null,
+            "issue": "",
+            "individual": false
+          },
+          {
+            "id": "f_0eff66c07eee48ba",
+            "scope": "b_045b1b69401d46dc",
+            "label": "预约要求",
+            "value": "体验课要提前一天预约",
+            "qualifiers": {},
+            "kind": "rule",
+            "evidence": [
+              {
+                "input_id": "u_76637e9a9ea44612",
+                "quote": "体验课要提前一天预约，"
+              }
+            ],
+            "status": "pending",
+            "visibility": "unknown",
+            "revision": 1,
+            "replaces": null,
+            "issue": "",
+            "individual": false
+          },
+          {
+            "id": "f_2ba235218ae34319",
+            "scope": "b_045b1b69401d46dc",
+            "label": "收费周期",
+            "value": "寄存按月收",
+            "qualifiers": {},
+            "kind": "rule",
+            "evidence": [
+              {
+                "input_id": "u_76637e9a9ea44612",
+                "quote": "寄存按月收。"
+              }
+            ],
+            "status": "pending",
+            "visibility": "unknown",
+            "revision": 1,
+            "replaces": null,
+            "issue": "",
+            "individual": false
+          }
+        ],
+        "questions": [],
+        "inputs": [
+          {
+            "id": "u_76637e9a9ea44612",
+            "text": "做帆船体验课，也有帆船寄存服务。体验课要提前一天预约，寄存按月收。",
+            "source": "merchant",
+            "status": "applied",
+            "business_id": null,
+            "question": null,
+            "error": "",
+            "at": "2026-12-26T13:35:39.256770+00:00"
+          }
+        ],
+        "history": [
+          {
+            "action": "brand",
+            "target": "s_e6b70beebdf04c89",
+            "source": "user",
+            "detail": "西岸帆船",
+            "at": "2026-12-26T13:35:39.242139+00:00"
+          },
+          {
+            "action": "propose",
+            "target": "b_045b1b69401d46dc",
+            "source": "model",
+            "detail": "u_76637e9a9ea44612",
+            "at": "2026-12-26T13:35:48.609551+00:00"
+          },
+          {
+            "action": "propose",
+            "target": "f_0117d32e7c214403",
+            "source": "model",
+            "detail": "",
+            "at": "2026-12-26T13:35:48.609551+00:00"
+          },
+          {
+            "action": "propose",
+            "target": "f_f813a5011aff44f5",
+            "source": "model",
+            "detail": "",
+            "at": "2026-12-26T13:35:48.610551+00:00"
+          },
+          {
+            "action": "propose",
+            "target": "f_0eff66c07eee48ba",
+            "source": "model",
+            "detail": "",
+            "at": "2026-12-26T13:35:48.610551+00:00"
+          },
+          {
+            "action": "propose",
+            "target": "f_2ba235218ae34319",
+            "source": "model",
+            "detail": "",
+            "at": "2026-12-26T13:35:48.610551+00:00"
+          }
+        ],
+        "clarifications": [],
+        "suggestions": [
+          "帆船寄存服务的具体收费标准或时长限制未提及，是否需要补充？"
+        ],
+        "dismissed": [],
+        "hold_ids": [],
+        "notices": [],
+        "stopped": false
+      },
+      "version": "b04b328cc3777e0404abab26",
+      "basic": {
+        "area": null,
+        "contact": null
+      },
+      "error": null,
+      "calls": [
+        {
+          "input_id": "u_76637e9a9ea44612",
+          "attempt": 1,
+          "ok": true,
+          "usage": {
+            "completion_tokens": 131,
+            "prompt_tokens": 992,
+            "total_tokens": 1123
+          },
+          "model": "Qwen3.5-4B-Q5_K_M",
+          "latency_ms": 9349
+        }
+      ]
+    }
+  },
+  {
+    "action": "guide",
+    "input": {
+      "id": "s_e6b70beebdf04c89",
+      "version": "b04b328cc3777e0404abab26",
+      "scope": "b_045b1b69401d46dc",
+      "skipped": [],
+      "focus": ""
+    },
+    "response": {
+      "guide": {
+        "question": "西岸帆船的帆船体验课，如果顾客第一次来，您建议他们带什么装备？",
+        "scope": "b_045b1b69401d46dc",
+        "hints": [
+          "首次体验装备",
+          "新手安全须知"
+        ],
+        "why": "帮助顾客提前准备合适的装备，避免现场因缺乏必需品而中断体验。",
+        "usage": {
+          "completion_tokens": 86,
+          "prompt_tokens": 727,
+          "total_tokens": 813
+        },
+        "model": "Qwen3.5-4B-Q5_K_M"
+      }
+    }
+  }
+]

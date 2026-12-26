@@ -1,0 +1,491 @@
+{
+  "schema_version": "1.0",
+  "id": "s_45b81c7f77e44f00",
+  "brand": {
+    "id": "brand_16016dc3730d4626",
+    "name": "西岸帆船",
+    "public": true
+  },
+  "businesses": [
+    {
+      "id": "b_cce70c1543c343d6",
+      "name": "帆船体验课",
+      "type": null,
+      "aliases": [],
+      "status": "confirmed",
+      "evidence": [
+        {
+          "input_id": "u_b47ce3c385b840f5",
+          "quote": "做帆船体验课，"
+        }
+      ]
+    },
+    {
+      "id": "b_bb4d4bd83ebd4af1",
+      "name": "帆船寄存服务",
+      "type": null,
+      "aliases": [],
+      "status": "confirmed",
+      "evidence": [
+        {
+          "input_id": "u_b47ce3c385b840f5",
+          "quote": "也有帆船寄存服务。"
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "id": "f_e97047fee37d4539",
+      "scope": "b_cce70c1543c343d6",
+      "label": "经营方式",
+      "value": "做帆船体验课",
+      "qualifiers": {},
+      "kind": "other",
+      "evidence": [
+        {
+          "input_id": "u_b47ce3c385b840f5",
+          "quote": "做帆船体验课，"
+        }
+      ],
+      "status": "confirmed",
+      "visibility": "public",
+      "revision": 1,
+      "replaces": null,
+      "issue": "",
+      "individual": false
+    },
+    {
+      "id": "f_bea36b006bd64006",
+      "scope": "b_cce70c1543c343d6",
+      "label": "预约规则",
+      "value": "体验课要提前一天预约",
+      "qualifiers": {},
+      "kind": "rule",
+      "evidence": [
+        {
+          "input_id": "u_b47ce3c385b840f5",
+          "quote": "体验课要提前一天预约，"
+        }
+      ],
+      "status": "confirmed",
+      "visibility": "public",
+      "revision": 1,
+      "replaces": null,
+      "issue": "",
+      "individual": false
+    },
+    {
+      "id": "f_fc5c197b4e8340e2",
+      "scope": "b_bb4d4bd83ebd4af1",
+      "label": "经营方式",
+      "value": "有帆船寄存服务",
+      "qualifiers": {},
+      "kind": "other",
+      "evidence": [
+        {
+          "input_id": "u_b47ce3c385b840f5",
+          "quote": "也有帆船寄存服务。"
+        }
+      ],
+      "status": "confirmed",
+      "visibility": "public",
+      "revision": 1,
+      "replaces": null,
+      "issue": "",
+      "individual": false
+    },
+    {
+      "id": "f_ad4d89b228a946da",
+      "scope": "b_bb4d4bd83ebd4af1",
+      "label": "收费周期",
+      "value": "按月收",
+      "qualifiers": {},
+      "kind": "rule",
+      "evidence": [
+        {
+          "input_id": "u_b47ce3c385b840f5",
+          "quote": "寄存按月收。"
+        }
+      ],
+      "status": "confirmed",
+      "visibility": "public",
+      "revision": 1,
+      "replaces": null,
+      "issue": "",
+      "individual": false
+    },
+    {
+      "id": "f_65c3dd1cf2a64b74",
+      "scope": "b_cce70c1543c343d6",
+      "label": "救生衣发放方式",
+      "value": "按每个人的尺码发",
+      "qualifiers": {},
+      "kind": "case",
+      "evidence": [
+        {
+          "input_id": "u_8ac1d2cdbbb143f6",
+          "quote": "那次教练按每个人的尺码发救生衣，"
+        }
+      ],
+      "status": "confirmed",
+      "visibility": "public",
+      "revision": 1,
+      "replaces": null,
+      "issue": "",
+      "individual": false
+    },
+    {
+      "id": "f_259655bd83a242cb",
+      "scope": "b_cce70c1543c343d6",
+      "label": "救生衣检查时机",
+      "value": "上船前逐个检查卡扣",
+      "qualifiers": {},
+      "kind": "case",
+      "evidence": [
+        {
+          "input_id": "u_8ac1d2cdbbb143f6",
+          "quote": "上船前逐个检查卡扣。"
+        }
+      ],
+      "status": "confirmed",
+      "visibility": "public",
+      "revision": 1,
+      "replaces": null,
+      "issue": "",
+      "individual": false
+    },
+    {
+      "id": "f_9cc51d8a5cfc4e91",
+      "scope": "b_bb4d4bd83ebd4af1",
+      "label": "证件要求",
+      "value": "不用交证件",
+      "qualifiers": {},
+      "kind": "rule",
+      "evidence": [
+        {
+          "input_id": "u_f1c4bdeecf1b49aa",
+          "quote": "寄存不用交证件，"
+        }
+      ],
+      "status": "confirmed",
+      "visibility": "public",
+      "revision": 1,
+      "replaces": null,
+      "issue": "",
+      "individual": false
+    },
+    {
+      "id": "f_55164052036a47bd",
+      "scope": "b_bb4d4bd83ebd4af1",
+      "label": "信息提供",
+      "value": "先报船长和船宽",
+      "qualifiers": {},
+      "kind": "rule",
+      "evidence": [
+        {
+          "input_id": "u_f1c4bdeecf1b49aa",
+          "quote": "先报船长和船宽，"
+        }
+      ],
+      "status": "confirmed",
+      "visibility": "public",
+      "revision": 1,
+      "replaces": null,
+      "issue": "",
+      "individual": false
+    },
+    {
+      "id": "f_28040e2f960b4e31",
+      "scope": "b_bb4d4bd83ebd4af1",
+      "label": "收船条件",
+      "value": "确认有空位才收船",
+      "qualifiers": {},
+      "kind": "rule",
+      "evidence": [
+        {
+          "input_id": "u_f1c4bdeecf1b49aa",
+          "quote": "确认有空位才收船。"
+        }
+      ],
+      "status": "confirmed",
+      "visibility": "public",
+      "revision": 1,
+      "replaces": null,
+      "issue": "",
+      "individual": false
+    }
+  ],
+  "questions": [],
+  "inputs": [
+    {
+      "id": "u_b47ce3c385b840f5",
+      "text": "做帆船体验课，也有帆船寄存服务。体验课要提前一天预约，寄存按月收。",
+      "source": "merchant",
+      "status": "applied",
+      "business_id": null,
+      "question": null,
+      "error": "",
+      "at": "2026-12-26T13:52:13.474574+00:00"
+    },
+    {
+      "id": "u_8ac1d2cdbbb143f6",
+      "text": "那次教练按每个人的尺码发救生衣，上船前逐个检查卡扣。",
+      "source": "merchant",
+      "status": "applied",
+      "business_id": "b_cce70c1543c343d6",
+      "question": "西岸帆船体验课最近一单，您当时具体准备了哪些安全装备？",
+      "error": "",
+      "at": "2026-12-26T13:53:07.033644+00:00"
+    },
+    {
+      "id": "u_f1c4bdeecf1b49aa",
+      "text": "寄存不用交证件，先报船长和船宽，确认有空位才收船。",
+      "source": "merchant",
+      "status": "applied",
+      "business_id": "b_bb4d4bd83ebd4af1",
+      "question": "帆船寄存时，您通常要求顾客在来之前提供哪些证件或文件？",
+      "error": "",
+      "at": "2026-12-26T13:53:48.586983+00:00"
+    }
+  ],
+  "history": [
+    {
+      "action": "brand",
+      "target": "s_45b81c7f77e44f00",
+      "source": "user",
+      "detail": "西岸帆船",
+      "at": "2026-12-26T13:52:13.413411+00:00"
+    },
+    {
+      "action": "propose",
+      "target": "b_cce70c1543c343d6",
+      "source": "model",
+      "detail": "u_b47ce3c385b840f5",
+      "at": "2026-12-26T13:52:23.918534+00:00"
+    },
+    {
+      "action": "propose",
+      "target": "b_bb4d4bd83ebd4af1",
+      "source": "model",
+      "detail": "u_b47ce3c385b840f5",
+      "at": "2026-12-26T13:52:23.918534+00:00"
+    },
+    {
+      "action": "propose",
+      "target": "f_e97047fee37d4539",
+      "source": "model",
+      "detail": "",
+      "at": "2026-12-26T13:52:23.919534+00:00"
+    },
+    {
+      "action": "propose",
+      "target": "f_bea36b006bd64006",
+      "source": "model",
+      "detail": "",
+      "at": "2026-12-26T13:52:23.919534+00:00"
+    },
+    {
+      "action": "propose",
+      "target": "f_fc5c197b4e8340e2",
+      "source": "model",
+      "detail": "",
+      "at": "2026-12-26T13:52:23.919534+00:00"
+    },
+    {
+      "action": "propose",
+      "target": "f_ad4d89b228a946da",
+      "source": "model",
+      "detail": "",
+      "at": "2026-12-26T13:52:23.919534+00:00"
+    },
+    {
+      "action": "propose",
+      "target": "f_65c3dd1cf2a64b74",
+      "source": "model",
+      "detail": "",
+      "at": "2026-12-26T13:53:12.853244+00:00"
+    },
+    {
+      "action": "propose",
+      "target": "f_259655bd83a242cb",
+      "source": "model",
+      "detail": "",
+      "at": "2026-12-26T13:53:12.853244+00:00"
+    },
+    {
+      "action": "propose",
+      "target": "f_9cc51d8a5cfc4e91",
+      "source": "model",
+      "detail": "",
+      "at": "2026-12-26T13:54:00.068376+00:00"
+    },
+    {
+      "action": "propose",
+      "target": "f_55164052036a47bd",
+      "source": "model",
+      "detail": "",
+      "at": "2026-12-26T13:54:00.068376+00:00"
+    },
+    {
+      "action": "propose",
+      "target": "f_28040e2f960b4e31",
+      "source": "model",
+      "detail": "",
+      "at": "2026-12-26T13:54:00.068376+00:00"
+    },
+    {
+      "action": "confirm",
+      "target": "b_cce70c1543c343d6",
+      "source": "user",
+      "detail": "",
+      "at": "2026-12-26T13:54:13.120835+00:00"
+    },
+    {
+      "action": "confirm",
+      "target": "f_e97047fee37d4539",
+      "source": "user",
+      "detail": "",
+      "at": "2026-12-26T13:54:13.120835+00:00"
+    },
+    {
+      "action": "public",
+      "target": "f_e97047fee37d4539",
+      "source": "user",
+      "detail": "",
+      "at": "2026-12-26T13:54:13.120835+00:00"
+    },
+    {
+      "action": "confirm",
+      "target": "f_bea36b006bd64006",
+      "source": "user",
+      "detail": "",
+      "at": "2026-12-26T13:54:13.120835+00:00"
+    },
+    {
+      "action": "public",
+      "target": "f_bea36b006bd64006",
+      "source": "user",
+      "detail": "",
+      "at": "2026-12-26T13:54:13.120835+00:00"
+    },
+    {
+      "action": "confirm",
+      "target": "f_65c3dd1cf2a64b74",
+      "source": "user",
+      "detail": "",
+      "at": "2026-12-26T13:54:13.120835+00:00"
+    },
+    {
+      "action": "public",
+      "target": "f_65c3dd1cf2a64b74",
+      "source": "user",
+      "detail": "",
+      "at": "2026-12-26T13:54:13.120835+00:00"
+    },
+    {
+      "action": "confirm",
+      "target": "f_259655bd83a242cb",
+      "source": "user",
+      "detail": "",
+      "at": "2026-12-26T13:54:13.120835+00:00"
+    },
+    {
+      "action": "public",
+      "target": "f_259655bd83a242cb",
+      "source": "user",
+      "detail": "",
+      "at": "2026-12-26T13:54:13.120835+00:00"
+    },
+    {
+      "action": "confirm",
+      "target": "b_bb4d4bd83ebd4af1",
+      "source": "user",
+      "detail": "",
+      "at": "2026-12-26T13:54:13.120835+00:00"
+    },
+    {
+      "action": "confirm",
+      "target": "f_fc5c197b4e8340e2",
+      "source": "user",
+      "detail": "",
+      "at": "2026-12-26T13:54:13.120835+00:00"
+    },
+    {
+      "action": "public",
+      "target": "f_fc5c197b4e8340e2",
+      "source": "user",
+      "detail": "",
+      "at": "2026-12-26T13:54:13.120835+00:00"
+    },
+    {
+      "action": "confirm",
+      "target": "f_ad4d89b228a946da",
+      "source": "user",
+      "detail": "",
+      "at": "2026-12-26T13:54:13.120835+00:00"
+    },
+    {
+      "action": "public",
+      "target": "f_ad4d89b228a946da",
+      "source": "user",
+      "detail": "",
+      "at": "2026-12-26T13:54:13.120835+00:00"
+    },
+    {
+      "action": "confirm",
+      "target": "f_9cc51d8a5cfc4e91",
+      "source": "user",
+      "detail": "",
+      "at": "2026-12-26T13:54:13.120835+00:00"
+    },
+    {
+      "action": "public",
+      "target": "f_9cc51d8a5cfc4e91",
+      "source": "user",
+      "detail": "",
+      "at": "2026-12-26T13:54:13.120835+00:00"
+    },
+    {
+      "action": "confirm",
+      "target": "f_55164052036a47bd",
+      "source": "user",
+      "detail": "",
+      "at": "2026-12-26T13:54:13.120835+00:00"
+    },
+    {
+      "action": "public",
+      "target": "f_55164052036a47bd",
+      "source": "user",
+      "detail": "",
+      "at": "2026-12-26T13:54:13.120835+00:00"
+    },
+    {
+      "action": "confirm",
+      "target": "f_28040e2f960b4e31",
+      "source": "user",
+      "detail": "",
+      "at": "2026-12-26T13:54:13.120835+00:00"
+    },
+    {
+      "action": "public",
+      "target": "f_28040e2f960b4e31",
+      "source": "user",
+      "detail": "",
+      "at": "2026-12-26T13:54:13.120835+00:00"
+    },
+    {
+      "action": "brand",
+      "target": "s_45b81c7f77e44f00",
+      "source": "user",
+      "detail": "public",
+      "at": "2026-12-26T13:54:13.134249+00:00"
+    }
+  ],
+  "clarifications": [],
+  "suggestions": [],
+  "dismissed": [],
+  "hold_ids": [],
+  "notices": [],
+  "stopped": false
+}

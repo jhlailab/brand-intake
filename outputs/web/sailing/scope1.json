@@ -1,0 +1,68 @@
+{
+  "schema_version": "1.0",
+  "brand": {
+    "id": "brand_16016dc3730d4626",
+    "name": "西岸帆船"
+  },
+  "businesses": [
+    {
+      "id": "b_cce70c1543c343d6",
+      "name": "帆船体验课"
+    }
+  ],
+  "facts": [
+    {
+      "id": "f_e97047fee37d4539",
+      "scope": "b_cce70c1543c343d6",
+      "label": "经营方式",
+      "value": "做帆船体验课",
+      "qualifiers": {},
+      "kind": "other",
+      "revision": 1,
+      "business_name": "帆船体验课",
+      "source_ids": [
+        "u_b47ce3c385b840f5"
+      ]
+    },
+    {
+      "id": "f_bea36b006bd64006",
+      "scope": "b_cce70c1543c343d6",
+      "label": "预约规则",
+      "value": "体验课要提前一天预约",
+      "qualifiers": {},
+      "kind": "rule",
+      "revision": 1,
+      "business_name": "帆船体验课",
+      "source_ids": [
+        "u_b47ce3c385b840f5"
+      ]
+    },
+    {
+      "id": "f_65c3dd1cf2a64b74",
+      "scope": "b_cce70c1543c343d6",
+      "label": "救生衣发放方式",
+      "value": "按每个人的尺码发",
+      "qualifiers": {},
+      "kind": "case",
+      "revision": 1,
+      "business_name": "帆船体验课",
+      "source_ids": [
+        "u_8ac1d2cdbbb143f6"
+      ]
+    },
+    {
+      "id": "f_259655bd83a242cb",
+      "scope": "b_cce70c1543c343d6",
+      "label": "救生衣检查时机",
+      "value": "上船前逐个检查卡扣",
+      "qualifiers": {},
+      "kind": "case",
+      "revision": 1,
+      "business_name": "帆船体验课",
+      "source_ids": [
+        "u_8ac1d2cdbbb143f6"
+      ]
+    }
+  ],
+  "questions": []
+}

@@ -1,0 +1,100 @@
+{
+  "schema_version": "1.0",
+  "brand": {
+    "id": "brand_e88aaa989e0e4065",
+    "name": "小枝儿童摄影"
+  },
+  "businesses": [
+    {
+      "id": "b_5add3e6dc2a44cdf",
+      "name": "儿童上门拍摄"
+    },
+    {
+      "id": "b_6a6a4e912c914b13",
+      "name": "儿童棚拍"
+    }
+  ],
+  "facts": [
+    {
+      "id": "f_f7734007f9f1480b",
+      "scope": "b_5add3e6dc2a44cdf",
+      "label": "经营方式",
+      "value": "上门拍摄",
+      "qualifiers": {},
+      "kind": "other",
+      "revision": 1,
+      "business_name": "儿童上门拍摄",
+      "source_ids": [
+        "u_21a12a4105da4849"
+      ]
+    },
+    {
+      "id": "f_e796e50780284f2b",
+      "scope": "b_6a6a4e912c914b13",
+      "label": "经营方式",
+      "value": "棚拍",
+      "qualifiers": {},
+      "kind": "other",
+      "revision": 1,
+      "business_name": "儿童棚拍",
+      "source_ids": [
+        "u_21a12a4105da4849"
+      ]
+    },
+    {
+      "id": "f_5f684ecb3c97433b",
+      "scope": "b_5add3e6dc2a44cdf",
+      "label": "服务区域",
+      "value": "只跑海淀",
+      "qualifiers": {},
+      "kind": "rule",
+      "revision": 1,
+      "business_name": "儿童上门拍摄",
+      "source_ids": [
+        "u_21a12a4105da4849"
+      ]
+    },
+    {
+      "id": "f_bc33ad3b165944b8",
+      "scope": "b_6a6a4e912c914b13",
+      "label": "交片时长",
+      "value": "七天内交精修片",
+      "qualifiers": {},
+      "kind": "rule",
+      "revision": 2,
+      "business_name": "儿童棚拍",
+      "source_ids": [
+        "u_21a12a4105da4849",
+        "u_ae86af87062545cc"
+      ]
+    },
+    {
+      "id": "f_ef62e5dd716c49bc",
+      "scope": "b_5add3e6dc2a44cdf",
+      "label": "确认时间时机",
+      "value": "上门我们会在拍摄前一天和家长确认到家时间",
+      "qualifiers": {},
+      "kind": "rule",
+      "revision": 1,
+      "business_name": "儿童上门拍摄",
+      "source_ids": [
+        "u_5b08c6deacca4a2b"
+      ]
+    },
+    {
+      "id": "f_03fde1c2bef74666",
+      "scope": "b_6a6a4e912c914b13",
+      "label": "交片起算点",
+      "value": "家长选好照片后",
+      "qualifiers": {},
+      "kind": "rule",
+      "revision": 2,
+      "business_name": "儿童棚拍",
+      "source_ids": [
+        "u_ae86af87062545cc",
+        "u_b169fa6e7a104f8d"
+      ]
+    }
+  ],
+  "questions": []
+}

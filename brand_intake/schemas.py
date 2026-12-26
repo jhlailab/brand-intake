@@ -39,6 +39,7 @@ class UserInput(Record):
     source: Literal["manual", "merchant"] = "merchant"
     status: Literal["processing", "applied", "failed", "skipped", "stopped"] = "processing"
     business_id: str | None = None
+    question: Short | None = None
     error: str = ""
     at: str = Field(default_factory=now)
 
@@ -118,7 +119,7 @@ class Profile(Record):
                 if ev.input_id not in sources or ev.quote not in sources[ev.input_id]:
                     raise ValueError("证据无法定位")
         for item in self.inputs:
-            if item.business_id is not None and item.business_id not in businesses:
+            if item.business_id not in (None, "brand") and item.business_id not in businesses:
                 raise ValueError("输入的业务不存在")
         questions = {q.id for q in self.questions}
         for f in self.entries:

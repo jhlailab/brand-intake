@@ -1,0 +1,1678 @@
+[
+  {
+    "action": "create",
+    "input": {
+      "id": null,
+      "version": "d9cec4d604e2a6ae01a8a2e6"
+    },
+    "response": {
+      "profile": {
+        "schema_version": "1.0",
+        "id": "s_b032a70822c84bd2",
+        "brand": {
+          "id": "brand_db17d63c43604f09",
+          "name": null,
+          "public": false
+        },
+        "businesses": [],
+        "facts": [],
+        "questions": [],
+        "inputs": [],
+        "history": [],
+        "clarifications": [],
+        "suggestions": [],
+        "dismissed": [],
+        "hold_ids": [],
+        "notices": [],
+        "stopped": false
+      },
+      "version": "3af029536118108c907fc147",
+      "basic": {
+        "area": null,
+        "contact": null
+      }
+    }
+  },
+  {
+    "action": "basic",
+    "input": {
+      "id": "s_b032a70822c84bd2",
+      "version": "3af029536118108c907fc147",
+      "name": "小枝儿童摄影"
+    },
+    "response": {
+      "profile": {
+        "schema_version": "1.0",
+        "id": "s_b032a70822c84bd2",
+        "brand": {
+          "id": "brand_db17d63c43604f09",
+          "name": "小枝儿童摄影",
+          "public": false
+        },
+        "businesses": [],
+        "facts": [],
+        "questions": [],
+        "inputs": [],
+        "history": [
+          {
+            "action": "brand",
+            "target": "s_b032a70822c84bd2",
+            "source": "user",
+            "detail": "小枝儿童摄影",
+            "at": "2026-12-26T13:24:43.638521+00:00"
+          }
+        ],
+        "clarifications": [],
+        "suggestions": [],
+        "dismissed": [],
+        "hold_ids": [],
+        "notices": [],
+        "stopped": false
+      },
+      "version": "3b60f298375cd4b7e71d3a74",
+      "basic": {
+        "area": null,
+        "contact": null
+      }
+    }
+  },
+  {
+    "action": "ingest",
+    "input": {
+      "id": "s_b032a70822c84bd2",
+      "version": "3b60f298375cd4b7e71d3a74",
+      "text": "我们做儿童上门拍摄和棚拍。上门只跑海淀，棚拍七天交片。",
+      "scope": null,
+      "question": null
+    },
+    "response": {
+      "profile": {
+        "schema_version": "1.0",
+        "id": "s_b032a70822c84bd2",
+        "brand": {
+          "id": "brand_db17d63c43604f09",
+          "name": "小枝儿童摄影",
+          "public": false
+        },
+        "businesses": [],
+        "facts": [],
+        "questions": [],
+        "inputs": [
+          {
+            "id": "u_e19a7e9faa314794",
+            "text": "我们做儿童上门拍摄和棚拍。上门只跑海淀，棚拍七天交片。",
+            "source": "merchant",
+            "status": "failed",
+            "business_id": null,
+            "question": null,
+            "error": "JSON 不符合协议 ('ask',): Input should be a valid string",
+            "at": "2026-12-26T13:24:43.653751+00:00"
+          }
+        ],
+        "history": [
+          {
+            "action": "brand",
+            "target": "s_b032a70822c84bd2",
+            "source": "user",
+            "detail": "小枝儿童摄影",
+            "at": "2026-12-26T13:24:43.638521+00:00"
+          },
+          {
+            "action": "failure",
+            "target": "u_e19a7e9faa314794",
+            "source": "engine",
+            "detail": "JSON 不符合协议 ('ask',): Input should be a valid string",
+            "at": "2026-12-26T13:25:55.262541+00:00"
+          }
+        ],
+        "clarifications": [],
+        "suggestions": [],
+        "dismissed": [],
+        "hold_ids": [],
+        "notices": [],
+        "stopped": false
+      },
+      "version": "b13e13c43aac0ba7b363b77c",
+      "basic": {
+        "area": null,
+        "contact": null
+      },
+      "error": "模型未能给出可用的整理结果（JSON 不符合协议 ('ask',): Input should be a valid string）。本轮候选未写入，原文已保留。",
+      "calls": [
+        {
+          "input_id": "u_e19a7e9faa314794",
+          "attempt": 1,
+          "ok": true,
+          "usage": {
+            "completion_tokens": 133,
+            "prompt_tokens": 914,
+            "total_tokens": 1047
+          },
+          "model": "Qwen3.5-4B-Q5_K_M",
+          "latency_ms": 30681,
+          "valid": false,
+          "validation_error": "JSON 不符合协议 ('ask',): Input should be a valid string"
+        },
+        {
+          "input_id": "u_e19a7e9faa314794",
+          "attempt": 2,
+          "ok": true,
+          "usage": {
+            "completion_tokens": 176,
+            "prompt_tokens": 1088,
+            "total_tokens": 1264
+          },
+          "model": "Qwen3.5-4B-Q5_K_M",
+          "latency_ms": 40919,
+          "valid": false,
+          "validation_error": "JSON 不符合协议 ('ask',): Input should be a valid string"
+        }
+      ]
+    }
+  },
+  {
+    "action": "ingest",
+    "input": {
+      "id": "s_b032a70822c84bd2",
+      "version": "b13e13c43aac0ba7b363b77c",
+      "text": "我们做儿童上门拍摄和棚拍。上门只跑海淀，棚拍七天交片。",
+      "scope": null,
+      "question": null
+    },
+    "response": {
+      "profile": {
+        "schema_version": "1.0",
+        "id": "s_b032a70822c84bd2",
+        "brand": {
+          "id": "brand_db17d63c43604f09",
+          "name": "小枝儿童摄影",
+          "public": false
+        },
+        "businesses": [
+          {
+            "id": "b_00742563676a472a",
+            "name": "儿童上门拍摄",
+            "type": null,
+            "aliases": [],
+            "status": "pending",
+            "evidence": [
+              {
+                "input_id": "u_5f051d4b103546d0",
+                "quote": "我们做儿童上门拍摄和棚拍。"
+              }
+            ]
+          },
+          {
+            "id": "b_9bc90a3fd9b04889",
+            "name": "儿童棚拍",
+            "type": null,
+            "aliases": [],
+            "status": "pending",
+            "evidence": [
+              {
+                "input_id": "u_5f051d4b103546d0",
+                "quote": "我们做儿童上门拍摄和棚拍。"
+              }
+            ]
+          }
+        ],
+        "facts": [
+          {
+            "id": "f_e9b5bb9485434375",
+            "scope": "b_00742563676a472a",
+            "label": "经营方式",
+            "value": "上门拍摄",
+            "qualifiers": {},
+            "kind": "other",
+            "evidence": [
+              {
+                "input_id": "u_5f051d4b103546d0",
+                "quote": "我们做儿童上门拍摄和棚拍。"
+              }
+            ],
+            "status": "pending",
+            "visibility": "unknown",
+            "revision": 1,
+            "replaces": null,
+            "issue": "",
+            "individual": false
+          },
+          {
+            "id": "f_b3295db018a24e40",
+            "scope": "b_9bc90a3fd9b04889",
+            "label": "经营方式",
+            "value": "棚拍",
+            "qualifiers": {},
+            "kind": "other",
+            "evidence": [
+              {
+                "input_id": "u_5f051d4b103546d0",
+                "quote": "我们做儿童上门拍摄和棚拍。"
+              }
+            ],
+            "status": "pending",
+            "visibility": "unknown",
+            "revision": 1,
+            "replaces": null,
+            "issue": "",
+            "individual": false
+          },
+          {
+            "id": "f_7c634345152843cf",
+            "scope": "b_00742563676a472a",
+            "label": "服务区域",
+            "value": "只跑海淀",
+            "qualifiers": {},
+            "kind": "rule",
+            "evidence": [
+              {
+                "input_id": "u_5f051d4b103546d0",
+                "quote": "上门只跑海淀，"
+              }
+            ],
+            "status": "pending",
+            "visibility": "unknown",
+            "revision": 1,
+            "replaces": null,
+            "issue": "",
+            "individual": false
+          },
+          {
+            "id": "f_a05375269e714d94",
+            "scope": null,
+            "label": "交片时长",
+            "value": "棚拍七天交片",
+            "qualifiers": {},
+            "kind": "rule",
+            "evidence": [
+              {
+                "input_id": "u_5f051d4b103546d0",
+                "quote": "棚拍七天交片。"
+              }
+            ],
+            "status": "pending",
+            "visibility": "unknown",
+            "revision": 1,
+            "replaces": null,
+            "issue": "\"七天交片\"是指从拍摄当天算起，还是从预约/付款后算起？",
+            "individual": false
+          }
+        ],
+        "questions": [],
+        "inputs": [
+          {
+            "id": "u_e19a7e9faa314794",
+            "text": "我们做儿童上门拍摄和棚拍。上门只跑海淀，棚拍七天交片。",
+            "source": "merchant",
+            "status": "failed",
+            "business_id": null,
+            "question": null,
+            "error": "JSON 不符合协议 ('ask',): Input should be a valid string",
+            "at": "2026-12-26T13:24:43.653751+00:00"
+          },
+          {
+            "id": "u_5f051d4b103546d0",
+            "text": "我们做儿童上门拍摄和棚拍。上门只跑海淀，棚拍七天交片。",
+            "source": "merchant",
+            "status": "applied",
+            "business_id": null,
+            "question": null,
+            "error": "",
+            "at": "2026-12-26T13:30:25.472897+00:00"
+          }
+        ],
+        "history": [
+          {
+            "action": "brand",
+            "target": "s_b032a70822c84bd2",
+            "source": "user",
+            "detail": "小枝儿童摄影",
+            "at": "2026-12-26T13:24:43.638521+00:00"
+          },
+          {
+            "action": "failure",
+            "target": "u_e19a7e9faa314794",
+            "source": "engine",
+            "detail": "JSON 不符合协议 ('ask',): Input should be a valid string",
+            "at": "2026-12-26T13:25:55.262541+00:00"
+          },
+          {
+            "action": "propose",
+            "target": "b_00742563676a472a",
+            "source": "model",
+            "detail": "u_5f051d4b103546d0",
+            "at": "2026-12-26T13:30:41.977418+00:00"
+          },
+          {
+            "action": "propose",
+            "target": "b_9bc90a3fd9b04889",
+            "source": "model",
+            "detail": "u_5f051d4b103546d0",
+            "at": "2026-12-26T13:30:41.977418+00:00"
+          },
+          {
+            "action": "propose",
+            "target": "f_e9b5bb9485434375",
+            "source": "model",
+            "detail": "",
+            "at": "2026-12-26T13:30:41.978418+00:00"
+          },
+          {
+            "action": "propose",
+            "target": "f_b3295db018a24e40",
+            "source": "model",
+            "detail": "",
+            "at": "2026-12-26T13:30:41.978418+00:00"
+          },
+          {
+            "action": "propose",
+            "target": "f_7c634345152843cf",
+            "source": "model",
+            "detail": "",
+            "at": "2026-12-26T13:30:41.978418+00:00"
+          },
+          {
+            "action": "propose",
+            "target": "f_a05375269e714d94",
+            "source": "model",
+            "detail": "",
+            "at": "2026-12-26T13:30:41.978418+00:00"
+          }
+        ],
+        "clarifications": [
+          "\"七天交片\"是指从拍摄当天算起，还是从预约/付款后算起？"
+        ],
+        "suggestions": [],
+        "dismissed": [],
+        "hold_ids": [],
+        "notices": [],
+        "stopped": false
+      },
+      "version": "6649ff083be28b9177faf24b",
+      "basic": {
+        "area": null,
+        "contact": null
+      },
+      "error": null,
+      "calls": [
+        {
+          "input_id": "u_5f051d4b103546d0",
+          "attempt": 1,
+          "ok": true,
+          "usage": {
+            "completion_tokens": 134,
+            "prompt_tokens": 975,
+            "total_tokens": 1109
+          },
+          "model": "Qwen3.5-4B-Q5_K_M",
+          "latency_ms": 16495
+        }
+      ]
+    }
+  },
+  {
+    "action": "ingest",
+    "input": {
+      "id": "s_b032a70822c84bd2",
+      "version": "6649ff083be28b9177faf24b",
+      "text": "棚拍是从家长选好照片后算，七天内交精修片。这不适用于上门拍摄。",
+      "scope": null,
+      "question": "\"七天交片\"是指从拍摄当天算起，还是从预约/付款后算起？"
+    },
+    "response": {
+      "profile": {
+        "schema_version": "1.0",
+        "id": "s_b032a70822c84bd2",
+        "brand": {
+          "id": "brand_db17d63c43604f09",
+          "name": "小枝儿童摄影",
+          "public": false
+        },
+        "businesses": [
+          {
+            "id": "b_00742563676a472a",
+            "name": "儿童上门拍摄",
+            "type": null,
+            "aliases": [],
+            "status": "pending",
+            "evidence": [
+              {
+                "input_id": "u_5f051d4b103546d0",
+                "quote": "我们做儿童上门拍摄和棚拍。"
+              }
+            ]
+          },
+          {
+            "id": "b_9bc90a3fd9b04889",
+            "name": "儿童棚拍",
+            "type": null,
+            "aliases": [],
+            "status": "pending",
+            "evidence": [
+              {
+                "input_id": "u_5f051d4b103546d0",
+                "quote": "我们做儿童上门拍摄和棚拍。"
+              }
+            ]
+          }
+        ],
+        "facts": [
+          {
+            "id": "f_e9b5bb9485434375",
+            "scope": "b_00742563676a472a",
+            "label": "经营方式",
+            "value": "上门拍摄",
+            "qualifiers": {},
+            "kind": "other",
+            "evidence": [
+              {
+                "input_id": "u_5f051d4b103546d0",
+                "quote": "我们做儿童上门拍摄和棚拍。"
+              }
+            ],
+            "status": "pending",
+            "visibility": "unknown",
+            "revision": 1,
+            "replaces": null,
+            "issue": "",
+            "individual": false
+          },
+          {
+            "id": "f_b3295db018a24e40",
+            "scope": "b_9bc90a3fd9b04889",
+            "label": "经营方式",
+            "value": "棚拍",
+            "qualifiers": {},
+            "kind": "other",
+            "evidence": [
+              {
+                "input_id": "u_5f051d4b103546d0",
+                "quote": "我们做儿童上门拍摄和棚拍。"
+              }
+            ],
+            "status": "pending",
+            "visibility": "unknown",
+            "revision": 1,
+            "replaces": null,
+            "issue": "",
+            "individual": false
+          },
+          {
+            "id": "f_7c634345152843cf",
+            "scope": "b_00742563676a472a",
+            "label": "服务区域",
+            "value": "只跑海淀",
+            "qualifiers": {},
+            "kind": "rule",
+            "evidence": [
+              {
+                "input_id": "u_5f051d4b103546d0",
+                "quote": "上门只跑海淀，"
+              }
+            ],
+            "status": "pending",
+            "visibility": "unknown",
+            "revision": 1,
+            "replaces": null,
+            "issue": "",
+            "individual": false
+          },
+          {
+            "id": "f_a05375269e714d94",
+            "scope": null,
+            "label": "交片时长",
+            "value": "棚拍七天交片",
+            "qualifiers": {},
+            "kind": "rule",
+            "evidence": [
+              {
+                "input_id": "u_5f051d4b103546d0",
+                "quote": "棚拍七天交片。"
+              }
+            ],
+            "status": "pending",
+            "visibility": "unknown",
+            "revision": 1,
+            "replaces": null,
+            "issue": "\"七天交片\"是指从拍摄当天算起，还是从预约/付款后算起？",
+            "individual": false
+          }
+        ],
+        "questions": [],
+        "inputs": [
+          {
+            "id": "u_e19a7e9faa314794",
+            "text": "我们做儿童上门拍摄和棚拍。上门只跑海淀，棚拍七天交片。",
+            "source": "merchant",
+            "status": "failed",
+            "business_id": null,
+            "question": null,
+            "error": "JSON 不符合协议 ('ask',): Input should be a valid string",
+            "at": "2026-12-26T13:24:43.653751+00:00"
+          },
+          {
+            "id": "u_5f051d4b103546d0",
+            "text": "我们做儿童上门拍摄和棚拍。上门只跑海淀，棚拍七天交片。",
+            "source": "merchant",
+            "status": "applied",
+            "business_id": null,
+            "question": null,
+            "error": "",
+            "at": "2026-12-26T13:30:25.472897+00:00"
+          },
+          {
+            "id": "u_802e7c59331347b3",
+            "text": "棚拍是从家长选好照片后算，七天内交精修片。这不适用于上门拍摄。",
+            "source": "merchant",
+            "status": "failed",
+            "business_id": null,
+            "question": "\"七天交片\"是指从拍摄当天算起，还是从预约/付款后算起？",
+            "error": "JSON 不符合协议 (): Value error, 一轮只能对同一条事实提出一个完整修订",
+            "at": "2026-12-26T13:32:09.631976+00:00"
+          }
+        ],
+        "history": [
+          {
+            "action": "brand",
+            "target": "s_b032a70822c84bd2",
+            "source": "user",
+            "detail": "小枝儿童摄影",
+            "at": "2026-12-26T13:24:43.638521+00:00"
+          },
+          {
+            "action": "failure",
+            "target": "u_e19a7e9faa314794",
+            "source": "engine",
+            "detail": "JSON 不符合协议 ('ask',): Input should be a valid string",
+            "at": "2026-12-26T13:25:55.262541+00:00"
+          },
+          {
+            "action": "propose",
+            "target": "b_00742563676a472a",
+            "source": "model",
+            "detail": "u_5f051d4b103546d0",
+            "at": "2026-12-26T13:30:41.977418+00:00"
+          },
+          {
+            "action": "propose",
+            "target": "b_9bc90a3fd9b04889",
+            "source": "model",
+            "detail": "u_5f051d4b103546d0",
+            "at": "2026-12-26T13:30:41.977418+00:00"
+          },
+          {
+            "action": "propose",
+            "target": "f_e9b5bb9485434375",
+            "source": "model",
+            "detail": "",
+            "at": "2026-12-26T13:30:41.978418+00:00"
+          },
+          {
+            "action": "propose",
+            "target": "f_b3295db018a24e40",
+            "source": "model",
+            "detail": "",
+            "at": "2026-12-26T13:30:41.978418+00:00"
+          },
+          {
+            "action": "propose",
+            "target": "f_7c634345152843cf",
+            "source": "model",
+            "detail": "",
+            "at": "2026-12-26T13:30:41.978418+00:00"
+          },
+          {
+            "action": "propose",
+            "target": "f_a05375269e714d94",
+            "source": "model",
+            "detail": "",
+            "at": "2026-12-26T13:30:41.978418+00:00"
+          },
+          {
+            "action": "failure",
+            "target": "u_802e7c59331347b3",
+            "source": "engine",
+            "detail": "JSON 不符合协议 (): Value error, 一轮只能对同一条事实提出一个完整修订",
+            "at": "2026-12-26T13:32:38.488859+00:00"
+          }
+        ],
+        "clarifications": [
+          "\"七天交片\"是指从拍摄当天算起，还是从预约/付款后算起？"
+        ],
+        "suggestions": [],
+        "dismissed": [],
+        "hold_ids": [],
+        "notices": [],
+        "stopped": false
+      },
+      "version": "6e2615bc16234010e6eeaaeb",
+      "basic": {
+        "area": null,
+        "contact": null
+      },
+      "error": "模型未能给出可用的整理结果（JSON 不符合协议 (): Value error, 一轮只能对同一条事实提出一个完整修订）。本轮候选未写入，原文已保留。",
+      "calls": [
+        {
+          "input_id": "u_802e7c59331347b3",
+          "attempt": 1,
+          "ok": true,
+          "usage": {
+            "completion_tokens": 121,
+            "prompt_tokens": 1446,
+            "total_tokens": 1567
+          },
+          "model": "Qwen3.5-4B-Q5_K_M",
+          "latency_ms": 13729,
+          "valid": false,
+          "validation_error": "JSON 不符合协议 (): Value error, 一轮只能对同一条事实提出一个完整修订"
+        },
+        {
+          "input_id": "u_802e7c59331347b3",
+          "attempt": 2,
+          "ok": true,
+          "usage": {
+            "completion_tokens": 121,
+            "prompt_tokens": 1607,
+            "total_tokens": 1728
+          },
+          "model": "Qwen3.5-4B-Q5_K_M",
+          "latency_ms": 15115,
+          "valid": false,
+          "validation_error": "JSON 不符合协议 (): Value error, 一轮只能对同一条事实提出一个完整修订"
+        }
+      ]
+    }
+  },
+  {
+    "action": "ingest",
+    "input": {
+      "id": "s_b032a70822c84bd2",
+      "version": "6e2615bc16234010e6eeaaeb",
+      "text": "棚拍是从家长选好照片后算，七天内交精修片。这不适用于上门拍摄。",
+      "scope": null,
+      "question": "\"七天交片\"是指从拍摄当天算起，还是从预约/付款后算起？"
+    },
+    "response": {
+      "profile": {
+        "schema_version": "1.0",
+        "id": "s_b032a70822c84bd2",
+        "brand": {
+          "id": "brand_db17d63c43604f09",
+          "name": "小枝儿童摄影",
+          "public": false
+        },
+        "businesses": [
+          {
+            "id": "b_00742563676a472a",
+            "name": "儿童上门拍摄",
+            "type": null,
+            "aliases": [],
+            "status": "pending",
+            "evidence": [
+              {
+                "input_id": "u_5f051d4b103546d0",
+                "quote": "我们做儿童上门拍摄和棚拍。"
+              }
+            ]
+          },
+          {
+            "id": "b_9bc90a3fd9b04889",
+            "name": "儿童棚拍",
+            "type": null,
+            "aliases": [],
+            "status": "pending",
+            "evidence": [
+              {
+                "input_id": "u_5f051d4b103546d0",
+                "quote": "我们做儿童上门拍摄和棚拍。"
+              }
+            ]
+          }
+        ],
+        "facts": [
+          {
+            "id": "f_e9b5bb9485434375",
+            "scope": "b_00742563676a472a",
+            "label": "经营方式",
+            "value": "上门拍摄",
+            "qualifiers": {},
+            "kind": "other",
+            "evidence": [
+              {
+                "input_id": "u_5f051d4b103546d0",
+                "quote": "我们做儿童上门拍摄和棚拍。"
+              }
+            ],
+            "status": "pending",
+            "visibility": "unknown",
+            "revision": 1,
+            "replaces": null,
+            "issue": "",
+            "individual": false
+          },
+          {
+            "id": "f_b3295db018a24e40",
+            "scope": "b_9bc90a3fd9b04889",
+            "label": "经营方式",
+            "value": "棚拍",
+            "qualifiers": {},
+            "kind": "other",
+            "evidence": [
+              {
+                "input_id": "u_5f051d4b103546d0",
+                "quote": "我们做儿童上门拍摄和棚拍。"
+              }
+            ],
+            "status": "pending",
+            "visibility": "unknown",
+            "revision": 1,
+            "replaces": null,
+            "issue": "",
+            "individual": false
+          },
+          {
+            "id": "f_7c634345152843cf",
+            "scope": "b_00742563676a472a",
+            "label": "服务区域",
+            "value": "只跑海淀",
+            "qualifiers": {},
+            "kind": "rule",
+            "evidence": [
+              {
+                "input_id": "u_5f051d4b103546d0",
+                "quote": "上门只跑海淀，"
+              }
+            ],
+            "status": "pending",
+            "visibility": "unknown",
+            "revision": 1,
+            "replaces": null,
+            "issue": "",
+            "individual": false
+          },
+          {
+            "id": "f_a05375269e714d94",
+            "scope": null,
+            "label": "交片时长",
+            "value": "棚拍七天交片",
+            "qualifiers": {},
+            "kind": "rule",
+            "evidence": [
+              {
+                "input_id": "u_5f051d4b103546d0",
+                "quote": "棚拍七天交片。"
+              }
+            ],
+            "status": "pending",
+            "visibility": "unknown",
+            "revision": 1,
+            "replaces": null,
+            "issue": "\"七天交片\"是指从拍摄当天算起，还是从预约/付款后算起？",
+            "individual": false
+          }
+        ],
+        "questions": [],
+        "inputs": [
+          {
+            "id": "u_e19a7e9faa314794",
+            "text": "我们做儿童上门拍摄和棚拍。上门只跑海淀，棚拍七天交片。",
+            "source": "merchant",
+            "status": "failed",
+            "business_id": null,
+            "question": null,
+            "error": "JSON 不符合协议 ('ask',): Input should be a valid string",
+            "at": "2026-12-26T13:24:43.653751+00:00"
+          },
+          {
+            "id": "u_5f051d4b103546d0",
+            "text": "我们做儿童上门拍摄和棚拍。上门只跑海淀，棚拍七天交片。",
+            "source": "merchant",
+            "status": "applied",
+            "business_id": null,
+            "question": null,
+            "error": "",
+            "at": "2026-12-26T13:30:25.472897+00:00"
+          },
+          {
+            "id": "u_802e7c59331347b3",
+            "text": "棚拍是从家长选好照片后算，七天内交精修片。这不适用于上门拍摄。",
+            "source": "merchant",
+            "status": "failed",
+            "business_id": null,
+            "question": "\"七天交片\"是指从拍摄当天算起，还是从预约/付款后算起？",
+            "error": "JSON 不符合协议 (): Value error, 一轮只能对同一条事实提出一个完整修订",
+            "at": "2026-12-26T13:32:09.631976+00:00"
+          },
+          {
+            "id": "u_8cb04add69274224",
+            "text": "棚拍是从家长选好照片后算，七天内交精修片。这不适用于上门拍摄。",
+            "source": "merchant",
+            "status": "failed",
+            "business_id": null,
+            "question": "\"七天交片\"是指从拍摄当天算起，还是从预约/付款后算起？",
+            "error": "证据原句不在本轮输入中：「S1+S2」",
+            "at": "2026-12-26T13:34:44.428412+00:00"
+          }
+        ],
+        "history": [
+          {
+            "action": "brand",
+            "target": "s_b032a70822c84bd2",
+            "source": "user",
+            "detail": "小枝儿童摄影",
+            "at": "2026-12-26T13:24:43.638521+00:00"
+          },
+          {
+            "action": "failure",
+            "target": "u_e19a7e9faa314794",
+            "source": "engine",
+            "detail": "JSON 不符合协议 ('ask',): Input should be a valid string",
+            "at": "2026-12-26T13:25:55.262541+00:00"
+          },
+          {
+            "action": "propose",
+            "target": "b_00742563676a472a",
+            "source": "model",
+            "detail": "u_5f051d4b103546d0",
+            "at": "2026-12-26T13:30:41.977418+00:00"
+          },
+          {
+            "action": "propose",
+            "target": "b_9bc90a3fd9b04889",
+            "source": "model",
+            "detail": "u_5f051d4b103546d0",
+            "at": "2026-12-26T13:30:41.977418+00:00"
+          },
+          {
+            "action": "propose",
+            "target": "f_e9b5bb9485434375",
+            "source": "model",
+            "detail": "",
+            "at": "2026-12-26T13:30:41.978418+00:00"
+          },
+          {
+            "action": "propose",
+            "target": "f_b3295db018a24e40",
+            "source": "model",
+            "detail": "",
+            "at": "2026-12-26T13:30:41.978418+00:00"
+          },
+          {
+            "action": "propose",
+            "target": "f_7c634345152843cf",
+            "source": "model",
+            "detail": "",
+            "at": "2026-12-26T13:30:41.978418+00:00"
+          },
+          {
+            "action": "propose",
+            "target": "f_a05375269e714d94",
+            "source": "model",
+            "detail": "",
+            "at": "2026-12-26T13:30:41.978418+00:00"
+          },
+          {
+            "action": "failure",
+            "target": "u_802e7c59331347b3",
+            "source": "engine",
+            "detail": "JSON 不符合协议 (): Value error, 一轮只能对同一条事实提出一个完整修订",
+            "at": "2026-12-26T13:32:38.488859+00:00"
+          },
+          {
+            "action": "failure",
+            "target": "u_8cb04add69274224",
+            "source": "engine",
+            "detail": "证据原句不在本轮输入中：「S1+S2」",
+            "at": "2026-12-26T13:35:07.053745+00:00"
+          }
+        ],
+        "clarifications": [
+          "\"七天交片\"是指从拍摄当天算起，还是从预约/付款后算起？"
+        ],
+        "suggestions": [],
+        "dismissed": [],
+        "hold_ids": [],
+        "notices": [],
+        "stopped": false
+      },
+      "version": "496e16a65bde406b44fb880f",
+      "basic": {
+        "area": null,
+        "contact": null
+      },
+      "error": "模型未能给出可用的整理结果（证据原句不在本轮输入中：「S1+S2」）。本轮候选未写入，原文已保留。",
+      "calls": [
+        {
+          "input_id": "u_8cb04add69274224",
+          "attempt": 1,
+          "ok": true,
+          "usage": {
+            "completion_tokens": 100,
+            "prompt_tokens": 1530,
+            "total_tokens": 1630
+          },
+          "model": "Qwen3.5-4B-Q5_K_M",
+          "latency_ms": 11407,
+          "valid": false,
+          "validation_error": "证据原句不在本轮输入中：「S1+S2」"
+        },
+        {
+          "input_id": "u_8cb04add69274224",
+          "attempt": 2,
+          "ok": true,
+          "usage": {
+            "completion_tokens": 100,
+            "prompt_tokens": 1663,
+            "total_tokens": 1763
+          },
+          "model": "Qwen3.5-4B-Q5_K_M",
+          "latency_ms": 11199,
+          "valid": false,
+          "validation_error": "证据原句不在本轮输入中：「S1+S2」"
+        }
+      ]
+    }
+  },
+  {
+    "action": "ingest",
+    "input": {
+      "id": "s_b032a70822c84bd2",
+      "version": "496e16a65bde406b44fb880f",
+      "text": "棚拍是从家长选好照片后算，七天内交精修片。这不适用于上门拍摄。",
+      "scope": null,
+      "question": "\"七天交片\"是指从拍摄当天算起，还是从预约/付款后算起？"
+    },
+    "response": {
+      "profile": {
+        "schema_version": "1.0",
+        "id": "s_b032a70822c84bd2",
+        "brand": {
+          "id": "brand_db17d63c43604f09",
+          "name": "小枝儿童摄影",
+          "public": false
+        },
+        "businesses": [
+          {
+            "id": "b_00742563676a472a",
+            "name": "儿童上门拍摄",
+            "type": null,
+            "aliases": [],
+            "status": "pending",
+            "evidence": [
+              {
+                "input_id": "u_5f051d4b103546d0",
+                "quote": "我们做儿童上门拍摄和棚拍。"
+              }
+            ]
+          },
+          {
+            "id": "b_9bc90a3fd9b04889",
+            "name": "儿童棚拍",
+            "type": null,
+            "aliases": [],
+            "status": "pending",
+            "evidence": [
+              {
+                "input_id": "u_5f051d4b103546d0",
+                "quote": "我们做儿童上门拍摄和棚拍。"
+              }
+            ]
+          }
+        ],
+        "facts": [
+          {
+            "id": "f_e9b5bb9485434375",
+            "scope": "b_00742563676a472a",
+            "label": "经营方式",
+            "value": "上门拍摄",
+            "qualifiers": {},
+            "kind": "other",
+            "evidence": [
+              {
+                "input_id": "u_5f051d4b103546d0",
+                "quote": "我们做儿童上门拍摄和棚拍。"
+              }
+            ],
+            "status": "pending",
+            "visibility": "unknown",
+            "revision": 1,
+            "replaces": null,
+            "issue": "",
+            "individual": false
+          },
+          {
+            "id": "f_b3295db018a24e40",
+            "scope": "b_9bc90a3fd9b04889",
+            "label": "经营方式",
+            "value": "棚拍",
+            "qualifiers": {},
+            "kind": "other",
+            "evidence": [
+              {
+                "input_id": "u_5f051d4b103546d0",
+                "quote": "我们做儿童上门拍摄和棚拍。"
+              }
+            ],
+            "status": "pending",
+            "visibility": "unknown",
+            "revision": 1,
+            "replaces": null,
+            "issue": "",
+            "individual": false
+          },
+          {
+            "id": "f_7c634345152843cf",
+            "scope": "b_00742563676a472a",
+            "label": "服务区域",
+            "value": "只跑海淀",
+            "qualifiers": {},
+            "kind": "rule",
+            "evidence": [
+              {
+                "input_id": "u_5f051d4b103546d0",
+                "quote": "上门只跑海淀，"
+              }
+            ],
+            "status": "pending",
+            "visibility": "unknown",
+            "revision": 1,
+            "replaces": null,
+            "issue": "",
+            "individual": false
+          },
+          {
+            "id": "f_a05375269e714d94",
+            "scope": null,
+            "label": "交片时长",
+            "value": "棚拍七天交片",
+            "qualifiers": {},
+            "kind": "rule",
+            "evidence": [
+              {
+                "input_id": "u_5f051d4b103546d0",
+                "quote": "棚拍七天交片。"
+              }
+            ],
+            "status": "pending",
+            "visibility": "unknown",
+            "revision": 1,
+            "replaces": null,
+            "issue": "\"七天交片\"是指从拍摄当天算起，还是从预约/付款后算起？",
+            "individual": false
+          }
+        ],
+        "questions": [],
+        "inputs": [
+          {
+            "id": "u_e19a7e9faa314794",
+            "text": "我们做儿童上门拍摄和棚拍。上门只跑海淀，棚拍七天交片。",
+            "source": "merchant",
+            "status": "failed",
+            "business_id": null,
+            "question": null,
+            "error": "JSON 不符合协议 ('ask',): Input should be a valid string",
+            "at": "2026-12-26T13:24:43.653751+00:00"
+          },
+          {
+            "id": "u_5f051d4b103546d0",
+            "text": "我们做儿童上门拍摄和棚拍。上门只跑海淀，棚拍七天交片。",
+            "source": "merchant",
+            "status": "applied",
+            "business_id": null,
+            "question": null,
+            "error": "",
+            "at": "2026-12-26T13:30:25.472897+00:00"
+          },
+          {
+            "id": "u_802e7c59331347b3",
+            "text": "棚拍是从家长选好照片后算，七天内交精修片。这不适用于上门拍摄。",
+            "source": "merchant",
+            "status": "failed",
+            "business_id": null,
+            "question": "\"七天交片\"是指从拍摄当天算起，还是从预约/付款后算起？",
+            "error": "JSON 不符合协议 (): Value error, 一轮只能对同一条事实提出一个完整修订",
+            "at": "2026-12-26T13:32:09.631976+00:00"
+          },
+          {
+            "id": "u_8cb04add69274224",
+            "text": "棚拍是从家长选好照片后算，七天内交精修片。这不适用于上门拍摄。",
+            "source": "merchant",
+            "status": "failed",
+            "business_id": null,
+            "question": "\"七天交片\"是指从拍摄当天算起，还是从预约/付款后算起？",
+            "error": "证据原句不在本轮输入中：「S1+S2」",
+            "at": "2026-12-26T13:34:44.428412+00:00"
+          },
+          {
+            "id": "u_93b8f55b621b4d8a",
+            "text": "棚拍是从家长选好照片后算，七天内交精修片。这不适用于上门拍摄。",
+            "source": "merchant",
+            "status": "failed",
+            "business_id": null,
+            "question": "\"七天交片\"是指从拍摄当天算起，还是从预约/付款后算起？",
+            "error": "JSON 不符合协议 (): Value error, 一轮只能对同一条事实提出一个完整修订",
+            "at": "2026-12-26T13:37:28.965515+00:00"
+          }
+        ],
+        "history": [
+          {
+            "action": "brand",
+            "target": "s_b032a70822c84bd2",
+            "source": "user",
+            "detail": "小枝儿童摄影",
+            "at": "2026-12-26T13:24:43.638521+00:00"
+          },
+          {
+            "action": "failure",
+            "target": "u_e19a7e9faa314794",
+            "source": "engine",
+            "detail": "JSON 不符合协议 ('ask',): Input should be a valid string",
+            "at": "2026-12-26T13:25:55.262541+00:00"
+          },
+          {
+            "action": "propose",
+            "target": "b_00742563676a472a",
+            "source": "model",
+            "detail": "u_5f051d4b103546d0",
+            "at": "2026-12-26T13:30:41.977418+00:00"
+          },
+          {
+            "action": "propose",
+            "target": "b_9bc90a3fd9b04889",
+            "source": "model",
+            "detail": "u_5f051d4b103546d0",
+            "at": "2026-12-26T13:30:41.977418+00:00"
+          },
+          {
+            "action": "propose",
+            "target": "f_e9b5bb9485434375",
+            "source": "model",
+            "detail": "",
+            "at": "2026-12-26T13:30:41.978418+00:00"
+          },
+          {
+            "action": "propose",
+            "target": "f_b3295db018a24e40",
+            "source": "model",
+            "detail": "",
+            "at": "2026-12-26T13:30:41.978418+00:00"
+          },
+          {
+            "action": "propose",
+            "target": "f_7c634345152843cf",
+            "source": "model",
+            "detail": "",
+            "at": "2026-12-26T13:30:41.978418+00:00"
+          },
+          {
+            "action": "propose",
+            "target": "f_a05375269e714d94",
+            "source": "model",
+            "detail": "",
+            "at": "2026-12-26T13:30:41.978418+00:00"
+          },
+          {
+            "action": "failure",
+            "target": "u_802e7c59331347b3",
+            "source": "engine",
+            "detail": "JSON 不符合协议 (): Value error, 一轮只能对同一条事实提出一个完整修订",
+            "at": "2026-12-26T13:32:38.488859+00:00"
+          },
+          {
+            "action": "failure",
+            "target": "u_8cb04add69274224",
+            "source": "engine",
+            "detail": "证据原句不在本轮输入中：「S1+S2」",
+            "at": "2026-12-26T13:35:07.053745+00:00"
+          },
+          {
+            "action": "failure",
+            "target": "u_93b8f55b621b4d8a",
+            "source": "engine",
+            "detail": "JSON 不符合协议 (): Value error, 一轮只能对同一条事实提出一个完整修订",
+            "at": "2026-12-26T13:38:02.554276+00:00"
+          }
+        ],
+        "clarifications": [
+          "\"七天交片\"是指从拍摄当天算起，还是从预约/付款后算起？"
+        ],
+        "suggestions": [],
+        "dismissed": [],
+        "hold_ids": [],
+        "notices": [],
+        "stopped": false
+      },
+      "version": "2b9b18cd42b3bf2f25d84659",
+      "basic": {
+        "area": null,
+        "contact": null
+      },
+      "error": "模型未能给出可用的整理结果（JSON 不符合协议 (): Value error, 一轮只能对同一条事实提出一个完整修订）。本轮候选未写入，原文已保留。",
+      "calls": [
+        {
+          "input_id": "u_93b8f55b621b4d8a",
+          "attempt": 1,
+          "ok": true,
+          "usage": {
+            "completion_tokens": 120,
+            "prompt_tokens": 1520,
+            "total_tokens": 1640
+          },
+          "model": "Qwen3.5-4B-Q5_K_M",
+          "latency_ms": 17753,
+          "valid": false,
+          "validation_error": "JSON 不符合协议 (): Value error, 一轮只能对同一条事实提出一个完整修订"
+        },
+        {
+          "input_id": "u_93b8f55b621b4d8a",
+          "attempt": 2,
+          "ok": true,
+          "usage": {
+            "completion_tokens": 125,
+            "prompt_tokens": 1680,
+            "total_tokens": 1805
+          },
+          "model": "Qwen3.5-4B-Q5_K_M",
+          "latency_ms": 15816,
+          "valid": false,
+          "validation_error": "JSON 不符合协议 (): Value error, 一轮只能对同一条事实提出一个完整修订"
+        }
+      ]
+    }
+  },
+  {
+    "action": "ingest",
+    "input": {
+      "id": "s_b032a70822c84bd2",
+      "version": "2b9b18cd42b3bf2f25d84659",
+      "text": "棚拍是从家长选好照片后算，七天内交精修片。这不适用于上门拍摄。",
+      "scope": null,
+      "question": "\"七天交片\"是指从拍摄当天算起，还是从预约/付款后算起？"
+    },
+    "response": {
+      "profile": {
+        "schema_version": "1.0",
+        "id": "s_b032a70822c84bd2",
+        "brand": {
+          "id": "brand_db17d63c43604f09",
+          "name": "小枝儿童摄影",
+          "public": false
+        },
+        "businesses": [
+          {
+            "id": "b_00742563676a472a",
+            "name": "儿童上门拍摄",
+            "type": null,
+            "aliases": [],
+            "status": "pending",
+            "evidence": [
+              {
+                "input_id": "u_5f051d4b103546d0",
+                "quote": "我们做儿童上门拍摄和棚拍。"
+              }
+            ]
+          },
+          {
+            "id": "b_9bc90a3fd9b04889",
+            "name": "儿童棚拍",
+            "type": null,
+            "aliases": [],
+            "status": "pending",
+            "evidence": [
+              {
+                "input_id": "u_5f051d4b103546d0",
+                "quote": "我们做儿童上门拍摄和棚拍。"
+              }
+            ]
+          }
+        ],
+        "facts": [
+          {
+            "id": "f_e9b5bb9485434375",
+            "scope": "b_00742563676a472a",
+            "label": "经营方式",
+            "value": "上门拍摄",
+            "qualifiers": {},
+            "kind": "other",
+            "evidence": [
+              {
+                "input_id": "u_5f051d4b103546d0",
+                "quote": "我们做儿童上门拍摄和棚拍。"
+              }
+            ],
+            "status": "pending",
+            "visibility": "unknown",
+            "revision": 1,
+            "replaces": null,
+            "issue": "",
+            "individual": false
+          },
+          {
+            "id": "f_b3295db018a24e40",
+            "scope": "b_9bc90a3fd9b04889",
+            "label": "经营方式",
+            "value": "棚拍",
+            "qualifiers": {},
+            "kind": "other",
+            "evidence": [
+              {
+                "input_id": "u_5f051d4b103546d0",
+                "quote": "我们做儿童上门拍摄和棚拍。"
+              }
+            ],
+            "status": "pending",
+            "visibility": "unknown",
+            "revision": 1,
+            "replaces": null,
+            "issue": "",
+            "individual": false
+          },
+          {
+            "id": "f_7c634345152843cf",
+            "scope": "b_00742563676a472a",
+            "label": "服务区域",
+            "value": "只跑海淀",
+            "qualifiers": {},
+            "kind": "rule",
+            "evidence": [
+              {
+                "input_id": "u_5f051d4b103546d0",
+                "quote": "上门只跑海淀，"
+              }
+            ],
+            "status": "pending",
+            "visibility": "unknown",
+            "revision": 1,
+            "replaces": null,
+            "issue": "",
+            "individual": false
+          },
+          {
+            "id": "f_a05375269e714d94",
+            "scope": null,
+            "label": "交片时长",
+            "value": "棚拍七天交片",
+            "qualifiers": {},
+            "kind": "rule",
+            "evidence": [
+              {
+                "input_id": "u_5f051d4b103546d0",
+                "quote": "棚拍七天交片。"
+              }
+            ],
+            "status": "superseded",
+            "visibility": "unknown",
+            "revision": 1,
+            "replaces": null,
+            "issue": "\"七天交片\"是指从拍摄当天算起，还是从预约/付款后算起？",
+            "individual": false
+          },
+          {
+            "id": "f_2fde02af88e74b06",
+            "scope": "b_9bc90a3fd9b04889",
+            "label": "交片时长",
+            "value": "棚拍是从家长选好照片后算，七天内交精修片",
+            "qualifiers": {},
+            "kind": "rule",
+            "evidence": [
+              {
+                "input_id": "u_5f051d4b103546d0",
+                "quote": "棚拍七天交片。"
+              },
+              {
+                "input_id": "u_6ffd40f619b34d18",
+                "quote": "棚拍是从家长选好照片后算，七天内交精修片。"
+              }
+            ],
+            "status": "pending",
+            "visibility": "unknown",
+            "revision": 2,
+            "replaces": "f_a05375269e714d94",
+            "issue": "",
+            "individual": true
+          },
+          {
+            "id": "f_47f52581a57042a9",
+            "scope": "b_00742563676a472a",
+            "label": "排除条件",
+            "value": "不适用于上门拍摄",
+            "qualifiers": {},
+            "kind": "rule",
+            "evidence": [
+              {
+                "input_id": "u_6ffd40f619b34d18",
+                "quote": "这不适用于上门拍摄。"
+              }
+            ],
+            "status": "pending",
+            "visibility": "unknown",
+            "revision": 1,
+            "replaces": null,
+            "issue": "请补全这条说法所指的具体内容。",
+            "individual": false
+          }
+        ],
+        "questions": [],
+        "inputs": [
+          {
+            "id": "u_e19a7e9faa314794",
+            "text": "我们做儿童上门拍摄和棚拍。上门只跑海淀，棚拍七天交片。",
+            "source": "merchant",
+            "status": "failed",
+            "business_id": null,
+            "question": null,
+            "error": "JSON 不符合协议 ('ask',): Input should be a valid string",
+            "at": "2026-12-26T13:24:43.653751+00:00"
+          },
+          {
+            "id": "u_5f051d4b103546d0",
+            "text": "我们做儿童上门拍摄和棚拍。上门只跑海淀，棚拍七天交片。",
+            "source": "merchant",
+            "status": "applied",
+            "business_id": null,
+            "question": null,
+            "error": "",
+            "at": "2026-12-26T13:30:25.472897+00:00"
+          },
+          {
+            "id": "u_802e7c59331347b3",
+            "text": "棚拍是从家长选好照片后算，七天内交精修片。这不适用于上门拍摄。",
+            "source": "merchant",
+            "status": "failed",
+            "business_id": null,
+            "question": "\"七天交片\"是指从拍摄当天算起，还是从预约/付款后算起？",
+            "error": "JSON 不符合协议 (): Value error, 一轮只能对同一条事实提出一个完整修订",
+            "at": "2026-12-26T13:32:09.631976+00:00"
+          },
+          {
+            "id": "u_8cb04add69274224",
+            "text": "棚拍是从家长选好照片后算，七天内交精修片。这不适用于上门拍摄。",
+            "source": "merchant",
+            "status": "failed",
+            "business_id": null,
+            "question": "\"七天交片\"是指从拍摄当天算起，还是从预约/付款后算起？",
+            "error": "证据原句不在本轮输入中：「S1+S2」",
+            "at": "2026-12-26T13:34:44.428412+00:00"
+          },
+          {
+            "id": "u_93b8f55b621b4d8a",
+            "text": "棚拍是从家长选好照片后算，七天内交精修片。这不适用于上门拍摄。",
+            "source": "merchant",
+            "status": "failed",
+            "business_id": null,
+            "question": "\"七天交片\"是指从拍摄当天算起，还是从预约/付款后算起？",
+            "error": "JSON 不符合协议 (): Value error, 一轮只能对同一条事实提出一个完整修订",
+            "at": "2026-12-26T13:37:28.965515+00:00"
+          },
+          {
+            "id": "u_6ffd40f619b34d18",
+            "text": "棚拍是从家长选好照片后算，七天内交精修片。这不适用于上门拍摄。",
+            "source": "merchant",
+            "status": "applied",
+            "business_id": null,
+            "question": "\"七天交片\"是指从拍摄当天算起，还是从预约/付款后算起？",
+            "error": "",
+            "at": "2026-12-26T13:40:49.954635+00:00"
+          }
+        ],
+        "history": [
+          {
+            "action": "brand",
+            "target": "s_b032a70822c84bd2",
+            "source": "user",
+            "detail": "小枝儿童摄影",
+            "at": "2026-12-26T13:24:43.638521+00:00"
+          },
+          {
+            "action": "failure",
+            "target": "u_e19a7e9faa314794",
+            "source": "engine",
+            "detail": "JSON 不符合协议 ('ask',): Input should be a valid string",
+            "at": "2026-12-26T13:25:55.262541+00:00"
+          },
+          {
+            "action": "propose",
+            "target": "b_00742563676a472a",
+            "source": "model",
+            "detail": "u_5f051d4b103546d0",
+            "at": "2026-12-26T13:30:41.977418+00:00"
+          },
+          {
+            "action": "propose",
+            "target": "b_9bc90a3fd9b04889",
+            "source": "model",
+            "detail": "u_5f051d4b103546d0",
+            "at": "2026-12-26T13:30:41.977418+00:00"
+          },
+          {
+            "action": "propose",
+            "target": "f_e9b5bb9485434375",
+            "source": "model",
+            "detail": "",
+            "at": "2026-12-26T13:30:41.978418+00:00"
+          },
+          {
+            "action": "propose",
+            "target": "f_b3295db018a24e40",
+            "source": "model",
+            "detail": "",
+            "at": "2026-12-26T13:30:41.978418+00:00"
+          },
+          {
+            "action": "propose",
+            "target": "f_7c634345152843cf",
+            "source": "model",
+            "detail": "",
+            "at": "2026-12-26T13:30:41.978418+00:00"
+          },
+          {
+            "action": "propose",
+            "target": "f_a05375269e714d94",
+            "source": "model",
+            "detail": "",
+            "at": "2026-12-26T13:30:41.978418+00:00"
+          },
+          {
+            "action": "failure",
+            "target": "u_802e7c59331347b3",
+            "source": "engine",
+            "detail": "JSON 不符合协议 (): Value error, 一轮只能对同一条事实提出一个完整修订",
+            "at": "2026-12-26T13:32:38.488859+00:00"
+          },
+          {
+            "action": "failure",
+            "target": "u_8cb04add69274224",
+            "source": "engine",
+            "detail": "证据原句不在本轮输入中：「S1+S2」",
+            "at": "2026-12-26T13:35:07.053745+00:00"
+          },
+          {
+            "action": "failure",
+            "target": "u_93b8f55b621b4d8a",
+            "source": "engine",
+            "detail": "JSON 不符合协议 (): Value error, 一轮只能对同一条事实提出一个完整修订",
+            "at": "2026-12-26T13:38:02.554276+00:00"
+          },
+          {
+            "action": "edit",
+            "target": "f_a05375269e714d94",
+            "source": "model",
+            "detail": "f_2fde02af88e74b06",
+            "at": "2026-12-26T13:41:01.797149+00:00"
+          },
+          {
+            "action": "propose",
+            "target": "f_2fde02af88e74b06",
+            "source": "model",
+            "detail": "f_a05375269e714d94",
+            "at": "2026-12-26T13:41:01.797149+00:00"
+          },
+          {
+            "action": "propose",
+            "target": "f_47f52581a57042a9",
+            "source": "model",
+            "detail": "",
+            "at": "2026-12-26T13:41:01.806580+00:00"
+          }
+        ],
+        "clarifications": [],
+        "suggestions": [
+          "请确认'家长选好照片后'的具体定义是否包含选片会结束的时间点。"
+        ],
+        "dismissed": [],
+        "hold_ids": [],
+        "notices": [],
+        "stopped": false
+      },
+      "version": "24e31873f38c78955dfaead8",
+      "basic": {
+        "area": null,
+        "contact": null
+      },
+      "error": null,
+      "calls": [
+        {
+          "input_id": "u_6ffd40f619b34d18",
+          "attempt": 1,
+          "ok": true,
+          "usage": {
+            "completion_tokens": 120,
+            "prompt_tokens": 1520,
+            "total_tokens": 1640
+          },
+          "model": "Qwen3.5-4B-Q5_K_M",
+          "latency_ms": 11836
+        }
+      ]
+    }
+  },
+  {
+    "action": "guide",
+    "input": {
+      "id": "s_b032a70822c84bd2",
+      "version": "24e31873f38c78955dfaead8",
+      "scope": "b_9bc90a3fd9b04889",
+      "skipped": [
+        "\"七天交片\"是指从拍摄当天算起，还是从预约/付款后算起？"
+      ],
+      "focus": ""
+    },
+    "response": {
+      "guide": {
+        "question": "小枝儿童摄影在棚拍时，通常会让家长在拍摄前准备哪些衣物或道具？",
+        "scope": "b_9bc90a3fd9b04889",
+        "hints": [
+          "拍摄前准备",
+          "家长携带物品"
+        ],
+        "why": "帮助家长提前整理好拍摄所需的衣物和道具，避免现场临时寻找耽误时间。",
+        "usage": {
+          "completion_tokens": 89,
+          "prompt_tokens": 743,
+          "total_tokens": 832
+        },
+        "model": "Qwen3.5-4B-Q5_K_M"
+      }
+    }
+  }
+]

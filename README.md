@@ -1,8 +1,37 @@
-# Brand Intake · 品牌资料采集与整理工具 V1.0
+# Brand Intake · 品牌资料填写网页
 
-独立的中文命令行工具。先讲一句真实业务情况，核对整理结果，再决定哪些内容可对外使用。没有行业问卷，也可以全程手动编辑。项目不需要 GEO、数据库或登录。实际测试、遗漏及边界见 [验收报告](验收报告.md)。
+独立的本机网页。商家只需先说一件自己做的事，再根据实际业务补充细节。模型负责提问和整理候选，商家决定哪些属实、哪些可用于对外写作。项目不依赖 GEO、数据库或登录。查看[网页版体验和测试报告](网页体验报告.md)或[早期命令行验收报告](验收报告.md)。
 
 ## 在这台电脑上开始
+
+双击 **启动网页版.cmd**，等待浏览器打开 [本机网页](http://127.0.0.1:8765/)。再次双击可打开正在运行的网页。双击 **停止网页版.cmd** 可以停止服务和它启动的本机模型。关闭浏览器标签页会保留后台服务。
+
+1. 可以不填名称和联系方式。简短说说卖什么、做什么，点击「开始整理」。如果想不起来，点「不知道怎么写」。
+2. 助手一次问一件事。可以换个角度、跳过或随时结束。回答前注意输入框上方的归属，想同时谈多项业务时选「自动识别业务」。选定一项时只说这项的情况。点击右侧具体业务的「补充」可以指定讨论对象。
+3. 点击资料查看原话、编辑限定条件或移到其他业务。遇到待澄清资料，可以回答问题，也可以直接改成意思完整的记录并指定归属。若整理失败，可以用原话手动保存。
+4. 在「核对与授权」确认内容、条件和归属。普通候选会预选，取消不确定的条目。修订和转述请逐条核对。确认属实和允许写作是不同选择，授权默认关闭。品牌名、地区和联系方式可以单独授权。
+5. 点「导出」可预览并下载 JSON。给单篇文章准备资料时优先选择具体业务和品牌通用信息。内部完整档案包含原话、私密信息和历史，不能直接交给写作系统。
+
+网页运行命令如下。换模式前先关闭原服务。新电脑请先按[从源码安装](#从源码安装)准备依赖。
+
+~~~powershell
+.\.venv\Scripts\python.exe -m brand_intake.web --open
+.\.venv\Scripts\python.exe -m brand_intake.web --stop
+~~~
+
+- 默认 auto 优先使用项目内的 .local-model，其次使用[项目配置的模型服务](#自行配置模型服务)。没有可用配置则显示手动模式。明确指定 local 或 api 后若配置不完整会报错。本机模式加载失败不会切换到外部服务。
+- 使用外部服务时，在本项目 .env 填写 LLM_BASE_URL、LLM_API_KEY、LLM_MODEL，建议先试 LLM_PROTOCOL=rows。运行下方第一条命令。商家发送的原话、模型提问和必要上下文会发给配置的服务。不要在经营描述中写入敏感信息。单独填写的联系方式会从模型上下文剔除。
+- 第二条命令可在没有模型的机器上使用手动编辑。第三条使用本机模型。双击脚本默认设置 BRAND_GPU_LAYERS 为 14，便于在显存紧张时运行，可以通过同名环境变量覆盖。直接运行 Python 时默认交给 llama.cpp 自动选择。
+
+~~~powershell
+.\.venv\Scripts\python.exe -m brand_intake.web --model api --open
+.\.venv\Scripts\python.exe -m brand_intake.web --model manual --open
+.\.venv\Scripts\python.exe -m brand_intake.web --model local --open
+~~~
+
+网页默认只监听 127.0.0.1。使用 --port 和 --data-dir 可指定其他端口和目录，停止命令也需指定相同参数。网页档案单独保存在 data/web/sessions，草稿和上次问题保存在当前浏览器。均为本机明文。删除资料会使它退出当前档案和写作导出，内部历史仍可追溯。不要在多人共用的设备上保存敏感内容。此版本不用于公网服务。
+
+## 仍可使用命令行
 
 在 brand-intake 文件夹中双击 **启动本机版.cmd**，或打开 PowerShell 运行下面一行。
 
@@ -149,4 +178,4 @@ pack = engine.export_profile(p.id, scope=scope)
 
 自然语言入口为 ingest，读取与恢复分别使用 get_profile 和 resume。完整内部档案使用 export_profile(p.id, purpose="internal")。公开资料以 scope、事实 ID、kind、qualifiers 和 source_ids 表示归属、性质、限定和引用。顾客实际提问存放在 questions，模型建议不会导出。后续接入方应保留业务范围及条件，避免按同名标签覆盖。
 
-[提示词](brand_intake/prompts/system.md)、[数据模型](brand_intake/schemas.py)、[确认规则](brand_intake/review.py)、[导出规则](brand_intake/export.py)、[测试入口](brand_intake/eval.py) 和 [原执行稿](PLAN.md) 均独立保存。本期未实现网页、文件导入或 GEO 接入。
+[网页入口](brand_intake/web.py)、[网页操作](brand_intake/workspace.py)、[引导逻辑](brand_intake/guidance.py)、[数据模型](brand_intake/schemas.py)、[确认规则](brand_intake/review.py)、[导出规则](brand_intake/export.py)、[命令行测试入口](brand_intake/eval.py) 和 [原执行稿](PLAN.md) 均独立保存。本期不含文件导入或 GEO 接入。

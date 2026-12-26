@@ -6,7 +6,7 @@ Delta operations, never confirmation, authorization or a direct profile mutation
 import re
 from typing import Literal
 
-from pydantic import Field
+from pydantic import Field, field_validator
 
 from .schemas import CandidateBusiness, Delta, Kind, PendingChange, Qualifiers, Record, Short, Text
 from .guards import MEASURE, requests_privacy
@@ -59,12 +59,50 @@ class Observations(Record):
     withhold: list[Short] = Field(default_factory=list)
     control: Literal["skip", "stop"] | None = None
 
+    @field_validator("ask", mode="before")
+    @classmethod
+    def single_question(cls, value):
+        # Some small models mirror tips' array shape. Never merge several
+        # questions, infer facts from them, or coerce objects into text.
+        if isinstance(value, list) and len(value) <= 1:
+            return value[0] if value else None
+        return value
+
+    def _joined_revisions(self, spans):
+        """Recover one verbatim correction split across clauses of one sentence.
+
+        Never combine different owners or statements. A correction always needs
+        individual review. Unsupported combinations still fail Delta validation.
+        """
+        rows = list(self.rows)
+        for target in dict.fromkeys(r.replaces for r in rows if r.replaces):
+            parts = [r for r in rows if r.replaces == target]
+            if (len(parts) < 2 or len({(r.scope, r.kind, r.private) for r in parts}) != 1
+                    or any(not r.scope or r.scope == "?" or r.qualifiers or r.issue or r.ask
+                           or r.source not in spans for r in parts)):
+                continue
+            keys = [r.source for r in parts]
+            first = list(spans).index(keys[0])
+            if keys != list(spans)[first:first + len(keys)]:
+                continue
+            if any(r.replaces != target and set(r.source.split("+")).intersection(keys) for r in rows):
+                continue
+            text = "".join(spans[k] for k in keys).strip("。！？；;!? \n")
+            if (len(text) > 160 or re.search(r"[。！？；;!?\n]", text)
+                    or any(r.value not in spans[r.source] for r in parts)):
+                continue
+            combined = parts[-1].model_copy(update={"source": "+".join(keys), "value": text})
+            rows[rows.index(parts[0])] = combined
+            for part in parts[1:]:
+                rows.remove(part)
+        return rows
+
     def delta(self, spans=None) -> Delta:
         objects = {}
         facts = []
         spans = spans or {}
         ask = self.ask or next((row.ask for row in self.rows if row.ask), None)
-        for row in self.rows:
+        for row in self._joined_revisions(spans):
             scope = row.scope
             raw = spans.get(row.source, "").strip("。，,；;！？!? \n")
             # Don't create a third business out of a trailing unassigned metric.
@@ -78,6 +116,9 @@ class Observations(Record):
             # without its surrounding qualifiers. Never copy another row's text.
             unique = sum(r.source == row.source for r in self.rows) == 1
             value = _grounded_value(row, raw, unique)
+            if (value.strip("。 ") in {"不适用", "不包括", "不含", "没有", "不是", "一样", "是的"}
+                    or re.match(r"^(?:这|那|此)(?:个|项|条)?不适用", raw)):
+                row.issue = row.issue or "请补全这条说法所指的具体内容。"
             if scope and re.fullmatch(r"B\d+(?:\+B\d+)+", scope):
                 row.issue = "一条资料指向多个业务，请分别核对适用范围"
                 scope = None

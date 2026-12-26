@@ -1,0 +1,746 @@
+[
+  {
+    "action": "create",
+    "input": {},
+    "response": {
+      "profile": {
+        "schema_version": "1.0",
+        "id": "s_abf672892fbc409d",
+        "brand": {
+          "id": "brand_b13f36e7f3114bbf",
+          "name": null,
+          "public": false
+        },
+        "businesses": [],
+        "facts": [],
+        "questions": [],
+        "inputs": [],
+        "history": [],
+        "clarifications": [],
+        "suggestions": [],
+        "dismissed": [],
+        "hold_ids": [],
+        "notices": [],
+        "stopped": false
+      },
+      "version": "bd481e0847c52ec6bb608afb",
+      "basic": {
+        "area": null,
+        "contact": null
+      }
+    }
+  },
+  {
+    "action": "basic",
+    "input": {
+      "id": "s_abf672892fbc409d",
+      "version": "bd481e0847c52ec6bb608afb",
+      "name": "手工补充检查"
+    },
+    "response": {
+      "profile": {
+        "schema_version": "1.0",
+        "id": "s_abf672892fbc409d",
+        "brand": {
+          "id": "brand_b13f36e7f3114bbf",
+          "name": "手工补充检查",
+          "public": false
+        },
+        "businesses": [],
+        "facts": [],
+        "questions": [],
+        "inputs": [],
+        "history": [
+          {
+            "action": "brand",
+            "target": "s_abf672892fbc409d",
+            "source": "user",
+            "detail": "手工补充检查",
+            "at": "2026-12-26T13:55:38.164905+00:00"
+          }
+        ],
+        "clarifications": [],
+        "suggestions": [],
+        "dismissed": [],
+        "hold_ids": [],
+        "notices": [],
+        "stopped": false
+      },
+      "version": "28c3709fb9c4558f40105a56",
+      "basic": {
+        "area": null,
+        "contact": null
+      }
+    }
+  },
+  {
+    "action": "fact",
+    "input": {
+      "id": "s_abf672892fbc409d",
+      "version": "28c3709fb9c4558f40105a56",
+      "fact_id": null,
+      "label": "取货时间",
+      "value": "早晨六点后可取",
+      "kind": "other",
+      "scope": "brand",
+      "qualifiers": {},
+      "confirm": true,
+      "public": false
+    },
+    "response": {
+      "profile": {
+        "schema_version": "1.0",
+        "id": "s_abf672892fbc409d",
+        "brand": {
+          "id": "brand_b13f36e7f3114bbf",
+          "name": "手工补充检查",
+          "public": false
+        },
+        "businesses": [],
+        "facts": [
+          {
+            "id": "f_a03961cbbc034260",
+            "scope": "brand",
+            "label": "取货时间",
+            "value": "早晨六点后可取",
+            "qualifiers": {},
+            "kind": "other",
+            "evidence": [
+              {
+                "input_id": "u_1b74c536882c45ba",
+                "quote": "{\"kind\": \"other\", \"label\": \"取货时间\", \"qualifiers\": {}, \"scope\": \"brand\", \"value\": \"早晨六点后可取\"}"
+              }
+            ],
+            "status": "confirmed",
+            "visibility": "unknown",
+            "revision": 1,
+            "replaces": null,
+            "issue": "",
+            "individual": false
+          }
+        ],
+        "questions": [],
+        "inputs": [
+          {
+            "id": "u_1b74c536882c45ba",
+            "text": "{\"kind\": \"other\", \"label\": \"取货时间\", \"qualifiers\": {}, \"scope\": \"brand\", \"value\": \"早晨六点后可取\"}",
+            "source": "manual",
+            "status": "applied",
+            "business_id": null,
+            "question": null,
+            "error": "",
+            "at": "2026-12-26T13:55:38.248063+00:00"
+          }
+        ],
+        "history": [
+          {
+            "action": "brand",
+            "target": "s_abf672892fbc409d",
+            "source": "user",
+            "detail": "手工补充检查",
+            "at": "2026-12-26T13:55:38.164905+00:00"
+          },
+          {
+            "action": "propose",
+            "target": "f_a03961cbbc034260",
+            "source": "user",
+            "detail": "",
+            "at": "2026-12-26T13:55:38.248063+00:00"
+          },
+          {
+            "action": "confirm",
+            "target": "f_a03961cbbc034260",
+            "source": "user",
+            "detail": "",
+            "at": "2026-12-26T13:55:38.249065+00:00"
+          }
+        ],
+        "clarifications": [],
+        "suggestions": [],
+        "dismissed": [],
+        "hold_ids": [],
+        "notices": [],
+        "stopped": false
+      },
+      "version": "d5f6e4806da64d8c39334ea0",
+      "basic": {
+        "area": null,
+        "contact": null
+      }
+    }
+  },
+  {
+    "action": "business",
+    "input": {
+      "id": "s_abf672892fbc409d",
+      "version": "d5f6e4806da64d8c39334ea0",
+      "name": "自取",
+      "business_id": null
+    },
+    "response": {
+      "profile": {
+        "schema_version": "1.0",
+        "id": "s_abf672892fbc409d",
+        "brand": {
+          "id": "brand_b13f36e7f3114bbf",
+          "name": "手工补充检查",
+          "public": false
+        },
+        "businesses": [
+          {
+            "id": "b_25bf0bda2000418c",
+            "name": "自取",
+            "type": null,
+            "aliases": [],
+            "status": "confirmed",
+            "evidence": [
+              {
+                "input_id": "u_76e8888555c04c13",
+                "quote": "自取"
+              }
+            ]
+          }
+        ],
+        "facts": [
+          {
+            "id": "f_a03961cbbc034260",
+            "scope": "brand",
+            "label": "取货时间",
+            "value": "早晨六点后可取",
+            "qualifiers": {},
+            "kind": "other",
+            "evidence": [
+              {
+                "input_id": "u_1b74c536882c45ba",
+                "quote": "{\"kind\": \"other\", \"label\": \"取货时间\", \"qualifiers\": {}, \"scope\": \"brand\", \"value\": \"早晨六点后可取\"}"
+              }
+            ],
+            "status": "confirmed",
+            "visibility": "unknown",
+            "revision": 1,
+            "replaces": null,
+            "issue": "",
+            "individual": false
+          }
+        ],
+        "questions": [],
+        "inputs": [
+          {
+            "id": "u_1b74c536882c45ba",
+            "text": "{\"kind\": \"other\", \"label\": \"取货时间\", \"qualifiers\": {}, \"scope\": \"brand\", \"value\": \"早晨六点后可取\"}",
+            "source": "manual",
+            "status": "applied",
+            "business_id": null,
+            "question": null,
+            "error": "",
+            "at": "2026-12-26T13:55:38.248063+00:00"
+          },
+          {
+            "id": "u_76e8888555c04c13",
+            "text": "自取",
+            "source": "manual",
+            "status": "applied",
+            "business_id": null,
+            "question": null,
+            "error": "",
+            "at": "2026-12-26T13:55:38.772885+00:00"
+          }
+        ],
+        "history": [
+          {
+            "action": "brand",
+            "target": "s_abf672892fbc409d",
+            "source": "user",
+            "detail": "手工补充检查",
+            "at": "2026-12-26T13:55:38.164905+00:00"
+          },
+          {
+            "action": "propose",
+            "target": "f_a03961cbbc034260",
+            "source": "user",
+            "detail": "",
+            "at": "2026-12-26T13:55:38.248063+00:00"
+          },
+          {
+            "action": "confirm",
+            "target": "f_a03961cbbc034260",
+            "source": "user",
+            "detail": "",
+            "at": "2026-12-26T13:55:38.249065+00:00"
+          },
+          {
+            "action": "add_business",
+            "target": "b_25bf0bda2000418c",
+            "source": "user",
+            "detail": "u_76e8888555c04c13",
+            "at": "2026-12-26T13:55:38.772885+00:00"
+          }
+        ],
+        "clarifications": [],
+        "suggestions": [],
+        "dismissed": [],
+        "hold_ids": [],
+        "notices": [],
+        "stopped": false
+      },
+      "version": "5c67a52a697d2d6cb238e79b",
+      "basic": {
+        "area": null,
+        "contact": null
+      }
+    }
+  },
+  {
+    "action": "fact",
+    "input": {
+      "id": "s_abf672892fbc409d",
+      "version": "5c67a52a697d2d6cb238e79b",
+      "fact_id": "f_a03961cbbc034260",
+      "label": "取货时间",
+      "value": "上午七点后可取",
+      "kind": "other",
+      "scope": "b_25bf0bda2000418c",
+      "qualifiers": {},
+      "confirm": true,
+      "public": true
+    },
+    "response": {
+      "profile": {
+        "schema_version": "1.0",
+        "id": "s_abf672892fbc409d",
+        "brand": {
+          "id": "brand_b13f36e7f3114bbf",
+          "name": "手工补充检查",
+          "public": false
+        },
+        "businesses": [
+          {
+            "id": "b_25bf0bda2000418c",
+            "name": "自取",
+            "type": null,
+            "aliases": [],
+            "status": "confirmed",
+            "evidence": [
+              {
+                "input_id": "u_76e8888555c04c13",
+                "quote": "自取"
+              }
+            ]
+          }
+        ],
+        "facts": [
+          {
+            "id": "f_a03961cbbc034260",
+            "scope": "brand",
+            "label": "取货时间",
+            "value": "早晨六点后可取",
+            "qualifiers": {},
+            "kind": "other",
+            "evidence": [
+              {
+                "input_id": "u_1b74c536882c45ba",
+                "quote": "{\"kind\": \"other\", \"label\": \"取货时间\", \"qualifiers\": {}, \"scope\": \"brand\", \"value\": \"早晨六点后可取\"}"
+              }
+            ],
+            "status": "superseded",
+            "visibility": "unknown",
+            "revision": 1,
+            "replaces": null,
+            "issue": "",
+            "individual": false
+          },
+          {
+            "id": "f_8ed74976d87e47cf",
+            "scope": "b_25bf0bda2000418c",
+            "label": "取货时间",
+            "value": "上午七点后可取",
+            "qualifiers": {},
+            "kind": "other",
+            "evidence": [
+              {
+                "input_id": "u_1b74c536882c45ba",
+                "quote": "{\"kind\": \"other\", \"label\": \"取货时间\", \"qualifiers\": {}, \"scope\": \"brand\", \"value\": \"早晨六点后可取\"}"
+              },
+              {
+                "input_id": "u_fb5009ca50f042b6",
+                "quote": "{\"kind\": \"other\", \"label\": \"取货时间\", \"qualifiers\": {}, \"scope\": \"b_25bf0bda2000418c\", \"value\": \"上午七点后可取\"}"
+              }
+            ],
+            "status": "confirmed",
+            "visibility": "public",
+            "revision": 2,
+            "replaces": "f_a03961cbbc034260",
+            "issue": "",
+            "individual": true
+          }
+        ],
+        "questions": [],
+        "inputs": [
+          {
+            "id": "u_1b74c536882c45ba",
+            "text": "{\"kind\": \"other\", \"label\": \"取货时间\", \"qualifiers\": {}, \"scope\": \"brand\", \"value\": \"早晨六点后可取\"}",
+            "source": "manual",
+            "status": "applied",
+            "business_id": null,
+            "question": null,
+            "error": "",
+            "at": "2026-12-26T13:55:38.248063+00:00"
+          },
+          {
+            "id": "u_76e8888555c04c13",
+            "text": "自取",
+            "source": "manual",
+            "status": "applied",
+            "business_id": null,
+            "question": null,
+            "error": "",
+            "at": "2026-12-26T13:55:38.772885+00:00"
+          },
+          {
+            "id": "u_fb5009ca50f042b6",
+            "text": "{\"kind\": \"other\", \"label\": \"取货时间\", \"qualifiers\": {}, \"scope\": \"b_25bf0bda2000418c\", \"value\": \"上午七点后可取\"}",
+            "source": "manual",
+            "status": "applied",
+            "business_id": null,
+            "question": null,
+            "error": "",
+            "at": "2026-12-26T13:55:39.192734+00:00"
+          }
+        ],
+        "history": [
+          {
+            "action": "brand",
+            "target": "s_abf672892fbc409d",
+            "source": "user",
+            "detail": "手工补充检查",
+            "at": "2026-12-26T13:55:38.164905+00:00"
+          },
+          {
+            "action": "propose",
+            "target": "f_a03961cbbc034260",
+            "source": "user",
+            "detail": "",
+            "at": "2026-12-26T13:55:38.248063+00:00"
+          },
+          {
+            "action": "confirm",
+            "target": "f_a03961cbbc034260",
+            "source": "user",
+            "detail": "",
+            "at": "2026-12-26T13:55:38.249065+00:00"
+          },
+          {
+            "action": "add_business",
+            "target": "b_25bf0bda2000418c",
+            "source": "user",
+            "detail": "u_76e8888555c04c13",
+            "at": "2026-12-26T13:55:38.772885+00:00"
+          },
+          {
+            "action": "edit",
+            "target": "f_a03961cbbc034260",
+            "source": "user",
+            "detail": "f_8ed74976d87e47cf",
+            "at": "2026-12-26T13:55:39.192734+00:00"
+          },
+          {
+            "action": "propose",
+            "target": "f_8ed74976d87e47cf",
+            "source": "user",
+            "detail": "f_a03961cbbc034260",
+            "at": "2026-12-26T13:55:39.192734+00:00"
+          },
+          {
+            "action": "supersede",
+            "target": "f_a03961cbbc034260",
+            "source": "user",
+            "detail": "f_8ed74976d87e47cf",
+            "at": "2026-12-26T13:55:39.192734+00:00"
+          },
+          {
+            "action": "confirm",
+            "target": "f_8ed74976d87e47cf",
+            "source": "user",
+            "detail": "",
+            "at": "2026-12-26T13:55:39.192734+00:00"
+          },
+          {
+            "action": "public",
+            "target": "f_8ed74976d87e47cf",
+            "source": "user",
+            "detail": "",
+            "at": "2026-12-26T13:55:39.192734+00:00"
+          }
+        ],
+        "clarifications": [],
+        "suggestions": [],
+        "dismissed": [],
+        "hold_ids": [],
+        "notices": [],
+        "stopped": false
+      },
+      "version": "837e3f4a3ee920d82eac18f0",
+      "basic": {
+        "area": null,
+        "contact": null
+      }
+    }
+  },
+  {
+    "action": "export",
+    "input": {
+      "id": "s_abf672892fbc409d",
+      "version": "837e3f4a3ee920d82eac18f0",
+      "scope": "*"
+    },
+    "response": {
+      "schema_version": "1.0",
+      "brand": {
+        "id": "brand_b13f36e7f3114bbf",
+        "name": null
+      },
+      "businesses": [
+        {
+          "id": "b_25bf0bda2000418c",
+          "name": "自取"
+        }
+      ],
+      "facts": [
+        {
+          "id": "f_8ed74976d87e47cf",
+          "scope": "b_25bf0bda2000418c",
+          "label": "取货时间",
+          "value": "上午七点后可取",
+          "qualifiers": {},
+          "kind": "other",
+          "revision": 2,
+          "business_name": "自取",
+          "source_ids": [
+            "u_1b74c536882c45ba",
+            "u_fb5009ca50f042b6"
+          ]
+        }
+      ],
+      "questions": []
+    }
+  },
+  {
+    "action": "review",
+    "input": {
+      "id": "s_abf672892fbc409d",
+      "version": "837e3f4a3ee920d82eac18f0",
+      "operations": [
+        {
+          "action": "delete",
+          "id": "f_8ed74976d87e47cf"
+        }
+      ]
+    },
+    "response": {
+      "profile": {
+        "schema_version": "1.0",
+        "id": "s_abf672892fbc409d",
+        "brand": {
+          "id": "brand_b13f36e7f3114bbf",
+          "name": "手工补充检查",
+          "public": false
+        },
+        "businesses": [
+          {
+            "id": "b_25bf0bda2000418c",
+            "name": "自取",
+            "type": null,
+            "aliases": [],
+            "status": "confirmed",
+            "evidence": [
+              {
+                "input_id": "u_76e8888555c04c13",
+                "quote": "自取"
+              }
+            ]
+          }
+        ],
+        "facts": [
+          {
+            "id": "f_a03961cbbc034260",
+            "scope": "brand",
+            "label": "取货时间",
+            "value": "早晨六点后可取",
+            "qualifiers": {},
+            "kind": "other",
+            "evidence": [
+              {
+                "input_id": "u_1b74c536882c45ba",
+                "quote": "{\"kind\": \"other\", \"label\": \"取货时间\", \"qualifiers\": {}, \"scope\": \"brand\", \"value\": \"早晨六点后可取\"}"
+              }
+            ],
+            "status": "superseded",
+            "visibility": "unknown",
+            "revision": 1,
+            "replaces": null,
+            "issue": "",
+            "individual": false
+          },
+          {
+            "id": "f_8ed74976d87e47cf",
+            "scope": "b_25bf0bda2000418c",
+            "label": "取货时间",
+            "value": "上午七点后可取",
+            "qualifiers": {},
+            "kind": "other",
+            "evidence": [
+              {
+                "input_id": "u_1b74c536882c45ba",
+                "quote": "{\"kind\": \"other\", \"label\": \"取货时间\", \"qualifiers\": {}, \"scope\": \"brand\", \"value\": \"早晨六点后可取\"}"
+              },
+              {
+                "input_id": "u_fb5009ca50f042b6",
+                "quote": "{\"kind\": \"other\", \"label\": \"取货时间\", \"qualifiers\": {}, \"scope\": \"b_25bf0bda2000418c\", \"value\": \"上午七点后可取\"}"
+              }
+            ],
+            "status": "deleted",
+            "visibility": "private",
+            "revision": 2,
+            "replaces": "f_a03961cbbc034260",
+            "issue": "",
+            "individual": true
+          }
+        ],
+        "questions": [],
+        "inputs": [
+          {
+            "id": "u_1b74c536882c45ba",
+            "text": "{\"kind\": \"other\", \"label\": \"取货时间\", \"qualifiers\": {}, \"scope\": \"brand\", \"value\": \"早晨六点后可取\"}",
+            "source": "manual",
+            "status": "applied",
+            "business_id": null,
+            "question": null,
+            "error": "",
+            "at": "2026-12-26T13:55:38.248063+00:00"
+          },
+          {
+            "id": "u_76e8888555c04c13",
+            "text": "自取",
+            "source": "manual",
+            "status": "applied",
+            "business_id": null,
+            "question": null,
+            "error": "",
+            "at": "2026-12-26T13:55:38.772885+00:00"
+          },
+          {
+            "id": "u_fb5009ca50f042b6",
+            "text": "{\"kind\": \"other\", \"label\": \"取货时间\", \"qualifiers\": {}, \"scope\": \"b_25bf0bda2000418c\", \"value\": \"上午七点后可取\"}",
+            "source": "manual",
+            "status": "applied",
+            "business_id": null,
+            "question": null,
+            "error": "",
+            "at": "2026-12-26T13:55:39.192734+00:00"
+          }
+        ],
+        "history": [
+          {
+            "action": "brand",
+            "target": "s_abf672892fbc409d",
+            "source": "user",
+            "detail": "手工补充检查",
+            "at": "2026-12-26T13:55:38.164905+00:00"
+          },
+          {
+            "action": "propose",
+            "target": "f_a03961cbbc034260",
+            "source": "user",
+            "detail": "",
+            "at": "2026-12-26T13:55:38.248063+00:00"
+          },
+          {
+            "action": "confirm",
+            "target": "f_a03961cbbc034260",
+            "source": "user",
+            "detail": "",
+            "at": "2026-12-26T13:55:38.249065+00:00"
+          },
+          {
+            "action": "add_business",
+            "target": "b_25bf0bda2000418c",
+            "source": "user",
+            "detail": "u_76e8888555c04c13",
+            "at": "2026-12-26T13:55:38.772885+00:00"
+          },
+          {
+            "action": "edit",
+            "target": "f_a03961cbbc034260",
+            "source": "user",
+            "detail": "f_8ed74976d87e47cf",
+            "at": "2026-12-26T13:55:39.192734+00:00"
+          },
+          {
+            "action": "propose",
+            "target": "f_8ed74976d87e47cf",
+            "source": "user",
+            "detail": "f_a03961cbbc034260",
+            "at": "2026-12-26T13:55:39.192734+00:00"
+          },
+          {
+            "action": "supersede",
+            "target": "f_a03961cbbc034260",
+            "source": "user",
+            "detail": "f_8ed74976d87e47cf",
+            "at": "2026-12-26T13:55:39.192734+00:00"
+          },
+          {
+            "action": "confirm",
+            "target": "f_8ed74976d87e47cf",
+            "source": "user",
+            "detail": "",
+            "at": "2026-12-26T13:55:39.192734+00:00"
+          },
+          {
+            "action": "public",
+            "target": "f_8ed74976d87e47cf",
+            "source": "user",
+            "detail": "",
+            "at": "2026-12-26T13:55:39.192734+00:00"
+          },
+          {
+            "action": "delete",
+            "target": "f_8ed74976d87e47cf",
+            "source": "user",
+            "detail": "",
+            "at": "2026-12-26T13:55:39.870912+00:00"
+          }
+        ],
+        "clarifications": [],
+        "suggestions": [],
+        "dismissed": [],
+        "hold_ids": [],
+        "notices": [],
+        "stopped": false
+      },
+      "version": "b9835fcd3240c4499616072e",
+      "basic": {
+        "area": null,
+        "contact": null
+      }
+    }
+  },
+  {
+    "action": "export",
+    "input": {
+      "id": "s_abf672892fbc409d",
+      "version": "b9835fcd3240c4499616072e",
+      "scope": "*"
+    },
+    "response": {
+      "schema_version": "1.0",
+      "brand": {
+        "id": "brand_b13f36e7f3114bbf",
+        "name": null
+      },
+      "businesses": [],
+      "facts": [],
+      "questions": []
+    }
+  }
+]

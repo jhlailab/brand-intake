@@ -1,0 +1,550 @@
+[
+  {
+    "case": "breakfast",
+    "scope_exports": [
+      "豆浆"
+    ],
+    "facts": 7,
+    "events": [
+      {
+        "action": "ingest",
+        "text": "我们早上就卖现磨豆浆。",
+        "answering": null,
+        "scope": null,
+        "warning": null,
+        "calls": [
+          {
+            "input_id": "u_9ff769a8ae464f3c",
+            "attempt": 1,
+            "ok": true,
+            "usage": {
+              "completion_tokens": 28,
+              "prompt_tokens": 931,
+              "total_tokens": 959
+            },
+            "model": "Qwen3.5-4B-Q5_K_M",
+            "latency_ms": 5444
+          }
+        ],
+        "clarifications": []
+      },
+      {
+        "action": "guide",
+        "scope": "b_834dd1f520e445a1",
+        "guide": {
+          "question": "做豆浆时，您最近一单通常用哪种豆子磨制？",
+          "scope": "b_834dd1f520e445a1",
+          "hints": [
+            "常用豆子种类",
+            "磨豆设备操作"
+          ],
+          "why": "帮助顾客确认豆浆风味来源，便于提前选择口味偏好。",
+          "usage": {
+            "completion_tokens": 79,
+            "prompt_tokens": 672,
+            "total_tokens": 751
+          },
+          "model": "Qwen3.5-4B-Q5_K_M"
+        }
+      },
+      {
+        "action": "ingest",
+        "text": "用黄豆，头一天晚上泡好，早上开门前才磨。",
+        "answering": "做豆浆时，您最近一单通常用哪种豆子磨制？",
+        "scope": "b_834dd1f520e445a1",
+        "warning": null,
+        "calls": [
+          {
+            "input_id": "u_220e424d7b464d86",
+            "attempt": 1,
+            "ok": true,
+            "usage": {
+              "completion_tokens": 85,
+              "prompt_tokens": 1123,
+              "total_tokens": 1208
+            },
+            "model": "Qwen3.5-4B-Q5_K_M",
+            "latency_ms": 5790
+          }
+        ],
+        "clarifications": []
+      },
+      {
+        "action": "guide",
+        "scope": "b_834dd1f520e445a1",
+        "guide": {
+          "question": "最近一单现磨豆浆，您通常用豆浆机还是石磨来打？",
+          "scope": "b_834dd1f520e445a1",
+          "hints": [
+            "操作方式"
+          ],
+          "why": "帮助顾客判断店铺是传统石磨风味还是现代机器口感。",
+          "usage": {
+            "completion_tokens": 80,
+            "prompt_tokens": 795,
+            "total_tokens": 875
+          },
+          "model": "Qwen3.5-4B-Q5_K_M"
+        }
+      },
+      {
+        "action": "guide",
+        "scope": "b_834dd1f520e445a1",
+        "warning": "没有生成合适的新问题，可以换个方向或直接补充。"
+      },
+      {
+        "action": "guide",
+        "scope": "b_834dd1f520e445a1",
+        "warning": "没有生成合适的新问题，可以换个方向或直接补充。"
+      },
+      {
+        "action": "guide",
+        "scope": "b_834dd1f520e445a1",
+        "guide": {
+          "question": "最近一单现磨豆浆，您通常几点开始准备磨豆？",
+          "scope": "b_834dd1f520e445a1",
+          "hints": [],
+          "why": "帮助顾客判断豆浆是否新鲜出炉。",
+          "usage": {
+            "completion_tokens": 72,
+            "prompt_tokens": 815,
+            "total_tokens": 887
+          },
+          "model": "Qwen3.5-4B-Q5_K_M"
+        }
+      },
+      {
+        "action": "ingest",
+        "text": "早上五点半开始磨，六点开门，卖完就收摊。",
+        "answering": "最近一单现磨豆浆，您通常几点开始准备磨豆？",
+        "scope": "b_834dd1f520e445a1",
+        "warning": null,
+        "calls": [
+          {
+            "input_id": "u_9fa02c16ebc947be",
+            "attempt": 1,
+            "ok": true,
+            "usage": {
+              "completion_tokens": 83,
+              "prompt_tokens": 1335,
+              "total_tokens": 1418
+            },
+            "model": "Qwen3.5-4B-Q5_K_M",
+            "latency_ms": 8836
+          }
+        ],
+        "clarifications": []
+      },
+      {
+        "action": "guide",
+        "scope": "b_834dd1f520e445a1",
+        "guide": {
+          "question": "豆浆早上五点半开始磨，那磨好的豆浆在店里能放多久才卖？",
+          "scope": "b_834dd1f520e445a1",
+          "hints": [
+            "售卖截止时间"
+          ],
+          "why": "让顾客知道豆浆的保质期，方便他们规划购买时间。",
+          "usage": {
+            "completion_tokens": 160,
+            "prompt_tokens": 1863,
+            "total_tokens": 2023
+          },
+          "model": "Qwen3.5-4B-Q5_K_M"
+        }
+      }
+    ]
+  },
+  {
+    "case": "photo",
+    "scope_exports": [
+      "儿童上门拍摄",
+      "儿童棚拍"
+    ],
+    "facts": 6,
+    "events": [
+      {
+        "action": "ingest",
+        "text": "我们做儿童上门拍摄和棚拍。上门只跑海淀，棚拍七天交片。",
+        "answering": null,
+        "scope": null,
+        "warning": null,
+        "calls": [
+          {
+            "input_id": "u_21a12a4105da4849",
+            "attempt": 1,
+            "ok": true,
+            "usage": {
+              "completion_tokens": 133,
+              "prompt_tokens": 975,
+              "total_tokens": 1108
+            },
+            "model": "Qwen3.5-4B-Q5_K_M",
+            "latency_ms": 19320
+          }
+        ],
+        "clarifications": [
+          "\"棚拍七天交片\"中的\"七天\"是指拍摄周期还是指从拍摄到交片的总时长？"
+        ]
+      },
+      {
+        "action": "ingest",
+        "text": "棚拍从家长选好照片后算，七天内交精修片。",
+        "answering": "\"棚拍七天交片\"中的\"七天\"是指拍摄周期还是指从拍摄到交片的总时长？",
+        "scope": null,
+        "warning": null,
+        "calls": [
+          {
+            "input_id": "u_ae86af87062545cc",
+            "attempt": 1,
+            "ok": true,
+            "usage": {
+              "completion_tokens": 66,
+              "prompt_tokens": 1511,
+              "total_tokens": 1577
+            },
+            "model": "Qwen3.5-4B-Q5_K_M",
+            "latency_ms": 5862
+          }
+        ],
+        "clarifications": []
+      },
+      {
+        "action": "guide",
+        "scope": "b_5add3e6dc2a44cdf",
+        "guide": {
+          "question": "小枝儿童摄影上门拍摄时，您通常需要提前多久联系客户确认拍摄时间？",
+          "scope": "b_5add3e6dc2a44cdf",
+          "hints": [
+            "预约时间间隔",
+            "确认拍摄前步骤"
+          ],
+          "why": "帮助客户提前规划行程，避免临时冲突。",
+          "usage": {
+            "completion_tokens": 79,
+            "prompt_tokens": 733,
+            "total_tokens": 812
+          },
+          "model": "Qwen3.5-4B-Q5_K_M"
+        }
+      },
+      {
+        "action": "ingest",
+        "text": "上门我们会在拍摄前一天和家长确认到家时间。",
+        "answering": "小枝儿童摄影上门拍摄时，您通常需要提前多久联系客户确认拍摄时间？",
+        "scope": "b_5add3e6dc2a44cdf",
+        "warning": null,
+        "calls": [
+          {
+            "input_id": "u_5b08c6deacca4a2b",
+            "attempt": 1,
+            "ok": true,
+            "usage": {
+              "completion_tokens": 30,
+              "prompt_tokens": 1426,
+              "total_tokens": 1456
+            },
+            "model": "Qwen3.5-4B-Q5_K_M",
+            "latency_ms": 2500
+          }
+        ],
+        "clarifications": []
+      },
+      {
+        "action": "guide",
+        "scope": "b_6a6a4e912c914b13",
+        "guide": {
+          "question": "在儿童棚拍中，您通常如何向家长说明精修片的具体交付时间？",
+          "scope": "b_6a6a4e912c914b13",
+          "hints": [
+            "家长确认照片后的流程",
+            "精修片交付的具体时长"
+          ],
+          "why": "帮助家长明确预期，避免对交付时间产生误解。",
+          "usage": {
+            "completion_tokens": 86,
+            "prompt_tokens": 792,
+            "total_tokens": 878
+          },
+          "model": "Qwen3.5-4B-Q5_K_M"
+        }
+      }
+    ]
+  },
+  {
+    "case": "sailing",
+    "scope_exports": [
+      "帆船体验课",
+      "帆船寄存服务"
+    ],
+    "facts": 9,
+    "events": [
+      {
+        "action": "ingest",
+        "text": "做帆船体验课，也有帆船寄存服务。体验课要提前一天预约，寄存按月收。",
+        "answering": null,
+        "scope": null,
+        "warning": null,
+        "calls": [
+          {
+            "input_id": "u_b47ce3c385b840f5",
+            "attempt": 1,
+            "ok": true,
+            "usage": {
+              "completion_tokens": 133,
+              "prompt_tokens": 983,
+              "total_tokens": 1116
+            },
+            "model": "Qwen3.5-4B-Q5_K_M",
+            "latency_ms": 10437
+          }
+        ],
+        "clarifications": []
+      },
+      {
+        "action": "guide",
+        "scope": "b_cce70c1543c343d6",
+        "guide": {
+          "question": "西岸帆船体验课最近一单，您当时具体准备了哪些安全装备？",
+          "scope": "b_cce70c1543c343d6",
+          "hints": [],
+          "why": "让顾客提前确认自身装备是否齐全，确保下水安全。",
+          "usage": {
+            "completion_tokens": 80,
+            "prompt_tokens": 712,
+            "total_tokens": 792
+          },
+          "model": "Qwen3.5-4B-Q5_K_M"
+        }
+      },
+      {
+        "action": "ingest",
+        "text": "那次教练按每个人的尺码发救生衣，上船前逐个检查卡扣。",
+        "answering": "西岸帆船体验课最近一单，您当时具体准备了哪些安全装备？",
+        "scope": "b_cce70c1543c343d6",
+        "warning": null,
+        "calls": [
+          {
+            "input_id": "u_8ac1d2cdbbb143f6",
+            "attempt": 1,
+            "ok": true,
+            "usage": {
+              "completion_tokens": 64,
+              "prompt_tokens": 1428,
+              "total_tokens": 1492
+            },
+            "model": "Qwen3.5-4B-Q5_K_M",
+            "latency_ms": 5809
+          }
+        ],
+        "clarifications": []
+      },
+      {
+        "action": "guide",
+        "scope": "b_bb4d4bd83ebd4af1",
+        "guide": {
+          "question": "帆船寄存时，您通常要求顾客在来之前提供哪些证件或文件？",
+          "scope": "b_bb4d4bd83ebd4af1",
+          "hints": [],
+          "why": "让顾客提前确认材料，避免现场因缺证无法办理。",
+          "usage": {
+            "completion_tokens": 161,
+            "prompt_tokens": 1471,
+            "total_tokens": 1632
+          },
+          "model": "Qwen3.5-4B-Q5_K_M"
+        }
+      },
+      {
+        "action": "ingest",
+        "text": "寄存不用交证件，先报船长和船宽，确认有空位才收船。",
+        "answering": "帆船寄存时，您通常要求顾客在来之前提供哪些证件或文件？",
+        "scope": "b_bb4d4bd83ebd4af1",
+        "warning": null,
+        "calls": [
+          {
+            "input_id": "u_f1c4bdeecf1b49aa",
+            "attempt": 1,
+            "ok": true,
+            "usage": {
+              "completion_tokens": 87,
+              "prompt_tokens": 1538,
+              "total_tokens": 1625
+            },
+            "model": "Qwen3.5-4B-Q5_K_M",
+            "latency_ms": 11469
+          }
+        ],
+        "clarifications": []
+      },
+      {
+        "action": "guide",
+        "scope": "b_cce70c1543c343d6",
+        "guide": {
+          "question": "西岸帆船体验课最近一单，您上船前具体检查了救生衣的哪个卡扣？",
+          "scope": "b_cce70c1543c343d6",
+          "hints": [
+            "卡扣位置",
+            "检查动作"
+          ],
+          "why": "帮助顾客确认装备是否牢固可靠。",
+          "usage": {
+            "completion_tokens": 80,
+            "prompt_tokens": 826,
+            "total_tokens": 906
+          },
+          "model": "Qwen3.5-4B-Q5_K_M"
+        }
+      }
+    ]
+  },
+  {
+    "case": "clock",
+    "scope_exports": [
+      "修老式机械钟"
+    ],
+    "facts": 4,
+    "events": [
+      {
+        "action": "guide",
+        "scope": null,
+        "guide": {
+          "question": "您最近一次接待顾客时，具体提供了哪一项服务或商品？",
+          "scope": null,
+          "hints": [
+            "最近一次接待",
+            "提供的具体项目"
+          ],
+          "why": "帮您明确当前业务类型，以便后续询问具体操作细节。",
+          "usage": {
+            "completion_tokens": 76,
+            "prompt_tokens": 627,
+            "total_tokens": 703
+          },
+          "model": "Qwen3.5-4B-Q5_K_M"
+        }
+      },
+      {
+        "action": "ingest",
+        "text": "修老式机械钟。",
+        "answering": "您最近一次接待顾客时，具体提供了哪一项服务或商品？",
+        "scope": null,
+        "warning": null,
+        "calls": [
+          {
+            "input_id": "u_b02ac6b59a684b49",
+            "attempt": 1,
+            "ok": true,
+            "usage": {
+              "completion_tokens": 35,
+              "prompt_tokens": 997,
+              "total_tokens": 1032
+            },
+            "model": "Qwen3.5-4B-Q5_K_M",
+            "latency_ms": 2553
+          }
+        ],
+        "clarifications": []
+      },
+      {
+        "action": "guide",
+        "scope": "b_e2b732861b9744ae",
+        "guide": {
+          "question": "修老式机械钟时，您最近一次给顾客上发条或调整齿轮用了什么工具？",
+          "scope": "b_e2b732861b9744ae",
+          "hints": [
+            "使用的工具名称"
+          ],
+          "why": "帮助顾客确认自己钟表的机械结构是否适合该工具操作。",
+          "usage": {
+            "completion_tokens": 86,
+            "prompt_tokens": 691,
+            "total_tokens": 777
+          },
+          "model": "Qwen3.5-4B-Q5_K_M"
+        }
+      },
+      {
+        "action": "ingest",
+        "text": "店里先检查机芯和发条，再报维修价，客人同意才拆。",
+        "answering": "修老式机械钟时，您最近一次给顾客上发条或调整齿轮用了什么工具？",
+        "scope": "b_e2b732861b9744ae",
+        "warning": null,
+        "calls": [
+          {
+            "input_id": "u_f60f6f2f906248b5",
+            "attempt": 1,
+            "ok": true,
+            "usage": {
+              "completion_tokens": 88,
+              "prompt_tokens": 1151,
+              "total_tokens": 1239
+            },
+            "model": "Qwen3.5-4B-Q5_K_M",
+            "latency_ms": 7131
+          }
+        ],
+        "clarifications": []
+      },
+      {
+        "action": "guide",
+        "scope": "b_e2b732861b9744ae",
+        "guide": {
+          "question": "修老式机械钟时，您最近一次收到顾客寄来的钟，里面通常都包含哪些零件？",
+          "scope": "b_e2b732861b9744ae",
+          "hints": [
+            "顾客寄来的物品",
+            "拆封后的零件"
+          ],
+          "why": "帮助顾客确认寄出的物品是否完整，避免遗漏关键部件。",
+          "usage": {
+            "completion_tokens": 177,
+            "prompt_tokens": 1663,
+            "total_tokens": 1840
+          },
+          "model": "Qwen3.5-4B-Q5_K_M"
+        }
+      },
+      {
+        "action": "ingest",
+        "text": "店里先检查机芯和发条，再报维修价，客人同意才拆。",
+        "answering": "修老式机械钟时，您最近一次收到顾客寄来的钟，里面通常都包含哪些零件？",
+        "scope": "b_e2b732861b9744ae",
+        "warning": null,
+        "calls": [
+          {
+            "input_id": "u_84343d87ad8c4e86",
+            "attempt": 1,
+            "ok": true,
+            "usage": {
+              "completion_tokens": 88,
+              "prompt_tokens": 1379,
+              "total_tokens": 1467
+            },
+            "model": "Qwen3.5-4B-Q5_K_M",
+            "latency_ms": 7446
+          }
+        ],
+        "clarifications": []
+      },
+      {
+        "action": "guide",
+        "scope": "b_e2b732861b9744ae",
+        "guide": {
+          "question": "修老式机械钟时，如果机芯太脏，您通常用什么工具清理？",
+          "scope": "b_e2b732861b9744ae",
+          "hints": [
+            "机芯状态"
+          ],
+          "why": "让顾客提前了解清洁难度，判断是否值得送修。",
+          "usage": {
+            "completion_tokens": 171,
+            "prompt_tokens": 1675,
+            "total_tokens": 1846
+          },
+          "model": "Qwen3.5-4B-Q5_K_M"
+        }
+      }
+    ]
+  }
+]

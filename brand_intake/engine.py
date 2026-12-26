@@ -80,7 +80,7 @@ def _view(p: Profile) -> dict:
             {"id": b.id, "name": b.name, "type": b.type, "aliases": b.aliases, "status": b.status}
             for b in p.businesses if b.status != "rejected" and (b.id not in hidden or b.id in visible)
         ],
-        "facts": [row(f) for f in p.facts if f.status in ACTIVE
+        "facts": [row(f) for f in p.facts if f.status in ACTIVE and f.label != "联系方式"
                   and f.visibility != "private" and f.id not in p.hold_ids],
         "customer_questions": [row(f) for f in p.questions if f.status in ACTIVE
                                and f.visibility != "private" and f.id not in p.hold_ids],
@@ -94,7 +94,7 @@ def _references(view: dict, business_id: str | None) -> dict[str, str]:
     """Per-request handles shorten opaque IDs. The stored profile always keeps its own IDs."""
     lookup = {b["id"]: f"B{i}" for i, b in enumerate(view["businesses"], 1)}
     if business_id and business_id not in lookup:
-        lookup[business_id] = "B0"
+        lookup[business_id] = "brand" if business_id == "brand" else "B0"
     rows = view["facts"] + view["customer_questions"]
     lookup.update({f["id"]: f"F{i}" for i, f in enumerate(rows, 1)})
     for row in [*view["businesses"], *rows]:
@@ -108,6 +108,13 @@ def _expand(delta: Delta, ids: dict[str, str], spans: dict[str, str]):
     for item in [*delta.business_candidates, *delta.fact_operations]:
         if item.quote in spans:
             item.quote = spans[item.quote]
+        elif re.fullmatch(r"S\d+(?:\+S\d+)+", item.quote):
+            keys = item.quote.split("+")
+            start = int(keys[0][1:])
+            if keys != [f"S{start+i}" for i in range(len(keys))] or any(k not in spans for k in keys):
+                raise ValueError("合并依据只能引用本轮连续且顺序一致的原话。")
+            # _apply still locates the complete span in the merchant's text.
+            item.quote = "".join(spans[k] for k in keys)
     for op in delta.fact_operations:
         op.scope = ids.get(op.scope, op.scope)
         if op.scope == "null":
@@ -150,6 +157,8 @@ class Engine:
         try:
             client = self._resolve_client()
             if self.row_protocol and not clarification:
+                # The brand name is not evidence that it is a product.
+                user["profile"].pop("brand_name", None)
                 user["focus"] = guards.focus(user["input"]["text"], user["profile"])
             if clarification:
                 record["repair"] = "clarification_only"
@@ -192,16 +201,19 @@ class Engine:
                 self.store.save(p)
             return p
 
-    def ingest(self, sid: str, text: str, business_id: str | None = None) -> Profile:
+    def ingest(self, sid: str, text: str, business_id: str | None = None, *,
+               question: str | None = None, expected: Profile | None = None) -> Profile:
         if not text.strip():
             raise ValueError("请输入一句经营情况。")
         with self.store.locked(sid):
             p = self.store.read(sid)
+            if expected is not None and p != expected:
+                raise ValueError("档案刚有新改动，请刷新并核对后再提交。")
             if p.stopped:
                 raise ValueError("会话已停止，请先恢复会话")
             if business_id is not None:
                 review.check_scope(p, business_id)
-            u = UserInput(text=text, business_id=business_id)
+            u = UserInput(text=text, business_id=business_id, question=question)
             last = p.inputs[-1] if p.inputs else None
             p.inputs.append(u)
             command = guards.control(text)
@@ -216,7 +228,8 @@ class Engine:
             if (last and last.source == "merchant" and (last.status == "applied" or
                     (last.status == "skipped" and any(h.action == "duplicate" and h.target == last.id
                                                      for h in p.history)))
-                    and last.text.strip() == text.strip() and last.business_id == business_id):
+                    and last.text.strip() == text.strip() and last.business_id == business_id
+                    and last.question == question):
                 u.status = "skipped"
                 p.notices = ["同一范围的原话已经处理，未重复调用模型。"]
                 p.history.append(Event(action="duplicate", target=u.id, detail=last.id))
@@ -251,6 +264,16 @@ class Engine:
                       "business_name": hint.name if hint else None, "sources": spans},
         }
         error, raw, budget = "", "", False
+        if u.question:
+            base["context"] = {"question": u.question,
+                               "instruction": "这是提问背景，只用于理解商家的简答。问题本身没有证据效力，"
+                                              "绝不采信问题中的预设，所有资料只以 input.text 的回答为准。"
+                                              "商家主动换话题时以回答为准。"}
+            if p.clarifications and getattr(self.client, "response_protocol", None) == "rows":
+                base["context"]["revision"] = (
+                    "若是在回答待澄清的旧资料，请把解释、对象、限定和结果合成完整的一条记录。"
+                    "用 replaces 指向对应的 F 编号，同一编号只允许出现一次。尽量照录回答原文，"
+                    "可让 value 覆盖相邻短句。其他业务的排除条件保留在这一条内，不单写含义不明的‘不适用’。")
         repair_question = None
         for attempt in (1, 2):
             calls_before = len(self.call_log)
@@ -364,6 +387,8 @@ class Engine:
         for c in delta.business_candidates:
             quote = locate(u.text, c.quote)
             guards.validate_quote(u.text, quote)
+            if c.name == p.brand.name and c.name not in quote:
+                raise ValueError("不要将品牌名称当作业务，请分别识别原话中的产品或服务。")
             same = next((b for b in p.businesses if b.status != "rejected" and b.name == c.name), None)
             if same is not None and same.id not in known_businesses:
                 raise ValueError("业务名与隐藏资料重复，请商家明确指定业务或另起名称")
@@ -553,11 +578,11 @@ class Engine:
             p.history.append(Event(action="brand", target=p.id, detail="public" if public else "internal"))
         return self._user_action(sid, run, expected)
 
-    def skip(self, sid: str) -> Profile:
+    def skip(self, sid: str, *, expected: Profile | None = None) -> Profile:
         def run(p: Profile):
             guards.dismiss(p)
             p.history.append(Event(action="skip", target=p.id))
-        return self._user_action(sid, run)
+        return self._user_action(sid, run, expected)
 
     def stop(self, sid: str) -> Profile:
         def run(p: Profile):

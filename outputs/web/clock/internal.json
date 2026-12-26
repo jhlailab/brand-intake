@@ -1,0 +1,245 @@
+{
+  "schema_version": "1.0",
+  "id": "s_9ba69205b5754f36",
+  "brand": {
+    "id": "brand_ffc4a1c49cf54f8a",
+    "name": null,
+    "public": false
+  },
+  "businesses": [
+    {
+      "id": "b_e2b732861b9744ae",
+      "name": "修老式机械钟",
+      "type": null,
+      "aliases": [],
+      "status": "confirmed",
+      "evidence": [
+        {
+          "input_id": "u_b02ac6b59a684b49",
+          "quote": "修老式机械钟。"
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "id": "f_344542352dd64f62",
+      "scope": "b_e2b732861b9744ae",
+      "label": "经营内容",
+      "value": "修老式机械钟",
+      "qualifiers": {},
+      "kind": "other",
+      "evidence": [
+        {
+          "input_id": "u_b02ac6b59a684b49",
+          "quote": "修老式机械钟。"
+        }
+      ],
+      "status": "confirmed",
+      "visibility": "public",
+      "revision": 1,
+      "replaces": null,
+      "issue": "",
+      "individual": false
+    },
+    {
+      "id": "f_75d938ca22804c3c",
+      "scope": "b_e2b732861b9744ae",
+      "label": "维修流程步骤",
+      "value": "先检查机芯和发条",
+      "qualifiers": {},
+      "kind": "rule",
+      "evidence": [
+        {
+          "input_id": "u_f60f6f2f906248b5",
+          "quote": "店里先检查机芯和发条，"
+        }
+      ],
+      "status": "confirmed",
+      "visibility": "public",
+      "revision": 1,
+      "replaces": null,
+      "issue": "",
+      "individual": false
+    },
+    {
+      "id": "f_efdd25d879b74fc5",
+      "scope": "b_e2b732861b9744ae",
+      "label": "维修流程步骤",
+      "value": "再报维修价",
+      "qualifiers": {},
+      "kind": "rule",
+      "evidence": [
+        {
+          "input_id": "u_f60f6f2f906248b5",
+          "quote": "再报维修价，"
+        }
+      ],
+      "status": "confirmed",
+      "visibility": "public",
+      "revision": 1,
+      "replaces": null,
+      "issue": "",
+      "individual": false
+    },
+    {
+      "id": "f_9bc3ceb32dd14029",
+      "scope": "b_e2b732861b9744ae",
+      "label": "维修流程步骤",
+      "value": "客人同意才拆",
+      "qualifiers": {},
+      "kind": "rule",
+      "evidence": [
+        {
+          "input_id": "u_f60f6f2f906248b5",
+          "quote": "客人同意才拆。"
+        }
+      ],
+      "status": "confirmed",
+      "visibility": "public",
+      "revision": 1,
+      "replaces": null,
+      "issue": "",
+      "individual": false
+    }
+  ],
+  "questions": [],
+  "inputs": [
+    {
+      "id": "u_b02ac6b59a684b49",
+      "text": "修老式机械钟。",
+      "source": "merchant",
+      "status": "applied",
+      "business_id": null,
+      "question": "您最近一次接待顾客时，具体提供了哪一项服务或商品？",
+      "error": "",
+      "at": "2026-12-26T13:43:59.994364+00:00"
+    },
+    {
+      "id": "u_f60f6f2f906248b5",
+      "text": "店里先检查机芯和发条，再报维修价，客人同意才拆。",
+      "source": "merchant",
+      "status": "applied",
+      "business_id": "b_e2b732861b9744ae",
+      "question": "修老式机械钟时，您最近一次给顾客上发条或调整齿轮用了什么工具？",
+      "error": "",
+      "at": "2026-12-26T13:45:16.973376+00:00"
+    },
+    {
+      "id": "u_84343d87ad8c4e86",
+      "text": "店里先检查机芯和发条，再报维修价，客人同意才拆。",
+      "source": "merchant",
+      "status": "applied",
+      "business_id": "b_e2b732861b9744ae",
+      "question": "修老式机械钟时，您最近一次收到顾客寄来的钟，里面通常都包含哪些零件？",
+      "error": "",
+      "at": "2026-12-26T13:47:25.286340+00:00"
+    }
+  ],
+  "history": [
+    {
+      "action": "propose",
+      "target": "b_e2b732861b9744ae",
+      "source": "model",
+      "detail": "u_b02ac6b59a684b49",
+      "at": "2026-12-26T13:44:02.552635+00:00"
+    },
+    {
+      "action": "propose",
+      "target": "f_344542352dd64f62",
+      "source": "model",
+      "detail": "",
+      "at": "2026-12-26T13:44:02.552635+00:00"
+    },
+    {
+      "action": "propose",
+      "target": "f_75d938ca22804c3c",
+      "source": "model",
+      "detail": "",
+      "at": "2026-12-26T13:45:24.110652+00:00"
+    },
+    {
+      "action": "propose",
+      "target": "f_efdd25d879b74fc5",
+      "source": "model",
+      "detail": "",
+      "at": "2026-12-26T13:45:24.110652+00:00"
+    },
+    {
+      "action": "propose",
+      "target": "f_9bc3ceb32dd14029",
+      "source": "model",
+      "detail": "",
+      "at": "2026-12-26T13:45:24.110652+00:00"
+    },
+    {
+      "action": "confirm",
+      "target": "b_e2b732861b9744ae",
+      "source": "user",
+      "detail": "",
+      "at": "2026-12-26T13:51:06.061012+00:00"
+    },
+    {
+      "action": "confirm",
+      "target": "f_344542352dd64f62",
+      "source": "user",
+      "detail": "",
+      "at": "2026-12-26T13:51:06.061012+00:00"
+    },
+    {
+      "action": "public",
+      "target": "f_344542352dd64f62",
+      "source": "user",
+      "detail": "",
+      "at": "2026-12-26T13:51:06.061012+00:00"
+    },
+    {
+      "action": "confirm",
+      "target": "f_75d938ca22804c3c",
+      "source": "user",
+      "detail": "",
+      "at": "2026-12-26T13:51:06.061012+00:00"
+    },
+    {
+      "action": "public",
+      "target": "f_75d938ca22804c3c",
+      "source": "user",
+      "detail": "",
+      "at": "2026-12-26T13:51:06.061012+00:00"
+    },
+    {
+      "action": "confirm",
+      "target": "f_efdd25d879b74fc5",
+      "source": "user",
+      "detail": "",
+      "at": "2026-12-26T13:51:06.061012+00:00"
+    },
+    {
+      "action": "public",
+      "target": "f_efdd25d879b74fc5",
+      "source": "user",
+      "detail": "",
+      "at": "2026-12-26T13:51:06.061012+00:00"
+    },
+    {
+      "action": "confirm",
+      "target": "f_9bc3ceb32dd14029",
+      "source": "user",
+      "detail": "",
+      "at": "2026-12-26T13:51:06.061012+00:00"
+    },
+    {
+      "action": "public",
+      "target": "f_9bc3ceb32dd14029",
+      "source": "user",
+      "detail": "",
+      "at": "2026-12-26T13:51:06.061012+00:00"
+    }
+  ],
+  "clarifications": [],
+  "suggestions": [],
+  "dismissed": [],
+  "hold_ids": [],
+  "notices": [],
+  "stopped": false
+}

@@ -1,0 +1,3320 @@
+[
+  {
+    "action": "create",
+    "input": {
+      "id": null,
+      "version": "aebee3ac8c8a15c3be9e6c71"
+    },
+    "response": {
+      "profile": {
+        "schema_version": "1.0",
+        "id": "s_c646c138d8de41c7",
+        "brand": {
+          "id": "brand_8356081af5f24e44",
+          "name": null,
+          "public": false
+        },
+        "businesses": [],
+        "facts": [],
+        "questions": [],
+        "inputs": [],
+        "history": [],
+        "clarifications": [],
+        "suggestions": [],
+        "dismissed": [],
+        "hold_ids": [],
+        "notices": [],
+        "stopped": false
+      },
+      "version": "335d3c4f62427c1bad526e7b",
+      "basic": {
+        "area": null,
+        "contact": null
+      }
+    }
+  },
+  {
+    "action": "basic",
+    "input": {
+      "id": "s_c646c138d8de41c7",
+      "version": "335d3c4f62427c1bad526e7b",
+      "name": "西岸帆船"
+    },
+    "response": {
+      "profile": {
+        "schema_version": "1.0",
+        "id": "s_c646c138d8de41c7",
+        "brand": {
+          "id": "brand_8356081af5f24e44",
+          "name": "西岸帆船",
+          "public": false
+        },
+        "businesses": [],
+        "facts": [],
+        "questions": [],
+        "inputs": [],
+        "history": [
+          {
+            "action": "brand",
+            "target": "s_c646c138d8de41c7",
+            "source": "user",
+            "detail": "西岸帆船",
+            "at": "2026-12-26T13:38:46.147187+00:00"
+          }
+        ],
+        "clarifications": [],
+        "suggestions": [],
+        "dismissed": [],
+        "hold_ids": [],
+        "notices": [],
+        "stopped": false
+      },
+      "version": "b0c622af686a18a0a66dc693",
+      "basic": {
+        "area": null,
+        "contact": null
+      }
+    }
+  },
+  {
+    "action": "ingest",
+    "input": {
+      "id": "s_c646c138d8de41c7",
+      "version": "b0c622af686a18a0a66dc693",
+      "text": "做帆船体验课，也有帆船寄存服务。体验课要提前一天预约，寄存按月收。",
+      "scope": null,
+      "question": null
+    },
+    "response": {
+      "profile": {
+        "schema_version": "1.0",
+        "id": "s_c646c138d8de41c7",
+        "brand": {
+          "id": "brand_8356081af5f24e44",
+          "name": "西岸帆船",
+          "public": false
+        },
+        "businesses": [
+          {
+            "id": "b_2a8e071eb1944677",
+            "name": "帆船体验课",
+            "type": null,
+            "aliases": [],
+            "status": "pending",
+            "evidence": [
+              {
+                "input_id": "u_be69aaf571284b44",
+                "quote": "做帆船体验课，"
+              }
+            ]
+          },
+          {
+            "id": "b_6370def362d74e7d",
+            "name": "帆船寄存服务",
+            "type": null,
+            "aliases": [],
+            "status": "pending",
+            "evidence": [
+              {
+                "input_id": "u_be69aaf571284b44",
+                "quote": "也有帆船寄存服务。"
+              }
+            ]
+          }
+        ],
+        "facts": [
+          {
+            "id": "f_230db2d604b547e1",
+            "scope": "b_2a8e071eb1944677",
+            "label": "经营方式",
+            "value": "做帆船体验课",
+            "qualifiers": {},
+            "kind": "other",
+            "evidence": [
+              {
+                "input_id": "u_be69aaf571284b44",
+                "quote": "做帆船体验课，"
+              }
+            ],
+            "status": "pending",
+            "visibility": "unknown",
+            "revision": 1,
+            "replaces": null,
+            "issue": "",
+            "individual": false
+          },
+          {
+            "id": "f_eee57ceea7ba4824",
+            "scope": "b_2a8e071eb1944677",
+            "label": "预约规则",
+            "value": "体验课要提前一天预约",
+            "qualifiers": {},
+            "kind": "rule",
+            "evidence": [
+              {
+                "input_id": "u_be69aaf571284b44",
+                "quote": "体验课要提前一天预约，"
+              }
+            ],
+            "status": "pending",
+            "visibility": "unknown",
+            "revision": 1,
+            "replaces": null,
+            "issue": "",
+            "individual": false
+          },
+          {
+            "id": "f_05c6c3f325344f9b",
+            "scope": "b_6370def362d74e7d",
+            "label": "经营方式",
+            "value": "有帆船寄存服务",
+            "qualifiers": {},
+            "kind": "other",
+            "evidence": [
+              {
+                "input_id": "u_be69aaf571284b44",
+                "quote": "也有帆船寄存服务。"
+              }
+            ],
+            "status": "pending",
+            "visibility": "unknown",
+            "revision": 1,
+            "replaces": null,
+            "issue": "",
+            "individual": false
+          },
+          {
+            "id": "f_5c3acadfcaf8466d",
+            "scope": "b_6370def362d74e7d",
+            "label": "收费周期",
+            "value": "按月收",
+            "qualifiers": {},
+            "kind": "rule",
+            "evidence": [
+              {
+                "input_id": "u_be69aaf571284b44",
+                "quote": "寄存按月收。"
+              }
+            ],
+            "status": "pending",
+            "visibility": "unknown",
+            "revision": 1,
+            "replaces": null,
+            "issue": "",
+            "individual": false
+          }
+        ],
+        "questions": [],
+        "inputs": [
+          {
+            "id": "u_be69aaf571284b44",
+            "text": "做帆船体验课，也有帆船寄存服务。体验课要提前一天预约，寄存按月收。",
+            "source": "merchant",
+            "status": "applied",
+            "business_id": null,
+            "question": null,
+            "error": "",
+            "at": "2026-12-26T13:38:46.158664+00:00"
+          }
+        ],
+        "history": [
+          {
+            "action": "brand",
+            "target": "s_c646c138d8de41c7",
+            "source": "user",
+            "detail": "西岸帆船",
+            "at": "2026-12-26T13:38:46.147187+00:00"
+          },
+          {
+            "action": "propose",
+            "target": "b_2a8e071eb1944677",
+            "source": "model",
+            "detail": "u_be69aaf571284b44",
+            "at": "2026-12-26T13:39:00.748313+00:00"
+          },
+          {
+            "action": "propose",
+            "target": "b_6370def362d74e7d",
+            "source": "model",
+            "detail": "u_be69aaf571284b44",
+            "at": "2026-12-26T13:39:00.748313+00:00"
+          },
+          {
+            "action": "propose",
+            "target": "f_230db2d604b547e1",
+            "source": "model",
+            "detail": "",
+            "at": "2026-12-26T13:39:00.748313+00:00"
+          },
+          {
+            "action": "propose",
+            "target": "f_eee57ceea7ba4824",
+            "source": "model",
+            "detail": "",
+            "at": "2026-12-26T13:39:00.749316+00:00"
+          },
+          {
+            "action": "propose",
+            "target": "f_05c6c3f325344f9b",
+            "source": "model",
+            "detail": "",
+            "at": "2026-12-26T13:39:00.749316+00:00"
+          },
+          {
+            "action": "propose",
+            "target": "f_5c3acadfcaf8466d",
+            "source": "model",
+            "detail": "",
+            "at": "2026-12-26T13:39:00.749316+00:00"
+          }
+        ],
+        "clarifications": [],
+        "suggestions": [
+          "请确认“按月收”是指按自然月结算，还是按实际使用天数折算？"
+        ],
+        "dismissed": [],
+        "hold_ids": [],
+        "notices": [],
+        "stopped": false
+      },
+      "version": "f9f1dee32e69f9a2ba685cf3",
+      "basic": {
+        "area": null,
+        "contact": null
+      },
+      "error": null,
+      "calls": [
+        {
+          "input_id": "u_be69aaf571284b44",
+          "attempt": 1,
+          "ok": true,
+          "usage": {
+            "completion_tokens": 133,
+            "prompt_tokens": 983,
+            "total_tokens": 1116
+          },
+          "model": "Qwen3.5-4B-Q5_K_M",
+          "latency_ms": 14583
+        }
+      ]
+    }
+  },
+  {
+    "action": "guide",
+    "input": {
+      "id": "s_c646c138d8de41c7",
+      "version": "f9f1dee32e69f9a2ba685cf3",
+      "scope": "b_2a8e071eb1944677",
+      "skipped": [],
+      "focus": ""
+    },
+    "response": {
+      "guide": {
+        "question": "西岸帆船体验课最近一单，您当时具体准备了哪些安全装备？",
+        "scope": "b_2a8e071eb1944677",
+        "hints": [
+          "准备救生衣",
+          "穿戴护具"
+        ],
+        "why": "让顾客提前确认自身装备是否齐全，确保下水安全。",
+        "usage": {
+          "completion_tokens": 80,
+          "prompt_tokens": 712,
+          "total_tokens": 792
+        },
+        "model": "Qwen3.5-4B-Q5_K_M"
+      }
+    }
+  },
+  {
+    "action": "ingest",
+    "input": {
+      "id": "s_c646c138d8de41c7",
+      "version": "f9f1dee32e69f9a2ba685cf3",
+      "text": "那次教练按每个人的尺码发救生衣，上船前逐个检查卡扣。",
+      "scope": "b_2a8e071eb1944677",
+      "question": "西岸帆船体验课最近一单，您当时具体准备了哪些安全装备？"
+    },
+    "response": {
+      "profile": {
+        "schema_version": "1.0",
+        "id": "s_c646c138d8de41c7",
+        "brand": {
+          "id": "brand_8356081af5f24e44",
+          "name": "西岸帆船",
+          "public": false
+        },
+        "businesses": [
+          {
+            "id": "b_2a8e071eb1944677",
+            "name": "帆船体验课",
+            "type": null,
+            "aliases": [],
+            "status": "pending",
+            "evidence": [
+              {
+                "input_id": "u_be69aaf571284b44",
+                "quote": "做帆船体验课，"
+              }
+            ]
+          },
+          {
+            "id": "b_6370def362d74e7d",
+            "name": "帆船寄存服务",
+            "type": null,
+            "aliases": [],
+            "status": "pending",
+            "evidence": [
+              {
+                "input_id": "u_be69aaf571284b44",
+                "quote": "也有帆船寄存服务。"
+              }
+            ]
+          }
+        ],
+        "facts": [
+          {
+            "id": "f_230db2d604b547e1",
+            "scope": "b_2a8e071eb1944677",
+            "label": "经营方式",
+            "value": "做帆船体验课",
+            "qualifiers": {},
+            "kind": "other",
+            "evidence": [
+              {
+                "input_id": "u_be69aaf571284b44",
+                "quote": "做帆船体验课，"
+              }
+            ],
+            "status": "pending",
+            "visibility": "unknown",
+            "revision": 1,
+            "replaces": null,
+            "issue": "",
+            "individual": false
+          },
+          {
+            "id": "f_eee57ceea7ba4824",
+            "scope": "b_2a8e071eb1944677",
+            "label": "预约规则",
+            "value": "体验课要提前一天预约",
+            "qualifiers": {},
+            "kind": "rule",
+            "evidence": [
+              {
+                "input_id": "u_be69aaf571284b44",
+                "quote": "体验课要提前一天预约，"
+              }
+            ],
+            "status": "pending",
+            "visibility": "unknown",
+            "revision": 1,
+            "replaces": null,
+            "issue": "",
+            "individual": false
+          },
+          {
+            "id": "f_05c6c3f325344f9b",
+            "scope": "b_6370def362d74e7d",
+            "label": "经营方式",
+            "value": "有帆船寄存服务",
+            "qualifiers": {},
+            "kind": "other",
+            "evidence": [
+              {
+                "input_id": "u_be69aaf571284b44",
+                "quote": "也有帆船寄存服务。"
+              }
+            ],
+            "status": "pending",
+            "visibility": "unknown",
+            "revision": 1,
+            "replaces": null,
+            "issue": "",
+            "individual": false
+          },
+          {
+            "id": "f_5c3acadfcaf8466d",
+            "scope": "b_6370def362d74e7d",
+            "label": "收费周期",
+            "value": "按月收",
+            "qualifiers": {},
+            "kind": "rule",
+            "evidence": [
+              {
+                "input_id": "u_be69aaf571284b44",
+                "quote": "寄存按月收。"
+              }
+            ],
+            "status": "pending",
+            "visibility": "unknown",
+            "revision": 1,
+            "replaces": null,
+            "issue": "",
+            "individual": false
+          },
+          {
+            "id": "f_ea27957509214146",
+            "scope": "b_2a8e071eb1944677",
+            "label": "救生衣发放方式",
+            "value": "按每个人的尺码发",
+            "qualifiers": {},
+            "kind": "case",
+            "evidence": [
+              {
+                "input_id": "u_b8c295b5aa144aa7",
+                "quote": "那次教练按每个人的尺码发救生衣，"
+              }
+            ],
+            "status": "pending",
+            "visibility": "unknown",
+            "revision": 1,
+            "replaces": null,
+            "issue": "",
+            "individual": false
+          },
+          {
+            "id": "f_34407d3a98ba4605",
+            "scope": "b_2a8e071eb1944677",
+            "label": "救生衣检查时机",
+            "value": "上船前逐个检查卡扣",
+            "qualifiers": {},
+            "kind": "case",
+            "evidence": [
+              {
+                "input_id": "u_b8c295b5aa144aa7",
+                "quote": "上船前逐个检查卡扣。"
+              }
+            ],
+            "status": "pending",
+            "visibility": "unknown",
+            "revision": 1,
+            "replaces": null,
+            "issue": "",
+            "individual": false
+          }
+        ],
+        "questions": [],
+        "inputs": [
+          {
+            "id": "u_be69aaf571284b44",
+            "text": "做帆船体验课，也有帆船寄存服务。体验课要提前一天预约，寄存按月收。",
+            "source": "merchant",
+            "status": "applied",
+            "business_id": null,
+            "question": null,
+            "error": "",
+            "at": "2026-12-26T13:38:46.158664+00:00"
+          },
+          {
+            "id": "u_b8c295b5aa144aa7",
+            "text": "那次教练按每个人的尺码发救生衣，上船前逐个检查卡扣。",
+            "source": "merchant",
+            "status": "applied",
+            "business_id": "b_2a8e071eb1944677",
+            "question": "西岸帆船体验课最近一单，您当时具体准备了哪些安全装备？",
+            "error": "",
+            "at": "2026-12-26T13:40:25.337264+00:00"
+          }
+        ],
+        "history": [
+          {
+            "action": "brand",
+            "target": "s_c646c138d8de41c7",
+            "source": "user",
+            "detail": "西岸帆船",
+            "at": "2026-12-26T13:38:46.147187+00:00"
+          },
+          {
+            "action": "propose",
+            "target": "b_2a8e071eb1944677",
+            "source": "model",
+            "detail": "u_be69aaf571284b44",
+            "at": "2026-12-26T13:39:00.748313+00:00"
+          },
+          {
+            "action": "propose",
+            "target": "b_6370def362d74e7d",
+            "source": "model",
+            "detail": "u_be69aaf571284b44",
+            "at": "2026-12-26T13:39:00.748313+00:00"
+          },
+          {
+            "action": "propose",
+            "target": "f_230db2d604b547e1",
+            "source": "model",
+            "detail": "",
+            "at": "2026-12-26T13:39:00.748313+00:00"
+          },
+          {
+            "action": "propose",
+            "target": "f_eee57ceea7ba4824",
+            "source": "model",
+            "detail": "",
+            "at": "2026-12-26T13:39:00.749316+00:00"
+          },
+          {
+            "action": "propose",
+            "target": "f_05c6c3f325344f9b",
+            "source": "model",
+            "detail": "",
+            "at": "2026-12-26T13:39:00.749316+00:00"
+          },
+          {
+            "action": "propose",
+            "target": "f_5c3acadfcaf8466d",
+            "source": "model",
+            "detail": "",
+            "at": "2026-12-26T13:39:00.749316+00:00"
+          },
+          {
+            "action": "propose",
+            "target": "f_ea27957509214146",
+            "source": "model",
+            "detail": "",
+            "at": "2026-12-26T13:40:30.004724+00:00"
+          },
+          {
+            "action": "propose",
+            "target": "f_34407d3a98ba4605",
+            "source": "model",
+            "detail": "",
+            "at": "2026-12-26T13:40:30.004724+00:00"
+          }
+        ],
+        "clarifications": [],
+        "suggestions": [],
+        "dismissed": [],
+        "hold_ids": [],
+        "notices": [],
+        "stopped": false
+      },
+      "version": "c6d378f521716abdc6ba70f2",
+      "basic": {
+        "area": null,
+        "contact": null
+      },
+      "error": null,
+      "calls": [
+        {
+          "input_id": "u_b8c295b5aa144aa7",
+          "attempt": 1,
+          "ok": true,
+          "usage": {
+            "completion_tokens": 64,
+            "prompt_tokens": 1428,
+            "total_tokens": 1492
+          },
+          "model": "Qwen3.5-4B-Q5_K_M",
+          "latency_ms": 4661
+        }
+      ]
+    }
+  },
+  {
+    "action": "guide",
+    "input": {
+      "id": "s_c646c138d8de41c7",
+      "version": "c6d378f521716abdc6ba70f2",
+      "scope": "b_6370def362d74e7d",
+      "skipped": [
+        "西岸帆船体验课最近一单，您当时具体准备了哪些安全装备？"
+      ],
+      "focus": ""
+    },
+    "response": {
+      "guide": {
+        "question": "西岸帆船寄存服务最近一单，您当时具体准备了哪些安全装备？",
+        "scope": "b_6370def362d74e7d",
+        "hints": [
+          "检查装备清单"
+        ],
+        "why": "帮助顾客提前确认装备是否齐全，避免出发时遗漏。",
+        "usage": {
+          "completion_tokens": 80,
+          "prompt_tokens": 726,
+          "total_tokens": 806
+        },
+        "model": "Qwen3.5-4B-Q5_K_M"
+      }
+    }
+  },
+  {
+    "action": "skip",
+    "input": {
+      "id": "s_c646c138d8de41c7",
+      "version": "c6d378f521716abdc6ba70f2"
+    },
+    "response": {
+      "profile": {
+        "schema_version": "1.0",
+        "id": "s_c646c138d8de41c7",
+        "brand": {
+          "id": "brand_8356081af5f24e44",
+          "name": "西岸帆船",
+          "public": false
+        },
+        "businesses": [
+          {
+            "id": "b_2a8e071eb1944677",
+            "name": "帆船体验课",
+            "type": null,
+            "aliases": [],
+            "status": "pending",
+            "evidence": [
+              {
+                "input_id": "u_be69aaf571284b44",
+                "quote": "做帆船体验课，"
+              }
+            ]
+          },
+          {
+            "id": "b_6370def362d74e7d",
+            "name": "帆船寄存服务",
+            "type": null,
+            "aliases": [],
+            "status": "pending",
+            "evidence": [
+              {
+                "input_id": "u_be69aaf571284b44",
+                "quote": "也有帆船寄存服务。"
+              }
+            ]
+          }
+        ],
+        "facts": [
+          {
+            "id": "f_230db2d604b547e1",
+            "scope": "b_2a8e071eb1944677",
+            "label": "经营方式",
+            "value": "做帆船体验课",
+            "qualifiers": {},
+            "kind": "other",
+            "evidence": [
+              {
+                "input_id": "u_be69aaf571284b44",
+                "quote": "做帆船体验课，"
+              }
+            ],
+            "status": "pending",
+            "visibility": "unknown",
+            "revision": 1,
+            "replaces": null,
+            "issue": "",
+            "individual": false
+          },
+          {
+            "id": "f_eee57ceea7ba4824",
+            "scope": "b_2a8e071eb1944677",
+            "label": "预约规则",
+            "value": "体验课要提前一天预约",
+            "qualifiers": {},
+            "kind": "rule",
+            "evidence": [
+              {
+                "input_id": "u_be69aaf571284b44",
+                "quote": "体验课要提前一天预约，"
+              }
+            ],
+            "status": "pending",
+            "visibility": "unknown",
+            "revision": 1,
+            "replaces": null,
+            "issue": "",
+            "individual": false
+          },
+          {
+            "id": "f_05c6c3f325344f9b",
+            "scope": "b_6370def362d74e7d",
+            "label": "经营方式",
+            "value": "有帆船寄存服务",
+            "qualifiers": {},
+            "kind": "other",
+            "evidence": [
+              {
+                "input_id": "u_be69aaf571284b44",
+                "quote": "也有帆船寄存服务。"
+              }
+            ],
+            "status": "pending",
+            "visibility": "unknown",
+            "revision": 1,
+            "replaces": null,
+            "issue": "",
+            "individual": false
+          },
+          {
+            "id": "f_5c3acadfcaf8466d",
+            "scope": "b_6370def362d74e7d",
+            "label": "收费周期",
+            "value": "按月收",
+            "qualifiers": {},
+            "kind": "rule",
+            "evidence": [
+              {
+                "input_id": "u_be69aaf571284b44",
+                "quote": "寄存按月收。"
+              }
+            ],
+            "status": "pending",
+            "visibility": "unknown",
+            "revision": 1,
+            "replaces": null,
+            "issue": "",
+            "individual": false
+          },
+          {
+            "id": "f_ea27957509214146",
+            "scope": "b_2a8e071eb1944677",
+            "label": "救生衣发放方式",
+            "value": "按每个人的尺码发",
+            "qualifiers": {},
+            "kind": "case",
+            "evidence": [
+              {
+                "input_id": "u_b8c295b5aa144aa7",
+                "quote": "那次教练按每个人的尺码发救生衣，"
+              }
+            ],
+            "status": "pending",
+            "visibility": "unknown",
+            "revision": 1,
+            "replaces": null,
+            "issue": "",
+            "individual": false
+          },
+          {
+            "id": "f_34407d3a98ba4605",
+            "scope": "b_2a8e071eb1944677",
+            "label": "救生衣检查时机",
+            "value": "上船前逐个检查卡扣",
+            "qualifiers": {},
+            "kind": "case",
+            "evidence": [
+              {
+                "input_id": "u_b8c295b5aa144aa7",
+                "quote": "上船前逐个检查卡扣。"
+              }
+            ],
+            "status": "pending",
+            "visibility": "unknown",
+            "revision": 1,
+            "replaces": null,
+            "issue": "",
+            "individual": false
+          }
+        ],
+        "questions": [],
+        "inputs": [
+          {
+            "id": "u_be69aaf571284b44",
+            "text": "做帆船体验课，也有帆船寄存服务。体验课要提前一天预约，寄存按月收。",
+            "source": "merchant",
+            "status": "applied",
+            "business_id": null,
+            "question": null,
+            "error": "",
+            "at": "2026-12-26T13:38:46.158664+00:00"
+          },
+          {
+            "id": "u_b8c295b5aa144aa7",
+            "text": "那次教练按每个人的尺码发救生衣，上船前逐个检查卡扣。",
+            "source": "merchant",
+            "status": "applied",
+            "business_id": "b_2a8e071eb1944677",
+            "question": "西岸帆船体验课最近一单，您当时具体准备了哪些安全装备？",
+            "error": "",
+            "at": "2026-12-26T13:40:25.337264+00:00"
+          }
+        ],
+        "history": [
+          {
+            "action": "brand",
+            "target": "s_c646c138d8de41c7",
+            "source": "user",
+            "detail": "西岸帆船",
+            "at": "2026-12-26T13:38:46.147187+00:00"
+          },
+          {
+            "action": "propose",
+            "target": "b_2a8e071eb1944677",
+            "source": "model",
+            "detail": "u_be69aaf571284b44",
+            "at": "2026-12-26T13:39:00.748313+00:00"
+          },
+          {
+            "action": "propose",
+            "target": "b_6370def362d74e7d",
+            "source": "model",
+            "detail": "u_be69aaf571284b44",
+            "at": "2026-12-26T13:39:00.748313+00:00"
+          },
+          {
+            "action": "propose",
+            "target": "f_230db2d604b547e1",
+            "source": "model",
+            "detail": "",
+            "at": "2026-12-26T13:39:00.748313+00:00"
+          },
+          {
+            "action": "propose",
+            "target": "f_eee57ceea7ba4824",
+            "source": "model",
+            "detail": "",
+            "at": "2026-12-26T13:39:00.749316+00:00"
+          },
+          {
+            "action": "propose",
+            "target": "f_05c6c3f325344f9b",
+            "source": "model",
+            "detail": "",
+            "at": "2026-12-26T13:39:00.749316+00:00"
+          },
+          {
+            "action": "propose",
+            "target": "f_5c3acadfcaf8466d",
+            "source": "model",
+            "detail": "",
+            "at": "2026-12-26T13:39:00.749316+00:00"
+          },
+          {
+            "action": "propose",
+            "target": "f_ea27957509214146",
+            "source": "model",
+            "detail": "",
+            "at": "2026-12-26T13:40:30.004724+00:00"
+          },
+          {
+            "action": "propose",
+            "target": "f_34407d3a98ba4605",
+            "source": "model",
+            "detail": "",
+            "at": "2026-12-26T13:40:30.004724+00:00"
+          },
+          {
+            "action": "skip",
+            "target": "s_c646c138d8de41c7",
+            "source": "user",
+            "detail": "",
+            "at": "2026-12-26T13:43:34.618737+00:00"
+          }
+        ],
+        "clarifications": [],
+        "suggestions": [],
+        "dismissed": [],
+        "hold_ids": [],
+        "notices": [],
+        "stopped": false
+      },
+      "version": "643f60fdb7a83d468d8fbc57",
+      "basic": {
+        "area": null,
+        "contact": null
+      }
+    }
+  },
+  {
+    "action": "guide",
+    "input": {
+      "id": "s_c646c138d8de41c7",
+      "version": "643f60fdb7a83d468d8fbc57",
+      "scope": "b_6370def362d74e7d",
+      "skipped": [
+        "西岸帆船体验课最近一单，您当时具体准备了哪些安全装备？",
+        "西岸帆船寄存服务最近一单，您当时具体准备了哪些安全装备？"
+      ],
+      "focus": ""
+    },
+    "response": {
+      "message": "没有生成合适的新问题，可以换个方向或直接补充。"
+    }
+  },
+  {
+    "action": "guide",
+    "input": {
+      "id": "s_c646c138d8de41c7",
+      "version": "643f60fdb7a83d468d8fbc57",
+      "scope": "b_6370def362d74e7d",
+      "skipped": [
+        "西岸帆船体验课最近一单，您当时具体准备了哪些安全装备？",
+        "西岸帆船寄存服务最近一单，您当时具体准备了哪些安全装备？"
+      ],
+      "focus": ""
+    },
+    "response": {
+      "message": "没有生成合适的新问题，可以换个方向或直接补充。"
+    }
+  },
+  {
+    "action": "guide",
+    "input": {
+      "id": "s_c646c138d8de41c7",
+      "version": "643f60fdb7a83d468d8fbc57",
+      "scope": "b_6370def362d74e7d",
+      "skipped": [
+        "西岸帆船体验课最近一单，您当时具体准备了哪些安全装备？",
+        "西岸帆船寄存服务最近一单，您当时具体准备了哪些安全装备？"
+      ],
+      "focus": ""
+    },
+    "response": {
+      "guide": {
+        "question": "帆船寄存时，您通常要求顾客在来之前提供哪些证件或文件？",
+        "scope": "b_6370def362d74e7d",
+        "hints": [],
+        "why": "让顾客提前确认材料，避免现场因缺证无法办理。",
+        "usage": {
+          "completion_tokens": 160,
+          "prompt_tokens": 1490,
+          "total_tokens": 1650
+        },
+        "model": "Qwen3.5-4B-Q5_K_M"
+      }
+    }
+  },
+  {
+    "action": "ingest",
+    "input": {
+      "id": "s_c646c138d8de41c7",
+      "version": "643f60fdb7a83d468d8fbc57",
+      "text": "寄存不用交证件，先报船长和船宽，确认有空位才收船。",
+      "scope": "b_6370def362d74e7d",
+      "question": "帆船寄存时，您通常要求顾客在来之前提供哪些证件或文件？"
+    },
+    "response": {
+      "profile": {
+        "schema_version": "1.0",
+        "id": "s_c646c138d8de41c7",
+        "brand": {
+          "id": "brand_8356081af5f24e44",
+          "name": "西岸帆船",
+          "public": false
+        },
+        "businesses": [
+          {
+            "id": "b_2a8e071eb1944677",
+            "name": "帆船体验课",
+            "type": null,
+            "aliases": [],
+            "status": "pending",
+            "evidence": [
+              {
+                "input_id": "u_be69aaf571284b44",
+                "quote": "做帆船体验课，"
+              }
+            ]
+          },
+          {
+            "id": "b_6370def362d74e7d",
+            "name": "帆船寄存服务",
+            "type": null,
+            "aliases": [],
+            "status": "pending",
+            "evidence": [
+              {
+                "input_id": "u_be69aaf571284b44",
+                "quote": "也有帆船寄存服务。"
+              }
+            ]
+          }
+        ],
+        "facts": [
+          {
+            "id": "f_230db2d604b547e1",
+            "scope": "b_2a8e071eb1944677",
+            "label": "经营方式",
+            "value": "做帆船体验课",
+            "qualifiers": {},
+            "kind": "other",
+            "evidence": [
+              {
+                "input_id": "u_be69aaf571284b44",
+                "quote": "做帆船体验课，"
+              }
+            ],
+            "status": "pending",
+            "visibility": "unknown",
+            "revision": 1,
+            "replaces": null,
+            "issue": "",
+            "individual": false
+          },
+          {
+            "id": "f_eee57ceea7ba4824",
+            "scope": "b_2a8e071eb1944677",
+            "label": "预约规则",
+            "value": "体验课要提前一天预约",
+            "qualifiers": {},
+            "kind": "rule",
+            "evidence": [
+              {
+                "input_id": "u_be69aaf571284b44",
+                "quote": "体验课要提前一天预约，"
+              }
+            ],
+            "status": "pending",
+            "visibility": "unknown",
+            "revision": 1,
+            "replaces": null,
+            "issue": "",
+            "individual": false
+          },
+          {
+            "id": "f_05c6c3f325344f9b",
+            "scope": "b_6370def362d74e7d",
+            "label": "经营方式",
+            "value": "有帆船寄存服务",
+            "qualifiers": {},
+            "kind": "other",
+            "evidence": [
+              {
+                "input_id": "u_be69aaf571284b44",
+                "quote": "也有帆船寄存服务。"
+              }
+            ],
+            "status": "pending",
+            "visibility": "unknown",
+            "revision": 1,
+            "replaces": null,
+            "issue": "",
+            "individual": false
+          },
+          {
+            "id": "f_5c3acadfcaf8466d",
+            "scope": "b_6370def362d74e7d",
+            "label": "收费周期",
+            "value": "按月收",
+            "qualifiers": {},
+            "kind": "rule",
+            "evidence": [
+              {
+                "input_id": "u_be69aaf571284b44",
+                "quote": "寄存按月收。"
+              }
+            ],
+            "status": "pending",
+            "visibility": "unknown",
+            "revision": 1,
+            "replaces": null,
+            "issue": "",
+            "individual": false
+          },
+          {
+            "id": "f_ea27957509214146",
+            "scope": "b_2a8e071eb1944677",
+            "label": "救生衣发放方式",
+            "value": "按每个人的尺码发",
+            "qualifiers": {},
+            "kind": "case",
+            "evidence": [
+              {
+                "input_id": "u_b8c295b5aa144aa7",
+                "quote": "那次教练按每个人的尺码发救生衣，"
+              }
+            ],
+            "status": "pending",
+            "visibility": "unknown",
+            "revision": 1,
+            "replaces": null,
+            "issue": "",
+            "individual": false
+          },
+          {
+            "id": "f_34407d3a98ba4605",
+            "scope": "b_2a8e071eb1944677",
+            "label": "救生衣检查时机",
+            "value": "上船前逐个检查卡扣",
+            "qualifiers": {},
+            "kind": "case",
+            "evidence": [
+              {
+                "input_id": "u_b8c295b5aa144aa7",
+                "quote": "上船前逐个检查卡扣。"
+              }
+            ],
+            "status": "pending",
+            "visibility": "unknown",
+            "revision": 1,
+            "replaces": null,
+            "issue": "",
+            "individual": false
+          },
+          {
+            "id": "f_26a5fef94ccd4e58",
+            "scope": "b_6370def362d74e7d",
+            "label": "证件要求",
+            "value": "不用交证件",
+            "qualifiers": {},
+            "kind": "rule",
+            "evidence": [
+              {
+                "input_id": "u_ba66d5bbf546486e",
+                "quote": "寄存不用交证件，"
+              }
+            ],
+            "status": "pending",
+            "visibility": "unknown",
+            "revision": 1,
+            "replaces": null,
+            "issue": "",
+            "individual": false
+          },
+          {
+            "id": "f_afa6c1e71bad4da3",
+            "scope": "b_6370def362d74e7d",
+            "label": "信息提供",
+            "value": "先报船长和船宽",
+            "qualifiers": {},
+            "kind": "rule",
+            "evidence": [
+              {
+                "input_id": "u_ba66d5bbf546486e",
+                "quote": "先报船长和船宽，"
+              }
+            ],
+            "status": "pending",
+            "visibility": "unknown",
+            "revision": 1,
+            "replaces": null,
+            "issue": "",
+            "individual": false
+          },
+          {
+            "id": "f_253ef698969b4531",
+            "scope": "b_6370def362d74e7d",
+            "label": "收船条件",
+            "value": "确认有空位才收船",
+            "qualifiers": {},
+            "kind": "rule",
+            "evidence": [
+              {
+                "input_id": "u_ba66d5bbf546486e",
+                "quote": "确认有空位才收船。"
+              }
+            ],
+            "status": "pending",
+            "visibility": "unknown",
+            "revision": 1,
+            "replaces": null,
+            "issue": "",
+            "individual": false
+          }
+        ],
+        "questions": [],
+        "inputs": [
+          {
+            "id": "u_be69aaf571284b44",
+            "text": "做帆船体验课，也有帆船寄存服务。体验课要提前一天预约，寄存按月收。",
+            "source": "merchant",
+            "status": "applied",
+            "business_id": null,
+            "question": null,
+            "error": "",
+            "at": "2026-12-26T13:38:46.158664+00:00"
+          },
+          {
+            "id": "u_b8c295b5aa144aa7",
+            "text": "那次教练按每个人的尺码发救生衣，上船前逐个检查卡扣。",
+            "source": "merchant",
+            "status": "applied",
+            "business_id": "b_2a8e071eb1944677",
+            "question": "西岸帆船体验课最近一单，您当时具体准备了哪些安全装备？",
+            "error": "",
+            "at": "2026-12-26T13:40:25.337264+00:00"
+          },
+          {
+            "id": "u_ba66d5bbf546486e",
+            "text": "寄存不用交证件，先报船长和船宽，确认有空位才收船。",
+            "source": "merchant",
+            "status": "applied",
+            "business_id": "b_6370def362d74e7d",
+            "question": "帆船寄存时，您通常要求顾客在来之前提供哪些证件或文件？",
+            "error": "",
+            "at": "2026-12-26T13:47:54.243937+00:00"
+          }
+        ],
+        "history": [
+          {
+            "action": "brand",
+            "target": "s_c646c138d8de41c7",
+            "source": "user",
+            "detail": "西岸帆船",
+            "at": "2026-12-26T13:38:46.147187+00:00"
+          },
+          {
+            "action": "propose",
+            "target": "b_2a8e071eb1944677",
+            "source": "model",
+            "detail": "u_be69aaf571284b44",
+            "at": "2026-12-26T13:39:00.748313+00:00"
+          },
+          {
+            "action": "propose",
+            "target": "b_6370def362d74e7d",
+            "source": "model",
+            "detail": "u_be69aaf571284b44",
+            "at": "2026-12-26T13:39:00.748313+00:00"
+          },
+          {
+            "action": "propose",
+            "target": "f_230db2d604b547e1",
+            "source": "model",
+            "detail": "",
+            "at": "2026-12-26T13:39:00.748313+00:00"
+          },
+          {
+            "action": "propose",
+            "target": "f_eee57ceea7ba4824",
+            "source": "model",
+            "detail": "",
+            "at": "2026-12-26T13:39:00.749316+00:00"
+          },
+          {
+            "action": "propose",
+            "target": "f_05c6c3f325344f9b",
+            "source": "model",
+            "detail": "",
+            "at": "2026-12-26T13:39:00.749316+00:00"
+          },
+          {
+            "action": "propose",
+            "target": "f_5c3acadfcaf8466d",
+            "source": "model",
+            "detail": "",
+            "at": "2026-12-26T13:39:00.749316+00:00"
+          },
+          {
+            "action": "propose",
+            "target": "f_ea27957509214146",
+            "source": "model",
+            "detail": "",
+            "at": "2026-12-26T13:40:30.004724+00:00"
+          },
+          {
+            "action": "propose",
+            "target": "f_34407d3a98ba4605",
+            "source": "model",
+            "detail": "",
+            "at": "2026-12-26T13:40:30.004724+00:00"
+          },
+          {
+            "action": "skip",
+            "target": "s_c646c138d8de41c7",
+            "source": "user",
+            "detail": "",
+            "at": "2026-12-26T13:43:34.618737+00:00"
+          },
+          {
+            "action": "propose",
+            "target": "f_26a5fef94ccd4e58",
+            "source": "model",
+            "detail": "",
+            "at": "2026-12-26T13:48:00.330818+00:00"
+          },
+          {
+            "action": "propose",
+            "target": "f_afa6c1e71bad4da3",
+            "source": "model",
+            "detail": "",
+            "at": "2026-12-26T13:48:00.330818+00:00"
+          },
+          {
+            "action": "propose",
+            "target": "f_253ef698969b4531",
+            "source": "model",
+            "detail": "",
+            "at": "2026-12-26T13:48:00.330818+00:00"
+          }
+        ],
+        "clarifications": [],
+        "suggestions": [],
+        "dismissed": [],
+        "hold_ids": [],
+        "notices": [],
+        "stopped": false
+      },
+      "version": "2659c21d2c72f2bbe084e5f4",
+      "basic": {
+        "area": null,
+        "contact": null
+      },
+      "error": null,
+      "calls": [
+        {
+          "input_id": "u_ba66d5bbf546486e",
+          "attempt": 1,
+          "ok": true,
+          "usage": {
+            "completion_tokens": 87,
+            "prompt_tokens": 1538,
+            "total_tokens": 1625
+          },
+          "model": "Qwen3.5-4B-Q5_K_M",
+          "latency_ms": 6079
+        }
+      ]
+    }
+  },
+  {
+    "action": "guide",
+    "input": {
+      "id": "s_c646c138d8de41c7",
+      "version": "2659c21d2c72f2bbe084e5f4",
+      "scope": "b_2a8e071eb1944677",
+      "skipped": [
+        "西岸帆船体验课最近一单，您当时具体准备了哪些安全装备？",
+        "西岸帆船寄存服务最近一单，您当时具体准备了哪些安全装备？",
+        "帆船寄存时，您通常要求顾客在来之前提供哪些证件或文件？"
+      ],
+      "focus": ""
+    },
+    "response": {
+      "guide": {
+        "question": "帆船体验课当天，顾客到达后您通常先带他们做什么？",
+        "scope": "b_2a8e071eb1944677",
+        "hints": [],
+        "why": "帮助顾客提前了解上课流程，减少等待焦虑。",
+        "usage": {
+          "completion_tokens": 156,
+          "prompt_tokens": 1671,
+          "total_tokens": 1827
+        },
+        "model": "Qwen3.5-4B-Q5_K_M"
+      }
+    }
+  },
+  {
+    "action": "export",
+    "input": {
+      "id": "s_c646c138d8de41c7",
+      "version": "2659c21d2c72f2bbe084e5f4",
+      "scope": "*"
+    },
+    "response": {
+      "schema_version": "1.0",
+      "brand": {
+        "id": "brand_8356081af5f24e44",
+        "name": null
+      },
+      "businesses": [],
+      "facts": [],
+      "questions": []
+    }
+  },
+  {
+    "action": "review",
+    "input": {
+      "id": "s_c646c138d8de41c7",
+      "version": "2659c21d2c72f2bbe084e5f4",
+      "operations": [
+        {
+          "action": "confirm",
+          "id": "b_2a8e071eb1944677"
+        },
+        {
+          "action": "confirm",
+          "id": "f_230db2d604b547e1"
+        },
+        {
+          "action": "public",
+          "id": "f_230db2d604b547e1"
+        },
+        {
+          "action": "confirm",
+          "id": "f_eee57ceea7ba4824"
+        },
+        {
+          "action": "public",
+          "id": "f_eee57ceea7ba4824"
+        },
+        {
+          "action": "confirm",
+          "id": "f_ea27957509214146"
+        },
+        {
+          "action": "public",
+          "id": "f_ea27957509214146"
+        },
+        {
+          "action": "confirm",
+          "id": "f_34407d3a98ba4605"
+        },
+        {
+          "action": "public",
+          "id": "f_34407d3a98ba4605"
+        },
+        {
+          "action": "confirm",
+          "id": "b_6370def362d74e7d"
+        },
+        {
+          "action": "confirm",
+          "id": "f_05c6c3f325344f9b"
+        },
+        {
+          "action": "public",
+          "id": "f_05c6c3f325344f9b"
+        },
+        {
+          "action": "confirm",
+          "id": "f_5c3acadfcaf8466d"
+        },
+        {
+          "action": "public",
+          "id": "f_5c3acadfcaf8466d"
+        },
+        {
+          "action": "confirm",
+          "id": "f_26a5fef94ccd4e58"
+        },
+        {
+          "action": "public",
+          "id": "f_26a5fef94ccd4e58"
+        },
+        {
+          "action": "confirm",
+          "id": "f_afa6c1e71bad4da3"
+        },
+        {
+          "action": "public",
+          "id": "f_afa6c1e71bad4da3"
+        },
+        {
+          "action": "confirm",
+          "id": "f_253ef698969b4531"
+        },
+        {
+          "action": "public",
+          "id": "f_253ef698969b4531"
+        }
+      ]
+    },
+    "response": {
+      "profile": {
+        "schema_version": "1.0",
+        "id": "s_c646c138d8de41c7",
+        "brand": {
+          "id": "brand_8356081af5f24e44",
+          "name": "西岸帆船",
+          "public": false
+        },
+        "businesses": [
+          {
+            "id": "b_2a8e071eb1944677",
+            "name": "帆船体验课",
+            "type": null,
+            "aliases": [],
+            "status": "confirmed",
+            "evidence": [
+              {
+                "input_id": "u_be69aaf571284b44",
+                "quote": "做帆船体验课，"
+              }
+            ]
+          },
+          {
+            "id": "b_6370def362d74e7d",
+            "name": "帆船寄存服务",
+            "type": null,
+            "aliases": [],
+            "status": "confirmed",
+            "evidence": [
+              {
+                "input_id": "u_be69aaf571284b44",
+                "quote": "也有帆船寄存服务。"
+              }
+            ]
+          }
+        ],
+        "facts": [
+          {
+            "id": "f_230db2d604b547e1",
+            "scope": "b_2a8e071eb1944677",
+            "label": "经营方式",
+            "value": "做帆船体验课",
+            "qualifiers": {},
+            "kind": "other",
+            "evidence": [
+              {
+                "input_id": "u_be69aaf571284b44",
+                "quote": "做帆船体验课，"
+              }
+            ],
+            "status": "confirmed",
+            "visibility": "public",
+            "revision": 1,
+            "replaces": null,
+            "issue": "",
+            "individual": false
+          },
+          {
+            "id": "f_eee57ceea7ba4824",
+            "scope": "b_2a8e071eb1944677",
+            "label": "预约规则",
+            "value": "体验课要提前一天预约",
+            "qualifiers": {},
+            "kind": "rule",
+            "evidence": [
+              {
+                "input_id": "u_be69aaf571284b44",
+                "quote": "体验课要提前一天预约，"
+              }
+            ],
+            "status": "confirmed",
+            "visibility": "public",
+            "revision": 1,
+            "replaces": null,
+            "issue": "",
+            "individual": false
+          },
+          {
+            "id": "f_05c6c3f325344f9b",
+            "scope": "b_6370def362d74e7d",
+            "label": "经营方式",
+            "value": "有帆船寄存服务",
+            "qualifiers": {},
+            "kind": "other",
+            "evidence": [
+              {
+                "input_id": "u_be69aaf571284b44",
+                "quote": "也有帆船寄存服务。"
+              }
+            ],
+            "status": "confirmed",
+            "visibility": "public",
+            "revision": 1,
+            "replaces": null,
+            "issue": "",
+            "individual": false
+          },
+          {
+            "id": "f_5c3acadfcaf8466d",
+            "scope": "b_6370def362d74e7d",
+            "label": "收费周期",
+            "value": "按月收",
+            "qualifiers": {},
+            "kind": "rule",
+            "evidence": [
+              {
+                "input_id": "u_be69aaf571284b44",
+                "quote": "寄存按月收。"
+              }
+            ],
+            "status": "confirmed",
+            "visibility": "public",
+            "revision": 1,
+            "replaces": null,
+            "issue": "",
+            "individual": false
+          },
+          {
+            "id": "f_ea27957509214146",
+            "scope": "b_2a8e071eb1944677",
+            "label": "救生衣发放方式",
+            "value": "按每个人的尺码发",
+            "qualifiers": {},
+            "kind": "case",
+            "evidence": [
+              {
+                "input_id": "u_b8c295b5aa144aa7",
+                "quote": "那次教练按每个人的尺码发救生衣，"
+              }
+            ],
+            "status": "confirmed",
+            "visibility": "public",
+            "revision": 1,
+            "replaces": null,
+            "issue": "",
+            "individual": false
+          },
+          {
+            "id": "f_34407d3a98ba4605",
+            "scope": "b_2a8e071eb1944677",
+            "label": "救生衣检查时机",
+            "value": "上船前逐个检查卡扣",
+            "qualifiers": {},
+            "kind": "case",
+            "evidence": [
+              {
+                "input_id": "u_b8c295b5aa144aa7",
+                "quote": "上船前逐个检查卡扣。"
+              }
+            ],
+            "status": "confirmed",
+            "visibility": "public",
+            "revision": 1,
+            "replaces": null,
+            "issue": "",
+            "individual": false
+          },
+          {
+            "id": "f_26a5fef94ccd4e58",
+            "scope": "b_6370def362d74e7d",
+            "label": "证件要求",
+            "value": "不用交证件",
+            "qualifiers": {},
+            "kind": "rule",
+            "evidence": [
+              {
+                "input_id": "u_ba66d5bbf546486e",
+                "quote": "寄存不用交证件，"
+              }
+            ],
+            "status": "confirmed",
+            "visibility": "public",
+            "revision": 1,
+            "replaces": null,
+            "issue": "",
+            "individual": false
+          },
+          {
+            "id": "f_afa6c1e71bad4da3",
+            "scope": "b_6370def362d74e7d",
+            "label": "信息提供",
+            "value": "先报船长和船宽",
+            "qualifiers": {},
+            "kind": "rule",
+            "evidence": [
+              {
+                "input_id": "u_ba66d5bbf546486e",
+                "quote": "先报船长和船宽，"
+              }
+            ],
+            "status": "confirmed",
+            "visibility": "public",
+            "revision": 1,
+            "replaces": null,
+            "issue": "",
+            "individual": false
+          },
+          {
+            "id": "f_253ef698969b4531",
+            "scope": "b_6370def362d74e7d",
+            "label": "收船条件",
+            "value": "确认有空位才收船",
+            "qualifiers": {},
+            "kind": "rule",
+            "evidence": [
+              {
+                "input_id": "u_ba66d5bbf546486e",
+                "quote": "确认有空位才收船。"
+              }
+            ],
+            "status": "confirmed",
+            "visibility": "public",
+            "revision": 1,
+            "replaces": null,
+            "issue": "",
+            "individual": false
+          }
+        ],
+        "questions": [],
+        "inputs": [
+          {
+            "id": "u_be69aaf571284b44",
+            "text": "做帆船体验课，也有帆船寄存服务。体验课要提前一天预约，寄存按月收。",
+            "source": "merchant",
+            "status": "applied",
+            "business_id": null,
+            "question": null,
+            "error": "",
+            "at": "2026-12-26T13:38:46.158664+00:00"
+          },
+          {
+            "id": "u_b8c295b5aa144aa7",
+            "text": "那次教练按每个人的尺码发救生衣，上船前逐个检查卡扣。",
+            "source": "merchant",
+            "status": "applied",
+            "business_id": "b_2a8e071eb1944677",
+            "question": "西岸帆船体验课最近一单，您当时具体准备了哪些安全装备？",
+            "error": "",
+            "at": "2026-12-26T13:40:25.337264+00:00"
+          },
+          {
+            "id": "u_ba66d5bbf546486e",
+            "text": "寄存不用交证件，先报船长和船宽，确认有空位才收船。",
+            "source": "merchant",
+            "status": "applied",
+            "business_id": "b_6370def362d74e7d",
+            "question": "帆船寄存时，您通常要求顾客在来之前提供哪些证件或文件？",
+            "error": "",
+            "at": "2026-12-26T13:47:54.243937+00:00"
+          }
+        ],
+        "history": [
+          {
+            "action": "brand",
+            "target": "s_c646c138d8de41c7",
+            "source": "user",
+            "detail": "西岸帆船",
+            "at": "2026-12-26T13:38:46.147187+00:00"
+          },
+          {
+            "action": "propose",
+            "target": "b_2a8e071eb1944677",
+            "source": "model",
+            "detail": "u_be69aaf571284b44",
+            "at": "2026-12-26T13:39:00.748313+00:00"
+          },
+          {
+            "action": "propose",
+            "target": "b_6370def362d74e7d",
+            "source": "model",
+            "detail": "u_be69aaf571284b44",
+            "at": "2026-12-26T13:39:00.748313+00:00"
+          },
+          {
+            "action": "propose",
+            "target": "f_230db2d604b547e1",
+            "source": "model",
+            "detail": "",
+            "at": "2026-12-26T13:39:00.748313+00:00"
+          },
+          {
+            "action": "propose",
+            "target": "f_eee57ceea7ba4824",
+            "source": "model",
+            "detail": "",
+            "at": "2026-12-26T13:39:00.749316+00:00"
+          },
+          {
+            "action": "propose",
+            "target": "f_05c6c3f325344f9b",
+            "source": "model",
+            "detail": "",
+            "at": "2026-12-26T13:39:00.749316+00:00"
+          },
+          {
+            "action": "propose",
+            "target": "f_5c3acadfcaf8466d",
+            "source": "model",
+            "detail": "",
+            "at": "2026-12-26T13:39:00.749316+00:00"
+          },
+          {
+            "action": "propose",
+            "target": "f_ea27957509214146",
+            "source": "model",
+            "detail": "",
+            "at": "2026-12-26T13:40:30.004724+00:00"
+          },
+          {
+            "action": "propose",
+            "target": "f_34407d3a98ba4605",
+            "source": "model",
+            "detail": "",
+            "at": "2026-12-26T13:40:30.004724+00:00"
+          },
+          {
+            "action": "skip",
+            "target": "s_c646c138d8de41c7",
+            "source": "user",
+            "detail": "",
+            "at": "2026-12-26T13:43:34.618737+00:00"
+          },
+          {
+            "action": "propose",
+            "target": "f_26a5fef94ccd4e58",
+            "source": "model",
+            "detail": "",
+            "at": "2026-12-26T13:48:00.330818+00:00"
+          },
+          {
+            "action": "propose",
+            "target": "f_afa6c1e71bad4da3",
+            "source": "model",
+            "detail": "",
+            "at": "2026-12-26T13:48:00.330818+00:00"
+          },
+          {
+            "action": "propose",
+            "target": "f_253ef698969b4531",
+            "source": "model",
+            "detail": "",
+            "at": "2026-12-26T13:48:00.330818+00:00"
+          },
+          {
+            "action": "confirm",
+            "target": "b_2a8e071eb1944677",
+            "source": "user",
+            "detail": "",
+            "at": "2026-12-26T13:51:01.185876+00:00"
+          },
+          {
+            "action": "confirm",
+            "target": "f_230db2d604b547e1",
+            "source": "user",
+            "detail": "",
+            "at": "2026-12-26T13:51:01.185876+00:00"
+          },
+          {
+            "action": "public",
+            "target": "f_230db2d604b547e1",
+            "source": "user",
+            "detail": "",
+            "at": "2026-12-26T13:51:01.185876+00:00"
+          },
+          {
+            "action": "confirm",
+            "target": "f_eee57ceea7ba4824",
+            "source": "user",
+            "detail": "",
+            "at": "2026-12-26T13:51:01.185876+00:00"
+          },
+          {
+            "action": "public",
+            "target": "f_eee57ceea7ba4824",
+            "source": "user",
+            "detail": "",
+            "at": "2026-12-26T13:51:01.185876+00:00"
+          },
+          {
+            "action": "confirm",
+            "target": "f_ea27957509214146",
+            "source": "user",
+            "detail": "",
+            "at": "2026-12-26T13:51:01.185876+00:00"
+          },
+          {
+            "action": "public",
+            "target": "f_ea27957509214146",
+            "source": "user",
+            "detail": "",
+            "at": "2026-12-26T13:51:01.185876+00:00"
+          },
+          {
+            "action": "confirm",
+            "target": "f_34407d3a98ba4605",
+            "source": "user",
+            "detail": "",
+            "at": "2026-12-26T13:51:01.185876+00:00"
+          },
+          {
+            "action": "public",
+            "target": "f_34407d3a98ba4605",
+            "source": "user",
+            "detail": "",
+            "at": "2026-12-26T13:51:01.185876+00:00"
+          },
+          {
+            "action": "confirm",
+            "target": "b_6370def362d74e7d",
+            "source": "user",
+            "detail": "",
+            "at": "2026-12-26T13:51:01.185876+00:00"
+          },
+          {
+            "action": "confirm",
+            "target": "f_05c6c3f325344f9b",
+            "source": "user",
+            "detail": "",
+            "at": "2026-12-26T13:51:01.185876+00:00"
+          },
+          {
+            "action": "public",
+            "target": "f_05c6c3f325344f9b",
+            "source": "user",
+            "detail": "",
+            "at": "2026-12-26T13:51:01.185876+00:00"
+          },
+          {
+            "action": "confirm",
+            "target": "f_5c3acadfcaf8466d",
+            "source": "user",
+            "detail": "",
+            "at": "2026-12-26T13:51:01.185876+00:00"
+          },
+          {
+            "action": "public",
+            "target": "f_5c3acadfcaf8466d",
+            "source": "user",
+            "detail": "",
+            "at": "2026-12-26T13:51:01.185876+00:00"
+          },
+          {
+            "action": "confirm",
+            "target": "f_26a5fef94ccd4e58",
+            "source": "user",
+            "detail": "",
+            "at": "2026-12-26T13:51:01.185876+00:00"
+          },
+          {
+            "action": "public",
+            "target": "f_26a5fef94ccd4e58",
+            "source": "user",
+            "detail": "",
+            "at": "2026-12-26T13:51:01.185876+00:00"
+          },
+          {
+            "action": "confirm",
+            "target": "f_afa6c1e71bad4da3",
+            "source": "user",
+            "detail": "",
+            "at": "2026-12-26T13:51:01.185876+00:00"
+          },
+          {
+            "action": "public",
+            "target": "f_afa6c1e71bad4da3",
+            "source": "user",
+            "detail": "",
+            "at": "2026-12-26T13:51:01.185876+00:00"
+          },
+          {
+            "action": "confirm",
+            "target": "f_253ef698969b4531",
+            "source": "user",
+            "detail": "",
+            "at": "2026-12-26T13:51:01.185876+00:00"
+          },
+          {
+            "action": "public",
+            "target": "f_253ef698969b4531",
+            "source": "user",
+            "detail": "",
+            "at": "2026-12-26T13:51:01.185876+00:00"
+          }
+        ],
+        "clarifications": [],
+        "suggestions": [],
+        "dismissed": [],
+        "hold_ids": [],
+        "notices": [],
+        "stopped": false
+      },
+      "version": "775bc4a22a00df0ef21183c4",
+      "basic": {
+        "area": null,
+        "contact": null
+      }
+    }
+  },
+  {
+    "action": "basic",
+    "input": {
+      "id": "s_c646c138d8de41c7",
+      "version": "775bc4a22a00df0ef21183c4",
+      "name_public": true
+    },
+    "response": {
+      "profile": {
+        "schema_version": "1.0",
+        "id": "s_c646c138d8de41c7",
+        "brand": {
+          "id": "brand_8356081af5f24e44",
+          "name": "西岸帆船",
+          "public": true
+        },
+        "businesses": [
+          {
+            "id": "b_2a8e071eb1944677",
+            "name": "帆船体验课",
+            "type": null,
+            "aliases": [],
+            "status": "confirmed",
+            "evidence": [
+              {
+                "input_id": "u_be69aaf571284b44",
+                "quote": "做帆船体验课，"
+              }
+            ]
+          },
+          {
+            "id": "b_6370def362d74e7d",
+            "name": "帆船寄存服务",
+            "type": null,
+            "aliases": [],
+            "status": "confirmed",
+            "evidence": [
+              {
+                "input_id": "u_be69aaf571284b44",
+                "quote": "也有帆船寄存服务。"
+              }
+            ]
+          }
+        ],
+        "facts": [
+          {
+            "id": "f_230db2d604b547e1",
+            "scope": "b_2a8e071eb1944677",
+            "label": "经营方式",
+            "value": "做帆船体验课",
+            "qualifiers": {},
+            "kind": "other",
+            "evidence": [
+              {
+                "input_id": "u_be69aaf571284b44",
+                "quote": "做帆船体验课，"
+              }
+            ],
+            "status": "confirmed",
+            "visibility": "public",
+            "revision": 1,
+            "replaces": null,
+            "issue": "",
+            "individual": false
+          },
+          {
+            "id": "f_eee57ceea7ba4824",
+            "scope": "b_2a8e071eb1944677",
+            "label": "预约规则",
+            "value": "体验课要提前一天预约",
+            "qualifiers": {},
+            "kind": "rule",
+            "evidence": [
+              {
+                "input_id": "u_be69aaf571284b44",
+                "quote": "体验课要提前一天预约，"
+              }
+            ],
+            "status": "confirmed",
+            "visibility": "public",
+            "revision": 1,
+            "replaces": null,
+            "issue": "",
+            "individual": false
+          },
+          {
+            "id": "f_05c6c3f325344f9b",
+            "scope": "b_6370def362d74e7d",
+            "label": "经营方式",
+            "value": "有帆船寄存服务",
+            "qualifiers": {},
+            "kind": "other",
+            "evidence": [
+              {
+                "input_id": "u_be69aaf571284b44",
+                "quote": "也有帆船寄存服务。"
+              }
+            ],
+            "status": "confirmed",
+            "visibility": "public",
+            "revision": 1,
+            "replaces": null,
+            "issue": "",
+            "individual": false
+          },
+          {
+            "id": "f_5c3acadfcaf8466d",
+            "scope": "b_6370def362d74e7d",
+            "label": "收费周期",
+            "value": "按月收",
+            "qualifiers": {},
+            "kind": "rule",
+            "evidence": [
+              {
+                "input_id": "u_be69aaf571284b44",
+                "quote": "寄存按月收。"
+              }
+            ],
+            "status": "confirmed",
+            "visibility": "public",
+            "revision": 1,
+            "replaces": null,
+            "issue": "",
+            "individual": false
+          },
+          {
+            "id": "f_ea27957509214146",
+            "scope": "b_2a8e071eb1944677",
+            "label": "救生衣发放方式",
+            "value": "按每个人的尺码发",
+            "qualifiers": {},
+            "kind": "case",
+            "evidence": [
+              {
+                "input_id": "u_b8c295b5aa144aa7",
+                "quote": "那次教练按每个人的尺码发救生衣，"
+              }
+            ],
+            "status": "confirmed",
+            "visibility": "public",
+            "revision": 1,
+            "replaces": null,
+            "issue": "",
+            "individual": false
+          },
+          {
+            "id": "f_34407d3a98ba4605",
+            "scope": "b_2a8e071eb1944677",
+            "label": "救生衣检查时机",
+            "value": "上船前逐个检查卡扣",
+            "qualifiers": {},
+            "kind": "case",
+            "evidence": [
+              {
+                "input_id": "u_b8c295b5aa144aa7",
+                "quote": "上船前逐个检查卡扣。"
+              }
+            ],
+            "status": "confirmed",
+            "visibility": "public",
+            "revision": 1,
+            "replaces": null,
+            "issue": "",
+            "individual": false
+          },
+          {
+            "id": "f_26a5fef94ccd4e58",
+            "scope": "b_6370def362d74e7d",
+            "label": "证件要求",
+            "value": "不用交证件",
+            "qualifiers": {},
+            "kind": "rule",
+            "evidence": [
+              {
+                "input_id": "u_ba66d5bbf546486e",
+                "quote": "寄存不用交证件，"
+              }
+            ],
+            "status": "confirmed",
+            "visibility": "public",
+            "revision": 1,
+            "replaces": null,
+            "issue": "",
+            "individual": false
+          },
+          {
+            "id": "f_afa6c1e71bad4da3",
+            "scope": "b_6370def362d74e7d",
+            "label": "信息提供",
+            "value": "先报船长和船宽",
+            "qualifiers": {},
+            "kind": "rule",
+            "evidence": [
+              {
+                "input_id": "u_ba66d5bbf546486e",
+                "quote": "先报船长和船宽，"
+              }
+            ],
+            "status": "confirmed",
+            "visibility": "public",
+            "revision": 1,
+            "replaces": null,
+            "issue": "",
+            "individual": false
+          },
+          {
+            "id": "f_253ef698969b4531",
+            "scope": "b_6370def362d74e7d",
+            "label": "收船条件",
+            "value": "确认有空位才收船",
+            "qualifiers": {},
+            "kind": "rule",
+            "evidence": [
+              {
+                "input_id": "u_ba66d5bbf546486e",
+                "quote": "确认有空位才收船。"
+              }
+            ],
+            "status": "confirmed",
+            "visibility": "public",
+            "revision": 1,
+            "replaces": null,
+            "issue": "",
+            "individual": false
+          }
+        ],
+        "questions": [],
+        "inputs": [
+          {
+            "id": "u_be69aaf571284b44",
+            "text": "做帆船体验课，也有帆船寄存服务。体验课要提前一天预约，寄存按月收。",
+            "source": "merchant",
+            "status": "applied",
+            "business_id": null,
+            "question": null,
+            "error": "",
+            "at": "2026-12-26T13:38:46.158664+00:00"
+          },
+          {
+            "id": "u_b8c295b5aa144aa7",
+            "text": "那次教练按每个人的尺码发救生衣，上船前逐个检查卡扣。",
+            "source": "merchant",
+            "status": "applied",
+            "business_id": "b_2a8e071eb1944677",
+            "question": "西岸帆船体验课最近一单，您当时具体准备了哪些安全装备？",
+            "error": "",
+            "at": "2026-12-26T13:40:25.337264+00:00"
+          },
+          {
+            "id": "u_ba66d5bbf546486e",
+            "text": "寄存不用交证件，先报船长和船宽，确认有空位才收船。",
+            "source": "merchant",
+            "status": "applied",
+            "business_id": "b_6370def362d74e7d",
+            "question": "帆船寄存时，您通常要求顾客在来之前提供哪些证件或文件？",
+            "error": "",
+            "at": "2026-12-26T13:47:54.243937+00:00"
+          }
+        ],
+        "history": [
+          {
+            "action": "brand",
+            "target": "s_c646c138d8de41c7",
+            "source": "user",
+            "detail": "西岸帆船",
+            "at": "2026-12-26T13:38:46.147187+00:00"
+          },
+          {
+            "action": "propose",
+            "target": "b_2a8e071eb1944677",
+            "source": "model",
+            "detail": "u_be69aaf571284b44",
+            "at": "2026-12-26T13:39:00.748313+00:00"
+          },
+          {
+            "action": "propose",
+            "target": "b_6370def362d74e7d",
+            "source": "model",
+            "detail": "u_be69aaf571284b44",
+            "at": "2026-12-26T13:39:00.748313+00:00"
+          },
+          {
+            "action": "propose",
+            "target": "f_230db2d604b547e1",
+            "source": "model",
+            "detail": "",
+            "at": "2026-12-26T13:39:00.748313+00:00"
+          },
+          {
+            "action": "propose",
+            "target": "f_eee57ceea7ba4824",
+            "source": "model",
+            "detail": "",
+            "at": "2026-12-26T13:39:00.749316+00:00"
+          },
+          {
+            "action": "propose",
+            "target": "f_05c6c3f325344f9b",
+            "source": "model",
+            "detail": "",
+            "at": "2026-12-26T13:39:00.749316+00:00"
+          },
+          {
+            "action": "propose",
+            "target": "f_5c3acadfcaf8466d",
+            "source": "model",
+            "detail": "",
+            "at": "2026-12-26T13:39:00.749316+00:00"
+          },
+          {
+            "action": "propose",
+            "target": "f_ea27957509214146",
+            "source": "model",
+            "detail": "",
+            "at": "2026-12-26T13:40:30.004724+00:00"
+          },
+          {
+            "action": "propose",
+            "target": "f_34407d3a98ba4605",
+            "source": "model",
+            "detail": "",
+            "at": "2026-12-26T13:40:30.004724+00:00"
+          },
+          {
+            "action": "skip",
+            "target": "s_c646c138d8de41c7",
+            "source": "user",
+            "detail": "",
+            "at": "2026-12-26T13:43:34.618737+00:00"
+          },
+          {
+            "action": "propose",
+            "target": "f_26a5fef94ccd4e58",
+            "source": "model",
+            "detail": "",
+            "at": "2026-12-26T13:48:00.330818+00:00"
+          },
+          {
+            "action": "propose",
+            "target": "f_afa6c1e71bad4da3",
+            "source": "model",
+            "detail": "",
+            "at": "2026-12-26T13:48:00.330818+00:00"
+          },
+          {
+            "action": "propose",
+            "target": "f_253ef698969b4531",
+            "source": "model",
+            "detail": "",
+            "at": "2026-12-26T13:48:00.330818+00:00"
+          },
+          {
+            "action": "confirm",
+            "target": "b_2a8e071eb1944677",
+            "source": "user",
+            "detail": "",
+            "at": "2026-12-26T13:51:01.185876+00:00"
+          },
+          {
+            "action": "confirm",
+            "target": "f_230db2d604b547e1",
+            "source": "user",
+            "detail": "",
+            "at": "2026-12-26T13:51:01.185876+00:00"
+          },
+          {
+            "action": "public",
+            "target": "f_230db2d604b547e1",
+            "source": "user",
+            "detail": "",
+            "at": "2026-12-26T13:51:01.185876+00:00"
+          },
+          {
+            "action": "confirm",
+            "target": "f_eee57ceea7ba4824",
+            "source": "user",
+            "detail": "",
+            "at": "2026-12-26T13:51:01.185876+00:00"
+          },
+          {
+            "action": "public",
+            "target": "f_eee57ceea7ba4824",
+            "source": "user",
+            "detail": "",
+            "at": "2026-12-26T13:51:01.185876+00:00"
+          },
+          {
+            "action": "confirm",
+            "target": "f_ea27957509214146",
+            "source": "user",
+            "detail": "",
+            "at": "2026-12-26T13:51:01.185876+00:00"
+          },
+          {
+            "action": "public",
+            "target": "f_ea27957509214146",
+            "source": "user",
+            "detail": "",
+            "at": "2026-12-26T13:51:01.185876+00:00"
+          },
+          {
+            "action": "confirm",
+            "target": "f_34407d3a98ba4605",
+            "source": "user",
+            "detail": "",
+            "at": "2026-12-26T13:51:01.185876+00:00"
+          },
+          {
+            "action": "public",
+            "target": "f_34407d3a98ba4605",
+            "source": "user",
+            "detail": "",
+            "at": "2026-12-26T13:51:01.185876+00:00"
+          },
+          {
+            "action": "confirm",
+            "target": "b_6370def362d74e7d",
+            "source": "user",
+            "detail": "",
+            "at": "2026-12-26T13:51:01.185876+00:00"
+          },
+          {
+            "action": "confirm",
+            "target": "f_05c6c3f325344f9b",
+            "source": "user",
+            "detail": "",
+            "at": "2026-12-26T13:51:01.185876+00:00"
+          },
+          {
+            "action": "public",
+            "target": "f_05c6c3f325344f9b",
+            "source": "user",
+            "detail": "",
+            "at": "2026-12-26T13:51:01.185876+00:00"
+          },
+          {
+            "action": "confirm",
+            "target": "f_5c3acadfcaf8466d",
+            "source": "user",
+            "detail": "",
+            "at": "2026-12-26T13:51:01.185876+00:00"
+          },
+          {
+            "action": "public",
+            "target": "f_5c3acadfcaf8466d",
+            "source": "user",
+            "detail": "",
+            "at": "2026-12-26T13:51:01.185876+00:00"
+          },
+          {
+            "action": "confirm",
+            "target": "f_26a5fef94ccd4e58",
+            "source": "user",
+            "detail": "",
+            "at": "2026-12-26T13:51:01.185876+00:00"
+          },
+          {
+            "action": "public",
+            "target": "f_26a5fef94ccd4e58",
+            "source": "user",
+            "detail": "",
+            "at": "2026-12-26T13:51:01.185876+00:00"
+          },
+          {
+            "action": "confirm",
+            "target": "f_afa6c1e71bad4da3",
+            "source": "user",
+            "detail": "",
+            "at": "2026-12-26T13:51:01.185876+00:00"
+          },
+          {
+            "action": "public",
+            "target": "f_afa6c1e71bad4da3",
+            "source": "user",
+            "detail": "",
+            "at": "2026-12-26T13:51:01.185876+00:00"
+          },
+          {
+            "action": "confirm",
+            "target": "f_253ef698969b4531",
+            "source": "user",
+            "detail": "",
+            "at": "2026-12-26T13:51:01.185876+00:00"
+          },
+          {
+            "action": "public",
+            "target": "f_253ef698969b4531",
+            "source": "user",
+            "detail": "",
+            "at": "2026-12-26T13:51:01.185876+00:00"
+          },
+          {
+            "action": "brand",
+            "target": "s_c646c138d8de41c7",
+            "source": "user",
+            "detail": "public",
+            "at": "2026-12-26T13:51:01.198135+00:00"
+          }
+        ],
+        "clarifications": [],
+        "suggestions": [],
+        "dismissed": [],
+        "hold_ids": [],
+        "notices": [],
+        "stopped": false
+      },
+      "version": "194735bc82e6281805886582",
+      "basic": {
+        "area": null,
+        "contact": null
+      }
+    }
+  },
+  {
+    "action": "export",
+    "input": {
+      "id": "s_c646c138d8de41c7",
+      "version": "194735bc82e6281805886582",
+      "scope": "*"
+    },
+    "response": {
+      "schema_version": "1.0",
+      "brand": {
+        "id": "brand_8356081af5f24e44",
+        "name": "西岸帆船"
+      },
+      "businesses": [
+        {
+          "id": "b_2a8e071eb1944677",
+          "name": "帆船体验课"
+        },
+        {
+          "id": "b_6370def362d74e7d",
+          "name": "帆船寄存服务"
+        }
+      ],
+      "facts": [
+        {
+          "id": "f_230db2d604b547e1",
+          "scope": "b_2a8e071eb1944677",
+          "label": "经营方式",
+          "value": "做帆船体验课",
+          "qualifiers": {},
+          "kind": "other",
+          "revision": 1,
+          "business_name": "帆船体验课",
+          "source_ids": [
+            "u_be69aaf571284b44"
+          ]
+        },
+        {
+          "id": "f_eee57ceea7ba4824",
+          "scope": "b_2a8e071eb1944677",
+          "label": "预约规则",
+          "value": "体验课要提前一天预约",
+          "qualifiers": {},
+          "kind": "rule",
+          "revision": 1,
+          "business_name": "帆船体验课",
+          "source_ids": [
+            "u_be69aaf571284b44"
+          ]
+        },
+        {
+          "id": "f_05c6c3f325344f9b",
+          "scope": "b_6370def362d74e7d",
+          "label": "经营方式",
+          "value": "有帆船寄存服务",
+          "qualifiers": {},
+          "kind": "other",
+          "revision": 1,
+          "business_name": "帆船寄存服务",
+          "source_ids": [
+            "u_be69aaf571284b44"
+          ]
+        },
+        {
+          "id": "f_5c3acadfcaf8466d",
+          "scope": "b_6370def362d74e7d",
+          "label": "收费周期",
+          "value": "按月收",
+          "qualifiers": {},
+          "kind": "rule",
+          "revision": 1,
+          "business_name": "帆船寄存服务",
+          "source_ids": [
+            "u_be69aaf571284b44"
+          ]
+        },
+        {
+          "id": "f_ea27957509214146",
+          "scope": "b_2a8e071eb1944677",
+          "label": "救生衣发放方式",
+          "value": "按每个人的尺码发",
+          "qualifiers": {},
+          "kind": "case",
+          "revision": 1,
+          "business_name": "帆船体验课",
+          "source_ids": [
+            "u_b8c295b5aa144aa7"
+          ]
+        },
+        {
+          "id": "f_34407d3a98ba4605",
+          "scope": "b_2a8e071eb1944677",
+          "label": "救生衣检查时机",
+          "value": "上船前逐个检查卡扣",
+          "qualifiers": {},
+          "kind": "case",
+          "revision": 1,
+          "business_name": "帆船体验课",
+          "source_ids": [
+            "u_b8c295b5aa144aa7"
+          ]
+        },
+        {
+          "id": "f_26a5fef94ccd4e58",
+          "scope": "b_6370def362d74e7d",
+          "label": "证件要求",
+          "value": "不用交证件",
+          "qualifiers": {},
+          "kind": "rule",
+          "revision": 1,
+          "business_name": "帆船寄存服务",
+          "source_ids": [
+            "u_ba66d5bbf546486e"
+          ]
+        },
+        {
+          "id": "f_afa6c1e71bad4da3",
+          "scope": "b_6370def362d74e7d",
+          "label": "信息提供",
+          "value": "先报船长和船宽",
+          "qualifiers": {},
+          "kind": "rule",
+          "revision": 1,
+          "business_name": "帆船寄存服务",
+          "source_ids": [
+            "u_ba66d5bbf546486e"
+          ]
+        },
+        {
+          "id": "f_253ef698969b4531",
+          "scope": "b_6370def362d74e7d",
+          "label": "收船条件",
+          "value": "确认有空位才收船",
+          "qualifiers": {},
+          "kind": "rule",
+          "revision": 1,
+          "business_name": "帆船寄存服务",
+          "source_ids": [
+            "u_ba66d5bbf546486e"
+          ]
+        }
+      ],
+      "questions": []
+    }
+  },
+  {
+    "action": "export",
+    "input": {
+      "id": "s_c646c138d8de41c7",
+      "version": "194735bc82e6281805886582",
+      "scope": "b_2a8e071eb1944677"
+    },
+    "response": {
+      "schema_version": "1.0",
+      "brand": {
+        "id": "brand_8356081af5f24e44",
+        "name": "西岸帆船"
+      },
+      "businesses": [
+        {
+          "id": "b_2a8e071eb1944677",
+          "name": "帆船体验课"
+        }
+      ],
+      "facts": [
+        {
+          "id": "f_230db2d604b547e1",
+          "scope": "b_2a8e071eb1944677",
+          "label": "经营方式",
+          "value": "做帆船体验课",
+          "qualifiers": {},
+          "kind": "other",
+          "revision": 1,
+          "business_name": "帆船体验课",
+          "source_ids": [
+            "u_be69aaf571284b44"
+          ]
+        },
+        {
+          "id": "f_eee57ceea7ba4824",
+          "scope": "b_2a8e071eb1944677",
+          "label": "预约规则",
+          "value": "体验课要提前一天预约",
+          "qualifiers": {},
+          "kind": "rule",
+          "revision": 1,
+          "business_name": "帆船体验课",
+          "source_ids": [
+            "u_be69aaf571284b44"
+          ]
+        },
+        {
+          "id": "f_ea27957509214146",
+          "scope": "b_2a8e071eb1944677",
+          "label": "救生衣发放方式",
+          "value": "按每个人的尺码发",
+          "qualifiers": {},
+          "kind": "case",
+          "revision": 1,
+          "business_name": "帆船体验课",
+          "source_ids": [
+            "u_b8c295b5aa144aa7"
+          ]
+        },
+        {
+          "id": "f_34407d3a98ba4605",
+          "scope": "b_2a8e071eb1944677",
+          "label": "救生衣检查时机",
+          "value": "上船前逐个检查卡扣",
+          "qualifiers": {},
+          "kind": "case",
+          "revision": 1,
+          "business_name": "帆船体验课",
+          "source_ids": [
+            "u_b8c295b5aa144aa7"
+          ]
+        }
+      ],
+      "questions": []
+    }
+  },
+  {
+    "action": "export",
+    "input": {
+      "id": "s_c646c138d8de41c7",
+      "version": "194735bc82e6281805886582",
+      "scope": "b_6370def362d74e7d"
+    },
+    "response": {
+      "schema_version": "1.0",
+      "brand": {
+        "id": "brand_8356081af5f24e44",
+        "name": "西岸帆船"
+      },
+      "businesses": [
+        {
+          "id": "b_6370def362d74e7d",
+          "name": "帆船寄存服务"
+        }
+      ],
+      "facts": [
+        {
+          "id": "f_05c6c3f325344f9b",
+          "scope": "b_6370def362d74e7d",
+          "label": "经营方式",
+          "value": "有帆船寄存服务",
+          "qualifiers": {},
+          "kind": "other",
+          "revision": 1,
+          "business_name": "帆船寄存服务",
+          "source_ids": [
+            "u_be69aaf571284b44"
+          ]
+        },
+        {
+          "id": "f_5c3acadfcaf8466d",
+          "scope": "b_6370def362d74e7d",
+          "label": "收费周期",
+          "value": "按月收",
+          "qualifiers": {},
+          "kind": "rule",
+          "revision": 1,
+          "business_name": "帆船寄存服务",
+          "source_ids": [
+            "u_be69aaf571284b44"
+          ]
+        },
+        {
+          "id": "f_26a5fef94ccd4e58",
+          "scope": "b_6370def362d74e7d",
+          "label": "证件要求",
+          "value": "不用交证件",
+          "qualifiers": {},
+          "kind": "rule",
+          "revision": 1,
+          "business_name": "帆船寄存服务",
+          "source_ids": [
+            "u_ba66d5bbf546486e"
+          ]
+        },
+        {
+          "id": "f_afa6c1e71bad4da3",
+          "scope": "b_6370def362d74e7d",
+          "label": "信息提供",
+          "value": "先报船长和船宽",
+          "qualifiers": {},
+          "kind": "rule",
+          "revision": 1,
+          "business_name": "帆船寄存服务",
+          "source_ids": [
+            "u_ba66d5bbf546486e"
+          ]
+        },
+        {
+          "id": "f_253ef698969b4531",
+          "scope": "b_6370def362d74e7d",
+          "label": "收船条件",
+          "value": "确认有空位才收船",
+          "qualifiers": {},
+          "kind": "rule",
+          "revision": 1,
+          "business_name": "帆船寄存服务",
+          "source_ids": [
+            "u_ba66d5bbf546486e"
+          ]
+        }
+      ],
+      "questions": []
+    }
+  },
+  {
+    "action": "export",
+    "input": {
+      "id": "s_c646c138d8de41c7",
+      "version": "194735bc82e6281805886582",
+      "purpose": "internal"
+    },
+    "response": {
+      "schema_version": "1.0",
+      "id": "s_c646c138d8de41c7",
+      "brand": {
+        "id": "brand_8356081af5f24e44",
+        "name": "西岸帆船",
+        "public": true
+      },
+      "businesses": [
+        {
+          "id": "b_2a8e071eb1944677",
+          "name": "帆船体验课",
+          "type": null,
+          "aliases": [],
+          "status": "confirmed",
+          "evidence": [
+            {
+              "input_id": "u_be69aaf571284b44",
+              "quote": "做帆船体验课，"
+            }
+          ]
+        },
+        {
+          "id": "b_6370def362d74e7d",
+          "name": "帆船寄存服务",
+          "type": null,
+          "aliases": [],
+          "status": "confirmed",
+          "evidence": [
+            {
+              "input_id": "u_be69aaf571284b44",
+              "quote": "也有帆船寄存服务。"
+            }
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "id": "f_230db2d604b547e1",
+          "scope": "b_2a8e071eb1944677",
+          "label": "经营方式",
+          "value": "做帆船体验课",
+          "qualifiers": {},
+          "kind": "other",
+          "evidence": [
+            {
+              "input_id": "u_be69aaf571284b44",
+              "quote": "做帆船体验课，"
+            }
+          ],
+          "status": "confirmed",
+          "visibility": "public",
+          "revision": 1,
+          "replaces": null,
+          "issue": "",
+          "individual": false
+        },
+        {
+          "id": "f_eee57ceea7ba4824",
+          "scope": "b_2a8e071eb1944677",
+          "label": "预约规则",
+          "value": "体验课要提前一天预约",
+          "qualifiers": {},
+          "kind": "rule",
+          "evidence": [
+            {
+              "input_id": "u_be69aaf571284b44",
+              "quote": "体验课要提前一天预约，"
+            }
+          ],
+          "status": "confirmed",
+          "visibility": "public",
+          "revision": 1,
+          "replaces": null,
+          "issue": "",
+          "individual": false
+        },
+        {
+          "id": "f_05c6c3f325344f9b",
+          "scope": "b_6370def362d74e7d",
+          "label": "经营方式",
+          "value": "有帆船寄存服务",
+          "qualifiers": {},
+          "kind": "other",
+          "evidence": [
+            {
+              "input_id": "u_be69aaf571284b44",
+              "quote": "也有帆船寄存服务。"
+            }
+          ],
+          "status": "confirmed",
+          "visibility": "public",
+          "revision": 1,
+          "replaces": null,
+          "issue": "",
+          "individual": false
+        },
+        {
+          "id": "f_5c3acadfcaf8466d",
+          "scope": "b_6370def362d74e7d",
+          "label": "收费周期",
+          "value": "按月收",
+          "qualifiers": {},
+          "kind": "rule",
+          "evidence": [
+            {
+              "input_id": "u_be69aaf571284b44",
+              "quote": "寄存按月收。"
+            }
+          ],
+          "status": "confirmed",
+          "visibility": "public",
+          "revision": 1,
+          "replaces": null,
+          "issue": "",
+          "individual": false
+        },
+        {
+          "id": "f_ea27957509214146",
+          "scope": "b_2a8e071eb1944677",
+          "label": "救生衣发放方式",
+          "value": "按每个人的尺码发",
+          "qualifiers": {},
+          "kind": "case",
+          "evidence": [
+            {
+              "input_id": "u_b8c295b5aa144aa7",
+              "quote": "那次教练按每个人的尺码发救生衣，"
+            }
+          ],
+          "status": "confirmed",
+          "visibility": "public",
+          "revision": 1,
+          "replaces": null,
+          "issue": "",
+          "individual": false
+        },
+        {
+          "id": "f_34407d3a98ba4605",
+          "scope": "b_2a8e071eb1944677",
+          "label": "救生衣检查时机",
+          "value": "上船前逐个检查卡扣",
+          "qualifiers": {},
+          "kind": "case",
+          "evidence": [
+            {
+              "input_id": "u_b8c295b5aa144aa7",
+              "quote": "上船前逐个检查卡扣。"
+            }
+          ],
+          "status": "confirmed",
+          "visibility": "public",
+          "revision": 1,
+          "replaces": null,
+          "issue": "",
+          "individual": false
+        },
+        {
+          "id": "f_26a5fef94ccd4e58",
+          "scope": "b_6370def362d74e7d",
+          "label": "证件要求",
+          "value": "不用交证件",
+          "qualifiers": {},
+          "kind": "rule",
+          "evidence": [
+            {
+              "input_id": "u_ba66d5bbf546486e",
+              "quote": "寄存不用交证件，"
+            }
+          ],
+          "status": "confirmed",
+          "visibility": "public",
+          "revision": 1,
+          "replaces": null,
+          "issue": "",
+          "individual": false
+        },
+        {
+          "id": "f_afa6c1e71bad4da3",
+          "scope": "b_6370def362d74e7d",
+          "label": "信息提供",
+          "value": "先报船长和船宽",
+          "qualifiers": {},
+          "kind": "rule",
+          "evidence": [
+            {
+              "input_id": "u_ba66d5bbf546486e",
+              "quote": "先报船长和船宽，"
+            }
+          ],
+          "status": "confirmed",
+          "visibility": "public",
+          "revision": 1,
+          "replaces": null,
+          "issue": "",
+          "individual": false
+        },
+        {
+          "id": "f_253ef698969b4531",
+          "scope": "b_6370def362d74e7d",
+          "label": "收船条件",
+          "value": "确认有空位才收船",
+          "qualifiers": {},
+          "kind": "rule",
+          "evidence": [
+            {
+              "input_id": "u_ba66d5bbf546486e",
+              "quote": "确认有空位才收船。"
+            }
+          ],
+          "status": "confirmed",
+          "visibility": "public",
+          "revision": 1,
+          "replaces": null,
+          "issue": "",
+          "individual": false
+        }
+      ],
+      "questions": [],
+      "inputs": [
+        {
+          "id": "u_be69aaf571284b44",
+          "text": "做帆船体验课，也有帆船寄存服务。体验课要提前一天预约，寄存按月收。",
+          "source": "merchant",
+          "status": "applied",
+          "business_id": null,
+          "question": null,
+          "error": "",
+          "at": "2026-12-26T13:38:46.158664+00:00"
+        },
+        {
+          "id": "u_b8c295b5aa144aa7",
+          "text": "那次教练按每个人的尺码发救生衣，上船前逐个检查卡扣。",
+          "source": "merchant",
+          "status": "applied",
+          "business_id": "b_2a8e071eb1944677",
+          "question": "西岸帆船体验课最近一单，您当时具体准备了哪些安全装备？",
+          "error": "",
+          "at": "2026-12-26T13:40:25.337264+00:00"
+        },
+        {
+          "id": "u_ba66d5bbf546486e",
+          "text": "寄存不用交证件，先报船长和船宽，确认有空位才收船。",
+          "source": "merchant",
+          "status": "applied",
+          "business_id": "b_6370def362d74e7d",
+          "question": "帆船寄存时，您通常要求顾客在来之前提供哪些证件或文件？",
+          "error": "",
+          "at": "2026-12-26T13:47:54.243937+00:00"
+        }
+      ],
+      "history": [
+        {
+          "action": "brand",
+          "target": "s_c646c138d8de41c7",
+          "source": "user",
+          "detail": "西岸帆船",
+          "at": "2026-12-26T13:38:46.147187+00:00"
+        },
+        {
+          "action": "propose",
+          "target": "b_2a8e071eb1944677",
+          "source": "model",
+          "detail": "u_be69aaf571284b44",
+          "at": "2026-12-26T13:39:00.748313+00:00"
+        },
+        {
+          "action": "propose",
+          "target": "b_6370def362d74e7d",
+          "source": "model",
+          "detail": "u_be69aaf571284b44",
+          "at": "2026-12-26T13:39:00.748313+00:00"
+        },
+        {
+          "action": "propose",
+          "target": "f_230db2d604b547e1",
+          "source": "model",
+          "detail": "",
+          "at": "2026-12-26T13:39:00.748313+00:00"
+        },
+        {
+          "action": "propose",
+          "target": "f_eee57ceea7ba4824",
+          "source": "model",
+          "detail": "",
+          "at": "2026-12-26T13:39:00.749316+00:00"
+        },
+        {
+          "action": "propose",
+          "target": "f_05c6c3f325344f9b",
+          "source": "model",
+          "detail": "",
+          "at": "2026-12-26T13:39:00.749316+00:00"
+        },
+        {
+          "action": "propose",
+          "target": "f_5c3acadfcaf8466d",
+          "source": "model",
+          "detail": "",
+          "at": "2026-12-26T13:39:00.749316+00:00"
+        },
+        {
+          "action": "propose",
+          "target": "f_ea27957509214146",
+          "source": "model",
+          "detail": "",
+          "at": "2026-12-26T13:40:30.004724+00:00"
+        },
+        {
+          "action": "propose",
+          "target": "f_34407d3a98ba4605",
+          "source": "model",
+          "detail": "",
+          "at": "2026-12-26T13:40:30.004724+00:00"
+        },
+        {
+          "action": "skip",
+          "target": "s_c646c138d8de41c7",
+          "source": "user",
+          "detail": "",
+          "at": "2026-12-26T13:43:34.618737+00:00"
+        },
+        {
+          "action": "propose",
+          "target": "f_26a5fef94ccd4e58",
+          "source": "model",
+          "detail": "",
+          "at": "2026-12-26T13:48:00.330818+00:00"
+        },
+        {
+          "action": "propose",
+          "target": "f_afa6c1e71bad4da3",
+          "source": "model",
+          "detail": "",
+          "at": "2026-12-26T13:48:00.330818+00:00"
+        },
+        {
+          "action": "propose",
+          "target": "f_253ef698969b4531",
+          "source": "model",
+          "detail": "",
+          "at": "2026-12-26T13:48:00.330818+00:00"
+        },
+        {
+          "action": "confirm",
+          "target": "b_2a8e071eb1944677",
+          "source": "user",
+          "detail": "",
+          "at": "2026-12-26T13:51:01.185876+00:00"
+        },
+        {
+          "action": "confirm",
+          "target": "f_230db2d604b547e1",
+          "source": "user",
+          "detail": "",
+          "at": "2026-12-26T13:51:01.185876+00:00"
+        },
+        {
+          "action": "public",
+          "target": "f_230db2d604b547e1",
+          "source": "user",
+          "detail": "",
+          "at": "2026-12-26T13:51:01.185876+00:00"
+        },
+        {
+          "action": "confirm",
+          "target": "f_eee57ceea7ba4824",
+          "source": "user",
+          "detail": "",
+          "at": "2026-12-26T13:51:01.185876+00:00"
+        },
+        {
+          "action": "public",
+          "target": "f_eee57ceea7ba4824",
+          "source": "user",
+          "detail": "",
+          "at": "2026-12-26T13:51:01.185876+00:00"
+        },
+        {
+          "action": "confirm",
+          "target": "f_ea27957509214146",
+          "source": "user",
+          "detail": "",
+          "at": "2026-12-26T13:51:01.185876+00:00"
+        },
+        {
+          "action": "public",
+          "target": "f_ea27957509214146",
+          "source": "user",
+          "detail": "",
+          "at": "2026-12-26T13:51:01.185876+00:00"
+        },
+        {
+          "action": "confirm",
+          "target": "f_34407d3a98ba4605",
+          "source": "user",
+          "detail": "",
+          "at": "2026-12-26T13:51:01.185876+00:00"
+        },
+        {
+          "action": "public",
+          "target": "f_34407d3a98ba4605",
+          "source": "user",
+          "detail": "",
+          "at": "2026-12-26T13:51:01.185876+00:00"
+        },
+        {
+          "action": "confirm",
+          "target": "b_6370def362d74e7d",
+          "source": "user",
+          "detail": "",
+          "at": "2026-12-26T13:51:01.185876+00:00"
+        },
+        {
+          "action": "confirm",
+          "target": "f_05c6c3f325344f9b",
+          "source": "user",
+          "detail": "",
+          "at": "2026-12-26T13:51:01.185876+00:00"
+        },
+        {
+          "action": "public",
+          "target": "f_05c6c3f325344f9b",
+          "source": "user",
+          "detail": "",
+          "at": "2026-12-26T13:51:01.185876+00:00"
+        },
+        {
+          "action": "confirm",
+          "target": "f_5c3acadfcaf8466d",
+          "source": "user",
+          "detail": "",
+          "at": "2026-12-26T13:51:01.185876+00:00"
+        },
+        {
+          "action": "public",
+          "target": "f_5c3acadfcaf8466d",
+          "source": "user",
+          "detail": "",
+          "at": "2026-12-26T13:51:01.185876+00:00"
+        },
+        {
+          "action": "confirm",
+          "target": "f_26a5fef94ccd4e58",
+          "source": "user",
+          "detail": "",
+          "at": "2026-12-26T13:51:01.185876+00:00"
+        },
+        {
+          "action": "public",
+          "target": "f_26a5fef94ccd4e58",
+          "source": "user",
+          "detail": "",
+          "at": "2026-12-26T13:51:01.185876+00:00"
+        },
+        {
+          "action": "confirm",
+          "target": "f_afa6c1e71bad4da3",
+          "source": "user",
+          "detail": "",
+          "at": "2026-12-26T13:51:01.185876+00:00"
+        },
+        {
+          "action": "public",
+          "target": "f_afa6c1e71bad4da3",
+          "source": "user",
+          "detail": "",
+          "at": "2026-12-26T13:51:01.185876+00:00"
+        },
+        {
+          "action": "confirm",
+          "target": "f_253ef698969b4531",
+          "source": "user",
+          "detail": "",
+          "at": "2026-12-26T13:51:01.185876+00:00"
+        },
+        {
+          "action": "public",
+          "target": "f_253ef698969b4531",
+          "source": "user",
+          "detail": "",
+          "at": "2026-12-26T13:51:01.185876+00:00"
+        },
+        {
+          "action": "brand",
+          "target": "s_c646c138d8de41c7",
+          "source": "user",
+          "detail": "public",
+          "at": "2026-12-26T13:51:01.198135+00:00"
+        }
+      ],
+      "clarifications": [],
+      "suggestions": [],
+      "dismissed": [],
+      "hold_ids": [],
+      "notices": [],
+      "stopped": false
+    }
+  }
+]

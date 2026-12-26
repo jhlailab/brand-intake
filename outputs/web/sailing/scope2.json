@@ -1,0 +1,81 @@
+{
+  "schema_version": "1.0",
+  "brand": {
+    "id": "brand_16016dc3730d4626",
+    "name": "西岸帆船"
+  },
+  "businesses": [
+    {
+      "id": "b_bb4d4bd83ebd4af1",
+      "name": "帆船寄存服务"
+    }
+  ],
+  "facts": [
+    {
+      "id": "f_fc5c197b4e8340e2",
+      "scope": "b_bb4d4bd83ebd4af1",
+      "label": "经营方式",
+      "value": "有帆船寄存服务",
+      "qualifiers": {},
+      "kind": "other",
+      "revision": 1,
+      "business_name": "帆船寄存服务",
+      "source_ids": [
+        "u_b47ce3c385b840f5"
+      ]
+    },
+    {
+      "id": "f_ad4d89b228a946da",
+      "scope": "b_bb4d4bd83ebd4af1",
+      "label": "收费周期",
+      "value": "按月收",
+      "qualifiers": {},
+      "kind": "rule",
+      "revision": 1,
+      "business_name": "帆船寄存服务",
+      "source_ids": [
+        "u_b47ce3c385b840f5"
+      ]
+    },
+    {
+      "id": "f_9cc51d8a5cfc4e91",
+      "scope": "b_bb4d4bd83ebd4af1",
+      "label": "证件要求",
+      "value": "不用交证件",
+      "qualifiers": {},
+      "kind": "rule",
+      "revision": 1,
+      "business_name": "帆船寄存服务",
+      "source_ids": [
+        "u_f1c4bdeecf1b49aa"
+      ]
+    },
+    {
+      "id": "f_55164052036a47bd",
+      "scope": "b_bb4d4bd83ebd4af1",
+      "label": "信息提供",
+      "value": "先报船长和船宽",
+      "qualifiers": {},
+      "kind": "rule",
+      "revision": 1,
+      "business_name": "帆船寄存服务",
+      "source_ids": [
+        "u_f1c4bdeecf1b49aa"
+      ]
+    },
+    {
+      "id": "f_28040e2f960b4e31",
+      "scope": "b_bb4d4bd83ebd4af1",
+      "label": "收船条件",
+      "value": "确认有空位才收船",
+      "qualifiers": {},
+      "kind": "rule",
+      "revision": 1,
+      "business_name": "帆船寄存服务",
+      "source_ids": [
+        "u_f1c4bdeecf1b49aa"
+      ]
+    }
+  ],
+  "questions": []
+}

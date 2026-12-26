@@ -1,0 +1,5 @@
+breakfast 豆浆 7 public entries: original IDs, authorization, per-business downloads, internal download and pre-authorization exclusion verified
+photo 儿童上门拍摄/儿童棚拍 6 public entries: original IDs, authorization, per-business downloads, internal download and pre-authorization exclusion verified
+sailing 帆船体验课/帆船寄存服务 9 public entries: original IDs, authorization, per-business downloads, internal download and pre-authorization exclusion verified
+clock 修老式机械钟 4 public entries: original IDs, authorization, per-business downloads, internal download and pre-authorization exclusion verified
+checked saved browser JSON and downloaded files. All inputs fictional, model responses from the local server.

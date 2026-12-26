@@ -1,0 +1,137 @@
+{
+  "schema_version": "1.0",
+  "brand": {
+    "id": "brand_16016dc3730d4626",
+    "name": "西岸帆船"
+  },
+  "businesses": [
+    {
+      "id": "b_cce70c1543c343d6",
+      "name": "帆船体验课"
+    },
+    {
+      "id": "b_bb4d4bd83ebd4af1",
+      "name": "帆船寄存服务"
+    }
+  ],
+  "facts": [
+    {
+      "id": "f_e97047fee37d4539",
+      "scope": "b_cce70c1543c343d6",
+      "label": "经营方式",
+      "value": "做帆船体验课",
+      "qualifiers": {},
+      "kind": "other",
+      "revision": 1,
+      "business_name": "帆船体验课",
+      "source_ids": [
+        "u_b47ce3c385b840f5"
+      ]
+    },
+    {
+      "id": "f_bea36b006bd64006",
+      "scope": "b_cce70c1543c343d6",
+      "label": "预约规则",
+      "value": "体验课要提前一天预约",
+      "qualifiers": {},
+      "kind": "rule",
+      "revision": 1,
+      "business_name": "帆船体验课",
+      "source_ids": [
+        "u_b47ce3c385b840f5"
+      ]
+    },
+    {
+      "id": "f_fc5c197b4e8340e2",
+      "scope": "b_bb4d4bd83ebd4af1",
+      "label": "经营方式",
+      "value": "有帆船寄存服务",
+      "qualifiers": {},
+      "kind": "other",
+      "revision": 1,
+      "business_name": "帆船寄存服务",
+      "source_ids": [
+        "u_b47ce3c385b840f5"
+      ]
+    },
+    {
+      "id": "f_ad4d89b228a946da",
+      "scope": "b_bb4d4bd83ebd4af1",
+      "label": "收费周期",
+      "value": "按月收",
+      "qualifiers": {},
+      "kind": "rule",
+      "revision": 1,
+      "business_name": "帆船寄存服务",
+      "source_ids": [
+        "u_b47ce3c385b840f5"
+      ]
+    },
+    {
+      "id": "f_65c3dd1cf2a64b74",
+      "scope": "b_cce70c1543c343d6",
+      "label": "救生衣发放方式",
+      "value": "按每个人的尺码发",
+      "qualifiers": {},
+      "kind": "case",
+      "revision": 1,
+      "business_name": "帆船体验课",
+      "source_ids": [
+        "u_8ac1d2cdbbb143f6"
+      ]
+    },
+    {
+      "id": "f_259655bd83a242cb",
+      "scope": "b_cce70c1543c343d6",
+      "label": "救生衣检查时机",
+      "value": "上船前逐个检查卡扣",
+      "qualifiers": {},
+      "kind": "case",
+      "revision": 1,
+      "business_name": "帆船体验课",
+      "source_ids": [
+        "u_8ac1d2cdbbb143f6"
+      ]
+    },
+    {
+      "id": "f_9cc51d8a5cfc4e91",
+      "scope": "b_bb4d4bd83ebd4af1",
+      "label": "证件要求",
+      "value": "不用交证件",
+      "qualifiers": {},
+      "kind": "rule",
+      "revision": 1,
+      "business_name": "帆船寄存服务",
+      "source_ids": [
+        "u_f1c4bdeecf1b49aa"
+      ]
+    },
+    {
+      "id": "f_55164052036a47bd",
+      "scope": "b_bb4d4bd83ebd4af1",
+      "label": "信息提供",
+      "value": "先报船长和船宽",
+      "qualifiers": {},
+      "kind": "rule",
+      "revision": 1,
+      "business_name": "帆船寄存服务",
+      "source_ids": [
+        "u_f1c4bdeecf1b49aa"
+      ]
+    },
+    {
+      "id": "f_28040e2f960b4e31",
+      "scope": "b_bb4d4bd83ebd4af1",
+      "label": "收船条件",
+      "value": "确认有空位才收船",
+      "qualifiers": {},
+      "kind": "rule",
+      "revision": 1,
+      "business_name": "帆船寄存服务",
+      "source_ids": [
+        "u_f1c4bdeecf1b49aa"
+      ]
+    }
+  ],
+  "questions": []
+}

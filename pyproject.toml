@@ -15,12 +15,13 @@ test = ["pytest>=8,<10"]
 
 [project.scripts]
 brand-intake = "brand_intake.cli:main"
+brand-intake-web = "brand_intake.web:main"
 
 [tool.setuptools.packages.find]
 include = ["brand_intake*"]
 
 [tool.setuptools.package-data]
-brand_intake = ["prompts/*.md","prompts/*.json"]
+brand_intake = ["prompts/*.md","prompts/*.json","static/*"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]

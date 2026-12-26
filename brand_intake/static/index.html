@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#f8f8f6">
+<title>品牌资料 · Brand Intake</title>
+<link rel="icon" href="/logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/app.css">
+<script defer src="/app.js"></script>
+</head>
+<body>
+<header><div class="nav wrap">
+  <a class="wordmark" href="/"><img src="/logo.svg" alt="" width="34" height="34">Brand Intake</a>
+  <nav><button data-a="intake" class="current">资料填写</button><button data-a="library">我的档案</button></nav>
+  <div class="nav-right"><button id="model" data-a="help">连接中</button><i></i><button class="help" data-a="help">使用帮助</button></div>
+</div></header>
+<main id="app" class="wrap"><div class="loading">正在打开品牌资料…</div></main>
+<dialog id="modal" aria-labelledby="dialog-title"></dialog>
+<div id="toast" role="status" aria-live="polite"></div>
+<noscript>请启用 JavaScript 使用本机网页。</noscript>
+</body>
+</html>

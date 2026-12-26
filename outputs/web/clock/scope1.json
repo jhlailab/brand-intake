@@ -1,0 +1,68 @@
+{
+  "schema_version": "1.0",
+  "brand": {
+    "id": "brand_ffc4a1c49cf54f8a",
+    "name": null
+  },
+  "businesses": [
+    {
+      "id": "b_e2b732861b9744ae",
+      "name": "修老式机械钟"
+    }
+  ],
+  "facts": [
+    {
+      "id": "f_344542352dd64f62",
+      "scope": "b_e2b732861b9744ae",
+      "label": "经营内容",
+      "value": "修老式机械钟",
+      "qualifiers": {},
+      "kind": "other",
+      "revision": 1,
+      "business_name": "修老式机械钟",
+      "source_ids": [
+        "u_b02ac6b59a684b49"
+      ]
+    },
+    {
+      "id": "f_75d938ca22804c3c",
+      "scope": "b_e2b732861b9744ae",
+      "label": "维修流程步骤",
+      "value": "先检查机芯和发条",
+      "qualifiers": {},
+      "kind": "rule",
+      "revision": 1,
+      "business_name": "修老式机械钟",
+      "source_ids": [
+        "u_f60f6f2f906248b5"
+      ]
+    },
+    {
+      "id": "f_efdd25d879b74fc5",
+      "scope": "b_e2b732861b9744ae",
+      "label": "维修流程步骤",
+      "value": "再报维修价",
+      "qualifiers": {},
+      "kind": "rule",
+      "revision": 1,
+      "business_name": "修老式机械钟",
+      "source_ids": [
+        "u_f60f6f2f906248b5"
+      ]
+    },
+    {
+      "id": "f_9bc3ceb32dd14029",
+      "scope": "b_e2b732861b9744ae",
+      "label": "维修流程步骤",
+      "value": "客人同意才拆",
+      "qualifiers": {},
+      "kind": "rule",
+      "revision": 1,
+      "business_name": "修老式机械钟",
+      "source_ids": [
+        "u_f60f6f2f906248b5"
+      ]
+    }
+  ],
+  "questions": []
+}

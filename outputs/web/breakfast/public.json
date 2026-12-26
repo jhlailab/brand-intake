@@ -1,0 +1,107 @@
+{
+  "schema_version": "1.0",
+  "brand": {
+    "id": "brand_cfb59fa28f344f11",
+    "name": "巷口早铺"
+  },
+  "businesses": [
+    {
+      "id": "b_834dd1f520e445a1",
+      "name": "豆浆"
+    }
+  ],
+  "facts": [
+    {
+      "id": "f_af01f12e45254c6c",
+      "scope": "b_834dd1f520e445a1",
+      "label": "经营方式",
+      "value": "现磨",
+      "qualifiers": {},
+      "kind": "other",
+      "revision": 1,
+      "business_name": "豆浆",
+      "source_ids": [
+        "u_9ff769a8ae464f3c"
+      ]
+    },
+    {
+      "id": "f_67bc57e67ed74466",
+      "scope": "b_834dd1f520e445a1",
+      "label": "原料",
+      "value": "黄豆",
+      "qualifiers": {},
+      "kind": "other",
+      "revision": 1,
+      "business_name": "豆浆",
+      "source_ids": [
+        "u_220e424d7b464d86"
+      ]
+    },
+    {
+      "id": "f_077409b761a44b9a",
+      "scope": "b_834dd1f520e445a1",
+      "label": "预处理方式",
+      "value": "头一天晚上泡好",
+      "qualifiers": {},
+      "kind": "usual_practice",
+      "revision": 1,
+      "business_name": "豆浆",
+      "source_ids": [
+        "u_220e424d7b464d86"
+      ]
+    },
+    {
+      "id": "f_5a8a1530d3034754",
+      "scope": "b_834dd1f520e445a1",
+      "label": "加工时机",
+      "value": "早上开门前才磨",
+      "qualifiers": {},
+      "kind": "usual_practice",
+      "revision": 1,
+      "business_name": "豆浆",
+      "source_ids": [
+        "u_220e424d7b464d86"
+      ]
+    },
+    {
+      "id": "f_63bcb5e19c6c4604",
+      "scope": "b_834dd1f520e445a1",
+      "label": "开始磨豆时间",
+      "value": "早上五点半开始磨",
+      "qualifiers": {},
+      "kind": "case",
+      "revision": 1,
+      "business_name": "豆浆",
+      "source_ids": [
+        "u_9fa02c16ebc947be"
+      ]
+    },
+    {
+      "id": "f_6652717097574220",
+      "scope": "b_834dd1f520e445a1",
+      "label": "开门时间",
+      "value": "六点开门",
+      "qualifiers": {},
+      "kind": "case",
+      "revision": 1,
+      "business_name": "豆浆",
+      "source_ids": [
+        "u_9fa02c16ebc947be"
+      ]
+    },
+    {
+      "id": "f_533b30ccc0dd4ac0",
+      "scope": "b_834dd1f520e445a1",
+      "label": "收摊条件",
+      "value": "卖完就收摊",
+      "qualifiers": {},
+      "kind": "case",
+      "revision": 1,
+      "business_name": "豆浆",
+      "source_ids": [
+        "u_9fa02c16ebc947be"
+      ]
+    }
+  ],
+  "questions": []
+}

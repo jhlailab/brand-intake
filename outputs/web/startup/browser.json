@@ -1,0 +1,57 @@
+[
+  {
+    "action": "create",
+    "input": {},
+    "response": {
+      "profile": {
+        "schema_version": "1.0",
+        "id": "s_df63ab0df757419c",
+        "brand": {
+          "id": "brand_c5c038e61f834439",
+          "name": null,
+          "public": false
+        },
+        "businesses": [],
+        "facts": [],
+        "questions": [],
+        "inputs": [],
+        "history": [],
+        "clarifications": [],
+        "suggestions": [],
+        "dismissed": [],
+        "hold_ids": [],
+        "notices": [],
+        "stopped": false
+      },
+      "version": "5a89679a64d78dfdc57dc0f8",
+      "basic": {
+        "area": null,
+        "contact": null
+      }
+    }
+  },
+  {
+    "action": "guide",
+    "input": {
+      "id": "s_df63ab0df757419c",
+      "version": "5a89679a64d78dfdc57dc0f8",
+      "scope": null,
+      "skipped": [],
+      "focus": ""
+    },
+    "response": {
+      "guide": {
+        "question": "您最近一次接待顾客时，具体提供了哪一项服务或商品？",
+        "scope": null,
+        "hints": [],
+        "why": "帮您明确当前业务类型，以便后续询问具体操作细节。",
+        "usage": {
+          "completion_tokens": 76,
+          "prompt_tokens": 627,
+          "total_tokens": 703
+        },
+        "model": "Qwen3.5-4B-Q5_K_M"
+      }
+    }
+  }
+]
