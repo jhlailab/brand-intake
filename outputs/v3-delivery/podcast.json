@@ -1,0 +1,476 @@
+{
+  "case": "podcast",
+  "label": "播客剪辑：总称与子服务",
+  "holdout": false,
+  "completed_by_model": true,
+  "state": {
+    "schema_version": "3.0",
+    "id": "i_2eb86c0b4c894bf5",
+    "base": {
+      "name": "声波剪辑工作室",
+      "industry": "播客剪辑",
+      "industry_source": "custom",
+      "address": "线上经营，办公地在杭州市西湖区某园区",
+      "address_note": "",
+      "hints": ""
+    },
+    "values": [
+      {
+        "id": "v_aad72eccf1ac42e6",
+        "field": "main_products",
+        "text": "播客剪辑",
+        "applies_to": "",
+        "status": "rejected",
+        "source": "model",
+        "basis": "给客户做播客剪辑，单集精剪和整季制作都能接",
+        "replaces": "",
+        "needs_scope": false,
+        "edited": false,
+        "at": "2026-12-29T01:29:22.758692+00:00"
+      },
+      {
+        "id": "v_f2d754dfdd394267",
+        "field": "main_products",
+        "text": "单集精剪",
+        "applies_to": "",
+        "status": "confirmed",
+        "source": "model",
+        "basis": "给客户做播客剪辑，单集精剪和整季制作都能接",
+        "replaces": "",
+        "needs_scope": false,
+        "edited": false,
+        "at": "2026-12-29T01:29:22.758692+00:00"
+      },
+      {
+        "id": "v_c667f53614db4a17",
+        "field": "main_products",
+        "text": "整季制作",
+        "applies_to": "",
+        "status": "confirmed",
+        "source": "model",
+        "basis": "给客户做播客剪辑，单集精剪和整季制作都能接",
+        "replaces": "",
+        "needs_scope": false,
+        "edited": false,
+        "at": "2026-12-29T01:29:22.758692+00:00"
+      },
+      {
+        "id": "v_d2894ef56e0e4ace",
+        "field": "brand_features",
+        "text": "单集精剪和整季制作都能接",
+        "applies_to": "播客剪辑",
+        "status": "rejected",
+        "source": "model",
+        "basis": "给客户做播客剪辑，单集精剪和整季制作都能接",
+        "replaces": "",
+        "needs_scope": false,
+        "edited": false,
+        "at": "2026-12-29T01:29:22.758692+00:00"
+      },
+      {
+        "id": "v_036342f9fd534db3",
+        "field": "feature_details",
+        "text": "单集精剪",
+        "applies_to": "",
+        "status": "confirmed",
+        "source": "model",
+        "basis": "给客户做播客剪辑，单集精剪和整季制作都能接",
+        "replaces": "",
+        "needs_scope": false,
+        "edited": false,
+        "at": "2026-12-29T01:29:22.758692+00:00"
+      },
+      {
+        "id": "v_26cadc88647c496e",
+        "field": "feature_details",
+        "text": "整季制作",
+        "applies_to": "",
+        "status": "confirmed",
+        "source": "model",
+        "basis": "给客户做播客剪辑，单集精剪和整季制作都能接",
+        "replaces": "",
+        "needs_scope": false,
+        "edited": false,
+        "at": "2026-12-29T01:29:22.758692+00:00"
+      }
+    ],
+    "turns": [
+      {
+        "n": 1,
+        "field": "main_products",
+        "question": "您主要提供哪些类型的播客剪辑服务？",
+        "choices": [
+          "单期播客剪辑",
+          "系列播客剪辑",
+          "播客音频降噪处理",
+          "播客多平台分发",
+          "播客脚本撰写与剪辑"
+        ],
+        "multiple": true,
+        "why": "当前资料仅提及行业大类，未明确具体服务产品，需先确认主营范围。",
+        "selected": [],
+        "text": "给客户做播客剪辑，单集精剪和整季制作都能接",
+        "skipped": false,
+        "processed": true,
+        "candidates": [
+          "v_aad72eccf1ac42e6",
+          "v_f2d754dfdd394267",
+          "v_c667f53614db4a17",
+          "v_d2894ef56e0e4ace",
+          "v_036342f9fd534db3",
+          "v_26cadc88647c496e"
+        ],
+        "notes": [],
+        "raw": "{\"candidates\":[{\"field\":\"main_products\",\"text\":\"播客剪辑\",\"basis\":\"S1\"},{\"field\":\"main_products\",\"text\":\"单集精剪\",\"basis\":\"S1\"},{\"field\":\"main_products\",\"text\":\"整季制作\",\"basis\":\"S1\"},{\"field\":\"brand_features\",\"text\":\"单集精剪和整季制作都能接\",\"basis\":\"S1\",\"applies_to\":\"播客剪辑\"},{\"field\":\"feature_details\",\"text\":\"单集精剪\",\"basis\":\"S1\"},{\"field\":\"feature_details\",\"text\":\"整季制作\",\"basis\":\"S1\"}],\"question\":null}",
+        "repairs": [],
+        "error": "",
+        "model": "Qwen3.5-4B-Q5_K_M",
+        "latency_ms": 2836,
+        "calls": 1,
+        "at": "2026-12-29T01:29:19.922366+00:00"
+      }
+    ],
+    "skipped": [],
+    "shared": [],
+    "finished": true,
+    "error": "",
+    "model": "Qwen3.5-4B-Q5_K_M",
+    "created": "2026-12-29T01:29:17.825219+00:00",
+    "updated": "2026-12-29T01:29:17.825219+00:00"
+  },
+  "calls": [
+    {
+      "request": {
+        "industry": "播客剪辑",
+        "confirmed": {},
+        "recent": [],
+        "skipped": [],
+        "current": null,
+        "ask_next": "main_products",
+        "focus": null,
+        "ask_next_once_products": "feature_details"
+      },
+      "at": 1798507757.8252196,
+      "ok": true,
+      "raw": "{\"candidates\":[],\"question\":{\"field\":\"main_products\",\"text\":\"您主要提供哪些类型的播客剪辑服务？\",\"choices\":[\"单期播客剪辑\",\"系列播客剪辑\",\"播客音频降噪处理\",\"播客多平台分发\",\"播客脚本撰写与剪辑\",\"其他\"],\"multiple\":true,\"why\":\"当前资料仅提及行业大类，未明确具体服务产品，需先确认主营范围。\"}}",
+      "usage": {
+        "completion_tokens": 85,
+        "prompt_tokens": 623,
+        "total_tokens": 708
+      },
+      "model": "Qwen3.5-4B-Q5_K_M",
+      "latency_ms": 2097
+    },
+    {
+      "request": {
+        "industry": "播客剪辑",
+        "confirmed": {},
+        "recent": [
+          {
+            "field": "main_products",
+            "question": "您主要提供哪些类型的播客剪辑服务？",
+            "selected": [],
+            "text": "给客户做播客剪辑，单集精剪和整季制作都能接",
+            "skipped": false
+          }
+        ],
+        "skipped": [],
+        "current": {
+          "field": "main_products",
+          "question": "您主要提供哪些类型的播客剪辑服务？",
+          "skipped": false,
+          "words": {
+            "S1": "给客户做播客剪辑，单集精剪和整季制作都能接"
+          }
+        },
+        "ask_next": "main_products",
+        "focus": null,
+        "ask_next_once_products": "feature_details"
+      },
+      "at": 1798507759.9223661,
+      "ok": true,
+      "raw": "{\"candidates\":[{\"field\":\"main_products\",\"text\":\"播客剪辑\",\"basis\":\"S1\"},{\"field\":\"main_products\",\"text\":\"单集精剪\",\"basis\":\"S1\"},{\"field\":\"main_products\",\"text\":\"整季制作\",\"basis\":\"S1\"},{\"field\":\"brand_features\",\"text\":\"单集精剪和整季制作都能接\",\"basis\":\"S1\",\"applies_to\":\"播客剪辑\"},{\"field\":\"feature_details\",\"text\":\"单集精剪\",\"basis\":\"S1\"},{\"field\":\"feature_details\",\"text\":\"整季制作\",\"basis\":\"S1\"}],\"question\":null}",
+      "usage": {
+        "completion_tokens": 122,
+        "prompt_tokens": 727,
+        "total_tokens": 849
+      },
+      "model": "Qwen3.5-4B-Q5_K_M",
+      "latency_ms": 2836
+    }
+  ],
+  "decisions": [
+    {
+      "id": "v_aad72eccf1ac42e6",
+      "field": "main_products",
+      "text": "播客剪辑",
+      "applies_to": "",
+      "basis": "给客户做播客剪辑，单集精剪和整季制作都能接",
+      "verdict": "unsupported"
+    },
+    {
+      "id": "v_f2d754dfdd394267",
+      "field": "main_products",
+      "text": "单集精剪",
+      "applies_to": "",
+      "basis": "给客户做播客剪辑，单集精剪和整季制作都能接",
+      "verdict": "supported"
+    },
+    {
+      "id": "v_c667f53614db4a17",
+      "field": "main_products",
+      "text": "整季制作",
+      "applies_to": "",
+      "basis": "给客户做播客剪辑，单集精剪和整季制作都能接",
+      "verdict": "supported"
+    },
+    {
+      "id": "v_d2894ef56e0e4ace",
+      "field": "brand_features",
+      "text": "单集精剪和整季制作都能接",
+      "applies_to": "播客剪辑",
+      "basis": "给客户做播客剪辑，单集精剪和整季制作都能接",
+      "verdict": "unsupported"
+    },
+    {
+      "id": "v_036342f9fd534db3",
+      "field": "feature_details",
+      "text": "单集精剪",
+      "applies_to": "",
+      "basis": "给客户做播客剪辑，单集精剪和整季制作都能接",
+      "verdict": "supported"
+    },
+    {
+      "id": "v_26cadc88647c496e",
+      "field": "feature_details",
+      "text": "整季制作",
+      "applies_to": "",
+      "basis": "给客户做播客剪辑，单集精剪和整季制作都能接",
+      "verdict": "supported"
+    }
+  ],
+  "result": {
+    "fields": [
+      {
+        "key": "name",
+        "label": "公司名称",
+        "required": true,
+        "text": "声波剪辑工作室",
+        "status": "confirmed",
+        "pending": [],
+        "values": [],
+        "shared": false
+      },
+      {
+        "key": "industry",
+        "label": "所属行业",
+        "required": true,
+        "text": "播客剪辑",
+        "status": "confirmed",
+        "pending": [],
+        "values": [],
+        "shared": false
+      },
+      {
+        "key": "company_address",
+        "label": "公司地址",
+        "required": true,
+        "text": "线上经营，办公地在杭州市西湖区某园区",
+        "status": "confirmed",
+        "pending": [],
+        "values": [],
+        "shared": false
+      },
+      {
+        "key": "main_products",
+        "label": "主营产品",
+        "required": true,
+        "text": "单集精剪、整季制作",
+        "status": "confirmed",
+        "pending": [],
+        "values": [
+          {
+            "id": "v_f2d754dfdd394267",
+            "text": "单集精剪",
+            "applies_to": "",
+            "basis": "给客户做播客剪辑，单集精剪和整季制作都能接",
+            "source": "model",
+            "edited": false
+          },
+          {
+            "id": "v_c667f53614db4a17",
+            "text": "整季制作",
+            "applies_to": "",
+            "basis": "给客户做播客剪辑，单集精剪和整季制作都能接",
+            "source": "model",
+            "edited": false
+          }
+        ],
+        "shared": false
+      },
+      {
+        "key": "brand_features",
+        "label": "品牌特点",
+        "required": true,
+        "text": "",
+        "status": "empty",
+        "pending": [],
+        "values": [],
+        "shared": false
+      },
+      {
+        "key": "feature_details",
+        "label": "特点详情",
+        "required": false,
+        "text": "单集精剪；整季制作",
+        "status": "confirmed",
+        "pending": [],
+        "values": [
+          {
+            "id": "v_036342f9fd534db3",
+            "text": "单集精剪",
+            "applies_to": "",
+            "basis": "给客户做播客剪辑，单集精剪和整季制作都能接",
+            "source": "model",
+            "edited": false
+          },
+          {
+            "id": "v_26cadc88647c496e",
+            "text": "整季制作",
+            "applies_to": "",
+            "basis": "给客户做播客剪辑，单集精剪和整季制作都能接",
+            "source": "model",
+            "edited": false
+          }
+        ],
+        "shared": false
+      },
+      {
+        "key": "average_order_value",
+        "label": "客单价",
+        "required": false,
+        "text": "",
+        "status": "empty",
+        "pending": [],
+        "values": [],
+        "shared": false
+      },
+      {
+        "key": "target_customers",
+        "label": "客户类型",
+        "required": false,
+        "text": "",
+        "status": "empty",
+        "pending": [],
+        "values": [],
+        "shared": false
+      },
+      {
+        "key": "brand_positioning",
+        "label": "品牌定位",
+        "required": false,
+        "text": "",
+        "status": "empty",
+        "pending": [],
+        "values": [],
+        "shared": false
+      }
+    ],
+    "missing_required": [
+      "品牌特点"
+    ],
+    "pending_count": 0,
+    "finished": true
+  },
+  "export_shared": {
+    "schema": "geo-agent brand form (nine string fields)",
+    "fields": {
+      "name": "",
+      "industry": "",
+      "company_address": "",
+      "main_products": "",
+      "brand_features": "",
+      "feature_details": "",
+      "average_order_value": "",
+      "target_customers": "",
+      "brand_positioning": ""
+    },
+    "facts_key_map": {
+      "name": "name",
+      "industry": "industry",
+      "company_address": "address",
+      "main_products": "products",
+      "brand_features": "features",
+      "feature_details": "details",
+      "average_order_value": "price",
+      "target_customers": "target",
+      "brand_positioning": "positioning"
+    },
+    "compatible_with_geo_form": false,
+    "missing_required": [
+      "公司名称",
+      "所属行业",
+      "公司地址",
+      "主营产品",
+      "品牌特点"
+    ],
+    "issues": [],
+    "withheld_fields": [
+      "name",
+      "industry",
+      "company_address",
+      "main_products",
+      "feature_details"
+    ],
+    "unconfirmed_values_excluded": 0,
+    "note": "仅包含已确认且已允许用于写作的字段；未确认候选、已拒绝和已移除的旧值均不导出。"
+  },
+  "export_all_confirmed": {
+    "schema": "geo-agent brand form (nine string fields)",
+    "fields": {
+      "name": "声波剪辑工作室",
+      "industry": "播客剪辑",
+      "company_address": "线上经营，办公地在杭州市西湖区某园区",
+      "main_products": "单集精剪、整季制作",
+      "brand_features": "",
+      "feature_details": "单集精剪；整季制作",
+      "average_order_value": "",
+      "target_customers": "",
+      "brand_positioning": ""
+    },
+    "facts_key_map": {
+      "name": "name",
+      "industry": "industry",
+      "company_address": "address",
+      "main_products": "products",
+      "brand_features": "features",
+      "feature_details": "details",
+      "average_order_value": "price",
+      "target_customers": "target",
+      "brand_positioning": "positioning"
+    },
+    "compatible_with_geo_form": false,
+    "missing_required": [
+      "品牌特点"
+    ],
+    "issues": [],
+    "withheld_fields": [],
+    "unconfirmed_values_excluded": 0,
+    "note": "仅包含已确认且已允许用于写作的字段；未确认候选、已拒绝和已移除的旧值均不导出。"
+  },
+  "metrics": {
+    "turns": 1,
+    "answered": 1,
+    "skipped": 0,
+    "typed_chars": 21,
+    "clicks": 0,
+    "calls": 2,
+    "repairs": 0,
+    "model_ms": 4933,
+    "wall_ms": 4934,
+    "candidates": 6,
+    "confirmed": 4,
+    "partial": 0,
+    "unsupported": 2
+  }
+}

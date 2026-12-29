@@ -10,7 +10,7 @@ from brand_intake.engine import Engine, _expand, _view, source_spans
 from brand_intake.schemas import Profile
 
 from brand_intake.web import handler
-from brand_intake.workspace import Workspace
+from brand_intake.workspace import Stale, Workspace
 
 
 def test_browser_origin_and_second_tab_conflict(tmp_path):
@@ -120,3 +120,91 @@ def test_split_revision_must_have_one_owner_and_contiguous_evidence():
     invalid = Engine._parse(json.dumps({"rows": rows[1:]}), True, spans)
     with pytest.raises(ValueError):
         _expand(invalid, {}, spans)
+
+
+def test_delete_removes_only_the_chosen_session_file(tmp_path):
+    ws = Workspace(tmp_path)
+    keep = ws.action("create", {})["profile"]["id"]
+    gone = ws.action("create", {})["profile"]["id"]
+    assert ws.action("delete", {"id": gone}) == {"id": gone, "deleted": True}
+    assert [r["id"] for r in ws.action("sessions", {})["sessions"]] == [keep]
+    assert sorted(p.name for p in (tmp_path / "sessions").iterdir()) == [keep + ".json"]
+    with pytest.raises(ValueError):
+        ws.action("open", {"id": gone})
+    with pytest.raises(ValueError):
+        ws.action("delete", {"id": "../../etc/passwd"})
+    with pytest.raises(ValueError):
+        ws.action("delete", {"id": gone})
+
+
+def test_web_cards_ask_every_field_and_save_exact_selections(tmp_path):
+    from brand_intake import cards, interview_flow
+    from brand_intake.model_client import ModelReply
+
+    class Scripted:
+        model = "offline"
+
+        def __init__(self):
+            self.sent = []
+
+        def complete(self, system, user):
+            if system.startswith("你是品牌访谈员的选项编辑"):
+                return ModelReply(json.dumps({"choices":json.loads(user)["existing"]}))
+            assert system == interview_flow.PROMPT
+            request = json.loads(user)
+            self.sent.append(request)
+            ask = next(k for k in ("main_products","feature_details","brand_features","target_customers",
+                                    "average_order_value","brand_positioning") if k in request["remaining"])
+            reply = {"question": {"field": ask, "text": f"关于{ask}的情况？", "choices": ["甲", "乙"]}}
+            return ModelReply(json.dumps(reply, ensure_ascii=False), usage={"total_tokens": 4})
+
+    client = Scripted()
+    ws = Workspace(tmp_path, client)
+    current = ws.action("create", {})
+    sid = current["profile"]["id"]
+
+    def action(route, **fields):
+        nonlocal current
+        return ws.action(route, {"id": sid, "version": current["version"],
+                                 "card_version": current.get("card", {}).get("version"), **fields})
+
+    with pytest.raises(ValueError, match="基本信息"):
+        action("answer", skip=True)
+    current = action("basic", name="木语家居", industry="家具店", address="虚构路 1 号")
+    current = action("card")
+    assert current["card"]["state"]["base"] == {"name": "木语家居", "industry": "家具店",
+                                                 "address": "虚构路 1 号", "industry_source": "custom",
+                                                 "address_note": "", "hints": ""}
+    assert current["card"]["result"]["fields"][3]["status"] == "empty"
+    current = action("card", start=True)
+    assert current["card"]["state"]["turns"][-1]["field"] == "main_products"
+    assert "main_products" in client.sent[-1]["remaining"]
+    assert "虚构路" not in json.dumps(client.sent, ensure_ascii=False)
+    current = action("answer", selected=["甲", "乙"])
+    assert current["card"]["state"]["turns"][-1]["field"] == "feature_details"
+    value, second = current["card"]["state"]["values"]
+    assert second["text"] == "乙"
+    assert current["card"]["result"]["fields"][3]["text"] == "甲、乙"
+    current = action("value", vid=second["id"], do="remove")
+    assert value["status"] == "confirmed" and value["text"] == "甲" and value["basis"] == "甲"
+    assert current["card"]["result"]["fields"][3]["status"] == "confirmed"
+    with pytest.raises(ValueError):
+        action("value", vid=value["id"], do="edit", text="")
+    assert current["card"]["result"]["fields"][3]["text"] == "甲"
+    assert current["card"]["result"]["pending_count"] == 0
+    for field in ("brand_features", "target_customers", "average_order_value", "brand_positioning"):
+        current = action("answer", skip=True)
+        assert current["card"]["state"]["turns"][-1]["field"] == field
+    current = action("answer", skip=True)
+    assert current["card"]["state"]["finished"]
+    assert current["card"]["state"]["skipped"] == ["feature_details", "brand_features", "target_customers",
+                                                    "average_order_value", "brand_positioning"]
+    assert current["card"]["result"]["fields"][5]["status"] == "empty"
+    with pytest.raises(Stale):
+        action("answer", skip=True, card_version="outdated")
+    current = action("value", vid=value["id"], do="remove")
+    assert current["card"]["result"]["fields"][3]["status"] == "empty"
+    assert [r["pending"] for r in ws.action("sessions", {})["sessions"]] == [0]
+    assert (tmp_path / "cards" / f"{sid}.json").exists()
+    ws.action("delete", {"id": sid})
+    assert not list((tmp_path / "cards").glob("*.json"))

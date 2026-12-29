@@ -1,0 +1,69 @@
+{
+  "schema_version": "1.0",
+  "brand": {
+    "id": "brand_42711650efc14bac",
+    "name": "青禾家居"
+  },
+  "businesses": [
+    {
+      "id": "b_782dc232ad314b99",
+      "name": "餐桌"
+    }
+  ],
+  "facts": [
+    {
+      "id": "f_90b0adf9f9934553",
+      "scope": "brand",
+      "label": "所属行业",
+      "value": "消费品牌与零售 / 家具与家居用品",
+      "qualifiers": {},
+      "kind": "other",
+      "revision": 1,
+      "business_name": null,
+      "source_ids": [
+        "u_d5d99d16c86545c0"
+      ]
+    },
+    {
+      "id": "f_171c6b3900864772",
+      "scope": "b_782dc232ad314b99",
+      "label": "经营项目",
+      "value": "餐桌",
+      "qualifiers": {},
+      "kind": "other",
+      "revision": 1,
+      "business_name": "餐桌",
+      "source_ids": [
+        "u_c476f981fd6d48b3"
+      ]
+    },
+    {
+      "id": "f_dea87686c6b044db",
+      "scope": "b_782dc232ad314b99",
+      "label": "风格",
+      "value": "主要是中式的",
+      "qualifiers": {},
+      "kind": "other",
+      "revision": 1,
+      "business_name": "餐桌",
+      "source_ids": [
+        "u_c476f981fd6d48b3"
+      ]
+    },
+    {
+      "id": "f_dc32d92e91ec4614",
+      "scope": "b_782dc232ad314b99",
+      "label": "经营项目",
+      "value": "餐桌长宽都能改",
+      "qualifiers": {},
+      "kind": "other",
+      "revision": 1,
+      "business_name": "餐桌",
+      "source_ids": [
+        "u_c476f981fd6d48b3",
+        "u_fafbda448f75499b"
+      ]
+    }
+  ],
+  "questions": []
+}

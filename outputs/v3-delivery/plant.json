@@ -1,0 +1,497 @@
+{
+  "case": "plant",
+  "label": "留出样本：植物拓印",
+  "holdout": true,
+  "completed_by_model": true,
+  "state": {
+    "schema_version": "3.0",
+    "id": "i_f07fd0ba69f64695",
+    "base": {
+      "name": "草木拓印工作室",
+      "industry": "植物拓印",
+      "industry_source": "custom",
+      "address": "成都市青羊区某文创园",
+      "address_note": "",
+      "hints": ""
+    },
+    "values": [
+      {
+        "id": "v_38572bd783f94eea",
+        "field": "main_products",
+        "text": "植物拓印",
+        "applies_to": "",
+        "status": "rejected",
+        "source": "model",
+        "basis": "做植物拓印，手帕和帆布袋都能做",
+        "replaces": "",
+        "needs_scope": false,
+        "edited": false,
+        "at": "2026-12-29T01:29:44.355091+00:00"
+      },
+      {
+        "id": "v_7bbb4aaa76e24a57",
+        "field": "main_products",
+        "text": "手帕",
+        "applies_to": "",
+        "status": "confirmed",
+        "source": "model",
+        "basis": "做植物拓印，手帕和帆布袋都能做",
+        "replaces": "",
+        "needs_scope": false,
+        "edited": false,
+        "at": "2026-12-29T01:29:44.355091+00:00"
+      },
+      {
+        "id": "v_c5abd0ba367a4c38",
+        "field": "main_products",
+        "text": "帆布袋",
+        "applies_to": "",
+        "status": "confirmed",
+        "source": "model",
+        "basis": "做植物拓印，手帕和帆布袋都能做",
+        "replaces": "",
+        "needs_scope": false,
+        "edited": false,
+        "at": "2026-12-29T01:29:44.355091+00:00"
+      },
+      {
+        "id": "v_c851b4f279424f2a",
+        "field": "brand_features",
+        "text": "植物拓印",
+        "applies_to": "",
+        "status": "rejected",
+        "source": "model",
+        "basis": "做植物拓印，手帕和帆布袋都能做",
+        "replaces": "",
+        "needs_scope": false,
+        "edited": false,
+        "at": "2026-12-29T01:29:44.355091+00:00"
+      },
+      {
+        "id": "v_f168087ec66547ba",
+        "field": "brand_features",
+        "text": "手帕和帆布袋都能做",
+        "applies_to": "",
+        "status": "rejected",
+        "source": "model",
+        "basis": "做植物拓印，手帕和帆布袋都能做",
+        "replaces": "",
+        "needs_scope": false,
+        "edited": false,
+        "at": "2026-12-29T01:29:44.355091+00:00"
+      }
+    ],
+    "turns": [
+      {
+        "n": 1,
+        "field": "main_products",
+        "question": "平时主要卖什么？",
+        "choices": [
+          "植物拓印作品",
+          "拓印服务",
+          "植物标本",
+          "拓印课程"
+        ],
+        "multiple": true,
+        "why": "商家行业为植物拓印，但主营具体形式（作品、服务、课程等）尚不明确，需先确认。",
+        "selected": [],
+        "text": "做植物拓印，手帕和帆布袋都能做",
+        "skipped": false,
+        "processed": true,
+        "candidates": [
+          "v_38572bd783f94eea",
+          "v_7bbb4aaa76e24a57",
+          "v_c5abd0ba367a4c38",
+          "v_c851b4f279424f2a",
+          "v_f168087ec66547ba"
+        ],
+        "notes": [],
+        "raw": "{\"candidates\":[{\"field\":\"main_products\",\"text\":\"植物拓印\",\"basis\":\"S1\"},{\"field\":\"main_products\",\"text\":\"手帕\",\"basis\":\"S1\"},{\"field\":\"main_products\",\"text\":\"帆布袋\",\"basis\":\"S1\"},{\"field\":\"brand_features\",\"text\":\"植物拓印\",\"basis\":\"S1\"},{\"field\":\"brand_features\",\"text\":\"手帕和帆布袋都能做\",\"basis\":\"S1\"}],\"question\":null}",
+        "repairs": [
+          "字段 main_products 已经问过，请换一个没问过的字段，或写 null 结束"
+        ],
+        "error": "",
+        "model": "Qwen3.5-4B-Q5_K_M",
+        "latency_ms": 2187,
+        "calls": 2,
+        "at": "2026-12-29T01:29:41.061731+00:00"
+      }
+    ],
+    "skipped": [],
+    "shared": [],
+    "finished": true,
+    "error": "",
+    "model": "Qwen3.5-4B-Q5_K_M",
+    "created": "2026-12-29T01:29:39.374283+00:00",
+    "updated": "2026-12-29T01:29:39.374283+00:00"
+  },
+  "calls": [
+    {
+      "request": {
+        "industry": "植物拓印",
+        "confirmed": {},
+        "recent": [],
+        "skipped": [],
+        "current": null,
+        "ask_next": "main_products",
+        "focus": null,
+        "ask_next_once_products": "feature_details"
+      },
+      "at": 1798507779.3742833,
+      "ok": true,
+      "raw": "{\"candidates\":[],\"question\":{\"field\":\"main_products\",\"text\":\"平时主要卖什么？\",\"choices\":[\"植物拓印作品\",\"拓印服务\",\"植物标本\",\"拓印课程\"],\"multiple\":true,\"why\":\"商家行业为植物拓印，但主营具体形式（作品、服务、课程等）尚不明确，需先确认。\"}}",
+      "usage": {
+        "completion_tokens": 71,
+        "prompt_tokens": 623,
+        "total_tokens": 694
+      },
+      "model": "Qwen3.5-4B-Q5_K_M",
+      "latency_ms": 1688
+    },
+    {
+      "request": {
+        "industry": "植物拓印",
+        "confirmed": {},
+        "recent": [
+          {
+            "field": "main_products",
+            "question": "平时主要卖什么？",
+            "selected": [],
+            "text": "做植物拓印，手帕和帆布袋都能做",
+            "skipped": false
+          }
+        ],
+        "skipped": [],
+        "current": {
+          "field": "main_products",
+          "question": "平时主要卖什么？",
+          "skipped": false,
+          "words": {
+            "S1": "做植物拓印，手帕和帆布袋都能做"
+          }
+        },
+        "ask_next": "main_products",
+        "focus": null,
+        "ask_next_once_products": "feature_details"
+      },
+      "at": 1798507781.061731,
+      "ok": true,
+      "raw": "{\"candidates\":[{\"field\":\"main_products\",\"text\":\"植物拓印\",\"basis\":\"S1\"},{\"field\":\"main_products\",\"text\":\"手帕\",\"basis\":\"S1\"},{\"field\":\"main_products\",\"text\":\"帆布袋\",\"basis\":\"S1\"},{\"field\":\"brand_features\",\"text\":\"植物拓印\",\"basis\":\"S1\"},{\"field\":\"brand_features\",\"text\":\"手帕和帆布袋都能做\",\"basis\":\"S1\"}],\"question\":{\"field\":\"main_products\",\"text\":\"平时主要卖什么？\",\"choices\":[\"植物拓印\",\"手帕\",\"帆布袋\",\"其他\"],\"multiple\":true,\"why\":\"根据S1已提及手帕和帆布袋，需确认是否还有其他主营或是否仅这两项\"}}",
+      "usage": {
+        "completion_tokens": 144,
+        "prompt_tokens": 709,
+        "total_tokens": 853
+      },
+      "model": "Qwen3.5-4B-Q5_K_M",
+      "latency_ms": 3292
+    },
+    {
+      "request": {
+        "industry": "植物拓印",
+        "confirmed": {},
+        "recent": [
+          {
+            "field": "main_products",
+            "question": "平时主要卖什么？",
+            "selected": [],
+            "text": "做植物拓印，手帕和帆布袋都能做",
+            "skipped": false
+          }
+        ],
+        "skipped": [],
+        "current": {
+          "field": "main_products",
+          "question": "平时主要卖什么？",
+          "skipped": false,
+          "words": {
+            "S1": "做植物拓印，手帕和帆布袋都能做"
+          }
+        },
+        "ask_next": "main_products",
+        "focus": null,
+        "ask_next_once_products": "feature_details",
+        "repair": "字段 main_products 已经问过，请换一个没问过的字段，或写 null 结束",
+        "retained_candidates": [
+          {
+            "field": "main_products",
+            "text": "植物拓印"
+          },
+          {
+            "field": "main_products",
+            "text": "手帕"
+          },
+          {
+            "field": "main_products",
+            "text": "帆布袋"
+          },
+          {
+            "field": "brand_features",
+            "text": "植物拓印"
+          },
+          {
+            "field": "brand_features",
+            "text": "手帕和帆布袋都能做"
+          }
+        ]
+      },
+      "at": 1798507784.3550909,
+      "ok": true,
+      "raw": "{\"candidates\":[{\"field\":\"main_products\",\"text\":\"植物拓印\",\"basis\":\"S1\"},{\"field\":\"main_products\",\"text\":\"手帕\",\"basis\":\"S1\"},{\"field\":\"main_products\",\"text\":\"帆布袋\",\"basis\":\"S1\"},{\"field\":\"brand_features\",\"text\":\"植物拓印\",\"basis\":\"S1\"},{\"field\":\"brand_features\",\"text\":\"手帕和帆布袋都能做\",\"basis\":\"S1\"}],\"question\":null}",
+      "usage": {
+        "completion_tokens": 91,
+        "prompt_tokens": 816,
+        "total_tokens": 907
+      },
+      "model": "Qwen3.5-4B-Q5_K_M",
+      "latency_ms": 2187
+    }
+  ],
+  "decisions": [
+    {
+      "id": "v_38572bd783f94eea",
+      "field": "main_products",
+      "text": "植物拓印",
+      "applies_to": "",
+      "basis": "做植物拓印，手帕和帆布袋都能做",
+      "verdict": "partial"
+    },
+    {
+      "id": "v_7bbb4aaa76e24a57",
+      "field": "main_products",
+      "text": "手帕",
+      "applies_to": "",
+      "basis": "做植物拓印，手帕和帆布袋都能做",
+      "verdict": "supported"
+    },
+    {
+      "id": "v_c5abd0ba367a4c38",
+      "field": "main_products",
+      "text": "帆布袋",
+      "applies_to": "",
+      "basis": "做植物拓印，手帕和帆布袋都能做",
+      "verdict": "supported"
+    },
+    {
+      "id": "v_c851b4f279424f2a",
+      "field": "brand_features",
+      "text": "植物拓印",
+      "applies_to": "",
+      "basis": "做植物拓印，手帕和帆布袋都能做",
+      "verdict": "unsupported"
+    },
+    {
+      "id": "v_f168087ec66547ba",
+      "field": "brand_features",
+      "text": "手帕和帆布袋都能做",
+      "applies_to": "",
+      "basis": "做植物拓印，手帕和帆布袋都能做",
+      "verdict": "unsupported"
+    }
+  ],
+  "result": {
+    "fields": [
+      {
+        "key": "name",
+        "label": "公司名称",
+        "required": true,
+        "text": "草木拓印工作室",
+        "status": "confirmed",
+        "pending": [],
+        "values": [],
+        "shared": false
+      },
+      {
+        "key": "industry",
+        "label": "所属行业",
+        "required": true,
+        "text": "植物拓印",
+        "status": "confirmed",
+        "pending": [],
+        "values": [],
+        "shared": false
+      },
+      {
+        "key": "company_address",
+        "label": "公司地址",
+        "required": true,
+        "text": "成都市青羊区某文创园",
+        "status": "confirmed",
+        "pending": [],
+        "values": [],
+        "shared": false
+      },
+      {
+        "key": "main_products",
+        "label": "主营产品",
+        "required": true,
+        "text": "手帕、帆布袋",
+        "status": "confirmed",
+        "pending": [],
+        "values": [
+          {
+            "id": "v_7bbb4aaa76e24a57",
+            "text": "手帕",
+            "applies_to": "",
+            "basis": "做植物拓印，手帕和帆布袋都能做",
+            "source": "model",
+            "edited": false
+          },
+          {
+            "id": "v_c5abd0ba367a4c38",
+            "text": "帆布袋",
+            "applies_to": "",
+            "basis": "做植物拓印，手帕和帆布袋都能做",
+            "source": "model",
+            "edited": false
+          }
+        ],
+        "shared": false
+      },
+      {
+        "key": "brand_features",
+        "label": "品牌特点",
+        "required": true,
+        "text": "",
+        "status": "empty",
+        "pending": [],
+        "values": [],
+        "shared": false
+      },
+      {
+        "key": "feature_details",
+        "label": "特点详情",
+        "required": false,
+        "text": "",
+        "status": "empty",
+        "pending": [],
+        "values": [],
+        "shared": false
+      },
+      {
+        "key": "average_order_value",
+        "label": "客单价",
+        "required": false,
+        "text": "",
+        "status": "empty",
+        "pending": [],
+        "values": [],
+        "shared": false
+      },
+      {
+        "key": "target_customers",
+        "label": "客户类型",
+        "required": false,
+        "text": "",
+        "status": "empty",
+        "pending": [],
+        "values": [],
+        "shared": false
+      },
+      {
+        "key": "brand_positioning",
+        "label": "品牌定位",
+        "required": false,
+        "text": "",
+        "status": "empty",
+        "pending": [],
+        "values": [],
+        "shared": false
+      }
+    ],
+    "missing_required": [
+      "品牌特点"
+    ],
+    "pending_count": 0,
+    "finished": true
+  },
+  "export_shared": {
+    "schema": "geo-agent brand form (nine string fields)",
+    "fields": {
+      "name": "",
+      "industry": "",
+      "company_address": "",
+      "main_products": "",
+      "brand_features": "",
+      "feature_details": "",
+      "average_order_value": "",
+      "target_customers": "",
+      "brand_positioning": ""
+    },
+    "facts_key_map": {
+      "name": "name",
+      "industry": "industry",
+      "company_address": "address",
+      "main_products": "products",
+      "brand_features": "features",
+      "feature_details": "details",
+      "average_order_value": "price",
+      "target_customers": "target",
+      "brand_positioning": "positioning"
+    },
+    "compatible_with_geo_form": false,
+    "missing_required": [
+      "公司名称",
+      "所属行业",
+      "公司地址",
+      "主营产品",
+      "品牌特点"
+    ],
+    "issues": [],
+    "withheld_fields": [
+      "name",
+      "industry",
+      "company_address",
+      "main_products"
+    ],
+    "unconfirmed_values_excluded": 0,
+    "note": "仅包含已确认且已允许用于写作的字段；未确认候选、已拒绝和已移除的旧值均不导出。"
+  },
+  "export_all_confirmed": {
+    "schema": "geo-agent brand form (nine string fields)",
+    "fields": {
+      "name": "草木拓印工作室",
+      "industry": "植物拓印",
+      "company_address": "成都市青羊区某文创园",
+      "main_products": "手帕、帆布袋",
+      "brand_features": "",
+      "feature_details": "",
+      "average_order_value": "",
+      "target_customers": "",
+      "brand_positioning": ""
+    },
+    "facts_key_map": {
+      "name": "name",
+      "industry": "industry",
+      "company_address": "address",
+      "main_products": "products",
+      "brand_features": "features",
+      "feature_details": "details",
+      "average_order_value": "price",
+      "target_customers": "target",
+      "brand_positioning": "positioning"
+    },
+    "compatible_with_geo_form": false,
+    "missing_required": [
+      "品牌特点"
+    ],
+    "issues": [],
+    "withheld_fields": [],
+    "unconfirmed_values_excluded": 0,
+    "note": "仅包含已确认且已允许用于写作的字段；未确认候选、已拒绝和已移除的旧值均不导出。"
+  },
+  "metrics": {
+    "turns": 1,
+    "answered": 1,
+    "skipped": 0,
+    "typed_chars": 15,
+    "clicks": 0,
+    "calls": 3,
+    "repairs": 1,
+    "model_ms": 7167,
+    "wall_ms": 7168,
+    "candidates": 5,
+    "confirmed": 2,
+    "partial": 1,
+    "unsupported": 2
+  }
+}

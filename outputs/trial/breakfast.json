@@ -1,0 +1,68 @@
+{
+  "schema_version": "1.0",
+  "brand": {
+    "id": "brand_5670fac9c734451d",
+    "name": "早安饭堂"
+  },
+  "businesses": [
+    {
+      "id": "b_5baaf07aad544f8a",
+      "name": "豆浆"
+    }
+  ],
+  "facts": [
+    {
+      "id": "f_5ae6a2fdb33944da",
+      "scope": "brand",
+      "label": "所属行业",
+      "value": "早餐店",
+      "qualifiers": {},
+      "kind": "other",
+      "revision": 1,
+      "business_name": null,
+      "source_ids": [
+        "u_a97e44148bce4d07"
+      ]
+    },
+    {
+      "id": "f_9f81e6f2e5f24382",
+      "scope": "b_5baaf07aad544f8a",
+      "label": "制作工艺",
+      "value": "自己磨的",
+      "qualifiers": {},
+      "kind": "other",
+      "revision": 1,
+      "business_name": "豆浆",
+      "source_ids": [
+        "u_9f0c38271aff4aa0"
+      ]
+    },
+    {
+      "id": "f_7614ddc917b44a7b",
+      "scope": "brand",
+      "label": "营业时间",
+      "value": "早上六点开门",
+      "qualifiers": {},
+      "kind": "other",
+      "revision": 1,
+      "business_name": null,
+      "source_ids": [
+        "u_9f0c38271aff4aa0"
+      ]
+    },
+    {
+      "id": "f_7f0fe632f2f1420c",
+      "scope": "brand",
+      "label": "营业时间",
+      "value": "卖完就收摊",
+      "qualifiers": {},
+      "kind": "other",
+      "revision": 1,
+      "business_name": null,
+      "source_ids": [
+        "u_9f0c38271aff4aa0"
+      ]
+    }
+  ],
+  "questions": []
+}

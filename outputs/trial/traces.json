@@ -1,0 +1,4440 @@
+[
+  {
+    "name": "森木家具",
+    "events": [
+      {
+        "a": "basic",
+        "input": {
+          "id": "s_b019fc9295204bad",
+          "version": "87175aa4ccee68326cc5c592",
+          "name": "森木家具",
+          "industry": "家具零售",
+          "address": "厦门市思明区试用路66号",
+          "poi": null
+        },
+        "result": {
+          "facts": [
+            [
+              "brand",
+              "所属行业",
+              "家具零售",
+              "",
+              "confirmed",
+              "unknown"
+            ],
+            [
+              "brand",
+              "公司地址",
+              "厦门市思明区试用路66号",
+              "",
+              "confirmed",
+              "private"
+            ]
+          ]
+        }
+      },
+      {
+        "a": "ingest",
+        "input": {
+          "id": "s_b019fc9295204bad",
+          "version": "f3d9c6260a6a2da53edd4361",
+          "interview": true,
+          "text": "我们卖餐桌、椅子、床和沙发，主打中式餐桌椅。有些家具可以改尺寸。",
+          "question": null,
+          "hints": []
+        },
+        "result": {
+          "facts": [
+            [
+              "brand",
+              "所属行业",
+              "家具零售",
+              "",
+              "confirmed",
+              "unknown"
+            ],
+            [
+              "brand",
+              "公司地址",
+              "厦门市思明区试用路66号",
+              "",
+              "confirmed",
+              "private"
+            ],
+            [
+              "餐桌",
+              "经营项目",
+              "餐桌",
+              "",
+              "pending",
+              "unknown"
+            ],
+            [
+              "椅子",
+              "经营项目",
+              "椅子",
+              "",
+              "pending",
+              "unknown"
+            ],
+            [
+              "床",
+              "经营项目",
+              "床",
+              "",
+              "pending",
+              "unknown"
+            ],
+            [
+              "沙发",
+              "经营项目",
+              "沙发",
+              "",
+              "pending",
+              "unknown"
+            ],
+            [
+              "brand",
+              "主打系列",
+              "中式餐桌椅",
+              "",
+              "pending",
+              "unknown"
+            ],
+            [
+              null,
+              "适用范围",
+              "有些家具可以改尺寸",
+              "适用范围待确认",
+              "pending",
+              "unknown"
+            ]
+          ],
+          "calls": [
+            {
+              "input_id": "u_46550e7592c648f9",
+              "attempt": 1,
+              "ok": true,
+              "usage": {
+                "completion_tokens": 120,
+                "prompt_tokens": 747,
+                "total_tokens": 867
+              },
+              "model": "Qwen3.5-4B-Q5_K_M",
+              "latency_ms": 3536
+            }
+          ],
+          "error": null,
+          "industrySuggestion": null
+        }
+      },
+      {
+        "a": "interview",
+        "input": {
+          "id": "s_b019fc9295204bad",
+          "version": "ba0c215dbb29612e5d03ff63",
+          "skipped": [],
+          "focus": ""
+        },
+        "result": {
+          "guide": {
+            "question": "哪些家具可以改尺寸？",
+            "why": "帮助顾客确认自家家具是否可定制",
+            "scope": null,
+            "choices": [
+              {
+                "text": "餐桌",
+                "scope": "b_184ff443b5a54bcf"
+              },
+              {
+                "text": "椅子",
+                "scope": "b_b3b67b2fa6654306"
+              },
+              {
+                "text": "床",
+                "scope": "b_49d740c79f1d4e6b"
+              },
+              {
+                "text": "沙发",
+                "scope": "b_bae5d9c29d714cd0"
+              }
+            ],
+            "multiple": true,
+            "purpose": "适用范围",
+            "usage": {
+              "completion_tokens": 45,
+              "prompt_tokens": 789,
+              "total_tokens": 834
+            },
+            "model": "Qwen3.5-4B-Q5_K_M"
+          },
+          "version": "ba0c215dbb29612e5d03ff63"
+        }
+      },
+      {
+        "a": "ingest",
+        "input": {
+          "id": "s_b019fc9295204bad",
+          "version": "ba0c215dbb29612e5d03ff63",
+          "interview": true,
+          "text": "餐桌和椅子能改，餐桌长宽都能改，椅子只能改座高。",
+          "question": "哪些家具可以改尺寸？",
+          "hints": []
+        },
+        "result": {
+          "facts": [
+            [
+              "brand",
+              "所属行业",
+              "家具零售",
+              "",
+              "confirmed",
+              "unknown"
+            ],
+            [
+              "brand",
+              "公司地址",
+              "厦门市思明区试用路66号",
+              "",
+              "confirmed",
+              "private"
+            ],
+            [
+              "餐桌",
+              "经营项目",
+              "餐桌",
+              "",
+              "pending",
+              "unknown"
+            ],
+            [
+              "椅子",
+              "经营项目",
+              "椅子",
+              "",
+              "pending",
+              "unknown"
+            ],
+            [
+              "床",
+              "经营项目",
+              "床",
+              "",
+              "pending",
+              "unknown"
+            ],
+            [
+              "沙发",
+              "经营项目",
+              "沙发",
+              "",
+              "pending",
+              "unknown"
+            ],
+            [
+              "brand",
+              "主打系列",
+              "中式餐桌椅",
+              "",
+              "pending",
+              "unknown"
+            ],
+            [
+              null,
+              "适用范围",
+              "有些家具可以改尺寸",
+              "适用范围待确认",
+              "superseded",
+              "unknown"
+            ],
+            [
+              "餐桌",
+              "可改尺寸范围",
+              "长宽都能改",
+              "",
+              "pending",
+              "unknown"
+            ],
+            [
+              "椅子",
+              "可改尺寸范围",
+              "只能改座高",
+              "",
+              "pending",
+              "unknown"
+            ]
+          ],
+          "calls": [
+            {
+              "input_id": "u_3f525b996b164195",
+              "attempt": 1,
+              "ok": true,
+              "usage": {
+                "completion_tokens": 134,
+                "prompt_tokens": 975,
+                "total_tokens": 1109
+              },
+              "model": "Qwen3.5-4B-Q5_K_M",
+              "latency_ms": 3697
+            }
+          ],
+          "error": null,
+          "industrySuggestion": null
+        }
+      },
+      {
+        "a": "interview",
+        "input": {
+          "id": "s_b019fc9295204bad",
+          "version": "3d3e7fe8be532e5d98342019",
+          "skipped": [],
+          "focus": ""
+        },
+        "result": {
+          "guide": {
+            "question": "",
+            "why": "",
+            "scope": null,
+            "choices": [],
+            "multiple": false,
+            "purpose": "",
+            "usage": {},
+            "model": ""
+          },
+          "version": "3d3e7fe8be532e5d98342019"
+        }
+      },
+      {
+        "a": "review",
+        "input": {
+          "id": "s_b019fc9295204bad",
+          "version": "3d3e7fe8be532e5d98342019",
+          "operations": [
+            {
+              "action": "confirm",
+              "id": "b_184ff443b5a54bcf"
+            },
+            {
+              "action": "confirm",
+              "id": "f_1822e9cac5644330"
+            },
+            {
+              "action": "public",
+              "id": "f_1822e9cac5644330"
+            },
+            {
+              "action": "confirm",
+              "id": "f_de50b2c6c9354417"
+            },
+            {
+              "action": "public",
+              "id": "f_de50b2c6c9354417"
+            },
+            {
+              "action": "confirm",
+              "id": "b_b3b67b2fa6654306"
+            },
+            {
+              "action": "confirm",
+              "id": "f_c760f1021d654e40"
+            },
+            {
+              "action": "public",
+              "id": "f_c760f1021d654e40"
+            },
+            {
+              "action": "confirm",
+              "id": "f_1815193700d4456b"
+            },
+            {
+              "action": "public",
+              "id": "f_1815193700d4456b"
+            },
+            {
+              "action": "confirm",
+              "id": "b_49d740c79f1d4e6b"
+            },
+            {
+              "action": "confirm",
+              "id": "f_f18c7d79c63c4654"
+            },
+            {
+              "action": "public",
+              "id": "f_f18c7d79c63c4654"
+            },
+            {
+              "action": "confirm",
+              "id": "b_bae5d9c29d714cd0"
+            },
+            {
+              "action": "confirm",
+              "id": "f_3f203726b15347b8"
+            },
+            {
+              "action": "public",
+              "id": "f_3f203726b15347b8"
+            },
+            {
+              "action": "confirm",
+              "id": "f_a8501003b0854f96"
+            },
+            {
+              "action": "public",
+              "id": "f_a8501003b0854f96"
+            }
+          ],
+          "share_identity": true
+        },
+        "result": {
+          "facts": [
+            [
+              "brand",
+              "所属行业",
+              "家具零售",
+              "",
+              "confirmed",
+              "public"
+            ],
+            [
+              "brand",
+              "公司地址",
+              "厦门市思明区试用路66号",
+              "",
+              "confirmed",
+              "private"
+            ],
+            [
+              "餐桌",
+              "经营项目",
+              "餐桌",
+              "",
+              "confirmed",
+              "public"
+            ],
+            [
+              "椅子",
+              "经营项目",
+              "椅子",
+              "",
+              "confirmed",
+              "public"
+            ],
+            [
+              "床",
+              "经营项目",
+              "床",
+              "",
+              "confirmed",
+              "public"
+            ],
+            [
+              "沙发",
+              "经营项目",
+              "沙发",
+              "",
+              "confirmed",
+              "public"
+            ],
+            [
+              "brand",
+              "主打系列",
+              "中式餐桌椅",
+              "",
+              "confirmed",
+              "public"
+            ],
+            [
+              null,
+              "适用范围",
+              "有些家具可以改尺寸",
+              "适用范围待确认",
+              "superseded",
+              "unknown"
+            ],
+            [
+              "餐桌",
+              "可改尺寸范围",
+              "长宽都能改",
+              "",
+              "confirmed",
+              "public"
+            ],
+            [
+              "椅子",
+              "可改尺寸范围",
+              "只能改座高",
+              "",
+              "confirmed",
+              "public"
+            ]
+          ]
+        }
+      },
+      {
+        "a": "export",
+        "input": {
+          "id": "s_b019fc9295204bad",
+          "version": "5cbf367abf8b230f70526c71",
+          "scope": "*"
+        },
+        "result": {
+          "schema_version": "1.0",
+          "brand": {
+            "id": "brand_f5b6d795a078442e",
+            "name": "森木家具"
+          },
+          "businesses": [
+            {
+              "id": "b_184ff443b5a54bcf",
+              "name": "餐桌"
+            },
+            {
+              "id": "b_b3b67b2fa6654306",
+              "name": "椅子"
+            },
+            {
+              "id": "b_49d740c79f1d4e6b",
+              "name": "床"
+            },
+            {
+              "id": "b_bae5d9c29d714cd0",
+              "name": "沙发"
+            }
+          ],
+          "facts": [
+            {
+              "id": "f_a74a2456bc0c4dcc",
+              "scope": "brand",
+              "label": "所属行业",
+              "value": "家具零售",
+              "qualifiers": {},
+              "kind": "other",
+              "revision": 1,
+              "business_name": null,
+              "source_ids": [
+                "u_bb770d5a2d5f4a94"
+              ]
+            },
+            {
+              "id": "f_1822e9cac5644330",
+              "scope": "b_184ff443b5a54bcf",
+              "label": "经营项目",
+              "value": "餐桌",
+              "qualifiers": {},
+              "kind": "other",
+              "revision": 1,
+              "business_name": "餐桌",
+              "source_ids": [
+                "u_46550e7592c648f9"
+              ]
+            },
+            {
+              "id": "f_c760f1021d654e40",
+              "scope": "b_b3b67b2fa6654306",
+              "label": "经营项目",
+              "value": "椅子",
+              "qualifiers": {},
+              "kind": "other",
+              "revision": 1,
+              "business_name": "椅子",
+              "source_ids": [
+                "u_46550e7592c648f9"
+              ]
+            },
+            {
+              "id": "f_f18c7d79c63c4654",
+              "scope": "b_49d740c79f1d4e6b",
+              "label": "经营项目",
+              "value": "床",
+              "qualifiers": {},
+              "kind": "other",
+              "revision": 1,
+              "business_name": "床",
+              "source_ids": [
+                "u_46550e7592c648f9"
+              ]
+            },
+            {
+              "id": "f_3f203726b15347b8",
+              "scope": "b_bae5d9c29d714cd0",
+              "label": "经营项目",
+              "value": "沙发",
+              "qualifiers": {},
+              "kind": "other",
+              "revision": 1,
+              "business_name": "沙发",
+              "source_ids": [
+                "u_46550e7592c648f9"
+              ]
+            },
+            {
+              "id": "f_a8501003b0854f96",
+              "scope": "brand",
+              "label": "主打系列",
+              "value": "中式餐桌椅",
+              "qualifiers": {},
+              "kind": "other",
+              "revision": 1,
+              "business_name": null,
+              "source_ids": [
+                "u_46550e7592c648f9"
+              ]
+            },
+            {
+              "id": "f_de50b2c6c9354417",
+              "scope": "b_184ff443b5a54bcf",
+              "label": "可改尺寸范围",
+              "value": "长宽都能改",
+              "qualifiers": {},
+              "kind": "other",
+              "revision": 1,
+              "business_name": "餐桌",
+              "source_ids": [
+                "u_46550e7592c648f9",
+                "u_3f525b996b164195"
+              ]
+            },
+            {
+              "id": "f_1815193700d4456b",
+              "scope": "b_b3b67b2fa6654306",
+              "label": "可改尺寸范围",
+              "value": "只能改座高",
+              "qualifiers": {},
+              "kind": "other",
+              "revision": 1,
+              "business_name": "椅子",
+              "source_ids": [
+                "u_46550e7592c648f9",
+                "u_3f525b996b164195"
+              ]
+            }
+          ],
+          "questions": []
+        }
+      },
+      {
+        "a": "open",
+        "input": {
+          "id": "s_b019fc9295204bad"
+        },
+        "result": {
+          "facts": [
+            [
+              "brand",
+              "所属行业",
+              "家具零售",
+              "",
+              "confirmed",
+              "public"
+            ],
+            [
+              "brand",
+              "公司地址",
+              "厦门市思明区试用路66号",
+              "",
+              "confirmed",
+              "private"
+            ],
+            [
+              "餐桌",
+              "经营项目",
+              "餐桌",
+              "",
+              "confirmed",
+              "public"
+            ],
+            [
+              "椅子",
+              "经营项目",
+              "椅子",
+              "",
+              "confirmed",
+              "public"
+            ],
+            [
+              "床",
+              "经营项目",
+              "床",
+              "",
+              "confirmed",
+              "public"
+            ],
+            [
+              "沙发",
+              "经营项目",
+              "沙发",
+              "",
+              "confirmed",
+              "public"
+            ],
+            [
+              "brand",
+              "主打系列",
+              "中式餐桌椅",
+              "",
+              "confirmed",
+              "public"
+            ],
+            [
+              null,
+              "适用范围",
+              "有些家具可以改尺寸",
+              "适用范围待确认",
+              "superseded",
+              "unknown"
+            ],
+            [
+              "餐桌",
+              "可改尺寸范围",
+              "长宽都能改",
+              "",
+              "confirmed",
+              "public"
+            ],
+            [
+              "椅子",
+              "可改尺寸范围",
+              "只能改座高",
+              "",
+              "confirmed",
+              "public"
+            ]
+          ]
+        }
+      }
+    ],
+    "errors": []
+  },
+  {
+    "name": "正禾律师事务所",
+    "events": [
+      {
+        "a": "basic",
+        "input": {
+          "id": "s_1b5ca50396164b89",
+          "version": "ead236f219ca9804ede3230d",
+          "name": "正禾律师事务所",
+          "industry": "法律服务",
+          "address": "厦门市思明区试用路66号",
+          "poi": null
+        },
+        "result": {
+          "facts": [
+            [
+              "brand",
+              "所属行业",
+              "法律服务",
+              "",
+              "confirmed",
+              "unknown"
+            ],
+            [
+              "brand",
+              "公司地址",
+              "厦门市思明区试用路66号",
+              "",
+              "confirmed",
+              "private"
+            ]
+          ]
+        }
+      },
+      {
+        "a": "ingest",
+        "input": {
+          "id": "s_1b5ca50396164b89",
+          "version": "f820abb6a0a7d27264f770da",
+          "interview": true,
+          "text": "我们做刑事和民事案件，张律师和林律师各管一块。",
+          "question": null,
+          "hints": []
+        },
+        "result": {
+          "facts": [
+            [
+              "brand",
+              "所属行业",
+              "法律服务",
+              "",
+              "confirmed",
+              "unknown"
+            ],
+            [
+              "brand",
+              "公司地址",
+              "厦门市思明区试用路66号",
+              "",
+              "confirmed",
+              "private"
+            ],
+            [
+              "刑事",
+              "经营项目",
+              "刑事",
+              "",
+              "pending",
+              "unknown"
+            ],
+            [
+              "民事",
+              "经营项目",
+              "民事",
+              "",
+              "pending",
+              "unknown"
+            ],
+            [
+              "brand",
+              "人员分工",
+              "张律师和林律师各管一块",
+              "",
+              "pending",
+              "unknown"
+            ]
+          ],
+          "calls": [
+            {
+              "input_id": "u_f4116e5a0ccf4dea",
+              "attempt": 1,
+              "ok": true,
+              "usage": {
+                "completion_tokens": 85,
+                "prompt_tokens": 735,
+                "total_tokens": 820
+              },
+              "model": "Qwen3.5-4B-Q5_K_M",
+              "latency_ms": 2287
+            }
+          ],
+          "error": null,
+          "industrySuggestion": "法律服务"
+        }
+      },
+      {
+        "a": "interview",
+        "input": {
+          "id": "s_1b5ca50396164b89",
+          "version": "88456e9e45ea203095074fa5",
+          "skipped": [],
+          "focus": ""
+        },
+        "result": {
+          "guide": {
+            "question": "刑事和民事分别由哪位律师负责？",
+            "why": "帮助顾客快速找到对应领域的律师",
+            "scope": null,
+            "choices": [],
+            "multiple": false,
+            "purpose": "明确分工",
+            "usage": {
+              "completion_tokens": 45,
+              "prompt_tokens": 714,
+              "total_tokens": 759
+            },
+            "model": "Qwen3.5-4B-Q5_K_M"
+          },
+          "version": "88456e9e45ea203095074fa5"
+        }
+      },
+      {
+        "a": "ingest",
+        "input": {
+          "id": "s_1b5ca50396164b89",
+          "version": "88456e9e45ea203095074fa5",
+          "interview": true,
+          "text": "张律师负责刑事案件，林律师负责民事案件。",
+          "question": "刑事和民事分别由哪位律师负责？",
+          "hints": []
+        },
+        "result": {
+          "facts": [
+            [
+              "brand",
+              "所属行业",
+              "法律服务",
+              "",
+              "confirmed",
+              "unknown"
+            ],
+            [
+              "brand",
+              "公司地址",
+              "厦门市思明区试用路66号",
+              "",
+              "confirmed",
+              "private"
+            ],
+            [
+              "刑事",
+              "经营项目",
+              "刑事",
+              "",
+              "pending",
+              "unknown"
+            ],
+            [
+              "民事",
+              "经营项目",
+              "民事",
+              "",
+              "pending",
+              "unknown"
+            ],
+            [
+              "brand",
+              "人员分工",
+              "张律师和林律师各管一块",
+              "",
+              "pending",
+              "unknown"
+            ],
+            [
+              "刑事",
+              "人员分工",
+              "张律师负责刑事案件",
+              "",
+              "pending",
+              "unknown"
+            ],
+            [
+              "民事",
+              "人员分工",
+              "林律师负责民事案件",
+              "",
+              "pending",
+              "unknown"
+            ]
+          ],
+          "calls": [
+            {
+              "input_id": "u_84323ec9af274a6c",
+              "attempt": 1,
+              "ok": true,
+              "usage": {
+                "completion_tokens": 42,
+                "prompt_tokens": 854,
+                "total_tokens": 896
+              },
+              "model": "Qwen3.5-4B-Q5_K_M",
+              "latency_ms": 1324
+            }
+          ],
+          "error": null,
+          "industrySuggestion": null
+        }
+      },
+      {
+        "a": "interview",
+        "input": {
+          "id": "s_1b5ca50396164b89",
+          "version": "e4a051c840990ed6f76f2ccf",
+          "skipped": [],
+          "focus": ""
+        },
+        "result": {
+          "guide": {
+            "question": "",
+            "why": "",
+            "scope": null,
+            "choices": [],
+            "multiple": false,
+            "purpose": "",
+            "usage": {},
+            "model": ""
+          },
+          "version": "e4a051c840990ed6f76f2ccf"
+        }
+      },
+      {
+        "a": "review",
+        "input": {
+          "id": "s_1b5ca50396164b89",
+          "version": "e4a051c840990ed6f76f2ccf",
+          "operations": [
+            {
+              "action": "confirm",
+              "id": "b_1115834cf7ad4f86"
+            },
+            {
+              "action": "confirm",
+              "id": "f_7b3c44bcfaa1400a"
+            },
+            {
+              "action": "public",
+              "id": "f_7b3c44bcfaa1400a"
+            },
+            {
+              "action": "confirm",
+              "id": "f_611d42e39f1046db"
+            },
+            {
+              "action": "public",
+              "id": "f_611d42e39f1046db"
+            },
+            {
+              "action": "confirm",
+              "id": "b_ab46979c113e45c2"
+            },
+            {
+              "action": "confirm",
+              "id": "f_52c4f6c3dbe947f7"
+            },
+            {
+              "action": "public",
+              "id": "f_52c4f6c3dbe947f7"
+            },
+            {
+              "action": "confirm",
+              "id": "f_e72836b45b794c39"
+            },
+            {
+              "action": "public",
+              "id": "f_e72836b45b794c39"
+            }
+          ],
+          "share_identity": true
+        },
+        "result": {
+          "facts": [
+            [
+              "brand",
+              "所属行业",
+              "法律服务",
+              "",
+              "confirmed",
+              "public"
+            ],
+            [
+              "brand",
+              "公司地址",
+              "厦门市思明区试用路66号",
+              "",
+              "confirmed",
+              "private"
+            ],
+            [
+              "刑事",
+              "经营项目",
+              "刑事",
+              "",
+              "confirmed",
+              "public"
+            ],
+            [
+              "民事",
+              "经营项目",
+              "民事",
+              "",
+              "confirmed",
+              "public"
+            ],
+            [
+              "brand",
+              "人员分工",
+              "张律师和林律师各管一块",
+              "",
+              "pending",
+              "unknown"
+            ],
+            [
+              "刑事",
+              "人员分工",
+              "张律师负责刑事案件",
+              "",
+              "confirmed",
+              "public"
+            ],
+            [
+              "民事",
+              "人员分工",
+              "林律师负责民事案件",
+              "",
+              "confirmed",
+              "public"
+            ]
+          ]
+        }
+      },
+      {
+        "a": "export",
+        "input": {
+          "id": "s_1b5ca50396164b89",
+          "version": "6481864f3160c5ca118bb495",
+          "scope": "*"
+        },
+        "result": {
+          "schema_version": "1.0",
+          "brand": {
+            "id": "brand_d800e68df6ff4b33",
+            "name": "正禾律师事务所"
+          },
+          "businesses": [
+            {
+              "id": "b_1115834cf7ad4f86",
+              "name": "刑事"
+            },
+            {
+              "id": "b_ab46979c113e45c2",
+              "name": "民事"
+            }
+          ],
+          "facts": [
+            {
+              "id": "f_60d62612be8e4aab",
+              "scope": "brand",
+              "label": "所属行业",
+              "value": "法律服务",
+              "qualifiers": {},
+              "kind": "other",
+              "revision": 1,
+              "business_name": null,
+              "source_ids": [
+                "u_42cb015bff664ccf"
+              ]
+            },
+            {
+              "id": "f_7b3c44bcfaa1400a",
+              "scope": "b_1115834cf7ad4f86",
+              "label": "经营项目",
+              "value": "刑事",
+              "qualifiers": {},
+              "kind": "other",
+              "revision": 1,
+              "business_name": "刑事",
+              "source_ids": [
+                "u_f4116e5a0ccf4dea"
+              ]
+            },
+            {
+              "id": "f_52c4f6c3dbe947f7",
+              "scope": "b_ab46979c113e45c2",
+              "label": "经营项目",
+              "value": "民事",
+              "qualifiers": {},
+              "kind": "other",
+              "revision": 1,
+              "business_name": "民事",
+              "source_ids": [
+                "u_f4116e5a0ccf4dea"
+              ]
+            },
+            {
+              "id": "f_611d42e39f1046db",
+              "scope": "b_1115834cf7ad4f86",
+              "label": "人员分工",
+              "value": "张律师负责刑事案件",
+              "qualifiers": {},
+              "kind": "other",
+              "revision": 1,
+              "business_name": "刑事",
+              "source_ids": [
+                "u_84323ec9af274a6c"
+              ]
+            },
+            {
+              "id": "f_e72836b45b794c39",
+              "scope": "b_ab46979c113e45c2",
+              "label": "人员分工",
+              "value": "林律师负责民事案件",
+              "qualifiers": {},
+              "kind": "other",
+              "revision": 1,
+              "business_name": "民事",
+              "source_ids": [
+                "u_84323ec9af274a6c"
+              ]
+            }
+          ],
+          "questions": []
+        }
+      },
+      {
+        "a": "open",
+        "input": {
+          "id": "s_1b5ca50396164b89"
+        },
+        "result": {
+          "facts": [
+            [
+              "brand",
+              "所属行业",
+              "法律服务",
+              "",
+              "confirmed",
+              "public"
+            ],
+            [
+              "brand",
+              "公司地址",
+              "厦门市思明区试用路66号",
+              "",
+              "confirmed",
+              "private"
+            ],
+            [
+              "刑事",
+              "经营项目",
+              "刑事",
+              "",
+              "confirmed",
+              "public"
+            ],
+            [
+              "民事",
+              "经营项目",
+              "民事",
+              "",
+              "confirmed",
+              "public"
+            ],
+            [
+              "brand",
+              "人员分工",
+              "张律师和林律师各管一块",
+              "",
+              "pending",
+              "unknown"
+            ],
+            [
+              "刑事",
+              "人员分工",
+              "张律师负责刑事案件",
+              "",
+              "confirmed",
+              "public"
+            ],
+            [
+              "民事",
+              "人员分工",
+              "林律师负责民事案件",
+              "",
+              "confirmed",
+              "public"
+            ]
+          ]
+        }
+      }
+    ],
+    "errors": []
+  },
+  {
+    "name": "早安饭堂",
+    "events": [
+      {
+        "a": "basic",
+        "input": {
+          "id": "s_41fb0685406a4405",
+          "version": "2c91ef18a033403f9f26383a",
+          "name": "早安饭堂",
+          "industry": "早餐店",
+          "address": "厦门市思明区试用路66号",
+          "poi": null
+        },
+        "result": {
+          "facts": [
+            [
+              "brand",
+              "所属行业",
+              "早餐店",
+              "",
+              "confirmed",
+              "unknown"
+            ],
+            [
+              "brand",
+              "公司地址",
+              "厦门市思明区试用路66号",
+              "",
+              "confirmed",
+              "private"
+            ]
+          ]
+        }
+      },
+      {
+        "a": "ingest",
+        "input": {
+          "id": "s_41fb0685406a4405",
+          "version": "7ba7755f5518e099b37c82cd",
+          "interview": true,
+          "text": "早上六点开门，豆浆是自己磨的，卖完就收摊。",
+          "question": null,
+          "hints": []
+        },
+        "result": {
+          "facts": [
+            [
+              "brand",
+              "所属行业",
+              "早餐店",
+              "",
+              "confirmed",
+              "unknown"
+            ],
+            [
+              "brand",
+              "公司地址",
+              "厦门市思明区试用路66号",
+              "",
+              "confirmed",
+              "private"
+            ],
+            [
+              "豆浆",
+              "制作工艺",
+              "自己磨的",
+              "",
+              "pending",
+              "unknown"
+            ],
+            [
+              "brand",
+              "营业时间",
+              "早上六点开门",
+              "",
+              "pending",
+              "unknown"
+            ],
+            [
+              "brand",
+              "营业时间",
+              "卖完就收摊",
+              "",
+              "pending",
+              "unknown"
+            ]
+          ],
+          "calls": [
+            {
+              "input_id": "u_9f0c38271aff4aa0",
+              "attempt": 1,
+              "ok": true,
+              "usage": {
+                "completion_tokens": 63,
+                "prompt_tokens": 741,
+                "total_tokens": 804
+              },
+              "model": "Qwen3.5-4B-Q5_K_M",
+              "latency_ms": 1725
+            }
+          ],
+          "error": null,
+          "industrySuggestion": null
+        }
+      },
+      {
+        "a": "interview",
+        "input": {
+          "id": "s_41fb0685406a4405",
+          "version": "979a9465137b69212c82887e",
+          "skipped": [],
+          "focus": ""
+        },
+        "result": {
+          "guide": {
+            "question": "",
+            "why": "",
+            "scope": null,
+            "choices": [],
+            "multiple": false,
+            "purpose": "",
+            "usage": {},
+            "model": ""
+          },
+          "version": "979a9465137b69212c82887e"
+        }
+      },
+      {
+        "a": "review",
+        "input": {
+          "id": "s_41fb0685406a4405",
+          "version": "979a9465137b69212c82887e",
+          "operations": [
+            {
+              "action": "confirm",
+              "id": "b_5baaf07aad544f8a"
+            },
+            {
+              "action": "confirm",
+              "id": "f_9f81e6f2e5f24382"
+            },
+            {
+              "action": "public",
+              "id": "f_9f81e6f2e5f24382"
+            },
+            {
+              "action": "confirm",
+              "id": "f_7614ddc917b44a7b"
+            },
+            {
+              "action": "public",
+              "id": "f_7614ddc917b44a7b"
+            },
+            {
+              "action": "confirm",
+              "id": "f_7f0fe632f2f1420c"
+            },
+            {
+              "action": "public",
+              "id": "f_7f0fe632f2f1420c"
+            }
+          ],
+          "share_identity": true
+        },
+        "result": {
+          "facts": [
+            [
+              "brand",
+              "所属行业",
+              "早餐店",
+              "",
+              "confirmed",
+              "public"
+            ],
+            [
+              "brand",
+              "公司地址",
+              "厦门市思明区试用路66号",
+              "",
+              "confirmed",
+              "private"
+            ],
+            [
+              "豆浆",
+              "制作工艺",
+              "自己磨的",
+              "",
+              "confirmed",
+              "public"
+            ],
+            [
+              "brand",
+              "营业时间",
+              "早上六点开门",
+              "",
+              "confirmed",
+              "public"
+            ],
+            [
+              "brand",
+              "营业时间",
+              "卖完就收摊",
+              "",
+              "confirmed",
+              "public"
+            ]
+          ]
+        }
+      },
+      {
+        "a": "export",
+        "input": {
+          "id": "s_41fb0685406a4405",
+          "version": "ede68208c7a56e49bb181cea",
+          "scope": "*"
+        },
+        "result": {
+          "schema_version": "1.0",
+          "brand": {
+            "id": "brand_5670fac9c734451d",
+            "name": "早安饭堂"
+          },
+          "businesses": [
+            {
+              "id": "b_5baaf07aad544f8a",
+              "name": "豆浆"
+            }
+          ],
+          "facts": [
+            {
+              "id": "f_5ae6a2fdb33944da",
+              "scope": "brand",
+              "label": "所属行业",
+              "value": "早餐店",
+              "qualifiers": {},
+              "kind": "other",
+              "revision": 1,
+              "business_name": null,
+              "source_ids": [
+                "u_a97e44148bce4d07"
+              ]
+            },
+            {
+              "id": "f_9f81e6f2e5f24382",
+              "scope": "b_5baaf07aad544f8a",
+              "label": "制作工艺",
+              "value": "自己磨的",
+              "qualifiers": {},
+              "kind": "other",
+              "revision": 1,
+              "business_name": "豆浆",
+              "source_ids": [
+                "u_9f0c38271aff4aa0"
+              ]
+            },
+            {
+              "id": "f_7614ddc917b44a7b",
+              "scope": "brand",
+              "label": "营业时间",
+              "value": "早上六点开门",
+              "qualifiers": {},
+              "kind": "other",
+              "revision": 1,
+              "business_name": null,
+              "source_ids": [
+                "u_9f0c38271aff4aa0"
+              ]
+            },
+            {
+              "id": "f_7f0fe632f2f1420c",
+              "scope": "brand",
+              "label": "营业时间",
+              "value": "卖完就收摊",
+              "qualifiers": {},
+              "kind": "other",
+              "revision": 1,
+              "business_name": null,
+              "source_ids": [
+                "u_9f0c38271aff4aa0"
+              ]
+            }
+          ],
+          "questions": []
+        }
+      },
+      {
+        "a": "open",
+        "input": {
+          "id": "s_41fb0685406a4405"
+        },
+        "result": {
+          "facts": [
+            [
+              "brand",
+              "所属行业",
+              "早餐店",
+              "",
+              "confirmed",
+              "public"
+            ],
+            [
+              "brand",
+              "公司地址",
+              "厦门市思明区试用路66号",
+              "",
+              "confirmed",
+              "private"
+            ],
+            [
+              "豆浆",
+              "制作工艺",
+              "自己磨的",
+              "",
+              "confirmed",
+              "public"
+            ],
+            [
+              "brand",
+              "营业时间",
+              "早上六点开门",
+              "",
+              "confirmed",
+              "public"
+            ],
+            [
+              "brand",
+              "营业时间",
+              "卖完就收摊",
+              "",
+              "confirmed",
+              "public"
+            ]
+          ]
+        }
+      }
+    ],
+    "errors": []
+  },
+  {
+    "name": "纸上",
+    "events": [
+      {
+        "a": "basic",
+        "input": {
+          "id": "s_17b561b7503f4be2",
+          "version": "15748401c1a229666b219fbc",
+          "name": "纸上",
+          "industry": "古籍修复工作室",
+          "address": "厦门市思明区试用路66号",
+          "poi": null
+        },
+        "result": {
+          "facts": [
+            [
+              "brand",
+              "所属行业",
+              "古籍修复工作室",
+              "",
+              "confirmed",
+              "unknown"
+            ],
+            [
+              "brand",
+              "公司地址",
+              "厦门市思明区试用路66号",
+              "",
+              "confirmed",
+              "private"
+            ]
+          ]
+        }
+      },
+      {
+        "a": "ingest",
+        "input": {
+          "id": "s_17b561b7503f4be2",
+          "version": "a81590fdda0f18ff3dd913ac",
+          "interview": true,
+          "text": "我们做旧书修复。",
+          "question": null,
+          "hints": []
+        },
+        "result": {
+          "facts": [
+            [
+              "brand",
+              "所属行业",
+              "古籍修复工作室",
+              "",
+              "confirmed",
+              "unknown"
+            ],
+            [
+              "brand",
+              "公司地址",
+              "厦门市思明区试用路66号",
+              "",
+              "confirmed",
+              "private"
+            ],
+            [
+              "旧书修复",
+              "经营项目",
+              "旧书修复",
+              "",
+              "pending",
+              "unknown"
+            ]
+          ],
+          "calls": [
+            {
+              "input_id": "u_2113976d950a4c94",
+              "attempt": 1,
+              "ok": true,
+              "usage": {
+                "completion_tokens": 26,
+                "prompt_tokens": 720,
+                "total_tokens": 746
+              },
+              "model": "Qwen3.5-4B-Q5_K_M",
+              "latency_ms": 898
+            }
+          ],
+          "error": null,
+          "industrySuggestion": null
+        }
+      },
+      {
+        "a": "interview",
+        "input": {
+          "id": "s_17b561b7503f4be2",
+          "version": "1f993060e2a48317c525009d",
+          "skipped": [],
+          "focus": ""
+        },
+        "result": {
+          "guide": {
+            "question": "旧书修复主要解决哪些常见问题？",
+            "why": "帮助顾客快速判断是否匹配需求",
+            "scope": null,
+            "choices": [
+              {
+                "text": "封面破损",
+                "scope": null
+              },
+              {
+                "text": "书页泛黄",
+                "scope": null
+              },
+              {
+                "text": "字迹模糊",
+                "scope": null
+              },
+              {
+                "text": "装订松散",
+                "scope": null
+              }
+            ],
+            "multiple": true,
+            "purpose": "了解痛点",
+            "usage": {
+              "completion_tokens": 51,
+              "prompt_tokens": 669,
+              "total_tokens": 720
+            },
+            "model": "Qwen3.5-4B-Q5_K_M"
+          },
+          "version": "1f993060e2a48317c525009d"
+        }
+      },
+      {
+        "a": "ingest",
+        "input": {
+          "id": "s_17b561b7503f4be2",
+          "version": "1f993060e2a48317c525009d",
+          "interview": true,
+          "text": "可以处理破损书页，受潮的要先看实物。",
+          "question": "旧书修复主要解决哪些常见问题？",
+          "hints": []
+        },
+        "result": {
+          "facts": [
+            [
+              "brand",
+              "所属行业",
+              "古籍修复工作室",
+              "",
+              "confirmed",
+              "unknown"
+            ],
+            [
+              "brand",
+              "公司地址",
+              "厦门市思明区试用路66号",
+              "",
+              "confirmed",
+              "private"
+            ],
+            [
+              "旧书修复",
+              "经营项目",
+              "旧书修复",
+              "",
+              "pending",
+              "unknown"
+            ],
+            [
+              "旧书修复",
+              "经营项目",
+              "可以处理破损书页",
+              "",
+              "pending",
+              "unknown"
+            ],
+            [
+              "旧书修复",
+              "处理条件",
+              "受潮的要先看实物",
+              "",
+              "pending",
+              "unknown"
+            ]
+          ],
+          "calls": [
+            {
+              "input_id": "u_59be5f56c2e94475",
+              "attempt": 1,
+              "ok": true,
+              "usage": {
+                "completion_tokens": 49,
+                "prompt_tokens": 780,
+                "total_tokens": 829
+              },
+              "model": "Qwen3.5-4B-Q5_K_M",
+              "latency_ms": 1537
+            }
+          ],
+          "error": null,
+          "industrySuggestion": null
+        }
+      },
+      {
+        "a": "interview",
+        "input": {
+          "id": "s_17b561b7503f4be2",
+          "version": "3117a13e8832a7e518d1353e",
+          "skipped": [],
+          "focus": ""
+        },
+        "result": {
+          "guide": {
+            "question": "",
+            "why": "",
+            "scope": null,
+            "choices": [],
+            "multiple": false,
+            "purpose": "",
+            "usage": {},
+            "model": ""
+          },
+          "version": "3117a13e8832a7e518d1353e"
+        }
+      },
+      {
+        "a": "review",
+        "input": {
+          "id": "s_17b561b7503f4be2",
+          "version": "3117a13e8832a7e518d1353e",
+          "operations": [
+            {
+              "action": "confirm",
+              "id": "b_59d77bac87274aeb"
+            },
+            {
+              "action": "confirm",
+              "id": "f_5591236b88cc4f21"
+            },
+            {
+              "action": "public",
+              "id": "f_5591236b88cc4f21"
+            },
+            {
+              "action": "confirm",
+              "id": "f_47ec6ecc8d5b4696"
+            },
+            {
+              "action": "public",
+              "id": "f_47ec6ecc8d5b4696"
+            },
+            {
+              "action": "confirm",
+              "id": "f_9133ddbfdc9a4dee"
+            },
+            {
+              "action": "public",
+              "id": "f_9133ddbfdc9a4dee"
+            }
+          ],
+          "share_identity": true
+        },
+        "result": {
+          "facts": [
+            [
+              "brand",
+              "所属行业",
+              "古籍修复工作室",
+              "",
+              "confirmed",
+              "public"
+            ],
+            [
+              "brand",
+              "公司地址",
+              "厦门市思明区试用路66号",
+              "",
+              "confirmed",
+              "private"
+            ],
+            [
+              "旧书修复",
+              "经营项目",
+              "旧书修复",
+              "",
+              "confirmed",
+              "public"
+            ],
+            [
+              "旧书修复",
+              "经营项目",
+              "可以处理破损书页",
+              "",
+              "confirmed",
+              "public"
+            ],
+            [
+              "旧书修复",
+              "处理条件",
+              "受潮的要先看实物",
+              "",
+              "confirmed",
+              "public"
+            ]
+          ]
+        }
+      },
+      {
+        "a": "export",
+        "input": {
+          "id": "s_17b561b7503f4be2",
+          "version": "481caaebfd35f99d4b2eee60",
+          "scope": "*"
+        },
+        "result": {
+          "schema_version": "1.0",
+          "brand": {
+            "id": "brand_079f980fcd9a4bce",
+            "name": "纸上"
+          },
+          "businesses": [
+            {
+              "id": "b_59d77bac87274aeb",
+              "name": "旧书修复"
+            }
+          ],
+          "facts": [
+            {
+              "id": "f_c4205c82e82740e5",
+              "scope": "brand",
+              "label": "所属行业",
+              "value": "古籍修复工作室",
+              "qualifiers": {},
+              "kind": "other",
+              "revision": 1,
+              "business_name": null,
+              "source_ids": [
+                "u_11c3d3df0d604872"
+              ]
+            },
+            {
+              "id": "f_5591236b88cc4f21",
+              "scope": "b_59d77bac87274aeb",
+              "label": "经营项目",
+              "value": "旧书修复",
+              "qualifiers": {},
+              "kind": "other",
+              "revision": 1,
+              "business_name": "旧书修复",
+              "source_ids": [
+                "u_2113976d950a4c94"
+              ]
+            },
+            {
+              "id": "f_47ec6ecc8d5b4696",
+              "scope": "b_59d77bac87274aeb",
+              "label": "经营项目",
+              "value": "可以处理破损书页",
+              "qualifiers": {},
+              "kind": "other",
+              "revision": 1,
+              "business_name": "旧书修复",
+              "source_ids": [
+                "u_59be5f56c2e94475"
+              ]
+            },
+            {
+              "id": "f_9133ddbfdc9a4dee",
+              "scope": "b_59d77bac87274aeb",
+              "label": "处理条件",
+              "value": "受潮的要先看实物",
+              "qualifiers": {},
+              "kind": "other",
+              "revision": 1,
+              "business_name": "旧书修复",
+              "source_ids": [
+                "u_59be5f56c2e94475"
+              ]
+            }
+          ],
+          "questions": []
+        }
+      },
+      {
+        "a": "open",
+        "input": {
+          "id": "s_17b561b7503f4be2"
+        },
+        "result": {
+          "facts": [
+            [
+              "brand",
+              "所属行业",
+              "古籍修复工作室",
+              "",
+              "confirmed",
+              "public"
+            ],
+            [
+              "brand",
+              "公司地址",
+              "厦门市思明区试用路66号",
+              "",
+              "confirmed",
+              "private"
+            ],
+            [
+              "旧书修复",
+              "经营项目",
+              "旧书修复",
+              "",
+              "confirmed",
+              "public"
+            ],
+            [
+              "旧书修复",
+              "经营项目",
+              "可以处理破损书页",
+              "",
+              "confirmed",
+              "public"
+            ],
+            [
+              "旧书修复",
+              "处理条件",
+              "受潮的要先看实物",
+              "",
+              "confirmed",
+              "public"
+            ]
+          ]
+        }
+      }
+    ],
+    "errors": []
+  },
+  {
+    "name": "松庭家具",
+    "events": [
+      {
+        "a": "basic",
+        "input": {
+          "id": "s_d1f16f662ac54e06",
+          "version": "09287c0368c3f60cbdc39274",
+          "name": "松庭家具",
+          "industry": "家具零售",
+          "address": "厦门市思明区试用路66号",
+          "poi": null
+        },
+        "result": {
+          "facts": [
+            [
+              "brand",
+              "所属行业",
+              "家具零售",
+              "",
+              "confirmed",
+              "unknown"
+            ],
+            [
+              "brand",
+              "公司地址",
+              "厦门市思明区试用路66号",
+              "",
+              "confirmed",
+              "private"
+            ]
+          ]
+        }
+      },
+      {
+        "a": "ingest",
+        "input": {
+          "id": "s_d1f16f662ac54e06",
+          "version": "aa50777f27f258949bedf849",
+          "interview": true,
+          "text": "我们卖餐桌、椅子、床和沙发。有些家具可以改尺寸。",
+          "question": null,
+          "hints": []
+        },
+        "result": {
+          "facts": [
+            [
+              "brand",
+              "所属行业",
+              "家具零售",
+              "",
+              "confirmed",
+              "unknown"
+            ],
+            [
+              "brand",
+              "公司地址",
+              "厦门市思明区试用路66号",
+              "",
+              "confirmed",
+              "private"
+            ],
+            [
+              "餐桌",
+              "经营项目",
+              "餐桌",
+              "",
+              "pending",
+              "unknown"
+            ],
+            [
+              "椅子",
+              "经营项目",
+              "椅子",
+              "",
+              "pending",
+              "unknown"
+            ],
+            [
+              "床",
+              "经营项目",
+              "床",
+              "",
+              "pending",
+              "unknown"
+            ],
+            [
+              "沙发",
+              "经营项目",
+              "沙发",
+              "",
+              "pending",
+              "unknown"
+            ],
+            [
+              null,
+              "适用范围",
+              "有些家具可以改尺寸",
+              "适用范围待确认",
+              "pending",
+              "unknown"
+            ]
+          ],
+          "calls": [
+            {
+              "input_id": "u_7740181b05ea4ed1",
+              "attempt": 1,
+              "ok": true,
+              "usage": {
+                "completion_tokens": 95,
+                "prompt_tokens": 736,
+                "total_tokens": 831
+              },
+              "model": "Qwen3.5-4B-Q5_K_M",
+              "latency_ms": 2538
+            }
+          ],
+          "error": null,
+          "industrySuggestion": null
+        }
+      },
+      {
+        "a": "interview",
+        "input": {
+          "id": "s_d1f16f662ac54e06",
+          "version": "b962c76889cc8241d5399f1e",
+          "skipped": [],
+          "focus": ""
+        },
+        "result": {
+          "guide": {
+            "question": "哪些家具可以改尺寸？",
+            "why": "帮助顾客快速确认自家家具是否可定制",
+            "scope": null,
+            "choices": [
+              {
+                "text": "餐桌",
+                "scope": "b_655b3429a02c46d1"
+              },
+              {
+                "text": "椅子",
+                "scope": "b_4632ba682d05476b"
+              },
+              {
+                "text": "床",
+                "scope": "b_6da78127d2104b0e"
+              },
+              {
+                "text": "沙发",
+                "scope": "b_7e7c32f2756a4c6c"
+              }
+            ],
+            "multiple": true,
+            "purpose": "适用范围",
+            "usage": {
+              "completion_tokens": 46,
+              "prompt_tokens": 768,
+              "total_tokens": 814
+            },
+            "model": "Qwen3.5-4B-Q5_K_M"
+          },
+          "version": "b962c76889cc8241d5399f1e"
+        }
+      },
+      {
+        "a": "ingest",
+        "input": {
+          "id": "s_d1f16f662ac54e06",
+          "version": "b962c76889cc8241d5399f1e",
+          "interview": true,
+          "text": "餐桌、床",
+          "question": "哪些家具可以改尺寸？",
+          "hints": [
+            "餐桌",
+            "床"
+          ]
+        },
+        "result": {
+          "facts": [
+            [
+              "brand",
+              "所属行业",
+              "家具零售",
+              "",
+              "confirmed",
+              "unknown"
+            ],
+            [
+              "brand",
+              "公司地址",
+              "厦门市思明区试用路66号",
+              "",
+              "confirmed",
+              "private"
+            ],
+            [
+              "餐桌",
+              "经营项目",
+              "餐桌",
+              "",
+              "pending",
+              "unknown"
+            ],
+            [
+              "椅子",
+              "经营项目",
+              "椅子",
+              "",
+              "pending",
+              "unknown"
+            ],
+            [
+              "床",
+              "经营项目",
+              "床",
+              "",
+              "pending",
+              "unknown"
+            ],
+            [
+              "沙发",
+              "经营项目",
+              "沙发",
+              "",
+              "pending",
+              "unknown"
+            ],
+            [
+              null,
+              "适用范围",
+              "有些家具可以改尺寸",
+              "适用范围待确认",
+              "superseded",
+              "unknown"
+            ],
+            [
+              "餐桌",
+              "适用范围",
+              "可以改尺寸",
+              "",
+              "pending",
+              "unknown"
+            ],
+            [
+              "床",
+              "适用范围",
+              "可以改尺寸",
+              "",
+              "pending",
+              "unknown"
+            ]
+          ],
+          "calls": [],
+          "error": null,
+          "industrySuggestion": null
+        }
+      },
+      {
+        "a": "interview",
+        "input": {
+          "id": "s_d1f16f662ac54e06",
+          "version": "256dd9824e34889fd7839592",
+          "skipped": [],
+          "focus": ""
+        },
+        "result": {
+          "guide": {
+            "question": "",
+            "why": "",
+            "scope": null,
+            "choices": [],
+            "multiple": false,
+            "purpose": "",
+            "usage": {},
+            "model": ""
+          },
+          "version": "256dd9824e34889fd7839592"
+        }
+      },
+      {
+        "a": "review",
+        "input": {
+          "id": "s_d1f16f662ac54e06",
+          "version": "256dd9824e34889fd7839592",
+          "operations": [
+            {
+              "action": "confirm",
+              "id": "b_655b3429a02c46d1"
+            },
+            {
+              "action": "confirm",
+              "id": "f_a6acb47d66754d09"
+            },
+            {
+              "action": "public",
+              "id": "f_a6acb47d66754d09"
+            },
+            {
+              "action": "confirm",
+              "id": "f_cd6339542acd4065"
+            },
+            {
+              "action": "public",
+              "id": "f_cd6339542acd4065"
+            },
+            {
+              "action": "confirm",
+              "id": "b_4632ba682d05476b"
+            },
+            {
+              "action": "confirm",
+              "id": "f_274ba15344fa4b00"
+            },
+            {
+              "action": "public",
+              "id": "f_274ba15344fa4b00"
+            },
+            {
+              "action": "confirm",
+              "id": "b_6da78127d2104b0e"
+            },
+            {
+              "action": "confirm",
+              "id": "f_889cfdaf4a3e4f1a"
+            },
+            {
+              "action": "public",
+              "id": "f_889cfdaf4a3e4f1a"
+            },
+            {
+              "action": "confirm",
+              "id": "f_40624d879be943a6"
+            },
+            {
+              "action": "public",
+              "id": "f_40624d879be943a6"
+            },
+            {
+              "action": "confirm",
+              "id": "b_7e7c32f2756a4c6c"
+            },
+            {
+              "action": "confirm",
+              "id": "f_f51a8e5b3acf45aa"
+            },
+            {
+              "action": "public",
+              "id": "f_f51a8e5b3acf45aa"
+            }
+          ],
+          "share_identity": true
+        },
+        "result": {
+          "facts": [
+            [
+              "brand",
+              "所属行业",
+              "家具零售",
+              "",
+              "confirmed",
+              "public"
+            ],
+            [
+              "brand",
+              "公司地址",
+              "厦门市思明区试用路66号",
+              "",
+              "confirmed",
+              "private"
+            ],
+            [
+              "餐桌",
+              "经营项目",
+              "餐桌",
+              "",
+              "confirmed",
+              "public"
+            ],
+            [
+              "椅子",
+              "经营项目",
+              "椅子",
+              "",
+              "confirmed",
+              "public"
+            ],
+            [
+              "床",
+              "经营项目",
+              "床",
+              "",
+              "confirmed",
+              "public"
+            ],
+            [
+              "沙发",
+              "经营项目",
+              "沙发",
+              "",
+              "confirmed",
+              "public"
+            ],
+            [
+              null,
+              "适用范围",
+              "有些家具可以改尺寸",
+              "适用范围待确认",
+              "superseded",
+              "unknown"
+            ],
+            [
+              "餐桌",
+              "适用范围",
+              "可以改尺寸",
+              "",
+              "confirmed",
+              "public"
+            ],
+            [
+              "床",
+              "适用范围",
+              "可以改尺寸",
+              "",
+              "confirmed",
+              "public"
+            ]
+          ]
+        }
+      },
+      {
+        "a": "export",
+        "input": {
+          "id": "s_d1f16f662ac54e06",
+          "version": "9e96fd74494899371b0e6471",
+          "scope": "*"
+        },
+        "result": {
+          "schema_version": "1.0",
+          "brand": {
+            "id": "brand_9efe1d6390144023",
+            "name": "松庭家具"
+          },
+          "businesses": [
+            {
+              "id": "b_655b3429a02c46d1",
+              "name": "餐桌"
+            },
+            {
+              "id": "b_4632ba682d05476b",
+              "name": "椅子"
+            },
+            {
+              "id": "b_6da78127d2104b0e",
+              "name": "床"
+            },
+            {
+              "id": "b_7e7c32f2756a4c6c",
+              "name": "沙发"
+            }
+          ],
+          "facts": [
+            {
+              "id": "f_9d4e6224758c4b7b",
+              "scope": "brand",
+              "label": "所属行业",
+              "value": "家具零售",
+              "qualifiers": {},
+              "kind": "other",
+              "revision": 1,
+              "business_name": null,
+              "source_ids": [
+                "u_282bd0b856df4cc0"
+              ]
+            },
+            {
+              "id": "f_a6acb47d66754d09",
+              "scope": "b_655b3429a02c46d1",
+              "label": "经营项目",
+              "value": "餐桌",
+              "qualifiers": {},
+              "kind": "other",
+              "revision": 1,
+              "business_name": "餐桌",
+              "source_ids": [
+                "u_7740181b05ea4ed1"
+              ]
+            },
+            {
+              "id": "f_274ba15344fa4b00",
+              "scope": "b_4632ba682d05476b",
+              "label": "经营项目",
+              "value": "椅子",
+              "qualifiers": {},
+              "kind": "other",
+              "revision": 1,
+              "business_name": "椅子",
+              "source_ids": [
+                "u_7740181b05ea4ed1"
+              ]
+            },
+            {
+              "id": "f_889cfdaf4a3e4f1a",
+              "scope": "b_6da78127d2104b0e",
+              "label": "经营项目",
+              "value": "床",
+              "qualifiers": {},
+              "kind": "other",
+              "revision": 1,
+              "business_name": "床",
+              "source_ids": [
+                "u_7740181b05ea4ed1"
+              ]
+            },
+            {
+              "id": "f_f51a8e5b3acf45aa",
+              "scope": "b_7e7c32f2756a4c6c",
+              "label": "经营项目",
+              "value": "沙发",
+              "qualifiers": {},
+              "kind": "other",
+              "revision": 1,
+              "business_name": "沙发",
+              "source_ids": [
+                "u_7740181b05ea4ed1"
+              ]
+            },
+            {
+              "id": "f_cd6339542acd4065",
+              "scope": "b_655b3429a02c46d1",
+              "label": "适用范围",
+              "value": "可以改尺寸",
+              "qualifiers": {},
+              "kind": "other",
+              "revision": 1,
+              "business_name": "餐桌",
+              "source_ids": [
+                "u_7740181b05ea4ed1",
+                "u_e5e4f0267361445c"
+              ]
+            },
+            {
+              "id": "f_40624d879be943a6",
+              "scope": "b_6da78127d2104b0e",
+              "label": "适用范围",
+              "value": "可以改尺寸",
+              "qualifiers": {},
+              "kind": "other",
+              "revision": 1,
+              "business_name": "床",
+              "source_ids": [
+                "u_7740181b05ea4ed1",
+                "u_e5e4f0267361445c"
+              ]
+            }
+          ],
+          "questions": []
+        }
+      },
+      {
+        "a": "open",
+        "input": {
+          "id": "s_d1f16f662ac54e06"
+        },
+        "result": {
+          "facts": [
+            [
+              "brand",
+              "所属行业",
+              "家具零售",
+              "",
+              "confirmed",
+              "public"
+            ],
+            [
+              "brand",
+              "公司地址",
+              "厦门市思明区试用路66号",
+              "",
+              "confirmed",
+              "private"
+            ],
+            [
+              "餐桌",
+              "经营项目",
+              "餐桌",
+              "",
+              "confirmed",
+              "public"
+            ],
+            [
+              "椅子",
+              "经营项目",
+              "椅子",
+              "",
+              "confirmed",
+              "public"
+            ],
+            [
+              "床",
+              "经营项目",
+              "床",
+              "",
+              "confirmed",
+              "public"
+            ],
+            [
+              "沙发",
+              "经营项目",
+              "沙发",
+              "",
+              "confirmed",
+              "public"
+            ],
+            [
+              null,
+              "适用范围",
+              "有些家具可以改尺寸",
+              "适用范围待确认",
+              "superseded",
+              "unknown"
+            ],
+            [
+              "餐桌",
+              "适用范围",
+              "可以改尺寸",
+              "",
+              "confirmed",
+              "public"
+            ],
+            [
+              "床",
+              "适用范围",
+              "可以改尺寸",
+              "",
+              "confirmed",
+              "public"
+            ]
+          ]
+        }
+      }
+    ],
+    "errors": []
+  },
+  {
+    "name": "晨风工作室",
+    "events": [
+      {
+        "a": "basic",
+        "input": {
+          "id": "s_5342ea417671421c",
+          "version": "09c9375f880278541bb9090c",
+          "name": "晨风工作室",
+          "industry": "",
+          "address": "厦门市思明区试用路66号",
+          "poi": null
+        },
+        "result": {
+          "facts": [
+            [
+              "brand",
+              "公司地址",
+              "厦门市思明区试用路66号",
+              "",
+              "confirmed",
+              "private"
+            ]
+          ]
+        }
+      },
+      {
+        "a": "ingest",
+        "input": {
+          "id": "s_5342ea417671421c",
+          "version": "094f8421afe9d8c91b254b5f",
+          "interview": true,
+          "text": "给客户做播客剪辑，单集精剪和整季制作都能接。",
+          "question": null,
+          "hints": []
+        },
+        "result": {
+          "facts": [
+            [
+              "brand",
+              "公司地址",
+              "厦门市思明区试用路66号",
+              "",
+              "confirmed",
+              "private"
+            ],
+            [
+              "播客剪辑",
+              "经营项目",
+              "给客户做播客剪辑",
+              "",
+              "pending",
+              "unknown"
+            ],
+            [
+              "单集精剪",
+              "服务项目",
+              "单集精剪",
+              "",
+              "pending",
+              "unknown"
+            ],
+            [
+              "整季制作",
+              "服务项目",
+              "整季制作",
+              "",
+              "pending",
+              "unknown"
+            ]
+          ],
+          "calls": [
+            {
+              "input_id": "u_4a232c113ab14f90",
+              "attempt": 1,
+              "ok": true,
+              "usage": {
+                "completion_tokens": 72,
+                "prompt_tokens": 737,
+                "total_tokens": 809
+              },
+              "model": "Qwen3.5-4B-Q5_K_M",
+              "latency_ms": 1945
+            }
+          ],
+          "error": null,
+          "industrySuggestion": null
+        }
+      },
+      {
+        "a": "interview",
+        "input": {
+          "id": "s_5342ea417671421c",
+          "version": "c8444d502359f4559c7d54cf",
+          "skipped": [],
+          "focus": ""
+        },
+        "result": {
+          "guide": {
+            "question": "播客剪辑、单集精剪和整季制作，您觉得哪几项是顾客最常咨询的？",
+            "why": "帮助商家明确重点推广内容",
+            "scope": null,
+            "choices": [
+              {
+                "text": "播客剪辑",
+                "scope": "b_cc0f4215ef0c4c2f"
+              },
+              {
+                "text": "单集精剪",
+                "scope": "b_40c56a97766a4714"
+              },
+              {
+                "text": "整季制作",
+                "scope": "b_fc8fa6913c994079"
+              }
+            ],
+            "multiple": true,
+            "purpose": "了解顾客关注点",
+            "usage": {
+              "completion_tokens": 68,
+              "prompt_tokens": 729,
+              "total_tokens": 797
+            },
+            "model": "Qwen3.5-4B-Q5_K_M"
+          },
+          "version": "c8444d502359f4559c7d54cf"
+        }
+      },
+      {
+        "a": "ingest",
+        "input": {
+          "id": "s_5342ea417671421c",
+          "version": "c8444d502359f4559c7d54cf",
+          "interview": true,
+          "text": "单集精剪可以去掉口头禅，整季制作还包括片头录制。",
+          "question": "播客剪辑、单集精剪和整季制作，您觉得哪几项是顾客最常咨询的？",
+          "hints": []
+        },
+        "result": {
+          "facts": [
+            [
+              "brand",
+              "公司地址",
+              "厦门市思明区试用路66号",
+              "",
+              "confirmed",
+              "private"
+            ],
+            [
+              "播客剪辑",
+              "经营项目",
+              "给客户做播客剪辑",
+              "",
+              "pending",
+              "unknown"
+            ],
+            [
+              "单集精剪",
+              "服务项目",
+              "单集精剪",
+              "",
+              "pending",
+              "unknown"
+            ],
+            [
+              "整季制作",
+              "服务项目",
+              "整季制作",
+              "",
+              "pending",
+              "unknown"
+            ],
+            [
+              "单集精剪",
+              "服务项目",
+              "单集精剪可以去掉口头禅",
+              "",
+              "pending",
+              "unknown"
+            ],
+            [
+              "整季制作",
+              "服务项目",
+              "整季制作还包括片头录制",
+              "",
+              "pending",
+              "unknown"
+            ]
+          ],
+          "calls": [
+            {
+              "input_id": "u_4d11cefa3a544000",
+              "attempt": 1,
+              "ok": true,
+              "usage": {
+                "completion_tokens": 86,
+                "prompt_tokens": 892,
+                "total_tokens": 978
+              },
+              "model": "Qwen3.5-4B-Q5_K_M",
+              "latency_ms": 2358
+            }
+          ],
+          "error": null,
+          "industrySuggestion": null
+        }
+      },
+      {
+        "a": "interview",
+        "input": {
+          "id": "s_5342ea417671421c",
+          "version": "a8d68796e8c9d77a2a32d41c",
+          "skipped": [],
+          "focus": ""
+        },
+        "result": {
+          "guide": {
+            "question": "",
+            "why": "",
+            "scope": null,
+            "choices": [],
+            "multiple": false,
+            "purpose": "",
+            "usage": {},
+            "model": ""
+          },
+          "version": "a8d68796e8c9d77a2a32d41c"
+        }
+      },
+      {
+        "a": "review",
+        "input": {
+          "id": "s_5342ea417671421c",
+          "version": "a8d68796e8c9d77a2a32d41c",
+          "operations": [
+            {
+              "action": "confirm",
+              "id": "b_cc0f4215ef0c4c2f"
+            },
+            {
+              "action": "confirm",
+              "id": "f_8b343d7714214b1c"
+            },
+            {
+              "action": "public",
+              "id": "f_8b343d7714214b1c"
+            },
+            {
+              "action": "confirm",
+              "id": "b_40c56a97766a4714"
+            },
+            {
+              "action": "confirm",
+              "id": "f_7356e9ffc3324ae7"
+            },
+            {
+              "action": "public",
+              "id": "f_7356e9ffc3324ae7"
+            },
+            {
+              "action": "confirm",
+              "id": "f_881329c94afb4bc4"
+            },
+            {
+              "action": "public",
+              "id": "f_881329c94afb4bc4"
+            },
+            {
+              "action": "confirm",
+              "id": "b_fc8fa6913c994079"
+            },
+            {
+              "action": "confirm",
+              "id": "f_ca05c7faf9df417c"
+            },
+            {
+              "action": "public",
+              "id": "f_ca05c7faf9df417c"
+            },
+            {
+              "action": "confirm",
+              "id": "f_839da32ef73c4e58"
+            },
+            {
+              "action": "public",
+              "id": "f_839da32ef73c4e58"
+            }
+          ],
+          "share_identity": true
+        },
+        "result": {
+          "facts": [
+            [
+              "brand",
+              "公司地址",
+              "厦门市思明区试用路66号",
+              "",
+              "confirmed",
+              "private"
+            ],
+            [
+              "播客剪辑",
+              "经营项目",
+              "给客户做播客剪辑",
+              "",
+              "confirmed",
+              "public"
+            ],
+            [
+              "单集精剪",
+              "服务项目",
+              "单集精剪",
+              "",
+              "confirmed",
+              "public"
+            ],
+            [
+              "整季制作",
+              "服务项目",
+              "整季制作",
+              "",
+              "confirmed",
+              "public"
+            ],
+            [
+              "单集精剪",
+              "服务项目",
+              "单集精剪可以去掉口头禅",
+              "",
+              "confirmed",
+              "public"
+            ],
+            [
+              "整季制作",
+              "服务项目",
+              "整季制作还包括片头录制",
+              "",
+              "confirmed",
+              "public"
+            ]
+          ]
+        }
+      },
+      {
+        "a": "export",
+        "input": {
+          "id": "s_5342ea417671421c",
+          "version": "8df5d156e723a0d1a89c5c3c",
+          "scope": "*"
+        },
+        "result": {
+          "schema_version": "1.0",
+          "brand": {
+            "id": "brand_bcda712b10f341cd",
+            "name": "晨风工作室"
+          },
+          "businesses": [
+            {
+              "id": "b_cc0f4215ef0c4c2f",
+              "name": "播客剪辑"
+            },
+            {
+              "id": "b_40c56a97766a4714",
+              "name": "单集精剪"
+            },
+            {
+              "id": "b_fc8fa6913c994079",
+              "name": "整季制作"
+            }
+          ],
+          "facts": [
+            {
+              "id": "f_8b343d7714214b1c",
+              "scope": "b_cc0f4215ef0c4c2f",
+              "label": "经营项目",
+              "value": "给客户做播客剪辑",
+              "qualifiers": {},
+              "kind": "other",
+              "revision": 1,
+              "business_name": "播客剪辑",
+              "source_ids": [
+                "u_4a232c113ab14f90"
+              ]
+            },
+            {
+              "id": "f_7356e9ffc3324ae7",
+              "scope": "b_40c56a97766a4714",
+              "label": "服务项目",
+              "value": "单集精剪",
+              "qualifiers": {},
+              "kind": "other",
+              "revision": 1,
+              "business_name": "单集精剪",
+              "source_ids": [
+                "u_4a232c113ab14f90"
+              ]
+            },
+            {
+              "id": "f_ca05c7faf9df417c",
+              "scope": "b_fc8fa6913c994079",
+              "label": "服务项目",
+              "value": "整季制作",
+              "qualifiers": {},
+              "kind": "other",
+              "revision": 1,
+              "business_name": "整季制作",
+              "source_ids": [
+                "u_4a232c113ab14f90"
+              ]
+            },
+            {
+              "id": "f_881329c94afb4bc4",
+              "scope": "b_40c56a97766a4714",
+              "label": "服务项目",
+              "value": "单集精剪可以去掉口头禅",
+              "qualifiers": {},
+              "kind": "usual_practice",
+              "revision": 1,
+              "business_name": "单集精剪",
+              "source_ids": [
+                "u_4d11cefa3a544000"
+              ]
+            },
+            {
+              "id": "f_839da32ef73c4e58",
+              "scope": "b_fc8fa6913c994079",
+              "label": "服务项目",
+              "value": "整季制作还包括片头录制",
+              "qualifiers": {},
+              "kind": "usual_practice",
+              "revision": 1,
+              "business_name": "整季制作",
+              "source_ids": [
+                "u_4d11cefa3a544000"
+              ]
+            }
+          ],
+          "questions": []
+        }
+      },
+      {
+        "a": "open",
+        "input": {
+          "id": "s_5342ea417671421c"
+        },
+        "result": {
+          "facts": [
+            [
+              "brand",
+              "公司地址",
+              "厦门市思明区试用路66号",
+              "",
+              "confirmed",
+              "private"
+            ],
+            [
+              "播客剪辑",
+              "经营项目",
+              "给客户做播客剪辑",
+              "",
+              "confirmed",
+              "public"
+            ],
+            [
+              "单集精剪",
+              "服务项目",
+              "单集精剪",
+              "",
+              "confirmed",
+              "public"
+            ],
+            [
+              "整季制作",
+              "服务项目",
+              "整季制作",
+              "",
+              "confirmed",
+              "public"
+            ],
+            [
+              "单集精剪",
+              "服务项目",
+              "单集精剪可以去掉口头禅",
+              "",
+              "confirmed",
+              "public"
+            ],
+            [
+              "整季制作",
+              "服务项目",
+              "整季制作还包括片头录制",
+              "",
+              "confirmed",
+              "public"
+            ]
+          ]
+        }
+      }
+    ],
+    "errors": []
+  },
+  {
+    "name": "松果家居",
+    "events": [
+      {
+        "a": "basic",
+        "input": {
+          "id": "s_60636a8445134533",
+          "version": "a17594a6d2e4e2fc32360132",
+          "name": "松果家居",
+          "industry": "家具零售",
+          "address": "厦门市思明区试用路66号",
+          "poi": null
+        },
+        "result": {
+          "facts": [
+            [
+              "brand",
+              "所属行业",
+              "家具零售",
+              "",
+              "confirmed",
+              "unknown"
+            ],
+            [
+              "brand",
+              "公司地址",
+              "厦门市思明区试用路66号",
+              "",
+              "confirmed",
+              "private"
+            ]
+          ]
+        }
+      },
+      {
+        "a": "ingest",
+        "input": {
+          "id": "s_60636a8445134533",
+          "version": "4b23233be32c6e9f01a32556",
+          "interview": true,
+          "text": "我们店卖桌子、椅子、床、沙发，有中式、美式和欧式的。",
+          "question": null,
+          "hints": []
+        },
+        "result": {
+          "facts": [
+            [
+              "brand",
+              "所属行业",
+              "家具零售",
+              "",
+              "confirmed",
+              "unknown"
+            ],
+            [
+              "brand",
+              "公司地址",
+              "厦门市思明区试用路66号",
+              "",
+              "confirmed",
+              "private"
+            ],
+            [
+              "桌子",
+              "经营项目",
+              "桌子",
+              "",
+              "pending",
+              "unknown"
+            ],
+            [
+              "椅子",
+              "经营项目",
+              "椅子",
+              "",
+              "pending",
+              "unknown"
+            ],
+            [
+              "床",
+              "经营项目",
+              "床",
+              "",
+              "pending",
+              "unknown"
+            ],
+            [
+              "沙发",
+              "经营项目",
+              "沙发",
+              "",
+              "pending",
+              "unknown"
+            ],
+            [
+              "brand",
+              "可选类型",
+              "有中式、美式和欧式的",
+              "",
+              "pending",
+              "unknown"
+            ]
+          ],
+          "calls": [
+            {
+              "input_id": "u_61a1a95851484d1c",
+              "attempt": 1,
+              "ok": true,
+              "usage": {
+                "completion_tokens": 180,
+                "prompt_tokens": 739,
+                "total_tokens": 919
+              },
+              "model": "Qwen3.5-4B-Q5_K_M",
+              "latency_ms": 4868
+            }
+          ],
+          "error": null,
+          "industrySuggestion": null
+        }
+      },
+      {
+        "a": "interview",
+        "input": {
+          "id": "s_60636a8445134533",
+          "version": "70cfd5e71c1fc5ff3b3b46b8",
+          "skipped": [],
+          "focus": ""
+        },
+        "result": {
+          "guide": {
+            "question": "桌子有哪些风格？",
+            "why": "帮助顾客快速匹配喜好",
+            "scope": "b_a5980cec7ba34d6f",
+            "choices": [
+              {
+                "text": "中式",
+                "scope": "b_a5980cec7ba34d6f"
+              },
+              {
+                "text": "美式",
+                "scope": "b_a5980cec7ba34d6f"
+              },
+              {
+                "text": "欧式",
+                "scope": "b_a5980cec7ba34d6f"
+              }
+            ],
+            "multiple": true,
+            "purpose": "业务类型",
+            "usage": {
+              "completion_tokens": 96,
+              "prompt_tokens": 1592,
+              "total_tokens": 1688
+            },
+            "model": "Qwen3.5-4B-Q5_K_M"
+          },
+          "version": "70cfd5e71c1fc5ff3b3b46b8"
+        }
+      },
+      {
+        "a": "ingest",
+        "input": {
+          "id": "s_60636a8445134533",
+          "version": "70cfd5e71c1fc5ff3b3b46b8",
+          "interview": true,
+          "text": "中式、欧式",
+          "question": "桌子有哪些风格？",
+          "hints": [
+            "中式",
+            "欧式",
+            "桌子"
+          ]
+        },
+        "result": {
+          "facts": [
+            [
+              "brand",
+              "所属行业",
+              "家具零售",
+              "",
+              "confirmed",
+              "unknown"
+            ],
+            [
+              "brand",
+              "公司地址",
+              "厦门市思明区试用路66号",
+              "",
+              "confirmed",
+              "private"
+            ],
+            [
+              "桌子",
+              "经营项目",
+              "桌子",
+              "",
+              "pending",
+              "unknown"
+            ],
+            [
+              "椅子",
+              "经营项目",
+              "椅子",
+              "",
+              "pending",
+              "unknown"
+            ],
+            [
+              "床",
+              "经营项目",
+              "床",
+              "",
+              "pending",
+              "unknown"
+            ],
+            [
+              "沙发",
+              "经营项目",
+              "沙发",
+              "",
+              "pending",
+              "unknown"
+            ],
+            [
+              "brand",
+              "可选类型",
+              "有中式、美式和欧式的",
+              "",
+              "pending",
+              "unknown"
+            ],
+            [
+              "桌子",
+              "可选类型",
+              "中式、欧式",
+              "",
+              "pending",
+              "unknown"
+            ]
+          ],
+          "calls": [],
+          "error": null,
+          "industrySuggestion": null
+        }
+      },
+      {
+        "a": "interview",
+        "input": {
+          "id": "s_60636a8445134533",
+          "version": "cbcf3140257de95d348cf560",
+          "skipped": [],
+          "focus": ""
+        },
+        "result": {
+          "guide": {
+            "question": "",
+            "why": "",
+            "scope": null,
+            "choices": [],
+            "multiple": false,
+            "purpose": "",
+            "usage": {},
+            "model": ""
+          },
+          "version": "cbcf3140257de95d348cf560"
+        }
+      },
+      {
+        "a": "review",
+        "input": {
+          "id": "s_60636a8445134533",
+          "version": "cbcf3140257de95d348cf560",
+          "operations": [
+            {
+              "action": "confirm",
+              "id": "b_a5980cec7ba34d6f"
+            },
+            {
+              "action": "confirm",
+              "id": "f_94dd51eaa42a48a7"
+            },
+            {
+              "action": "public",
+              "id": "f_94dd51eaa42a48a7"
+            },
+            {
+              "action": "confirm",
+              "id": "f_d5c4bcfe2e0247e3"
+            },
+            {
+              "action": "public",
+              "id": "f_d5c4bcfe2e0247e3"
+            },
+            {
+              "action": "confirm",
+              "id": "b_e3197b52aafc4f34"
+            },
+            {
+              "action": "confirm",
+              "id": "f_776fdf38cf3d4640"
+            },
+            {
+              "action": "public",
+              "id": "f_776fdf38cf3d4640"
+            },
+            {
+              "action": "confirm",
+              "id": "b_845fce839c854411"
+            },
+            {
+              "action": "confirm",
+              "id": "f_a7ddbe37e4b046f9"
+            },
+            {
+              "action": "public",
+              "id": "f_a7ddbe37e4b046f9"
+            },
+            {
+              "action": "confirm",
+              "id": "b_cfd479b9d0ee40c0"
+            },
+            {
+              "action": "confirm",
+              "id": "f_aee6311f5ff7489b"
+            },
+            {
+              "action": "public",
+              "id": "f_aee6311f5ff7489b"
+            }
+          ],
+          "share_identity": true
+        },
+        "result": {
+          "facts": [
+            [
+              "brand",
+              "所属行业",
+              "家具零售",
+              "",
+              "confirmed",
+              "public"
+            ],
+            [
+              "brand",
+              "公司地址",
+              "厦门市思明区试用路66号",
+              "",
+              "confirmed",
+              "private"
+            ],
+            [
+              "桌子",
+              "经营项目",
+              "桌子",
+              "",
+              "confirmed",
+              "public"
+            ],
+            [
+              "椅子",
+              "经营项目",
+              "椅子",
+              "",
+              "confirmed",
+              "public"
+            ],
+            [
+              "床",
+              "经营项目",
+              "床",
+              "",
+              "confirmed",
+              "public"
+            ],
+            [
+              "沙发",
+              "经营项目",
+              "沙发",
+              "",
+              "confirmed",
+              "public"
+            ],
+            [
+              "brand",
+              "可选类型",
+              "有中式、美式和欧式的",
+              "",
+              "pending",
+              "unknown"
+            ],
+            [
+              "桌子",
+              "可选类型",
+              "中式、欧式",
+              "",
+              "confirmed",
+              "public"
+            ]
+          ]
+        }
+      },
+      {
+        "a": "export",
+        "input": {
+          "id": "s_60636a8445134533",
+          "version": "b8128816354910c06992da0e",
+          "scope": "*"
+        },
+        "result": {
+          "schema_version": "1.0",
+          "brand": {
+            "id": "brand_4475b8727df24359",
+            "name": "松果家居"
+          },
+          "businesses": [
+            {
+              "id": "b_a5980cec7ba34d6f",
+              "name": "桌子"
+            },
+            {
+              "id": "b_e3197b52aafc4f34",
+              "name": "椅子"
+            },
+            {
+              "id": "b_845fce839c854411",
+              "name": "床"
+            },
+            {
+              "id": "b_cfd479b9d0ee40c0",
+              "name": "沙发"
+            }
+          ],
+          "facts": [
+            {
+              "id": "f_6b3809f8032e404f",
+              "scope": "brand",
+              "label": "所属行业",
+              "value": "家具零售",
+              "qualifiers": {},
+              "kind": "other",
+              "revision": 1,
+              "business_name": null,
+              "source_ids": [
+                "u_fede31ca4bbc4d04"
+              ]
+            },
+            {
+              "id": "f_94dd51eaa42a48a7",
+              "scope": "b_a5980cec7ba34d6f",
+              "label": "经营项目",
+              "value": "桌子",
+              "qualifiers": {},
+              "kind": "other",
+              "revision": 1,
+              "business_name": "桌子",
+              "source_ids": [
+                "u_61a1a95851484d1c"
+              ]
+            },
+            {
+              "id": "f_776fdf38cf3d4640",
+              "scope": "b_e3197b52aafc4f34",
+              "label": "经营项目",
+              "value": "椅子",
+              "qualifiers": {},
+              "kind": "other",
+              "revision": 1,
+              "business_name": "椅子",
+              "source_ids": [
+                "u_61a1a95851484d1c"
+              ]
+            },
+            {
+              "id": "f_a7ddbe37e4b046f9",
+              "scope": "b_845fce839c854411",
+              "label": "经营项目",
+              "value": "床",
+              "qualifiers": {},
+              "kind": "other",
+              "revision": 1,
+              "business_name": "床",
+              "source_ids": [
+                "u_61a1a95851484d1c"
+              ]
+            },
+            {
+              "id": "f_aee6311f5ff7489b",
+              "scope": "b_cfd479b9d0ee40c0",
+              "label": "经营项目",
+              "value": "沙发",
+              "qualifiers": {},
+              "kind": "other",
+              "revision": 1,
+              "business_name": "沙发",
+              "source_ids": [
+                "u_61a1a95851484d1c"
+              ]
+            },
+            {
+              "id": "f_d5c4bcfe2e0247e3",
+              "scope": "b_a5980cec7ba34d6f",
+              "label": "可选类型",
+              "value": "中式、欧式",
+              "qualifiers": {},
+              "kind": "other",
+              "revision": 1,
+              "business_name": "桌子",
+              "source_ids": [
+                "u_1d148c44e083459e"
+              ]
+            }
+          ],
+          "questions": []
+        }
+      },
+      {
+        "a": "open",
+        "input": {
+          "id": "s_60636a8445134533"
+        },
+        "result": {
+          "facts": [
+            [
+              "brand",
+              "所属行业",
+              "家具零售",
+              "",
+              "confirmed",
+              "public"
+            ],
+            [
+              "brand",
+              "公司地址",
+              "厦门市思明区试用路66号",
+              "",
+              "confirmed",
+              "private"
+            ],
+            [
+              "桌子",
+              "经营项目",
+              "桌子",
+              "",
+              "confirmed",
+              "public"
+            ],
+            [
+              "椅子",
+              "经营项目",
+              "椅子",
+              "",
+              "confirmed",
+              "public"
+            ],
+            [
+              "床",
+              "经营项目",
+              "床",
+              "",
+              "confirmed",
+              "public"
+            ],
+            [
+              "沙发",
+              "经营项目",
+              "沙发",
+              "",
+              "confirmed",
+              "public"
+            ],
+            [
+              "brand",
+              "可选类型",
+              "有中式、美式和欧式的",
+              "",
+              "pending",
+              "unknown"
+            ],
+            [
+              "桌子",
+              "可选类型",
+              "中式、欧式",
+              "",
+              "confirmed",
+              "public"
+            ]
+          ]
+        }
+      }
+    ],
+    "errors": []
+  },
+  {
+    "name": "木里家居",
+    "events": [
+      {
+        "a": "basic",
+        "input": {
+          "id": "s_61449845b1ae4013",
+          "version": "05105c2c3cbbb27cf7034fe8",
+          "name": "木里家居",
+          "industry": "家具零售",
+          "address": "厦门市思明区试用路66号",
+          "poi": null
+        },
+        "result": {
+          "facts": [
+            [
+              "brand",
+              "所属行业",
+              "家具零售",
+              "",
+              "confirmed",
+              "unknown"
+            ],
+            [
+              "brand",
+              "公司地址",
+              "厦门市思明区试用路66号",
+              "",
+              "confirmed",
+              "private"
+            ]
+          ]
+        }
+      },
+      {
+        "a": "ingest",
+        "input": {
+          "id": "s_61449845b1ae4013",
+          "version": "c5cb6b7f57bb3b2547ff0f84",
+          "interview": true,
+          "text": "我们卖餐桌、椅子、床和沙发，主打中式餐桌椅。有些家具可以改尺寸。",
+          "question": null,
+          "hints": []
+        },
+        "result": {
+          "facts": [
+            [
+              "brand",
+              "所属行业",
+              "家具零售",
+              "",
+              "confirmed",
+              "unknown"
+            ],
+            [
+              "brand",
+              "公司地址",
+              "厦门市思明区试用路66号",
+              "",
+              "confirmed",
+              "private"
+            ],
+            [
+              "餐桌",
+              "经营项目",
+              "餐桌",
+              "",
+              "pending",
+              "unknown"
+            ],
+            [
+              "椅子",
+              "经营项目",
+              "椅子",
+              "",
+              "pending",
+              "unknown"
+            ],
+            [
+              "床",
+              "经营项目",
+              "床",
+              "",
+              "pending",
+              "unknown"
+            ],
+            [
+              "沙发",
+              "经营项目",
+              "沙发",
+              "",
+              "pending",
+              "unknown"
+            ],
+            [
+              "brand",
+              "主打系列",
+              "中式餐桌椅",
+              "",
+              "pending",
+              "unknown"
+            ],
+            [
+              null,
+              "适用范围",
+              "有些家具可以改尺寸",
+              "适用范围待确认",
+              "pending",
+              "unknown"
+            ]
+          ],
+          "calls": [
+            {
+              "input_id": "u_1eaa3e707d824359",
+              "attempt": 1,
+              "ok": true,
+              "usage": {
+                "completion_tokens": 120,
+                "prompt_tokens": 747,
+                "total_tokens": 867
+              },
+              "model": "Qwen3.5-4B-Q5_K_M",
+              "latency_ms": 3138
+            }
+          ],
+          "error": null,
+          "industrySuggestion": null
+        }
+      },
+      {
+        "a": "interview",
+        "input": {
+          "id": "s_61449845b1ae4013",
+          "version": "5063bc763371597b07bb2d23",
+          "skipped": [],
+          "focus": ""
+        },
+        "result": {
+          "guide": {
+            "question": "哪些家具可以改尺寸？",
+            "why": "帮助顾客确认自家家具是否可定制",
+            "scope": null,
+            "choices": [
+              {
+                "text": "餐桌",
+                "scope": "b_68b7066260ee4d9d"
+              },
+              {
+                "text": "椅子",
+                "scope": "b_272ce9bb7ee149c6"
+              },
+              {
+                "text": "床",
+                "scope": "b_a9980acad1834176"
+              },
+              {
+                "text": "沙发",
+                "scope": "b_edd7fdbf2ff54b7d"
+              }
+            ],
+            "multiple": true,
+            "purpose": "适用范围",
+            "usage": {
+              "completion_tokens": 45,
+              "prompt_tokens": 789,
+              "total_tokens": 834
+            },
+            "model": "Qwen3.5-4B-Q5_K_M"
+          },
+          "version": "5063bc763371597b07bb2d23"
+        }
+      },
+      {
+        "a": "ingest",
+        "input": {
+          "id": "s_61449845b1ae4013",
+          "version": "5063bc763371597b07bb2d23",
+          "interview": true,
+          "text": "餐桌、椅子。餐桌长宽都能改，椅子只能改座高。",
+          "question": "哪些家具可以改尺寸？",
+          "hints": [
+            "餐桌",
+            "椅子"
+          ]
+        },
+        "result": {
+          "facts": [
+            [
+              "brand",
+              "所属行业",
+              "家具零售",
+              "",
+              "confirmed",
+              "unknown"
+            ],
+            [
+              "brand",
+              "公司地址",
+              "厦门市思明区试用路66号",
+              "",
+              "confirmed",
+              "private"
+            ],
+            [
+              "餐桌",
+              "经营项目",
+              "餐桌",
+              "",
+              "pending",
+              "unknown"
+            ],
+            [
+              "椅子",
+              "经营项目",
+              "椅子",
+              "",
+              "pending",
+              "unknown"
+            ],
+            [
+              "床",
+              "经营项目",
+              "床",
+              "",
+              "pending",
+              "unknown"
+            ],
+            [
+              "沙发",
+              "经营项目",
+              "沙发",
+              "",
+              "pending",
+              "unknown"
+            ],
+            [
+              "brand",
+              "主打系列",
+              "中式餐桌椅",
+              "",
+              "pending",
+              "unknown"
+            ],
+            [
+              null,
+              "适用范围",
+              "有些家具可以改尺寸",
+              "适用范围待确认",
+              "superseded",
+              "unknown"
+            ],
+            [
+              "餐桌",
+              "可改尺寸范围",
+              "长宽都能改",
+              "",
+              "pending",
+              "unknown"
+            ],
+            [
+              "椅子",
+              "可改尺寸范围",
+              "只能改座高",
+              "",
+              "pending",
+              "unknown"
+            ]
+          ],
+          "calls": [
+            {
+              "input_id": "u_113b01ce4b7249b4",
+              "attempt": 1,
+              "ok": true,
+              "usage": {
+                "completion_tokens": 113,
+                "prompt_tokens": 978,
+                "total_tokens": 1091
+              },
+              "model": "Qwen3.5-4B-Q5_K_M",
+              "latency_ms": 3272
+            }
+          ],
+          "error": null,
+          "industrySuggestion": null
+        }
+      },
+      {
+        "a": "interview",
+        "input": {
+          "id": "s_61449845b1ae4013",
+          "version": "c1fa54018dafd4bb8af8283f",
+          "skipped": [],
+          "focus": ""
+        },
+        "result": {
+          "guide": {
+            "question": "",
+            "why": "",
+            "scope": null,
+            "choices": [],
+            "multiple": false,
+            "purpose": "",
+            "usage": {},
+            "model": ""
+          },
+          "version": "c1fa54018dafd4bb8af8283f"
+        }
+      },
+      {
+        "a": "review",
+        "input": {
+          "id": "s_61449845b1ae4013",
+          "version": "c1fa54018dafd4bb8af8283f",
+          "operations": [
+            {
+              "action": "confirm",
+              "id": "b_68b7066260ee4d9d"
+            },
+            {
+              "action": "confirm",
+              "id": "f_c69dac827b13450e"
+            },
+            {
+              "action": "public",
+              "id": "f_c69dac827b13450e"
+            },
+            {
+              "action": "confirm",
+              "id": "f_e26b8595c7194f25"
+            },
+            {
+              "action": "public",
+              "id": "f_e26b8595c7194f25"
+            },
+            {
+              "action": "confirm",
+              "id": "b_272ce9bb7ee149c6"
+            },
+            {
+              "action": "confirm",
+              "id": "f_f6221f188be84fd3"
+            },
+            {
+              "action": "public",
+              "id": "f_f6221f188be84fd3"
+            },
+            {
+              "action": "confirm",
+              "id": "f_f4e42911df124fc6"
+            },
+            {
+              "action": "public",
+              "id": "f_f4e42911df124fc6"
+            },
+            {
+              "action": "confirm",
+              "id": "b_a9980acad1834176"
+            },
+            {
+              "action": "confirm",
+              "id": "f_ea65819f722a4f98"
+            },
+            {
+              "action": "public",
+              "id": "f_ea65819f722a4f98"
+            },
+            {
+              "action": "confirm",
+              "id": "b_edd7fdbf2ff54b7d"
+            },
+            {
+              "action": "confirm",
+              "id": "f_57a493a7e5d94954"
+            },
+            {
+              "action": "public",
+              "id": "f_57a493a7e5d94954"
+            },
+            {
+              "action": "confirm",
+              "id": "f_cfa1a4f74c704e30"
+            },
+            {
+              "action": "public",
+              "id": "f_cfa1a4f74c704e30"
+            }
+          ],
+          "share_identity": true
+        },
+        "result": {
+          "facts": [
+            [
+              "brand",
+              "所属行业",
+              "家具零售",
+              "",
+              "confirmed",
+              "public"
+            ],
+            [
+              "brand",
+              "公司地址",
+              "厦门市思明区试用路66号",
+              "",
+              "confirmed",
+              "private"
+            ],
+            [
+              "餐桌",
+              "经营项目",
+              "餐桌",
+              "",
+              "confirmed",
+              "public"
+            ],
+            [
+              "椅子",
+              "经营项目",
+              "椅子",
+              "",
+              "confirmed",
+              "public"
+            ],
+            [
+              "床",
+              "经营项目",
+              "床",
+              "",
+              "confirmed",
+              "public"
+            ],
+            [
+              "沙发",
+              "经营项目",
+              "沙发",
+              "",
+              "confirmed",
+              "public"
+            ],
+            [
+              "brand",
+              "主打系列",
+              "中式餐桌椅",
+              "",
+              "confirmed",
+              "public"
+            ],
+            [
+              null,
+              "适用范围",
+              "有些家具可以改尺寸",
+              "适用范围待确认",
+              "superseded",
+              "unknown"
+            ],
+            [
+              "餐桌",
+              "可改尺寸范围",
+              "长宽都能改",
+              "",
+              "confirmed",
+              "public"
+            ],
+            [
+              "椅子",
+              "可改尺寸范围",
+              "只能改座高",
+              "",
+              "confirmed",
+              "public"
+            ]
+          ]
+        }
+      },
+      {
+        "a": "export",
+        "input": {
+          "id": "s_61449845b1ae4013",
+          "version": "a2104980c1c4b5b2f3be489f",
+          "scope": "*"
+        },
+        "result": {
+          "schema_version": "1.0",
+          "brand": {
+            "id": "brand_d96674dfc04f443f",
+            "name": "木里家居"
+          },
+          "businesses": [
+            {
+              "id": "b_68b7066260ee4d9d",
+              "name": "餐桌"
+            },
+            {
+              "id": "b_272ce9bb7ee149c6",
+              "name": "椅子"
+            },
+            {
+              "id": "b_a9980acad1834176",
+              "name": "床"
+            },
+            {
+              "id": "b_edd7fdbf2ff54b7d",
+              "name": "沙发"
+            }
+          ],
+          "facts": [
+            {
+              "id": "f_9dad4b4f756b423e",
+              "scope": "brand",
+              "label": "所属行业",
+              "value": "家具零售",
+              "qualifiers": {},
+              "kind": "other",
+              "revision": 1,
+              "business_name": null,
+              "source_ids": [
+                "u_854074db828f41b9"
+              ]
+            },
+            {
+              "id": "f_c69dac827b13450e",
+              "scope": "b_68b7066260ee4d9d",
+              "label": "经营项目",
+              "value": "餐桌",
+              "qualifiers": {},
+              "kind": "other",
+              "revision": 1,
+              "business_name": "餐桌",
+              "source_ids": [
+                "u_1eaa3e707d824359"
+              ]
+            },
+            {
+              "id": "f_f6221f188be84fd3",
+              "scope": "b_272ce9bb7ee149c6",
+              "label": "经营项目",
+              "value": "椅子",
+              "qualifiers": {},
+              "kind": "other",
+              "revision": 1,
+              "business_name": "椅子",
+              "source_ids": [
+                "u_1eaa3e707d824359"
+              ]
+            },
+            {
+              "id": "f_ea65819f722a4f98",
+              "scope": "b_a9980acad1834176",
+              "label": "经营项目",
+              "value": "床",
+              "qualifiers": {},
+              "kind": "other",
+              "revision": 1,
+              "business_name": "床",
+              "source_ids": [
+                "u_1eaa3e707d824359"
+              ]
+            },
+            {
+              "id": "f_57a493a7e5d94954",
+              "scope": "b_edd7fdbf2ff54b7d",
+              "label": "经营项目",
+              "value": "沙发",
+              "qualifiers": {},
+              "kind": "other",
+              "revision": 1,
+              "business_name": "沙发",
+              "source_ids": [
+                "u_1eaa3e707d824359"
+              ]
+            },
+            {
+              "id": "f_cfa1a4f74c704e30",
+              "scope": "brand",
+              "label": "主打系列",
+              "value": "中式餐桌椅",
+              "qualifiers": {},
+              "kind": "other",
+              "revision": 1,
+              "business_name": null,
+              "source_ids": [
+                "u_1eaa3e707d824359"
+              ]
+            },
+            {
+              "id": "f_e26b8595c7194f25",
+              "scope": "b_68b7066260ee4d9d",
+              "label": "可改尺寸范围",
+              "value": "长宽都能改",
+              "qualifiers": {},
+              "kind": "other",
+              "revision": 1,
+              "business_name": "餐桌",
+              "source_ids": [
+                "u_1eaa3e707d824359",
+                "u_113b01ce4b7249b4"
+              ]
+            },
+            {
+              "id": "f_f4e42911df124fc6",
+              "scope": "b_272ce9bb7ee149c6",
+              "label": "可改尺寸范围",
+              "value": "只能改座高",
+              "qualifiers": {},
+              "kind": "other",
+              "revision": 1,
+              "business_name": "椅子",
+              "source_ids": [
+                "u_1eaa3e707d824359",
+                "u_113b01ce4b7249b4"
+              ]
+            }
+          ],
+          "questions": []
+        }
+      },
+      {
+        "a": "open",
+        "input": {
+          "id": "s_61449845b1ae4013"
+        },
+        "result": {
+          "facts": [
+            [
+              "brand",
+              "所属行业",
+              "家具零售",
+              "",
+              "confirmed",
+              "public"
+            ],
+            [
+              "brand",
+              "公司地址",
+              "厦门市思明区试用路66号",
+              "",
+              "confirmed",
+              "private"
+            ],
+            [
+              "餐桌",
+              "经营项目",
+              "餐桌",
+              "",
+              "confirmed",
+              "public"
+            ],
+            [
+              "椅子",
+              "经营项目",
+              "椅子",
+              "",
+              "confirmed",
+              "public"
+            ],
+            [
+              "床",
+              "经营项目",
+              "床",
+              "",
+              "confirmed",
+              "public"
+            ],
+            [
+              "沙发",
+              "经营项目",
+              "沙发",
+              "",
+              "confirmed",
+              "public"
+            ],
+            [
+              "brand",
+              "主打系列",
+              "中式餐桌椅",
+              "",
+              "confirmed",
+              "public"
+            ],
+            [
+              null,
+              "适用范围",
+              "有些家具可以改尺寸",
+              "适用范围待确认",
+              "superseded",
+              "unknown"
+            ],
+            [
+              "餐桌",
+              "可改尺寸范围",
+              "长宽都能改",
+              "",
+              "confirmed",
+              "public"
+            ],
+            [
+              "椅子",
+              "可改尺寸范围",
+              "只能改座高",
+              "",
+              "confirmed",
+              "public"
+            ]
+          ]
+        }
+      }
+    ],
+    "errors": []
+  }
+]

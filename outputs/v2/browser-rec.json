@@ -1,0 +1,335 @@
+{
+  "errors": [],
+  "rec": [
+    {
+      "a": "sessions",
+      "status": 200
+    },
+    {
+      "a": "create",
+      "status": 200
+    },
+    {
+      "a": "sessions",
+      "status": 200
+    },
+    {
+      "a": "open",
+      "status": 200
+    },
+    {
+      "a": "basic",
+      "status": 200,
+      "payload": {
+        "id": "s_1478dfbc20654bbf",
+        "version": "9a19e3702dd64337b7c98725",
+        "name": "青禾家居",
+        "industry": "消费品牌与零售 / 家具与家居用品",
+        "address": "样本街88号",
+        "contact": "测试保密联络项",
+        "poi": null
+      }
+    },
+    {
+      "a": "interview",
+      "status": 200,
+      "q": "您平时主要提供哪些家具或家居用品？",
+      "choices": [
+        "沙发",
+        "床",
+        "餐桌",
+        "衣柜",
+        "灯具"
+      ],
+      "payload": {
+        "id": "s_1478dfbc20654bbf",
+        "version": "27ab268f7662a08bda139520",
+        "skipped": [],
+        "focus": ""
+      }
+    },
+    {
+      "a": "sessions",
+      "status": 200
+    },
+    {
+      "a": "open",
+      "status": 200
+    },
+    {
+      "a": "ingest",
+      "status": 200,
+      "payload": {
+        "id": "s_1478dfbc20654bbf",
+        "version": "27ab268f7662a08bda139520",
+        "interview": true,
+        "text": "餐桌、床、沙发。还有椅子。餐桌和椅子主要是中式的，沙发有美式和欧式。有些可以改尺寸。",
+        "question": "您平时主要提供哪些家具或家居用品？",
+        "hints": [
+          "餐桌",
+          "床",
+          "沙发"
+        ]
+      },
+      "err": null
+    },
+    {
+      "a": "interview",
+      "status": 200,
+      "q": "哪些产品可以改尺寸？",
+      "choices": [
+        "餐桌",
+        "床",
+        "沙发",
+        "椅子"
+      ],
+      "payload": {
+        "id": "s_1478dfbc20654bbf",
+        "version": "e632707f1e52251469fe0118",
+        "skipped": [],
+        "focus": ""
+      }
+    },
+    {
+      "a": "ingest",
+      "status": 200,
+      "payload": {
+        "id": "s_1478dfbc20654bbf",
+        "version": "e632707f1e52251469fe0118",
+        "interview": true,
+        "text": "餐桌、椅子。餐桌长宽都能改，椅子只能改座高。",
+        "question": "哪些产品可以改尺寸？",
+        "hints": [
+          "餐桌",
+          "椅子"
+        ]
+      },
+      "err": null
+    },
+    {
+      "a": "interview",
+      "status": 200,
+      "q": "",
+      "choices": [],
+      "payload": {
+        "id": "s_1478dfbc20654bbf",
+        "version": "cdb9ef71e0bfa3e5ade3f44c",
+        "skipped": [],
+        "focus": ""
+      }
+    },
+    {
+      "a": "export",
+      "status": 200
+    },
+    {
+      "a": "review",
+      "status": 200,
+      "payload": {
+        "id": "s_1478dfbc20654bbf",
+        "version": "cdb9ef71e0bfa3e5ade3f44c",
+        "operations": [
+          {
+            "action": "confirm",
+            "id": "b_782dc232ad314b99"
+          },
+          {
+            "action": "confirm",
+            "id": "f_171c6b3900864772"
+          },
+          {
+            "action": "public",
+            "id": "f_171c6b3900864772"
+          },
+          {
+            "action": "confirm",
+            "id": "f_dea87686c6b044db"
+          },
+          {
+            "action": "public",
+            "id": "f_dea87686c6b044db"
+          },
+          {
+            "action": "confirm",
+            "id": "f_dc32d92e91ec4614"
+          },
+          {
+            "action": "public",
+            "id": "f_dc32d92e91ec4614"
+          },
+          {
+            "action": "confirm",
+            "id": "b_276d8db1b90a4e35"
+          },
+          {
+            "action": "confirm",
+            "id": "f_e8efa1d114cc4ca8"
+          },
+          {
+            "action": "public",
+            "id": "f_e8efa1d114cc4ca8"
+          },
+          {
+            "action": "confirm",
+            "id": "b_56c617180cd74482"
+          },
+          {
+            "action": "confirm",
+            "id": "f_15b5e3b0211a481b"
+          },
+          {
+            "action": "public",
+            "id": "f_15b5e3b0211a481b"
+          },
+          {
+            "action": "confirm",
+            "id": "f_451aacfa3a7f46af"
+          },
+          {
+            "action": "public",
+            "id": "f_451aacfa3a7f46af"
+          },
+          {
+            "action": "confirm",
+            "id": "b_dff6caf5768d48b2"
+          },
+          {
+            "action": "confirm",
+            "id": "f_f098bbc01952443e"
+          },
+          {
+            "action": "public",
+            "id": "f_f098bbc01952443e"
+          },
+          {
+            "action": "confirm",
+            "id": "f_651eff3d8bef4893"
+          },
+          {
+            "action": "public",
+            "id": "f_651eff3d8bef4893"
+          },
+          {
+            "action": "confirm",
+            "id": "f_db6973cb6f0a47c9"
+          },
+          {
+            "action": "public",
+            "id": "f_db6973cb6f0a47c9"
+          }
+        ],
+        "share_identity": true
+      }
+    },
+    {
+      "a": "export",
+      "status": 200
+    },
+    {
+      "a": "export",
+      "status": 200
+    },
+    {
+      "a": "fact",
+      "status": 200
+    },
+    {
+      "a": "export",
+      "status": 200
+    },
+    {
+      "a": "sessions",
+      "status": 200
+    },
+    {
+      "a": "create",
+      "status": 200
+    },
+    {
+      "a": "basic",
+      "status": 200,
+      "payload": {
+        "id": "s_6f30e9a98791423c",
+        "version": "0b56b79c9c599155d7fc6eab",
+        "name": "晨间小铺",
+        "industry": "早餐店",
+        "address": "",
+        "contact": "",
+        "poi": null
+      }
+    },
+    {
+      "a": "sessions",
+      "status": 200
+    },
+    {
+      "a": "open",
+      "status": 200
+    },
+    {
+      "a": "basic",
+      "status": 200,
+      "payload": {
+        "id": "s_6f30e9a98791423c",
+        "version": "0e4b65da94d2bdb25e6f3883",
+        "name": "晨间小铺",
+        "industry": "早餐店",
+        "address": "样本街12号",
+        "contact": "",
+        "poi": null
+      }
+    },
+    {
+      "a": "interview",
+      "status": 200,
+      "q": "您平时主要提供哪些早餐？",
+      "choices": [
+        "包子",
+        "豆浆",
+        "油条",
+        "煎饼"
+      ],
+      "payload": {
+        "id": "s_6f30e9a98791423c",
+        "version": "236b930e671c921ffe4a813f",
+        "skipped": [],
+        "focus": ""
+      }
+    },
+    {
+      "a": "skip",
+      "status": 200,
+      "payload": {
+        "id": "s_6f30e9a98791423c",
+        "version": "236b930e671c921ffe4a813f",
+        "question": "您平时主要提供哪些早餐？"
+      }
+    },
+    {
+      "a": "sessions",
+      "status": 200
+    },
+    {
+      "a": "open",
+      "status": 200
+    },
+    {
+      "a": "basic",
+      "status": 200,
+      "payload": {
+        "id": "s_6f30e9a98791423c",
+        "version": "4290af0d86b722a1092a3168",
+        "name": "晨间小铺",
+        "name_public": false,
+        "industry": "宠物服务",
+        "address": "样本街12号",
+        "address_public": false,
+        "contact": "",
+        "contact_public": false,
+        "area": "",
+        "area_public": false,
+        "poi": null
+      }
+    }
+  ]
+}

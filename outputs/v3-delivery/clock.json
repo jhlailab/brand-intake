@@ -1,0 +1,361 @@
+{
+  "case": "clock",
+  "label": "长尾行业：修老式机械钟",
+  "holdout": false,
+  "completed_by_model": true,
+  "state": {
+    "schema_version": "3.0",
+    "id": "i_1a290cf6e0b54cf8",
+    "base": {
+      "name": "守时钟表行",
+      "industry": "修老式机械钟",
+      "industry_source": "custom",
+      "address": "广州市荔湾区恩宁路某号",
+      "address_note": "",
+      "hints": ""
+    },
+    "values": [
+      {
+        "id": "v_75ba2ec378564556",
+        "field": "main_products",
+        "text": "修老式机械钟",
+        "applies_to": "",
+        "status": "confirmed",
+        "source": "model",
+        "basis": "修老式机械钟，换发条、洗油都要先看机芯再定",
+        "replaces": "",
+        "needs_scope": false,
+        "edited": false,
+        "at": "2026-12-29T01:29:39.372283+00:00"
+      },
+      {
+        "id": "v_f3cd15b53a5444be",
+        "field": "brand_features",
+        "text": "换发条、洗油都要先看机芯再定",
+        "applies_to": "修老式机械钟",
+        "status": "rejected",
+        "source": "model",
+        "basis": "修老式机械钟，换发条、洗油都要先看机芯再定",
+        "replaces": "",
+        "needs_scope": false,
+        "edited": false,
+        "at": "2026-12-29T01:29:39.372283+00:00"
+      }
+    ],
+    "turns": [
+      {
+        "n": 1,
+        "field": "main_products",
+        "question": "平时主要卖什么？",
+        "choices": [
+          "修老式机械钟",
+          "维修电子钟",
+          "销售机械钟",
+          "提供钟面定制服务"
+        ],
+        "multiple": true,
+        "why": "商家行业为修老式机械钟，但主营具体范围（是否包含销售、定制等）尚不明确，需确认。",
+        "selected": [],
+        "text": "修老式机械钟，换发条、洗油都要先看机芯再定",
+        "skipped": false,
+        "processed": true,
+        "candidates": [
+          "v_75ba2ec378564556",
+          "v_f3cd15b53a5444be"
+        ],
+        "notes": [],
+        "raw": "{\"candidates\":[{\"field\":\"main_products\",\"text\":\"修老式机械钟\",\"basis\":\"S1\"},{\"field\":\"brand_features\",\"text\":\"换发条、洗油都要先看机芯再定\",\"basis\":\"S1\",\"applies_to\":\"修老式机械钟\"}],\"question\":null}",
+        "repairs": [],
+        "error": "",
+        "model": "Qwen3.5-4B-Q5_K_M",
+        "latency_ms": 1521,
+        "calls": 1,
+        "at": "2026-12-29T01:29:37.850881+00:00"
+      }
+    ],
+    "skipped": [],
+    "shared": [],
+    "finished": true,
+    "error": "",
+    "model": "Qwen3.5-4B-Q5_K_M",
+    "created": "2026-12-29T01:29:36.052443+00:00",
+    "updated": "2026-12-29T01:29:36.052443+00:00"
+  },
+  "calls": [
+    {
+      "request": {
+        "industry": "修老式机械钟",
+        "confirmed": {},
+        "recent": [],
+        "skipped": [],
+        "current": null,
+        "ask_next": "main_products",
+        "focus": null,
+        "ask_next_once_products": "feature_details"
+      },
+      "at": 1798507776.0524428,
+      "ok": true,
+      "raw": "{\"candidates\":[],\"question\":{\"field\":\"main_products\",\"text\":\"平时主要卖什么？\",\"choices\":[\"修老式机械钟\",\"维修电子钟\",\"销售机械钟\",\"提供钟面定制服务\"],\"multiple\":true,\"why\":\"商家行业为修老式机械钟，但主营具体范围（是否包含销售、定制等）尚不明确，需确认。\"}}",
+      "usage": {
+        "completion_tokens": 76,
+        "prompt_tokens": 625,
+        "total_tokens": 701
+      },
+      "model": "Qwen3.5-4B-Q5_K_M",
+      "latency_ms": 1798
+    },
+    {
+      "request": {
+        "industry": "修老式机械钟",
+        "confirmed": {},
+        "recent": [
+          {
+            "field": "main_products",
+            "question": "平时主要卖什么？",
+            "selected": [],
+            "text": "修老式机械钟，换发条、洗油都要先看机芯再定",
+            "skipped": false
+          }
+        ],
+        "skipped": [],
+        "current": {
+          "field": "main_products",
+          "question": "平时主要卖什么？",
+          "skipped": false,
+          "words": {
+            "S1": "修老式机械钟，换发条、洗油都要先看机芯再定"
+          }
+        },
+        "ask_next": "main_products",
+        "focus": null,
+        "ask_next_once_products": "feature_details"
+      },
+      "at": 1798507777.850881,
+      "ok": true,
+      "raw": "{\"candidates\":[{\"field\":\"main_products\",\"text\":\"修老式机械钟\",\"basis\":\"S1\"},{\"field\":\"brand_features\",\"text\":\"换发条、洗油都要先看机芯再定\",\"basis\":\"S1\",\"applies_to\":\"修老式机械钟\"}],\"question\":null}",
+      "usage": {
+        "completion_tokens": 61,
+        "prompt_tokens": 721,
+        "total_tokens": 782
+      },
+      "model": "Qwen3.5-4B-Q5_K_M",
+      "latency_ms": 1521
+    }
+  ],
+  "decisions": [
+    {
+      "id": "v_75ba2ec378564556",
+      "field": "main_products",
+      "text": "修老式机械钟",
+      "applies_to": "",
+      "basis": "修老式机械钟，换发条、洗油都要先看机芯再定",
+      "verdict": "supported"
+    },
+    {
+      "id": "v_f3cd15b53a5444be",
+      "field": "brand_features",
+      "text": "换发条、洗油都要先看机芯再定",
+      "applies_to": "修老式机械钟",
+      "basis": "修老式机械钟，换发条、洗油都要先看机芯再定",
+      "verdict": "unsupported"
+    }
+  ],
+  "result": {
+    "fields": [
+      {
+        "key": "name",
+        "label": "公司名称",
+        "required": true,
+        "text": "守时钟表行",
+        "status": "confirmed",
+        "pending": [],
+        "values": [],
+        "shared": false
+      },
+      {
+        "key": "industry",
+        "label": "所属行业",
+        "required": true,
+        "text": "修老式机械钟",
+        "status": "confirmed",
+        "pending": [],
+        "values": [],
+        "shared": false
+      },
+      {
+        "key": "company_address",
+        "label": "公司地址",
+        "required": true,
+        "text": "广州市荔湾区恩宁路某号",
+        "status": "confirmed",
+        "pending": [],
+        "values": [],
+        "shared": false
+      },
+      {
+        "key": "main_products",
+        "label": "主营产品",
+        "required": true,
+        "text": "修老式机械钟",
+        "status": "confirmed",
+        "pending": [],
+        "values": [
+          {
+            "id": "v_75ba2ec378564556",
+            "text": "修老式机械钟",
+            "applies_to": "",
+            "basis": "修老式机械钟，换发条、洗油都要先看机芯再定",
+            "source": "model",
+            "edited": false
+          }
+        ],
+        "shared": false
+      },
+      {
+        "key": "brand_features",
+        "label": "品牌特点",
+        "required": true,
+        "text": "",
+        "status": "empty",
+        "pending": [],
+        "values": [],
+        "shared": false
+      },
+      {
+        "key": "feature_details",
+        "label": "特点详情",
+        "required": false,
+        "text": "",
+        "status": "empty",
+        "pending": [],
+        "values": [],
+        "shared": false
+      },
+      {
+        "key": "average_order_value",
+        "label": "客单价",
+        "required": false,
+        "text": "",
+        "status": "empty",
+        "pending": [],
+        "values": [],
+        "shared": false
+      },
+      {
+        "key": "target_customers",
+        "label": "客户类型",
+        "required": false,
+        "text": "",
+        "status": "empty",
+        "pending": [],
+        "values": [],
+        "shared": false
+      },
+      {
+        "key": "brand_positioning",
+        "label": "品牌定位",
+        "required": false,
+        "text": "",
+        "status": "empty",
+        "pending": [],
+        "values": [],
+        "shared": false
+      }
+    ],
+    "missing_required": [
+      "品牌特点"
+    ],
+    "pending_count": 0,
+    "finished": true
+  },
+  "export_shared": {
+    "schema": "geo-agent brand form (nine string fields)",
+    "fields": {
+      "name": "",
+      "industry": "",
+      "company_address": "",
+      "main_products": "",
+      "brand_features": "",
+      "feature_details": "",
+      "average_order_value": "",
+      "target_customers": "",
+      "brand_positioning": ""
+    },
+    "facts_key_map": {
+      "name": "name",
+      "industry": "industry",
+      "company_address": "address",
+      "main_products": "products",
+      "brand_features": "features",
+      "feature_details": "details",
+      "average_order_value": "price",
+      "target_customers": "target",
+      "brand_positioning": "positioning"
+    },
+    "compatible_with_geo_form": false,
+    "missing_required": [
+      "公司名称",
+      "所属行业",
+      "公司地址",
+      "主营产品",
+      "品牌特点"
+    ],
+    "issues": [],
+    "withheld_fields": [
+      "name",
+      "industry",
+      "company_address",
+      "main_products"
+    ],
+    "unconfirmed_values_excluded": 0,
+    "note": "仅包含已确认且已允许用于写作的字段；未确认候选、已拒绝和已移除的旧值均不导出。"
+  },
+  "export_all_confirmed": {
+    "schema": "geo-agent brand form (nine string fields)",
+    "fields": {
+      "name": "守时钟表行",
+      "industry": "修老式机械钟",
+      "company_address": "广州市荔湾区恩宁路某号",
+      "main_products": "修老式机械钟",
+      "brand_features": "",
+      "feature_details": "",
+      "average_order_value": "",
+      "target_customers": "",
+      "brand_positioning": ""
+    },
+    "facts_key_map": {
+      "name": "name",
+      "industry": "industry",
+      "company_address": "address",
+      "main_products": "products",
+      "brand_features": "features",
+      "feature_details": "details",
+      "average_order_value": "price",
+      "target_customers": "target",
+      "brand_positioning": "positioning"
+    },
+    "compatible_with_geo_form": false,
+    "missing_required": [
+      "品牌特点"
+    ],
+    "issues": [],
+    "withheld_fields": [],
+    "unconfirmed_values_excluded": 0,
+    "note": "仅包含已确认且已允许用于写作的字段；未确认候选、已拒绝和已移除的旧值均不导出。"
+  },
+  "metrics": {
+    "turns": 1,
+    "answered": 1,
+    "skipped": 0,
+    "typed_chars": 21,
+    "clicks": 0,
+    "calls": 2,
+    "repairs": 0,
+    "model_ms": 3319,
+    "wall_ms": 3320,
+    "candidates": 2,
+    "confirmed": 1,
+    "partial": 0,
+    "unsupported": 1
+  }
+}

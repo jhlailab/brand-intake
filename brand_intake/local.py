@@ -12,7 +12,7 @@ from pathlib import Path
 
 import httpx
 
-from . import cli, eval as evaluation
+from . import card_eval, cli, eval as evaluation
 
 
 @contextmanager
@@ -83,10 +83,11 @@ def local_model(directory: Path):
 
 def main(argv: list[str] | None = None) -> int:
     args = list(sys.argv[1:] if argv is None else argv)
-    live = bool(args and args[0] == "eval")
+    kind = args[0] if args and args[0] in ("eval", "cards") else ""
+    live = bool(kind)
     if live:
         args.pop(0)
-    run = evaluation.main if live else cli.main
+    run = {"eval": evaluation.main, "cards": card_eval.main}.get(kind, cli.main)
     if "--help" in args or "-h" in args or (live and "--live" not in args) or (not live and "--list" in args):
         return run(args)
     try:

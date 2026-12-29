@@ -1,0 +1,68 @@
+{
+  "schema_version": "1.0",
+  "brand": {
+    "id": "brand_079f980fcd9a4bce",
+    "name": "纸上"
+  },
+  "businesses": [
+    {
+      "id": "b_59d77bac87274aeb",
+      "name": "旧书修复"
+    }
+  ],
+  "facts": [
+    {
+      "id": "f_c4205c82e82740e5",
+      "scope": "brand",
+      "label": "所属行业",
+      "value": "古籍修复工作室",
+      "qualifiers": {},
+      "kind": "other",
+      "revision": 1,
+      "business_name": null,
+      "source_ids": [
+        "u_11c3d3df0d604872"
+      ]
+    },
+    {
+      "id": "f_5591236b88cc4f21",
+      "scope": "b_59d77bac87274aeb",
+      "label": "经营项目",
+      "value": "旧书修复",
+      "qualifiers": {},
+      "kind": "other",
+      "revision": 1,
+      "business_name": "旧书修复",
+      "source_ids": [
+        "u_2113976d950a4c94"
+      ]
+    },
+    {
+      "id": "f_47ec6ecc8d5b4696",
+      "scope": "b_59d77bac87274aeb",
+      "label": "经营项目",
+      "value": "可以处理破损书页",
+      "qualifiers": {},
+      "kind": "other",
+      "revision": 1,
+      "business_name": "旧书修复",
+      "source_ids": [
+        "u_59be5f56c2e94475"
+      ]
+    },
+    {
+      "id": "f_9133ddbfdc9a4dee",
+      "scope": "b_59d77bac87274aeb",
+      "label": "处理条件",
+      "value": "受潮的要先看实物",
+      "qualifiers": {},
+      "kind": "other",
+      "revision": 1,
+      "business_name": "旧书修复",
+      "source_ids": [
+        "u_59be5f56c2e94475"
+      ]
+    }
+  ],
+  "questions": []
+}

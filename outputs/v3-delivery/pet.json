@@ -1,0 +1,508 @@
+{
+  "case": "pet",
+  "label": "留出样本：上门宠物美容",
+  "holdout": true,
+  "completed_by_model": false,
+  "state": {
+    "schema_version": "3.0",
+    "id": "i_0d337c5ded064797",
+    "base": {
+      "name": "萌宠到家",
+      "industry": "上门宠物美容",
+      "industry_source": "custom",
+      "address": "深圳市南山区某小区商铺",
+      "address_note": "",
+      "hints": ""
+    },
+    "values": [
+      {
+        "id": "v_a9e6a2cdafd6481e",
+        "field": "main_products",
+        "text": "上门洗护",
+        "applies_to": "",
+        "status": "confirmed",
+        "source": "model",
+        "basis": "主要做上门洗护和上门修剪，洗澡用宠物专用沐浴露，大型犬要两个人上门",
+        "replaces": "",
+        "needs_scope": false,
+        "edited": false,
+        "at": "2026-12-29T01:29:51.325518+00:00"
+      },
+      {
+        "id": "v_3211bbd1f13b43eb",
+        "field": "main_products",
+        "text": "上门修剪",
+        "applies_to": "",
+        "status": "confirmed",
+        "source": "model",
+        "basis": "主要做上门洗护和上门修剪，洗澡用宠物专用沐浴露，大型犬要两个人上门",
+        "replaces": "",
+        "needs_scope": false,
+        "edited": false,
+        "at": "2026-12-29T01:29:51.325518+00:00"
+      },
+      {
+        "id": "v_725f00b748bb4f7f",
+        "field": "brand_features",
+        "text": "洗澡用宠物专用沐浴露",
+        "applies_to": "",
+        "status": "rejected",
+        "source": "model",
+        "basis": "主要做上门洗护和上门修剪，洗澡用宠物专用沐浴露，大型犬要两个人上门",
+        "replaces": "",
+        "needs_scope": false,
+        "edited": false,
+        "at": "2026-12-29T01:29:51.325518+00:00"
+      },
+      {
+        "id": "v_6e3cc5ad1dbb48dd",
+        "field": "brand_features",
+        "text": "大型犬要两个人上门",
+        "applies_to": "",
+        "status": "rejected",
+        "source": "model",
+        "basis": "主要做上门洗护和上门修剪，洗澡用宠物专用沐浴露，大型犬要两个人上门",
+        "replaces": "",
+        "needs_scope": false,
+        "edited": false,
+        "at": "2026-12-29T01:29:51.325518+00:00"
+      },
+      {
+        "id": "v_3f55fa2c05584ebd",
+        "field": "feature_details",
+        "text": "上门",
+        "applies_to": "",
+        "status": "confirmed",
+        "source": "model",
+        "basis": "主要做上门洗护和上门修剪，洗澡用宠物专用沐浴露，大型犬要两个人上门",
+        "replaces": "",
+        "needs_scope": false,
+        "edited": false,
+        "at": "2026-12-29T01:29:51.325518+00:00"
+      }
+    ],
+    "turns": [
+      {
+        "n": 1,
+        "field": "main_products",
+        "question": "您主要提供哪些宠物美容服务？",
+        "choices": [
+          "上门修剪毛发",
+          "上门洗澡",
+          "上门美容造型",
+          "上门宠物护理"
+        ],
+        "multiple": true,
+        "why": "当前资料仅提及行业大类，未明确具体服务产品，需先确认主营范围。",
+        "selected": [],
+        "text": "主要做上门洗护和上门修剪，洗澡用宠物专用沐浴露，大型犬要两个人上门",
+        "skipped": false,
+        "processed": false,
+        "candidates": [
+          "v_a9e6a2cdafd6481e",
+          "v_3211bbd1f13b43eb",
+          "v_725f00b748bb4f7f",
+          "v_6e3cc5ad1dbb48dd",
+          "v_3f55fa2c05584ebd"
+        ],
+        "notes": [],
+        "raw": "{\"candidates\":[{\"field\":\"main_products\",\"text\":\"上门洗护\",\"basis\":\"S1\"},{\"field\":\"main_products\",\"text\":\"上门修剪\",\"basis\":\"S1\"},{\"field\":\"brand_features\",\"text\":\"洗澡用宠物专用沐浴露\",\"basis\":\"S1\"},{\"field\":\"brand_features\",\"text\":\"大型犬要两个人上门\",\"basis\":\"S1\"},{\"field\":\"feature_details\",\"text\":\"上门\",\"basis\":\"S1\"}],\"question\":{\"field\":\"main_products\",\"text\":\"您主要提供哪些宠物美容服务？\",\"choices\":[\"上门洗护\",\"上门修剪\",\"上门洗澡\",\"上门美容\"],\"multiple\":true,\"why\":\"根据已提取的候选项，需确认商家实际主营的具体服务项目组合\"}}",
+        "repairs": [
+          "字段 main_products 已经问过，请换一个没问过的字段，或写 null 结束",
+          "字段 main_products 已经问过，请换一个没问过的字段，或写 null 结束"
+        ],
+        "error": "字段 main_products 已经问过，请换一个没问过的字段，或写 null 结束",
+        "model": "Qwen3.5-4B-Q5_K_M",
+        "latency_ms": 3369,
+        "calls": 2,
+        "at": "2026-12-29T01:29:48.166827+00:00"
+      }
+    ],
+    "skipped": [],
+    "shared": [],
+    "finished": false,
+    "error": "模型没有给出可用的下一个问题（字段 main_products 已经问过，请换一个没问过的字段，或写 null 结束）。已整理的内容可以照常确认，请重试或手动填写。",
+    "model": "Qwen3.5-4B-Q5_K_M",
+    "created": "2026-12-29T01:29:46.544095+00:00",
+    "updated": "2026-12-29T01:29:46.544095+00:00"
+  },
+  "calls": [
+    {
+      "request": {
+        "industry": "上门宠物美容",
+        "confirmed": {},
+        "recent": [],
+        "skipped": [],
+        "current": null,
+        "ask_next": "main_products",
+        "focus": null,
+        "ask_next_once_products": "feature_details"
+      },
+      "at": 1798507786.544095,
+      "ok": true,
+      "raw": "{\"candidates\":[],\"question\":{\"field\":\"main_products\",\"text\":\"您主要提供哪些宠物美容服务？\",\"choices\":[\"上门修剪毛发\",\"上门洗澡\",\"上门美容造型\",\"上门宠物护理\",\"其他\"],\"multiple\":true,\"why\":\"当前资料仅提及行业大类，未明确具体服务产品，需先确认主营范围。\"}}",
+      "usage": {
+        "completion_tokens": 68,
+        "prompt_tokens": 623,
+        "total_tokens": 691
+      },
+      "model": "Qwen3.5-4B-Q5_K_M",
+      "latency_ms": 1624
+    },
+    {
+      "request": {
+        "industry": "上门宠物美容",
+        "confirmed": {},
+        "recent": [
+          {
+            "field": "main_products",
+            "question": "您主要提供哪些宠物美容服务？",
+            "selected": [],
+            "text": "主要做上门洗护和上门修剪，洗澡用宠物专用沐浴露，大型犬要两个人上门",
+            "skipped": false
+          }
+        ],
+        "skipped": [],
+        "current": {
+          "field": "main_products",
+          "question": "您主要提供哪些宠物美容服务？",
+          "skipped": false,
+          "words": {
+            "S1": "主要做上门洗护和上门修剪，洗澡用宠物专用沐浴露，大型犬要两个人上门"
+          }
+        },
+        "ask_next": "main_products",
+        "focus": null,
+        "ask_next_once_products": "feature_details"
+      },
+      "at": 1798507788.1678236,
+      "ok": true,
+      "raw": "{\"candidates\":[{\"field\":\"main_products\",\"text\":\"上门洗护\",\"basis\":\"S1\"},{\"field\":\"main_products\",\"text\":\"上门修剪\",\"basis\":\"S1\"},{\"field\":\"brand_features\",\"text\":\"洗澡用宠物专用沐浴露\",\"basis\":\"S1\"},{\"field\":\"brand_features\",\"text\":\"大型犬要两个人上门\",\"basis\":\"S1\"},{\"field\":\"feature_details\",\"text\":\"上门\",\"basis\":\"S1\"}],\"question\":{\"field\":\"main_products\",\"text\":\"您主要提供哪些宠物美容服务？\",\"choices\":[\"上门洗护\",\"上门修剪\",\"其他\"],\"multiple\":true,\"why\":\"已确认洗护和修剪，需明确是否还有其他服务\"}}",
+      "usage": {
+        "completion_tokens": 135,
+        "prompt_tokens": 733,
+        "total_tokens": 868
+      },
+      "model": "Qwen3.5-4B-Q5_K_M",
+      "latency_ms": 3157
+    },
+    {
+      "request": {
+        "industry": "上门宠物美容",
+        "confirmed": {},
+        "recent": [
+          {
+            "field": "main_products",
+            "question": "您主要提供哪些宠物美容服务？",
+            "selected": [],
+            "text": "主要做上门洗护和上门修剪，洗澡用宠物专用沐浴露，大型犬要两个人上门",
+            "skipped": false
+          }
+        ],
+        "skipped": [],
+        "current": {
+          "field": "main_products",
+          "question": "您主要提供哪些宠物美容服务？",
+          "skipped": false,
+          "words": {
+            "S1": "主要做上门洗护和上门修剪，洗澡用宠物专用沐浴露，大型犬要两个人上门"
+          }
+        },
+        "ask_next": "main_products",
+        "focus": null,
+        "ask_next_once_products": "feature_details",
+        "repair": "字段 main_products 已经问过，请换一个没问过的字段，或写 null 结束",
+        "retained_candidates": [
+          {
+            "field": "main_products",
+            "text": "上门洗护"
+          },
+          {
+            "field": "main_products",
+            "text": "上门修剪"
+          },
+          {
+            "field": "brand_features",
+            "text": "洗澡用宠物专用沐浴露"
+          },
+          {
+            "field": "brand_features",
+            "text": "大型犬要两个人上门"
+          },
+          {
+            "field": "feature_details",
+            "text": "上门"
+          }
+        ]
+      },
+      "at": 1798507791.3255186,
+      "ok": true,
+      "raw": "{\"candidates\":[{\"field\":\"main_products\",\"text\":\"上门洗护\",\"basis\":\"S1\"},{\"field\":\"main_products\",\"text\":\"上门修剪\",\"basis\":\"S1\"},{\"field\":\"brand_features\",\"text\":\"洗澡用宠物专用沐浴露\",\"basis\":\"S1\"},{\"field\":\"brand_features\",\"text\":\"大型犬要两个人上门\",\"basis\":\"S1\"},{\"field\":\"feature_details\",\"text\":\"上门\",\"basis\":\"S1\"}],\"question\":{\"field\":\"main_products\",\"text\":\"您主要提供哪些宠物美容服务？\",\"choices\":[\"上门洗护\",\"上门修剪\",\"上门洗澡\",\"上门美容\"],\"multiple\":true,\"why\":\"根据已提取的候选项，需确认商家实际主营的具体服务项目组合\"}}",
+      "usage": {
+        "completion_tokens": 142,
+        "prompt_tokens": 840,
+        "total_tokens": 982
+      },
+      "model": "Qwen3.5-4B-Q5_K_M",
+      "latency_ms": 3369
+    }
+  ],
+  "decisions": [
+    {
+      "id": "v_a9e6a2cdafd6481e",
+      "field": "main_products",
+      "text": "上门洗护",
+      "applies_to": "",
+      "basis": "主要做上门洗护和上门修剪，洗澡用宠物专用沐浴露，大型犬要两个人上门",
+      "verdict": "supported"
+    },
+    {
+      "id": "v_3211bbd1f13b43eb",
+      "field": "main_products",
+      "text": "上门修剪",
+      "applies_to": "",
+      "basis": "主要做上门洗护和上门修剪，洗澡用宠物专用沐浴露，大型犬要两个人上门",
+      "verdict": "supported"
+    },
+    {
+      "id": "v_725f00b748bb4f7f",
+      "field": "brand_features",
+      "text": "洗澡用宠物专用沐浴露",
+      "applies_to": "",
+      "basis": "主要做上门洗护和上门修剪，洗澡用宠物专用沐浴露，大型犬要两个人上门",
+      "verdict": "unsupported"
+    },
+    {
+      "id": "v_6e3cc5ad1dbb48dd",
+      "field": "brand_features",
+      "text": "大型犬要两个人上门",
+      "applies_to": "",
+      "basis": "主要做上门洗护和上门修剪，洗澡用宠物专用沐浴露，大型犬要两个人上门",
+      "verdict": "unsupported"
+    },
+    {
+      "id": "v_3f55fa2c05584ebd",
+      "field": "feature_details",
+      "text": "上门",
+      "applies_to": "",
+      "basis": "主要做上门洗护和上门修剪，洗澡用宠物专用沐浴露，大型犬要两个人上门",
+      "verdict": "supported"
+    }
+  ],
+  "result": {
+    "fields": [
+      {
+        "key": "name",
+        "label": "公司名称",
+        "required": true,
+        "text": "萌宠到家",
+        "status": "confirmed",
+        "pending": [],
+        "values": [],
+        "shared": false
+      },
+      {
+        "key": "industry",
+        "label": "所属行业",
+        "required": true,
+        "text": "上门宠物美容",
+        "status": "confirmed",
+        "pending": [],
+        "values": [],
+        "shared": false
+      },
+      {
+        "key": "company_address",
+        "label": "公司地址",
+        "required": true,
+        "text": "深圳市南山区某小区商铺",
+        "status": "confirmed",
+        "pending": [],
+        "values": [],
+        "shared": false
+      },
+      {
+        "key": "main_products",
+        "label": "主营产品",
+        "required": true,
+        "text": "上门洗护、上门修剪",
+        "status": "confirmed",
+        "pending": [],
+        "values": [
+          {
+            "id": "v_a9e6a2cdafd6481e",
+            "text": "上门洗护",
+            "applies_to": "",
+            "basis": "主要做上门洗护和上门修剪，洗澡用宠物专用沐浴露，大型犬要两个人上门",
+            "source": "model",
+            "edited": false
+          },
+          {
+            "id": "v_3211bbd1f13b43eb",
+            "text": "上门修剪",
+            "applies_to": "",
+            "basis": "主要做上门洗护和上门修剪，洗澡用宠物专用沐浴露，大型犬要两个人上门",
+            "source": "model",
+            "edited": false
+          }
+        ],
+        "shared": false
+      },
+      {
+        "key": "brand_features",
+        "label": "品牌特点",
+        "required": true,
+        "text": "",
+        "status": "empty",
+        "pending": [],
+        "values": [],
+        "shared": false
+      },
+      {
+        "key": "feature_details",
+        "label": "特点详情",
+        "required": false,
+        "text": "上门",
+        "status": "confirmed",
+        "pending": [],
+        "values": [
+          {
+            "id": "v_3f55fa2c05584ebd",
+            "text": "上门",
+            "applies_to": "",
+            "basis": "主要做上门洗护和上门修剪，洗澡用宠物专用沐浴露，大型犬要两个人上门",
+            "source": "model",
+            "edited": false
+          }
+        ],
+        "shared": false
+      },
+      {
+        "key": "average_order_value",
+        "label": "客单价",
+        "required": false,
+        "text": "",
+        "status": "empty",
+        "pending": [],
+        "values": [],
+        "shared": false
+      },
+      {
+        "key": "target_customers",
+        "label": "客户类型",
+        "required": false,
+        "text": "",
+        "status": "empty",
+        "pending": [],
+        "values": [],
+        "shared": false
+      },
+      {
+        "key": "brand_positioning",
+        "label": "品牌定位",
+        "required": false,
+        "text": "",
+        "status": "empty",
+        "pending": [],
+        "values": [],
+        "shared": false
+      }
+    ],
+    "missing_required": [
+      "品牌特点"
+    ],
+    "pending_count": 0,
+    "finished": false
+  },
+  "export_shared": {
+    "schema": "geo-agent brand form (nine string fields)",
+    "fields": {
+      "name": "",
+      "industry": "",
+      "company_address": "",
+      "main_products": "",
+      "brand_features": "",
+      "feature_details": "",
+      "average_order_value": "",
+      "target_customers": "",
+      "brand_positioning": ""
+    },
+    "facts_key_map": {
+      "name": "name",
+      "industry": "industry",
+      "company_address": "address",
+      "main_products": "products",
+      "brand_features": "features",
+      "feature_details": "details",
+      "average_order_value": "price",
+      "target_customers": "target",
+      "brand_positioning": "positioning"
+    },
+    "compatible_with_geo_form": false,
+    "missing_required": [
+      "公司名称",
+      "所属行业",
+      "公司地址",
+      "主营产品",
+      "品牌特点"
+    ],
+    "issues": [],
+    "withheld_fields": [
+      "name",
+      "industry",
+      "company_address",
+      "main_products",
+      "feature_details"
+    ],
+    "unconfirmed_values_excluded": 0,
+    "note": "仅包含已确认且已允许用于写作的字段；未确认候选、已拒绝和已移除的旧值均不导出。"
+  },
+  "export_all_confirmed": {
+    "schema": "geo-agent brand form (nine string fields)",
+    "fields": {
+      "name": "萌宠到家",
+      "industry": "上门宠物美容",
+      "company_address": "深圳市南山区某小区商铺",
+      "main_products": "上门洗护、上门修剪",
+      "brand_features": "",
+      "feature_details": "上门",
+      "average_order_value": "",
+      "target_customers": "",
+      "brand_positioning": ""
+    },
+    "facts_key_map": {
+      "name": "name",
+      "industry": "industry",
+      "company_address": "address",
+      "main_products": "products",
+      "brand_features": "features",
+      "feature_details": "details",
+      "average_order_value": "price",
+      "target_customers": "target",
+      "brand_positioning": "positioning"
+    },
+    "compatible_with_geo_form": false,
+    "missing_required": [
+      "品牌特点"
+    ],
+    "issues": [],
+    "withheld_fields": [],
+    "unconfirmed_values_excluded": 0,
+    "note": "仅包含已确认且已允许用于写作的字段；未确认候选、已拒绝和已移除的旧值均不导出。"
+  },
+  "metrics": {
+    "turns": 1,
+    "answered": 1,
+    "skipped": 0,
+    "typed_chars": 33,
+    "clicks": 0,
+    "calls": 3,
+    "repairs": 1,
+    "model_ms": 8150,
+    "wall_ms": 8151,
+    "candidates": 5,
+    "confirmed": 3,
+    "partial": 0,
+    "unsupported": 2
+  }
+}

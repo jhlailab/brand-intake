@@ -1,0 +1,89 @@
+{
+  "schema_version": "1.0",
+  "brand": {
+    "id": "brand_bcda712b10f341cd",
+    "name": "晨风工作室"
+  },
+  "businesses": [
+    {
+      "id": "b_cc0f4215ef0c4c2f",
+      "name": "播客剪辑"
+    },
+    {
+      "id": "b_40c56a97766a4714",
+      "name": "单集精剪"
+    },
+    {
+      "id": "b_fc8fa6913c994079",
+      "name": "整季制作"
+    }
+  ],
+  "facts": [
+    {
+      "id": "f_8b343d7714214b1c",
+      "scope": "b_cc0f4215ef0c4c2f",
+      "label": "经营项目",
+      "value": "给客户做播客剪辑",
+      "qualifiers": {},
+      "kind": "other",
+      "revision": 1,
+      "business_name": "播客剪辑",
+      "source_ids": [
+        "u_4a232c113ab14f90"
+      ]
+    },
+    {
+      "id": "f_7356e9ffc3324ae7",
+      "scope": "b_40c56a97766a4714",
+      "label": "服务项目",
+      "value": "单集精剪",
+      "qualifiers": {},
+      "kind": "other",
+      "revision": 1,
+      "business_name": "单集精剪",
+      "source_ids": [
+        "u_4a232c113ab14f90"
+      ]
+    },
+    {
+      "id": "f_ca05c7faf9df417c",
+      "scope": "b_fc8fa6913c994079",
+      "label": "服务项目",
+      "value": "整季制作",
+      "qualifiers": {},
+      "kind": "other",
+      "revision": 1,
+      "business_name": "整季制作",
+      "source_ids": [
+        "u_4a232c113ab14f90"
+      ]
+    },
+    {
+      "id": "f_881329c94afb4bc4",
+      "scope": "b_40c56a97766a4714",
+      "label": "服务项目",
+      "value": "单集精剪可以去掉口头禅",
+      "qualifiers": {},
+      "kind": "usual_practice",
+      "revision": 1,
+      "business_name": "单集精剪",
+      "source_ids": [
+        "u_4d11cefa3a544000"
+      ]
+    },
+    {
+      "id": "f_839da32ef73c4e58",
+      "scope": "b_fc8fa6913c994079",
+      "label": "服务项目",
+      "value": "整季制作还包括片头录制",
+      "qualifiers": {},
+      "kind": "usual_practice",
+      "revision": 1,
+      "business_name": "整季制作",
+      "source_ids": [
+        "u_4d11cefa3a544000"
+      ]
+    }
+  ],
+  "questions": []
+}

@@ -1,0 +1,121 @@
+{
+  "schema_version": "1.0",
+  "brand": {
+    "id": "brand_9efe1d6390144023",
+    "name": "松庭家具"
+  },
+  "businesses": [
+    {
+      "id": "b_655b3429a02c46d1",
+      "name": "餐桌"
+    },
+    {
+      "id": "b_4632ba682d05476b",
+      "name": "椅子"
+    },
+    {
+      "id": "b_6da78127d2104b0e",
+      "name": "床"
+    },
+    {
+      "id": "b_7e7c32f2756a4c6c",
+      "name": "沙发"
+    }
+  ],
+  "facts": [
+    {
+      "id": "f_9d4e6224758c4b7b",
+      "scope": "brand",
+      "label": "所属行业",
+      "value": "家具零售",
+      "qualifiers": {},
+      "kind": "other",
+      "revision": 1,
+      "business_name": null,
+      "source_ids": [
+        "u_282bd0b856df4cc0"
+      ]
+    },
+    {
+      "id": "f_a6acb47d66754d09",
+      "scope": "b_655b3429a02c46d1",
+      "label": "经营项目",
+      "value": "餐桌",
+      "qualifiers": {},
+      "kind": "other",
+      "revision": 1,
+      "business_name": "餐桌",
+      "source_ids": [
+        "u_7740181b05ea4ed1"
+      ]
+    },
+    {
+      "id": "f_274ba15344fa4b00",
+      "scope": "b_4632ba682d05476b",
+      "label": "经营项目",
+      "value": "椅子",
+      "qualifiers": {},
+      "kind": "other",
+      "revision": 1,
+      "business_name": "椅子",
+      "source_ids": [
+        "u_7740181b05ea4ed1"
+      ]
+    },
+    {
+      "id": "f_889cfdaf4a3e4f1a",
+      "scope": "b_6da78127d2104b0e",
+      "label": "经营项目",
+      "value": "床",
+      "qualifiers": {},
+      "kind": "other",
+      "revision": 1,
+      "business_name": "床",
+      "source_ids": [
+        "u_7740181b05ea4ed1"
+      ]
+    },
+    {
+      "id": "f_f51a8e5b3acf45aa",
+      "scope": "b_7e7c32f2756a4c6c",
+      "label": "经营项目",
+      "value": "沙发",
+      "qualifiers": {},
+      "kind": "other",
+      "revision": 1,
+      "business_name": "沙发",
+      "source_ids": [
+        "u_7740181b05ea4ed1"
+      ]
+    },
+    {
+      "id": "f_cd6339542acd4065",
+      "scope": "b_655b3429a02c46d1",
+      "label": "适用范围",
+      "value": "可以改尺寸",
+      "qualifiers": {},
+      "kind": "other",
+      "revision": 1,
+      "business_name": "餐桌",
+      "source_ids": [
+        "u_7740181b05ea4ed1",
+        "u_e5e4f0267361445c"
+      ]
+    },
+    {
+      "id": "f_40624d879be943a6",
+      "scope": "b_6da78127d2104b0e",
+      "label": "适用范围",
+      "value": "可以改尺寸",
+      "qualifiers": {},
+      "kind": "other",
+      "revision": 1,
+      "business_name": "床",
+      "source_ids": [
+        "u_7740181b05ea4ed1",
+        "u_e5e4f0267361445c"
+      ]
+    }
+  ],
+  "questions": []
+}

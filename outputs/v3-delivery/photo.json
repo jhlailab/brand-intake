@@ -1,0 +1,490 @@
+{
+  "case": "photo",
+  "label": "儿童摄影：上门与棚拍分别记录",
+  "holdout": false,
+  "completed_by_model": false,
+  "state": {
+    "schema_version": "3.0",
+    "id": "i_3921f91523a14132",
+    "base": {
+      "name": "小鹿儿童摄影",
+      "industry": "儿童摄影",
+      "industry_source": "custom",
+      "address": "厦门市湖里区某路",
+      "address_note": "",
+      "hints": ""
+    },
+    "values": [
+      {
+        "id": "v_7503418742c144fa",
+        "field": "main_products",
+        "text": "上门拍摄",
+        "applies_to": "",
+        "status": "confirmed",
+        "source": "model",
+        "basis": "上门拍摄和棚拍都有",
+        "replaces": "",
+        "needs_scope": false,
+        "edited": false,
+        "at": "2026-12-29T01:29:27.153089+00:00"
+      },
+      {
+        "id": "v_52fdf07efb204978",
+        "field": "main_products",
+        "text": "棚拍",
+        "applies_to": "",
+        "status": "confirmed",
+        "source": "model",
+        "basis": "上门拍摄和棚拍都有",
+        "replaces": "",
+        "needs_scope": false,
+        "edited": false,
+        "at": "2026-12-29T01:29:27.153089+00:00"
+      },
+      {
+        "id": "v_e9f472a221f244cc",
+        "field": "feature_details",
+        "text": "上门拍摄",
+        "applies_to": "",
+        "status": "confirmed",
+        "source": "model",
+        "basis": "上门拍摄和棚拍都有",
+        "replaces": "",
+        "needs_scope": false,
+        "edited": false,
+        "at": "2026-12-29T01:29:27.153089+00:00"
+      },
+      {
+        "id": "v_80fc14afacbc4f5d",
+        "field": "feature_details",
+        "text": "棚拍",
+        "applies_to": "",
+        "status": "confirmed",
+        "source": "model",
+        "basis": "上门拍摄和棚拍都有",
+        "replaces": "",
+        "needs_scope": false,
+        "edited": false,
+        "at": "2026-12-29T01:29:27.153089+00:00"
+      }
+    ],
+    "turns": [
+      {
+        "n": 1,
+        "field": "main_products",
+        "question": "平时主要提供哪些摄影服务？",
+        "choices": [
+          "儿童写真",
+          "亲子照",
+          "满月照",
+          "成长记录"
+        ],
+        "multiple": true,
+        "why": "商家行业为儿童摄影，但具体主营服务未知，需先明确核心产品。",
+        "selected": [],
+        "text": "上门拍摄和棚拍都有",
+        "skipped": false,
+        "processed": false,
+        "candidates": [
+          "v_7503418742c144fa",
+          "v_52fdf07efb204978",
+          "v_e9f472a221f244cc",
+          "v_80fc14afacbc4f5d"
+        ],
+        "notes": [],
+        "raw": "{\"candidates\":[{\"field\":\"main_products\",\"text\":\"上门拍摄\",\"basis\":\"S1\"},{\"field\":\"main_products\",\"text\":\"棚拍\",\"basis\":\"S1\"},{\"field\":\"feature_details\",\"text\":\"上门拍摄\",\"basis\":\"S1\"},{\"field\":\"feature_details\",\"text\":\"棚拍\",\"basis\":\"S1\"}],\"question\":{\"field\":\"main_products\",\"text\":\"平时主要提供哪些摄影服务？\",\"choices\":[\"上门拍摄\",\"棚拍\",\"两者都有\",\"其他\"],\"multiple\":true,\"why\":\"根据S1已确认提供上门拍摄和棚拍，需明确具体主营或组合方式\"}}",
+        "repairs": [
+          "字段 main_products 已经问过，请换一个没问过的字段，或写 null 结束",
+          "字段 main_products 已经问过，请换一个没问过的字段，或写 null 结束"
+        ],
+        "error": "字段 main_products 已经问过，请换一个没问过的字段，或写 null 结束",
+        "model": "Qwen3.5-4B-Q5_K_M",
+        "latency_ms": 2845,
+        "calls": 2,
+        "at": "2026-12-29T01:29:24.301235+00:00"
+      }
+    ],
+    "skipped": [],
+    "shared": [],
+    "finished": false,
+    "error": "模型没有给出可用的下一个问题（字段 main_products 已经问过，请换一个没问过的字段，或写 null 结束）。已整理的内容可以照常确认，请重试或手动填写。",
+    "model": "Qwen3.5-4B-Q5_K_M",
+    "created": "2026-12-29T01:29:22.760692+00:00",
+    "updated": "2026-12-29T01:29:22.760692+00:00"
+  },
+  "calls": [
+    {
+      "request": {
+        "industry": "儿童摄影",
+        "confirmed": {},
+        "recent": [],
+        "skipped": [],
+        "current": null,
+        "ask_next": "main_products",
+        "focus": null,
+        "ask_next_once_products": "feature_details"
+      },
+      "at": 1798507762.7606926,
+      "ok": true,
+      "raw": "{\"candidates\":[],\"question\":{\"field\":\"main_products\",\"text\":\"平时主要提供哪些摄影服务？\",\"choices\":[\"儿童写真\",\"亲子照\",\"满月照\",\"成长记录\",\"其他\"],\"multiple\":true,\"why\":\"商家行业为儿童摄影，但具体主营服务未知，需先明确核心产品。\"}}",
+      "usage": {
+        "completion_tokens": 63,
+        "prompt_tokens": 622,
+        "total_tokens": 685
+      },
+      "model": "Qwen3.5-4B-Q5_K_M",
+      "latency_ms": 1540
+    },
+    {
+      "request": {
+        "industry": "儿童摄影",
+        "confirmed": {},
+        "recent": [
+          {
+            "field": "main_products",
+            "question": "平时主要提供哪些摄影服务？",
+            "selected": [],
+            "text": "上门拍摄和棚拍都有",
+            "skipped": false
+          }
+        ],
+        "skipped": [],
+        "current": {
+          "field": "main_products",
+          "question": "平时主要提供哪些摄影服务？",
+          "skipped": false,
+          "words": {
+            "S1": "上门拍摄和棚拍都有"
+          }
+        },
+        "ask_next": "main_products",
+        "focus": null,
+        "ask_next_once_products": "feature_details"
+      },
+      "at": 1798507764.301235,
+      "ok": true,
+      "raw": "{\"candidates\":[{\"field\":\"main_products\",\"text\":\"上门拍摄\",\"basis\":\"S1\"},{\"field\":\"main_products\",\"text\":\"棚拍\",\"basis\":\"S1\"},{\"field\":\"feature_details\",\"text\":\"上门拍摄\",\"basis\":\"S1\"},{\"field\":\"feature_details\",\"text\":\"棚拍\",\"basis\":\"S1\"}],\"question\":{\"field\":\"main_products\",\"text\":\"平时主要提供哪些摄影服务？\",\"choices\":[\"上门拍摄\",\"棚拍\",\"两者都有\",\"其他\"],\"multiple\":true,\"why\":\"已确认有上门和棚拍两种服务，需明确具体主营侧重或是否两者并重\"}}",
+      "usage": {
+        "completion_tokens": 121,
+        "prompt_tokens": 700,
+        "total_tokens": 821
+      },
+      "model": "Qwen3.5-4B-Q5_K_M",
+      "latency_ms": 2852
+    },
+    {
+      "request": {
+        "industry": "儿童摄影",
+        "confirmed": {},
+        "recent": [
+          {
+            "field": "main_products",
+            "question": "平时主要提供哪些摄影服务？",
+            "selected": [],
+            "text": "上门拍摄和棚拍都有",
+            "skipped": false
+          }
+        ],
+        "skipped": [],
+        "current": {
+          "field": "main_products",
+          "question": "平时主要提供哪些摄影服务？",
+          "skipped": false,
+          "words": {
+            "S1": "上门拍摄和棚拍都有"
+          }
+        },
+        "ask_next": "main_products",
+        "focus": null,
+        "ask_next_once_products": "feature_details",
+        "repair": "字段 main_products 已经问过，请换一个没问过的字段，或写 null 结束",
+        "retained_candidates": [
+          {
+            "field": "main_products",
+            "text": "上门拍摄"
+          },
+          {
+            "field": "main_products",
+            "text": "棚拍"
+          },
+          {
+            "field": "feature_details",
+            "text": "上门拍摄"
+          },
+          {
+            "field": "feature_details",
+            "text": "棚拍"
+          }
+        ]
+      },
+      "at": 1798507767.1530895,
+      "ok": true,
+      "raw": "{\"candidates\":[{\"field\":\"main_products\",\"text\":\"上门拍摄\",\"basis\":\"S1\"},{\"field\":\"main_products\",\"text\":\"棚拍\",\"basis\":\"S1\"},{\"field\":\"feature_details\",\"text\":\"上门拍摄\",\"basis\":\"S1\"},{\"field\":\"feature_details\",\"text\":\"棚拍\",\"basis\":\"S1\"}],\"question\":{\"field\":\"main_products\",\"text\":\"平时主要提供哪些摄影服务？\",\"choices\":[\"上门拍摄\",\"棚拍\",\"两者都有\",\"其他\"],\"multiple\":true,\"why\":\"根据S1已确认提供上门拍摄和棚拍，需明确具体主营或组合方式\"}}",
+      "usage": {
+        "completion_tokens": 121,
+        "prompt_tokens": 786,
+        "total_tokens": 907
+      },
+      "model": "Qwen3.5-4B-Q5_K_M",
+      "latency_ms": 2845
+    }
+  ],
+  "decisions": [
+    {
+      "id": "v_7503418742c144fa",
+      "field": "main_products",
+      "text": "上门拍摄",
+      "applies_to": "",
+      "basis": "上门拍摄和棚拍都有",
+      "verdict": "supported"
+    },
+    {
+      "id": "v_52fdf07efb204978",
+      "field": "main_products",
+      "text": "棚拍",
+      "applies_to": "",
+      "basis": "上门拍摄和棚拍都有",
+      "verdict": "supported"
+    },
+    {
+      "id": "v_e9f472a221f244cc",
+      "field": "feature_details",
+      "text": "上门拍摄",
+      "applies_to": "",
+      "basis": "上门拍摄和棚拍都有",
+      "verdict": "supported"
+    },
+    {
+      "id": "v_80fc14afacbc4f5d",
+      "field": "feature_details",
+      "text": "棚拍",
+      "applies_to": "",
+      "basis": "上门拍摄和棚拍都有",
+      "verdict": "supported"
+    }
+  ],
+  "result": {
+    "fields": [
+      {
+        "key": "name",
+        "label": "公司名称",
+        "required": true,
+        "text": "小鹿儿童摄影",
+        "status": "confirmed",
+        "pending": [],
+        "values": [],
+        "shared": false
+      },
+      {
+        "key": "industry",
+        "label": "所属行业",
+        "required": true,
+        "text": "儿童摄影",
+        "status": "confirmed",
+        "pending": [],
+        "values": [],
+        "shared": false
+      },
+      {
+        "key": "company_address",
+        "label": "公司地址",
+        "required": true,
+        "text": "厦门市湖里区某路",
+        "status": "confirmed",
+        "pending": [],
+        "values": [],
+        "shared": false
+      },
+      {
+        "key": "main_products",
+        "label": "主营产品",
+        "required": true,
+        "text": "上门拍摄、棚拍",
+        "status": "confirmed",
+        "pending": [],
+        "values": [
+          {
+            "id": "v_7503418742c144fa",
+            "text": "上门拍摄",
+            "applies_to": "",
+            "basis": "上门拍摄和棚拍都有",
+            "source": "model",
+            "edited": false
+          },
+          {
+            "id": "v_52fdf07efb204978",
+            "text": "棚拍",
+            "applies_to": "",
+            "basis": "上门拍摄和棚拍都有",
+            "source": "model",
+            "edited": false
+          }
+        ],
+        "shared": false
+      },
+      {
+        "key": "brand_features",
+        "label": "品牌特点",
+        "required": true,
+        "text": "",
+        "status": "empty",
+        "pending": [],
+        "values": [],
+        "shared": false
+      },
+      {
+        "key": "feature_details",
+        "label": "特点详情",
+        "required": false,
+        "text": "上门拍摄；棚拍",
+        "status": "confirmed",
+        "pending": [],
+        "values": [
+          {
+            "id": "v_e9f472a221f244cc",
+            "text": "上门拍摄",
+            "applies_to": "",
+            "basis": "上门拍摄和棚拍都有",
+            "source": "model",
+            "edited": false
+          },
+          {
+            "id": "v_80fc14afacbc4f5d",
+            "text": "棚拍",
+            "applies_to": "",
+            "basis": "上门拍摄和棚拍都有",
+            "source": "model",
+            "edited": false
+          }
+        ],
+        "shared": false
+      },
+      {
+        "key": "average_order_value",
+        "label": "客单价",
+        "required": false,
+        "text": "",
+        "status": "empty",
+        "pending": [],
+        "values": [],
+        "shared": false
+      },
+      {
+        "key": "target_customers",
+        "label": "客户类型",
+        "required": false,
+        "text": "",
+        "status": "empty",
+        "pending": [],
+        "values": [],
+        "shared": false
+      },
+      {
+        "key": "brand_positioning",
+        "label": "品牌定位",
+        "required": false,
+        "text": "",
+        "status": "empty",
+        "pending": [],
+        "values": [],
+        "shared": false
+      }
+    ],
+    "missing_required": [
+      "品牌特点"
+    ],
+    "pending_count": 0,
+    "finished": false
+  },
+  "export_shared": {
+    "schema": "geo-agent brand form (nine string fields)",
+    "fields": {
+      "name": "",
+      "industry": "",
+      "company_address": "",
+      "main_products": "",
+      "brand_features": "",
+      "feature_details": "",
+      "average_order_value": "",
+      "target_customers": "",
+      "brand_positioning": ""
+    },
+    "facts_key_map": {
+      "name": "name",
+      "industry": "industry",
+      "company_address": "address",
+      "main_products": "products",
+      "brand_features": "features",
+      "feature_details": "details",
+      "average_order_value": "price",
+      "target_customers": "target",
+      "brand_positioning": "positioning"
+    },
+    "compatible_with_geo_form": false,
+    "missing_required": [
+      "公司名称",
+      "所属行业",
+      "公司地址",
+      "主营产品",
+      "品牌特点"
+    ],
+    "issues": [],
+    "withheld_fields": [
+      "name",
+      "industry",
+      "company_address",
+      "main_products",
+      "feature_details"
+    ],
+    "unconfirmed_values_excluded": 0,
+    "note": "仅包含已确认且已允许用于写作的字段；未确认候选、已拒绝和已移除的旧值均不导出。"
+  },
+  "export_all_confirmed": {
+    "schema": "geo-agent brand form (nine string fields)",
+    "fields": {
+      "name": "小鹿儿童摄影",
+      "industry": "儿童摄影",
+      "company_address": "厦门市湖里区某路",
+      "main_products": "上门拍摄、棚拍",
+      "brand_features": "",
+      "feature_details": "上门拍摄；棚拍",
+      "average_order_value": "",
+      "target_customers": "",
+      "brand_positioning": ""
+    },
+    "facts_key_map": {
+      "name": "name",
+      "industry": "industry",
+      "company_address": "address",
+      "main_products": "products",
+      "brand_features": "features",
+      "feature_details": "details",
+      "average_order_value": "price",
+      "target_customers": "target",
+      "brand_positioning": "positioning"
+    },
+    "compatible_with_geo_form": false,
+    "missing_required": [
+      "品牌特点"
+    ],
+    "issues": [],
+    "withheld_fields": [],
+    "unconfirmed_values_excluded": 0,
+    "note": "仅包含已确认且已允许用于写作的字段；未确认候选、已拒绝和已移除的旧值均不导出。"
+  },
+  "metrics": {
+    "turns": 1,
+    "answered": 1,
+    "skipped": 0,
+    "typed_chars": 9,
+    "clicks": 0,
+    "calls": 3,
+    "repairs": 1,
+    "model_ms": 7237,
+    "wall_ms": 7238,
+    "candidates": 4,
+    "confirmed": 4,
+    "partial": 0,
+    "unsupported": 0
+  }
+}

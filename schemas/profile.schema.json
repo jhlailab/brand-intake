@@ -1,5 +1,89 @@
 {
   "$defs": {
+    "AmapPoi": {
+      "additionalProperties": false,
+      "description": "Optional private metadata for a merchant-selected address.",
+      "properties": {
+        "id": {
+          "default": "",
+          "maxLength": 120,
+          "title": "Id",
+          "type": "string"
+        },
+        "name": {
+          "maxLength": 240,
+          "minLength": 1,
+          "title": "Name",
+          "type": "string"
+        },
+        "full_address": {
+          "maxLength": 240,
+          "minLength": 1,
+          "title": "Full Address",
+          "type": "string"
+        },
+        "address": {
+          "default": "",
+          "maxLength": 240,
+          "title": "Address",
+          "type": "string"
+        },
+        "province": {
+          "default": "",
+          "maxLength": 100,
+          "title": "Province",
+          "type": "string"
+        },
+        "city": {
+          "default": "",
+          "maxLength": 100,
+          "title": "City",
+          "type": "string"
+        },
+        "district": {
+          "default": "",
+          "maxLength": 100,
+          "title": "District",
+          "type": "string"
+        },
+        "business_area": {
+          "default": "",
+          "maxLength": 240,
+          "title": "Business Area",
+          "type": "string"
+        },
+        "adcode": {
+          "default": "",
+          "maxLength": 20,
+          "title": "Adcode",
+          "type": "string"
+        },
+        "longitude": {
+          "default": "",
+          "maxLength": 24,
+          "title": "Longitude",
+          "type": "string"
+        },
+        "latitude": {
+          "default": "",
+          "maxLength": 24,
+          "title": "Latitude",
+          "type": "string"
+        },
+        "category": {
+          "default": "",
+          "maxLength": 240,
+          "title": "Category",
+          "type": "string"
+        }
+      },
+      "required": [
+        "name",
+        "full_address"
+      ],
+      "title": "AmapPoi",
+      "type": "object"
+    },
     "Brand": {
       "additionalProperties": false,
       "properties": {
@@ -25,6 +109,17 @@
           "default": false,
           "title": "Public",
           "type": "boolean"
+        },
+        "poi": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/AmapPoi"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null
         }
       },
       "title": "Brand",

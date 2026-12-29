@@ -1,0 +1,284 @@
+{
+  "state": {
+    "schema_version": "3.0",
+    "id": "i_2b0a87610da64e85",
+    "base": {
+      "name": "街坊早餐",
+      "industry": "早餐店",
+      "industry_source": "custom",
+      "address": "测试路",
+      "address_note": "",
+      "hints": ""
+    },
+    "values": [
+      {
+        "id": "v_0bfa6e124005433c",
+        "field": "main_products",
+        "text": "包子",
+        "applies_to": "",
+        "status": "pending",
+        "source": "model",
+        "basis": "就卖包子和现磨豆浆，六点开门，卖完收摊，附近上班族常来。",
+        "replaces": "",
+        "needs_scope": false,
+        "edited": false,
+        "at": "2026-12-29T01:28:52.988640+00:00"
+      },
+      {
+        "id": "v_6b5e073bab714b77",
+        "field": "main_products",
+        "text": "现磨豆浆",
+        "applies_to": "",
+        "status": "pending",
+        "source": "model",
+        "basis": "就卖包子和现磨豆浆，六点开门，卖完收摊，附近上班族常来。",
+        "replaces": "",
+        "needs_scope": false,
+        "edited": false,
+        "at": "2026-12-29T01:28:52.988640+00:00"
+      },
+      {
+        "id": "v_1cc8ffce9eba4eba",
+        "field": "feature_details",
+        "text": "六点开门",
+        "applies_to": "",
+        "status": "pending",
+        "source": "model",
+        "basis": "就卖包子和现磨豆浆，六点开门，卖完收摊，附近上班族常来。",
+        "replaces": "",
+        "needs_scope": false,
+        "edited": false,
+        "at": "2026-12-29T01:28:52.988640+00:00"
+      },
+      {
+        "id": "v_f71d748d46d840d5",
+        "field": "feature_details",
+        "text": "卖完收摊",
+        "applies_to": "",
+        "status": "pending",
+        "source": "model",
+        "basis": "就卖包子和现磨豆浆，六点开门，卖完收摊，附近上班族常来。",
+        "replaces": "",
+        "needs_scope": false,
+        "edited": false,
+        "at": "2026-12-29T01:28:52.988640+00:00"
+      },
+      {
+        "id": "v_5b2cd84797e942af",
+        "field": "target_customers",
+        "text": "附近上班族",
+        "applies_to": "",
+        "status": "pending",
+        "source": "model",
+        "basis": "就卖包子和现磨豆浆，六点开门，卖完收摊，附近上班族常来。",
+        "replaces": "",
+        "needs_scope": false,
+        "edited": false,
+        "at": "2026-12-29T01:28:52.988640+00:00"
+      },
+      {
+        "id": "v_2e22feb074824d12",
+        "field": "brand_features",
+        "text": "现磨豆浆",
+        "applies_to": "",
+        "status": "pending",
+        "source": "model",
+        "basis": "就卖包子和现磨豆浆，六点开门，卖完收摊，附近上班族常来。",
+        "replaces": "",
+        "needs_scope": false,
+        "edited": false,
+        "at": "2026-12-29T01:28:55.605469+00:00"
+      }
+    ],
+    "turns": [
+      {
+        "n": 1,
+        "field": "main_products",
+        "question": "您店铺主要售卖哪些早餐产品？",
+        "choices": [
+          "包子",
+          "油条",
+          "豆浆",
+          "煎饼"
+        ],
+        "multiple": true,
+        "why": "当前资料仅标注行业为早餐店，未明确具体主营产品，需先确认核心产品以提取后续特征。",
+        "selected": [],
+        "text": "就卖包子和现磨豆浆，六点开门，卖完收摊，附近上班族常来。",
+        "skipped": false,
+        "processed": true,
+        "candidates": [
+          "v_0bfa6e124005433c",
+          "v_6b5e073bab714b77",
+          "v_1cc8ffce9eba4eba",
+          "v_f71d748d46d840d5",
+          "v_5b2cd84797e942af",
+          "v_2e22feb074824d12"
+        ],
+        "notes": [],
+        "raw": "{\"candidates\":[{\"field\":\"brand_features\",\"text\":\"现磨豆浆\",\"basis\":\"S1\"},{\"field\":\"feature_details\",\"text\":\"六点开门\",\"basis\":\"S1\"},{\"field\":\"feature_details\",\"text\":\"卖完收摊\",\"basis\":\"S1\"},{\"field\":\"target_customers\",\"text\":\"附近上班族\",\"basis\":\"S1\"}],\"question\":{\"field\":\"brand_features\",\"text\":\"豆浆是现磨的吗？\",\"choices\":[\"是\",\"否\",\"偶尔\",\"不知道\"],\"multiple\":true,\"why\":\"已确认主营包子，豆浆做法未明确\"}}",
+        "repairs": [
+          "字段 main_products 已经问过，请换一个没问过的字段，或写 null 结束"
+        ],
+        "error": "",
+        "model": "Qwen3.5-4B-Q5_K_M",
+        "latency_ms": 2616,
+        "calls": 2,
+        "at": "2026-12-29T01:28:50.045523+00:00"
+      },
+      {
+        "n": 2,
+        "field": "brand_features",
+        "question": "豆浆是现磨的吗？",
+        "choices": [
+          "是",
+          "否",
+          "偶尔"
+        ],
+        "multiple": true,
+        "why": "已确认主营包子，豆浆做法未明确",
+        "selected": [],
+        "text": "",
+        "skipped": false,
+        "processed": false,
+        "candidates": [],
+        "notes": [],
+        "raw": "",
+        "repairs": [],
+        "error": "",
+        "model": "",
+        "latency_ms": 0,
+        "calls": 0,
+        "at": "2026-12-29T01:28:55.605469+00:00"
+      }
+    ],
+    "skipped": [],
+    "shared": [],
+    "finished": false,
+    "error": "",
+    "model": "Qwen3.5-4B-Q5_K_M",
+    "created": "2026-12-29T01:28:23.513862+00:00",
+    "updated": "2026-12-29T01:28:23.513862+00:00"
+  },
+  "calls": [
+    {
+      "request": {
+        "industry": "早餐店",
+        "confirmed": {},
+        "recent": [],
+        "skipped": [],
+        "current": null,
+        "ask_next": "main_products",
+        "focus": null,
+        "ask_next_once_products": "feature_details"
+      },
+      "at": 1798507703.5152438,
+      "ok": true,
+      "raw": "{\"candidates\":[],\"question\":{\"field\":\"main_products\",\"text\":\"您店铺主要售卖哪些早餐产品？\",\"choices\":[\"包子\",\"油条\",\"豆浆\",\"煎饼\",\"其他\"],\"multiple\":true,\"why\":\"当前资料仅标注行业为早餐店，未明确具体主营产品，需先确认核心产品以提取后续特征。\"}}",
+      "usage": {
+        "completion_tokens": 67,
+        "prompt_tokens": 622,
+        "total_tokens": 689
+      },
+      "model": "Qwen3.5-4B-Q5_K_M",
+      "latency_ms": 26530
+    },
+    {
+      "request": {
+        "industry": "早餐店",
+        "confirmed": {},
+        "recent": [
+          {
+            "field": "main_products",
+            "question": "您店铺主要售卖哪些早餐产品？",
+            "selected": [],
+            "text": "就卖包子和现磨豆浆，六点开门，卖完收摊，附近上班族常来。",
+            "skipped": false
+          }
+        ],
+        "skipped": [],
+        "current": {
+          "field": "main_products",
+          "question": "您店铺主要售卖哪些早餐产品？",
+          "skipped": false,
+          "words": {
+            "S1": "就卖包子和现磨豆浆，六点开门，卖完收摊，附近上班族常来。"
+          }
+        },
+        "ask_next": "main_products",
+        "focus": null,
+        "ask_next_once_products": "feature_details"
+      },
+      "at": 1798507730.0455232,
+      "ok": true,
+      "raw": "{\"candidates\":[{\"field\":\"main_products\",\"text\":\"包子\",\"basis\":\"S1\"},{\"field\":\"main_products\",\"text\":\"现磨豆浆\",\"basis\":\"S1\"},{\"field\":\"feature_details\",\"text\":\"六点开门\",\"basis\":\"S1\"},{\"field\":\"feature_details\",\"text\":\"卖完收摊\",\"basis\":\"S1\"},{\"field\":\"target_customers\",\"text\":\"附近上班族\",\"basis\":\"S1\"}],\"question\":{\"field\":\"main_products\",\"text\":\"您店铺主要售卖哪些早餐产品？\",\"choices\":[\"包子\",\"现磨豆浆\",\"其他\"],\"multiple\":true,\"why\":\"需确认具体主营产品名称以完善资料\"}}",
+      "usage": {
+        "completion_tokens": 126,
+        "prompt_tokens": 732,
+        "total_tokens": 858
+      },
+      "model": "Qwen3.5-4B-Q5_K_M",
+      "latency_ms": 2943
+    },
+    {
+      "request": {
+        "industry": "早餐店",
+        "confirmed": {},
+        "recent": [
+          {
+            "field": "main_products",
+            "question": "您店铺主要售卖哪些早餐产品？",
+            "selected": [],
+            "text": "就卖包子和现磨豆浆，六点开门，卖完收摊，附近上班族常来。",
+            "skipped": false
+          }
+        ],
+        "skipped": [],
+        "current": {
+          "field": "main_products",
+          "question": "您店铺主要售卖哪些早餐产品？",
+          "skipped": false,
+          "words": {
+            "S1": "就卖包子和现磨豆浆，六点开门，卖完收摊，附近上班族常来。"
+          }
+        },
+        "ask_next": "main_products",
+        "focus": null,
+        "ask_next_once_products": "feature_details",
+        "repair": "字段 main_products 已经问过，请换一个没问过的字段，或写 null 结束",
+        "retained_candidates": [
+          {
+            "field": "main_products",
+            "text": "包子"
+          },
+          {
+            "field": "main_products",
+            "text": "现磨豆浆"
+          },
+          {
+            "field": "feature_details",
+            "text": "六点开门"
+          },
+          {
+            "field": "feature_details",
+            "text": "卖完收摊"
+          },
+          {
+            "field": "target_customers",
+            "text": "附近上班族"
+          }
+        ]
+      },
+      "at": 1798507732.98864,
+      "ok": true,
+      "raw": "{\"candidates\":[{\"field\":\"brand_features\",\"text\":\"现磨豆浆\",\"basis\":\"S1\"},{\"field\":\"feature_details\",\"text\":\"六点开门\",\"basis\":\"S1\"},{\"field\":\"feature_details\",\"text\":\"卖完收摊\",\"basis\":\"S1\"},{\"field\":\"target_customers\",\"text\":\"附近上班族\",\"basis\":\"S1\"}],\"question\":{\"field\":\"brand_features\",\"text\":\"豆浆是现磨的吗？\",\"choices\":[\"是\",\"否\",\"偶尔\",\"不知道\"],\"multiple\":true,\"why\":\"已确认主营包子，豆浆做法未明确\"}}",
+      "usage": {
+        "completion_tokens": 111,
+        "prompt_tokens": 835,
+        "total_tokens": 946
+      },
+      "model": "Qwen3.5-4B-Q5_K_M",
+      "latency_ms": 2616
+    }
+  ]
+}

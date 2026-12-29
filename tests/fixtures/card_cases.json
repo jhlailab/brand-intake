@@ -1,0 +1,132 @@
+{
+  "_note": "虚构商家的真实事实清单。模型每轮只能看到当轮提交的回答；match 命中问题或选项时商家说出 text 并点选含 pick 关键词的选项，否则点选与 truth 相符的选项，再否则跳过。holdout 样本不用于调整提示词。",
+  "cases": [
+    {
+      "id": "furniture", "label": "家具店：多产品、风格与定制", "holdout": false,
+      "base": {"name": "木语家居", "industry": "家具店", "address": "广东省佛山市顺德区乐从镇家具城二楼"},
+      "truth": {
+        "main_products": ["床", "餐桌椅"],
+        "brand_features": ["床都是成品", "餐桌可以按尺寸做"],
+        "feature_details": ["床都是成品", "餐桌可以按尺寸做", "餐桌椅是中式"],
+        "average_order_value": [], "target_customers": [], "brand_positioning": []
+      },
+      "lines": [
+        {"match": ["成品", "定制", "定做", "特点", "做法", "材料"], "text": "床都是成品，餐桌可以按尺寸做"},
+        {"match": ["风格", "款式"], "pick": ["中式"], "text": "餐桌椅是中式"}
+      ]
+    },
+    {
+      "id": "law", "label": "律所：服务与律师分工", "holdout": false,
+      "base": {"name": "正衡律师事务所", "industry": "法律服务", "address": "厦门市思明区湖滨东路某写字楼"},
+      "truth": {
+        "main_products": ["刑事辩护", "劳动争议"],
+        "brand_features": [],
+        "feature_details": ["张律师负责刑事辩护", "林律师负责劳动争议"],
+        "average_order_value": [], "target_customers": [], "brand_positioning": []
+      },
+      "lines": [
+        {"match": ["法律事务", "承接", "案件", "纠纷"], "pick": ["刑事", "劳动"], "text": "我们这边就分刑事和劳动两块，林律师和张律师各管一块"},
+        {"match": ["谁", "哪位", "分工", "负责"], "text": "张律师做刑事辩护，林律师负责劳动争议"}
+      ]
+    },
+    {
+      "id": "breakfast", "label": "早餐店：一句话说清", "holdout": false,
+      "base": {"name": "街坊早餐", "industry": "早餐店", "address": "广州市天河区棠下村某巷"},
+      "truth": {
+        "main_products": ["包子", "豆浆"],
+        "brand_features": ["豆浆现磨"],
+        "feature_details": ["六点开门", "卖完收摊"],
+        "average_order_value": [], "target_customers": ["附近上班族"], "brand_positioning": []
+      },
+      "lines": [
+        {"match": ["卖什么", "主要卖", "招牌", "卖哪些", "有哪些"], "text": "就卖包子和现磨豆浆，六点开门，卖完收摊，附近上班族常来。"}
+      ]
+    },
+    {
+      "id": "podcast", "label": "播客剪辑：总称与子服务", "holdout": false,
+      "base": {"name": "声波剪辑工作室", "industry": "播客剪辑", "address": "线上经营，办公地在杭州市西湖区某园区"},
+      "truth": {
+        "main_products": ["单集精剪", "整季制作"],
+        "brand_features": [],
+        "feature_details": ["单集精剪主要去掉口头禅", "整季制作还负责片头录制"],
+        "average_order_value": [], "target_customers": [], "brand_positioning": []
+      },
+      "lines": [
+        {"match": ["服务", "做哪些", "项目", "接什么"], "text": "给客户做播客剪辑，单集精剪和整季制作都能接"},
+        {"match": ["分别", "区别", "包含", "哪些事", "负责", "内容", "流程"], "text": "单集精剪主要去掉口头禅，整季制作还负责片头录制"}
+      ]
+    },
+    {
+      "id": "photo", "label": "儿童摄影：上门与棚拍分别记录", "holdout": false,
+      "base": {"name": "小鹿儿童摄影", "industry": "儿童摄影", "address": "厦门市湖里区某路"},
+      "truth": {
+        "main_products": ["上门拍摄", "棚拍"],
+        "brand_features": [],
+        "feature_details": ["上门拍摄只接思明区，七天交片", "棚拍在湖里区，十天交片"],
+        "average_order_value": [], "target_customers": [], "brand_positioning": []
+      },
+      "lines": [
+        {"match": ["服务", "项目", "方式", "拍哪些"], "pick": ["上门", "棚拍"], "text": "上门拍摄和棚拍都有"},
+        {"match": ["分别", "区别", "包含", "哪些", "地区", "交片", "流程", "多久"], "text": "上门拍摄只接思明区，七天交片；棚拍在湖里区，十天交片"}
+      ]
+    },
+    {
+      "id": "machine", "label": "机械加工：加工与安装", "holdout": false,
+      "base": {"name": "精达机械加工厂", "industry": "机械加工", "address": "东莞市长安镇某工业区"},
+      "truth": {
+        "main_products": ["来料加工", "设备安装"],
+        "brand_features": [],
+        "feature_details": ["加工公差按客户要求，上次做到±0.02毫米", "设备安装只接省内"],
+        "average_order_value": [], "target_customers": [], "brand_positioning": []
+      },
+      "lines": [
+        {"match": ["业务", "做哪些", "服务", "加工", "安装"], "pick": ["来料", "安装"], "text": "做来料加工，也做设备安装"},
+        {"match": ["精度", "公差", "要求", "范围", "地区", "分别"], "text": "加工公差按客户要求，上次做到±0.02毫米；设备安装只接省内"}
+      ]
+    },
+    {
+      "id": "clock", "label": "长尾行业：修老式机械钟", "holdout": false,
+      "base": {"name": "守时钟表行", "industry": "修老式机械钟", "address": "广州市荔湾区恩宁路某号"},
+      "truth": {
+        "main_products": ["老式机械钟维修"],
+        "brand_features": [],
+        "feature_details": ["换发条要先看机芯", "座钟只在店里修"],
+        "average_order_value": [], "target_customers": [], "brand_positioning": []
+      },
+      "lines": [
+        {"match": ["修哪些", "钟", "服务", "接"], "text": "修老式机械钟，换发条、洗油都要先看机芯再定"},
+        {"match": ["发条", "机芯", "哪些", "适用", "流程", "怎么修"], "text": "换发条要先看机芯，座钟只在店里修"}
+      ]
+    },
+    {
+      "id": "plant", "label": "留出样本：植物拓印", "holdout": true,
+      "base": {"name": "草木拓印工作室", "industry": "植物拓印", "address": "成都市青羊区某文创园"},
+      "truth": {
+        "main_products": ["拓印手帕", "拓印帆布袋"],
+        "brand_features": [],
+        "feature_details": ["拓印手帕当天能带走", "拓印帆布袋要提前预约"],
+        "average_order_value": [], "target_customers": [], "brand_positioning": []
+      },
+      "lines": [
+        {"match": ["做哪些", "产品", "服务", "卖"], "text": "做植物拓印，手帕和帆布袋都能做"},
+        {"match": ["分别", "区别", "时间", "带走", "预约"], "text": "拓印手帕当天能带走，帆布袋要提前预约"}
+      ]
+    },
+    {
+      "id": "pet", "label": "留出样本：上门宠物美容", "holdout": true,
+      "base": {"name": "萌宠到家", "industry": "上门宠物美容", "address": "深圳市南山区某小区商铺"},
+      "truth": {
+        "main_products": ["上门洗护", "上门修剪"],
+        "brand_features": ["上门服务"],
+        "feature_details": ["洗澡用宠物专用沐浴露", "大型犬要两个人上门"],
+        "average_order_value": ["80到200元一次"],
+        "target_customers": ["养宠物的上班族"], "brand_positioning": []
+      },
+      "lines": [
+        {"match": ["服务", "项目", "做哪些"], "text": "主要做上门洗护和上门修剪，洗澡用宠物专用沐浴露，大型犬要两个人上门"},
+        {"match": ["价格", "客单", "收费", "多少钱"], "text": "一般80到200元一次"},
+        {"match": ["客户", "顾客", "谁", "人群"], "text": "多是养宠物的上班族"}
+      ]
+    }
+  ]
+}

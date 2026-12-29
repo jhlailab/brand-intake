@@ -95,6 +95,15 @@ class ModelClient:
         try:
             # Local merchant records and the short-lived local key must stay on loopback.
             local = httpx.URL(self._endpoint).host in {"localhost", "127.0.0.1", "::1"}
+            # Bound repetitive output from small local models on short web replies.
+            if local and system.startswith("你整理商家自定义回答"):
+                body["max_tokens"] = 160
+            elif local and system.startswith("你是品牌访谈员"):
+                body["max_tokens"] = 740
+            elif local and system.startswith("<!-- prompt_version: interview-"):
+                body["max_tokens"] = 340
+            elif local and system.startswith("<!-- prompt_version: intake-"):
+                body["max_tokens"] = 850
             with httpx.Client(timeout=self._timeout, follow_redirects=False,
                               trust_env=not local, transport=self._transport) as client:
                 response = client.post(

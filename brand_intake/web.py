@@ -1,4 +1,4 @@
-"""Single-user local website. No public bind, remote scripts, file serving or external data store."""
+"""Single-user local website with optional AMap JS API."""
 from __future__ import annotations
 
 import argparse
@@ -12,12 +12,14 @@ from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 from urllib.parse import urlsplit
 
+from . import amap
 from .local import local_model
 from .model_client import ModelClient, ModelError
 from .workspace import Workspace, Stale
 
 STATIC = Path(__file__).parent / "static"
 FILES = {"/": ("index.html", "text/html"), "/app.css": ("app.css", "text/css"),
+         "/assets.js": ("assets.js", "text/javascript"),
          "/app.js": ("app.js", "text/javascript"), "/storefront.svg": ("storefront.svg", "image/svg+xml"),
          "/logo.svg": ("logo.svg", "image/svg+xml")}
 
@@ -40,9 +42,13 @@ def handler(workspace):
             self.send_header("Content-Type", mime + "; charset=utf-8")
             self.send_header("Content-Length", str(len(payload)))
             self.send_header("Cache-Control", "no-store")
-            self.send_header("Content-Security-Policy",
-                             "default-src 'self'; object-src 'none'; frame-ancestors 'none'; "
-                             "base-uri 'none'; form-action 'self'; connect-src 'self'; img-src 'self' data:")
+            policy = "default-src 'self'; object-src 'none'; frame-ancestors 'none'; base-uri 'none'; form-action 'self'"
+            if mime == "text/html" and amap.js_key():
+                domains = "https://*.amap.com https://*.autonavi.com https://*.is.autonavi.com"
+                policy += (f"; script-src 'self' 'unsafe-eval' {domains}; connect-src 'self' {domains}; "
+                           f"img-src 'self' data: blob: {domains}; style-src 'self' 'unsafe-inline' {domains}; "
+                           "worker-src 'self' blob:")
+            self.send_header("Content-Security-Policy", policy)
             self.send_header("X-Content-Type-Options", "nosniff")
             self.send_header("Referrer-Policy", "no-referrer")
             self.send_header("X-Brand-Intake", "web-v1")
@@ -57,7 +63,19 @@ def handler(workspace):
                     and self.headers.get("Sec-Fetch-Site") not in {"cross-site", "same-site"})
 
         def do_GET(self):
-            path = urlsplit(self.path).path
+            url = urlsplit(self.path)
+            path = url.path
+            if path.startswith("/_AMapService/"):
+                if not self.allowed():
+                    self.send(403, {"message": "请从本机网页操作。"})
+                    return
+                try:
+                    status, body, mime = amap.proxy_js(path[len("/_AMapService/"):], url.query)
+                except ValueError:
+                    self.send(400, {"message": "地图服务请求无效或尚未配置。"})
+                else:
+                    self.send(status, body, mime)
+                return
             port = self.server.server_port
             if self.headers.get("Host") not in {f"127.0.0.1:{port}", f"localhost:{port}"} or path not in FILES:
                 self.send(404, {"message": "没有该页面。"})
@@ -87,7 +105,7 @@ def handler(workspace):
                 self.send(409, {"message": str(exc)})
             except (ValueError, ModelError) as exc:
                 self.send(400, {"message": str(exc)[:450]})
-            except (BrokenPipeError, ConnectionResetError):
+            except (BrokenPipeError, ConnectionResetError, ConnectionAbortedError):
                 pass
             except (TypeError, KeyError, AttributeError, RecursionError):
                 self.send(400, {"message": "参数无效，请检查后重试。"})
@@ -112,6 +130,7 @@ def main(argv=None):
     parser = argparse.ArgumentParser(description="Brand Intake 本机网页")
     parser.add_argument("--port", type=int, default=8765)
     parser.add_argument("--data-dir", type=Path, default=Path("data/web"))
+    parser.add_argument("--model-dir", type=Path, default=Path(".local-model"))
     parser.add_argument("--model", choices=["auto", "local", "api", "manual"], default="auto")
     parser.add_argument("--open", action="store_true")
     parser.add_argument("--stop", action="store_true", help="关闭本目录启动的网页及其模型")
@@ -125,7 +144,7 @@ def main(argv=None):
     if args.open and args.model == "auto" and running(args.port):
         webbrowser.open(f"http://127.0.0.1:{args.port}/")
         return 0
-    model_dir = Path(".local-model")
+    model_dir = args.model_dir
     mode = args.model
     if mode == "auto":
         mode = "local" if any(model_dir.glob("*.gguf")) else "api"
@@ -137,7 +156,13 @@ def main(argv=None):
             signal = args.data_dir / f".stop-{server.server_port}"
             signal.unlink(missing_ok=True)
             if mode == "local":
-                stack.enter_context(local_model(model_dir))
+                try:
+                    stack.enter_context(local_model(model_dir))
+                except (OSError, ValueError) as exc:
+                    if args.model != "auto":
+                        raise
+                    print(f"本机模型不可用，进入手动填写：{exc}", file=sys.stderr)
+                    mode = "manual"
             if mode != "manual":
                 try:
                     workspace.client = ModelClient.from_env()

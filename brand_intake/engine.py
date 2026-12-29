@@ -20,6 +20,7 @@ PROMPT = PROMPT_FILE.read_text(encoding="utf-8") + "\nJSON Schema\n" + json.dump
     Delta.model_json_schema(), ensure_ascii=False, separators=(",", ":"))
 ACTIVE = ("confirmed", "pending", "disputed")
 ROW_PROMPT = PROMPT_FILE.with_name("rows.md").read_text(encoding="utf-8")
+INTAKE_PROMPT = PROMPT_FILE.with_name("intake_rows.md").read_text(encoding="utf-8")
 CLARIFY_PROMPT = PROMPT_FILE.with_name("clarify.md").read_text(encoding="utf-8")
 INTERNAL_REF = re.compile(r"(?<![A-Za-z0-9])[BFS]\d+(?![A-Za-z0-9])")
 
@@ -80,7 +81,7 @@ def _view(p: Profile) -> dict:
             {"id": b.id, "name": b.name, "type": b.type, "aliases": b.aliases, "status": b.status}
             for b in p.businesses if b.status != "rejected" and (b.id not in hidden or b.id in visible)
         ],
-        "facts": [row(f) for f in p.facts if f.status in ACTIVE and f.label != "联系方式"
+        "facts": [row(f) for f in p.facts if f.status in ACTIVE and f.label not in {"联系方式", "公司地址"}
                   and f.visibility != "private" and f.id not in p.hold_ids],
         "customer_questions": [row(f) for f in p.questions if f.status in ACTIVE
                                and f.visibility != "private" and f.id not in p.hold_ids],
@@ -102,6 +103,22 @@ def _references(view: dict, business_id: str | None) -> dict[str, str]:
             if field in row:
                 row[field] = lookup.get(row[field], row[field] if field != "replaces" else None)
     return lookup
+
+
+def _interview_context(view, question, hints):
+    # Send only the visible, current rows and the question being answered.
+    # In particular, never send unrelated prompts, full history or addresses.
+    return {
+        "question": question,
+        "hints": hints or [],
+        "businesses": {b["id"]: b["name"] for b in view["businesses"]},
+        "known": [
+            {k: v for k, v in f.items() if k in
+             {"id", "scope", "label", "value", "kind", "qualifiers", "issue"} and v}
+            for f in view["facts"] + view["customer_questions"]
+            if f["label"] not in {"所属行业", "联系方式", "公司地址", "经营地区", "电话", "手机号", "邮箱", "微信号"}
+        ][-60:],
+    }
 
 
 def _expand(delta: Delta, ids: dict[str, str], spans: dict[str, str]):
@@ -131,6 +148,7 @@ class Engine:
         self.client = client
         self.max_calls = max_calls
         self.call_log: list[dict] = []
+        self.suggested_industry: str | None = None
 
     def _resolve_client(self):
         if self.client is not None:
@@ -156,13 +174,15 @@ class Engine:
         started = time.perf_counter()
         try:
             client = self._resolve_client()
-            if self.row_protocol and not clarification:
+            interview = "interview" in user
+            if self.row_protocol and not clarification and not interview:
                 # The brand name is not evidence that it is a product.
                 user["profile"].pop("brand_name", None)
                 user["focus"] = guards.focus(user["input"]["text"], user["profile"])
             if clarification:
                 record["repair"] = "clarification_only"
-            reply = client.complete(CLARIFY_PROMPT if clarification else self.prompt, json.dumps(user, ensure_ascii=False))
+            prompt = CLARIFY_PROMPT if clarification else INTAKE_PROMPT if interview else self.prompt
+            reply = client.complete(prompt, json.dumps(user, ensure_ascii=False))
         except ModelError as exc:
             record.update(ok=False, error=str(exc), usage=exc.usage, model=exc.model,
                           latency_ms=round((time.perf_counter() - started) * 1000))
@@ -202,9 +222,14 @@ class Engine:
             return p
 
     def ingest(self, sid: str, text: str, business_id: str | None = None, *,
-               question: str | None = None, expected: Profile | None = None) -> Profile:
+               question: str | None = None, expected: Profile | None = None,
+               interview: bool = False, hints: list[str] | None = None) -> Profile:
+        self.suggested_industry = None
         if not text.strip():
             raise ValueError("请输入一句经营情况。")
+        if hints is not None and (not isinstance(hints, list) or len(hints) > 200
+                                  or any(not isinstance(h, str) or len(h) > 240 for h in hints)):
+            raise ValueError("请检查回答的提示范围。")
         with self.store.locked(sid):
             p = self.store.read(sid)
             if expected is not None and p != expected:
@@ -219,6 +244,8 @@ class Engine:
             command = guards.control(text)
             if command:
                 guards.dismiss(p)
+                if command == "skip" and question and question not in p.dismissed:
+                    p.dismissed.append(question)
                 p.stopped = command == "stop"
                 u.status = "stopped" if p.stopped else "skipped"
                 p.history.append(Event(action=command, target=p.id, detail=u.id))
@@ -236,7 +263,7 @@ class Engine:
                 self.store.save(p)
                 return p
             self.store.save(p)
-            return self._process(p, u)
+            return self._process(p, u, interview=interview, hints=hints)
 
     def retry(self, sid: str, input_id: str) -> Profile:
         with self.store.locked(sid):
@@ -252,7 +279,8 @@ class Engine:
                 review.check_scope(p, u.business_id)
             return self._process(p, u)
 
-    def _process(self, p: Profile, u: UserInput) -> Profile:
+    def _process(self, p: Profile, u: UserInput, *, interview: bool = False,
+                 hints: list[str] | None = None) -> Profile:
         hint = next((b for b in p.businesses if b.id == u.business_id), None)
         view = _view(p)
         lookup = _references(view, u.business_id)
@@ -264,7 +292,12 @@ class Engine:
                       "business_name": hint.name if hint else None, "sources": spans},
         }
         error, raw, budget = "", "", False
-        if u.question:
+        if interview:
+            # Question focus only disambiguates short replies. The business_id
+            # constraint remains reserved for explicit, single-scope commands.
+            base = {"interview": _interview_context(view, u.question, hints),
+                    "input": {"sources": spans}}
+        elif u.question:
             base["context"] = {"question": u.question,
                                "instruction": "这是提问背景，只用于理解商家的简答。问题本身没有证据效力，"
                                               "绝不采信问题中的预设，所有资料只以 input.text 的回答为准。"
@@ -275,13 +308,31 @@ class Engine:
                     "用 replaces 指向对应的 F 编号，同一编号只允许出现一次。尽量照录回答原文，"
                     "可让 value 覆盖相邻短句。其他业务的排除条件保留在这一条内，不单写含义不明的‘不适用’。")
         repair_question = None
+        metadata = {} if interview else None
+        linked = None
+        selected = None
+        choices = None
+        if interview:
+            names = {ids[b["id"]]: b["name"] for b in view["businesses"]}
+            if (hints and "、".join(hints) == u.text and set(hints) <= set(names.values())
+                    and not guards.requests_privacy(u.text) and not guards.contains_directive(u.text)):
+                selected = guards.scope_reply(p, names, u, spans)
+            if not selected:
+                choices = guards.explicit_choices(p, names, u, hints)
         for attempt in (1, 2):
             calls_before = len(self.call_log)
             user = dict(base)
             if attempt == 2:
                 user["repair"] = {"previous_output": raw[:8000], "error": error}
             try:
-                if repair_question:
+                if selected:
+                    # Selecting existing objects for one previously extracted
+                    # condition is a direct user operation, no new inference.
+                    linked, changes = selected
+                    delta = Delta(fact_operations=changes, resolve_ids=[linked.id], next_action="done")
+                elif choices:
+                    delta = Delta(fact_operations=choices, next_action="done")
+                elif repair_question:
                     # Keep the validated proposals. Only the wording can change.
                     raw = self._call({"text": u.text, "question": repair_question,
                                       "businesses": [b.name for b in delta.business_candidates]},
@@ -290,15 +341,17 @@ class Engine:
                     delta.clarifications = [question]
                 else:
                     raw = self._call(user, u.id, attempt).content
-                    delta = self._parse(raw, self.row_protocol, spans)
+                    delta = self._parse(raw, interview or self.row_protocol, spans, metadata=metadata)
                     _expand(delta, ids, spans)
+                    if interview:
+                        linked = guards.check_interview(delta, names, u, spans, p, hints)
                 missing = guards.uncovered_statements(u.text, spans, delta)
-                if attempt == 1 and self.row_protocol and missing:
+                if attempt == 1 and (interview or self.row_protocol) and missing:
                     raise ValueError("存在未定位的独立限制或许可：" + "、".join(missing) +
                                      "。保留已提取行，逐句查漏，仅补有原文的经营事实。")
                 draft = p.model_copy(deep=True)
-                self._apply(draft, delta, u)
-                if (attempt == 1 and self.row_protocol and draft.clarifications
+                self._apply(draft, delta, u, linked)
+                if (attempt == 1 and (interview or self.row_protocol) and draft.clarifications
                         and any(ref not in u.text for ref in INTERNAL_REF.findall(draft.clarifications[0]))):
                     repair_question = next((op.quote for op in delta.fact_operations
                                             if op.scope is None and op.issue), draft.clarifications[0])
@@ -317,6 +370,8 @@ class Engine:
             applied = self._stored_input(draft, u.id)
             applied.status, applied.error = "applied", ""
             self.store.save(draft)
+            if metadata and not u.question and not guards.requests_privacy(u.text):
+                self.suggested_industry = metadata.get("industry")
             return draft
         self._fail(p, u.id, error)
         if budget:
@@ -348,7 +403,7 @@ class Engine:
         raise ValueError("只允许返回一条不含内部编号的澄清问题")
 
     @staticmethod
-    def _parse(raw: str, rows: bool = False, spans=None) -> Delta:
+    def _parse(raw: str, rows: bool = False, spans=None, *, metadata=None) -> Delta:
         def unique(pairs):
             obj = dict(pairs)
             if len(pairs) != len(obj):
@@ -357,6 +412,25 @@ class Engine:
 
         try:
             payload = json.loads(raw, object_pairs_hook=unique)
+            if metadata is not None and isinstance(payload, dict):
+                # This suggestion must never become a business or a fact.
+                metadata.clear()
+                suggestion = payload.pop("industry", None)
+                if isinstance(suggestion, str) and re.fullmatch(r"[\w /·&（）()-]{1,42}", suggestion.strip()):
+                    metadata["industry"] = suggestion.strip()
+                # Some small models put a kind in the scope field. Demote
+                # these to unassigned rows, never guess an owner.
+                if isinstance(payload.get("rows"), list):
+                    for row in payload["rows"]:
+                        if not isinstance(row, dict) or not isinstance(row.get("scope"), str):
+                            continue
+                        if (row["scope"] not in ("brand", "null")
+                                and re.fullmatch(r"[A-Za-z_]+|[FS]\d+", row["scope"])):
+                            row["scope"] = "?"
+                            if not row.get("issue"):
+                                row["issue"] = "适用范围待确认"
+                        if re.fullmatch(r"\+B\d+", row["scope"]):
+                            row["scope"] = row["scope"][1:]
             if rows:
                 return Observations.model_validate(payload).delta(spans)
             return Delta.model_validate(payload)
@@ -366,7 +440,7 @@ class Engine:
         except (json.JSONDecodeError, RecursionError):
             raise ValueError("输出不是符合约定结构的 JSON") from None
 
-    def _apply(self, p: Profile, delta: Delta, u: UserInput) -> None:
+    def _apply(self, p: Profile, delta: Delta, u: UserInput, linked: Fact | None = None) -> None:
         notes: list[str] = []
         refs: dict[str, str] = {}
         view = _view(p)
@@ -429,8 +503,9 @@ class Engine:
                 scope = scope_of(op.scope, u.business_id)
                 if u.business_id and scope != u.business_id:
                     raise ValueError("候选与商家明确指定的业务范围不一致")
+                evidence = [*linked.evidence, ev] if linked else [ev]
                 f = Fact(scope=scope, label=op.label, value=op.value, qualifiers=op.qualifiers, kind=op.kind,
-                         evidence=[ev], issue=op.issue, visibility=private)
+                         evidence=evidence, issue=op.issue, visibility=private)
                 guards.verify_candidate(f)
                 if scope is None and not f.issue:
                     f.issue = "归属未确定，请指定适用业务或品牌通用"

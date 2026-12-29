@@ -1,0 +1,85 @@
+{
+  "schema_version": "1.0",
+  "brand": {
+    "id": "brand_d800e68df6ff4b33",
+    "name": "正禾律师事务所"
+  },
+  "businesses": [
+    {
+      "id": "b_1115834cf7ad4f86",
+      "name": "刑事"
+    },
+    {
+      "id": "b_ab46979c113e45c2",
+      "name": "民事"
+    }
+  ],
+  "facts": [
+    {
+      "id": "f_60d62612be8e4aab",
+      "scope": "brand",
+      "label": "所属行业",
+      "value": "法律服务",
+      "qualifiers": {},
+      "kind": "other",
+      "revision": 1,
+      "business_name": null,
+      "source_ids": [
+        "u_42cb015bff664ccf"
+      ]
+    },
+    {
+      "id": "f_7b3c44bcfaa1400a",
+      "scope": "b_1115834cf7ad4f86",
+      "label": "经营项目",
+      "value": "刑事",
+      "qualifiers": {},
+      "kind": "other",
+      "revision": 1,
+      "business_name": "刑事",
+      "source_ids": [
+        "u_f4116e5a0ccf4dea"
+      ]
+    },
+    {
+      "id": "f_52c4f6c3dbe947f7",
+      "scope": "b_ab46979c113e45c2",
+      "label": "经营项目",
+      "value": "民事",
+      "qualifiers": {},
+      "kind": "other",
+      "revision": 1,
+      "business_name": "民事",
+      "source_ids": [
+        "u_f4116e5a0ccf4dea"
+      ]
+    },
+    {
+      "id": "f_611d42e39f1046db",
+      "scope": "b_1115834cf7ad4f86",
+      "label": "人员分工",
+      "value": "张律师负责刑事案件",
+      "qualifiers": {},
+      "kind": "other",
+      "revision": 1,
+      "business_name": "刑事",
+      "source_ids": [
+        "u_84323ec9af274a6c"
+      ]
+    },
+    {
+      "id": "f_e72836b45b794c39",
+      "scope": "b_ab46979c113e45c2",
+      "label": "人员分工",
+      "value": "林律师负责民事案件",
+      "qualifiers": {},
+      "kind": "other",
+      "revision": 1,
+      "business_name": "民事",
+      "source_ids": [
+        "u_84323ec9af274a6c"
+      ]
+    }
+  ],
+  "questions": []
+}

@@ -1,0 +1,209 @@
+[
+  {
+    "key": "furniture-text",
+    "brand": "森木家具",
+    "model": "Qwen3.5-4B-Q5_K_M",
+    "questions": [
+      {
+        "question": "哪些家具可以改尺寸？",
+        "choices": [
+          "餐桌",
+          "椅子",
+          "床",
+          "沙发"
+        ]
+      }
+    ],
+    "answers": [
+      "我们卖餐桌、椅子、床和沙发，主打中式餐桌椅。有些家具可以改尺寸。",
+      "餐桌和椅子能改，餐桌长宽都能改，椅子只能改座高。"
+    ],
+    "ingest_ms": [
+      [
+        3536
+      ],
+      [
+        3697
+      ]
+    ],
+    "download": "furniture-text.json"
+  },
+  {
+    "key": "law",
+    "brand": "正禾律师事务所",
+    "model": "Qwen3.5-4B-Q5_K_M",
+    "questions": [
+      {
+        "question": "刑事和民事分别由哪位律师负责？",
+        "choices": []
+      }
+    ],
+    "answers": [
+      "我们做刑事和民事案件，张律师和林律师各管一块。",
+      "张律师负责刑事案件，林律师负责民事案件。"
+    ],
+    "ingest_ms": [
+      [
+        2287
+      ],
+      [
+        1324
+      ]
+    ],
+    "download": "law.json"
+  },
+  {
+    "key": "breakfast",
+    "brand": "早安饭堂",
+    "model": "Qwen3.5-4B-Q5_K_M",
+    "questions": [],
+    "answers": [
+      "早上六点开门，豆浆是自己磨的，卖完就收摊。"
+    ],
+    "ingest_ms": [
+      [
+        1725
+      ]
+    ],
+    "download": "breakfast.json"
+  },
+  {
+    "key": "books",
+    "brand": "纸上",
+    "model": "Qwen3.5-4B-Q5_K_M",
+    "questions": [
+      {
+        "question": "旧书修复主要解决哪些常见问题？",
+        "choices": [
+          "封面破损",
+          "书页泛黄",
+          "字迹模糊",
+          "装订松散"
+        ]
+      }
+    ],
+    "answers": [
+      "我们做旧书修复。",
+      "可以处理破损书页，受潮的要先看实物。"
+    ],
+    "ingest_ms": [
+      [
+        898
+      ],
+      [
+        1537
+      ]
+    ],
+    "download": "books.json"
+  },
+  {
+    "key": "furniture-choice",
+    "brand": "松庭家具",
+    "model": "Qwen3.5-4B-Q5_K_M",
+    "questions": [
+      {
+        "question": "哪些家具可以改尺寸？",
+        "choices": [
+          "餐桌",
+          "椅子",
+          "床",
+          "沙发"
+        ]
+      }
+    ],
+    "answers": [
+      "我们卖餐桌、椅子、床和沙发。有些家具可以改尺寸。",
+      "餐桌、床"
+    ],
+    "ingest_ms": [
+      [
+        2538
+      ],
+      []
+    ],
+    "download": "furniture-choice.json"
+  },
+  {
+    "key": "podcast",
+    "brand": "晨风工作室",
+    "model": "Qwen3.5-4B-Q5_K_M",
+    "questions": [
+      {
+        "question": "播客剪辑、单集精剪和整季制作，您觉得哪几项是顾客最常咨询的？",
+        "choices": [
+          "播客剪辑",
+          "单集精剪",
+          "整季制作"
+        ]
+      }
+    ],
+    "answers": [
+      "给客户做播客剪辑，单集精剪和整季制作都能接。",
+      "单集精剪可以去掉口头禅，整季制作还包括片头录制。"
+    ],
+    "ingest_ms": [
+      [
+        1945
+      ],
+      [
+        2358
+      ]
+    ],
+    "download": "podcast.json"
+  },
+  {
+    "key": "furniture-style",
+    "brand": "松果家居",
+    "model": "Qwen3.5-4B-Q5_K_M",
+    "questions": [
+      {
+        "question": "桌子有哪些风格？",
+        "choices": [
+          "中式",
+          "美式",
+          "欧式"
+        ]
+      }
+    ],
+    "answers": [
+      "我们店卖桌子、椅子、床、沙发，有中式、美式和欧式的。",
+      "中式、欧式"
+    ],
+    "ingest_ms": [
+      [
+        4868
+      ],
+      []
+    ],
+    "download": "furniture-style.json"
+  },
+  {
+    "key": "furniture-both",
+    "brand": "木里家居",
+    "model": "Qwen3.5-4B-Q5_K_M",
+    "questions": [
+      {
+        "question": "哪些家具可以改尺寸？",
+        "choices": [
+          "餐桌",
+          "椅子",
+          "床",
+          "沙发"
+        ]
+      }
+    ],
+    "answers": [
+      "我们卖餐桌、椅子、床和沙发，主打中式餐桌椅。有些家具可以改尺寸。",
+      "餐桌、椅子。餐桌长宽都能改，椅子只能改座高。"
+    ],
+    "ingest_ms": [
+      [
+        3138
+      ],
+      [
+        3272
+      ]
+    ],
+    "download": "furniture-both.json"
+  }
+]

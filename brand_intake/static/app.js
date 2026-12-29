@@ -29,21 +29,16 @@ function icon(k,n=18){
   if(k==='spark')return `<svg aria-hidden="true" width="${n}" height="${n}" viewBox="0 0 24 24" fill="currentColor"><path d="M9.4 3C11 10 12 11 19 13c-7 2-8 3-9.6 10C8 16 7 15 0 13c7-2 8-3 9.4-10ZM19 0c.8 3.7 1.5 4.4 5 5.2C20.5 6 19.8 7 19 10c-.9-3-1.5-4-5-4.8C17.5 4.4 18 3.7 19 0Z"/></svg>`;
   return `<svg aria-hidden="true" width="${n}" height="${n}" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"><path d="${paths[k]}"/></svg>`;
 }
-const kinds={other:"经营信息",usual_practice:"日常做法",rule:"明确规则",case:"单次案例",requirement:"要求或目标",result:"实测结果",customer_question:"顾客提问"};
+// Nine GEO fields. The three base fields are typed by the merchant; the rest are confirmed card by card.
+const BASE_FIELDS=['name','industry','company_address'];
+const FIELD_ICONS={name:'store',industry:'tag',company_address:'pin',main_products:'layers',brand_features:'spark',
+ feature_details:'file',average_order_value:'tag',target_customers:'store',brand_positioning:'shield'};
 let info={}, s=null, panel="intake", draft={}, timer, working=false, fetching=false, turn=0;
-let err="",guideError="", library=[], modalState=null;
-const P=()=>s?.profile, id=()=>P()?.id;
-const entries=()=>[...P().facts,...P().questions];
-const current=()=>entries().filter(f=>['pending','disputed','confirmed'].includes(f.status));
-const ordinary=()=>current().filter(f=>!Object.values(s.basic).includes(f.id));
-const find=k=>entries().find(i=>i.id===k);
-const businesses=()=>P().businesses.filter(b=>b.status!=='rejected');
-const scopeName=k=> k==='brand'?'品牌通用':businesses().find(b=>b.id===k)?.name||'归属待定';
-const isPublic=f=>f.status==='confirmed'&&f.visibility==='public'&&!P().hold_ids.includes(f.id);
-const read=(key,def)=>{try{return JSON.parse(localStorage.getItem('bi2.'+key))??def}catch{return def}};
-const write=(key,v)=>{try{localStorage.setItem('bi2.'+key,JSON.stringify(v))}catch{}};
-const activeGuide=()=>draft.guide?.question?draft.guide:null;
-const defaults=()=>({name:P()?.brand.name||'',area:find(s?.basic?.area)?.value||'',contact:find(s?.basic?.contact)?.value||''});
+let err="", library=[], places=[], storageOK=true;
+const P=()=>s?.profile, C=()=>s?.card, id=()=>P()?.id;
+const openTurn=(next=s)=>next?.card?.open_turn||null;
+const read=(key,def)=>{try{return JSON.parse(localStorage.getItem('bi3.'+key))??def}catch{return def}};
+const write=(key,v)=>{try{localStorage.setItem('bi3.'+key,JSON.stringify(v))}catch{storageOK=false}};
 function notify(text){clearTimeout(timer);$('#toast').textContent=text;$('#toast').classList.add('on');timer=setTimeout(()=>$('#toast').classList.remove('on'),3100)}
 function locked(val){working=val;document.body.classList.toggle('busy',val);$$('button,input,textarea,select').forEach(el=>{
  if(val&&!el.disabled){el.disabled=true;el.dataset.busy='1'}
@@ -51,7 +46,7 @@ function locked(val){working=val;document.body.classList.toggle('busy',val);$$('
 })}
 async function api(action,params={}){
  const r=await fetch('/api/'+action,{method:'POST',headers:{'Content-Type':'application/json','X-Brand-Intake':'1'},
- body:JSON.stringify({id:id(),version:s?.version,...params})});
+ body:JSON.stringify({id:id(),version:s?.version,card_version:C()?.version??null,...params})});
  const data=await r.json();if(!r.ok)throw new Error(data.message||'未能完成，请重试。');
  if(action==='open'&&data.busy){
   const loading=$('.loading');if(loading)loading.textContent='上次提交还在整理，完成后将自动打开…';
@@ -59,485 +54,571 @@ async function api(action,params={}){
  }
  return data
 }
-function snapshot(){
- if(!s||panel!=='intake')return;
- for(const k of ['name','area','contact','text','scope'])if($('#'+k))draft[k]=$('#'+k).value;
- write(id(),draft)
-}
-function setSession(data){
- turn++;fetching=false;err=guideError='';s=data;
- const old=read(id(),{});
- draft={...defaults(),text:'',scope:'',skipped:[],...old};
- if(old.version!==s.version){
-  Object.assign(draft,defaults());draft.guide=null;draft.scope='';
-  const last=P().inputs.at(-1);
-  if(last?.source==='merchant'&&last.status==='applied'&&last.text===draft.text.trim()&&last.business_id===(old.scope||null))draft.text=''
- }
- draft.version=s.version;
- if(P().inputs.some(u=>u.source==='merchant'&&u.status==='applied')||businesses().length||ordinary().length)draft.started=true;
- if(!draft.guide&&P().clarifications.length&&!draft.finished)draft.guide={question:P().clarifications[0],necessary:true};
- write('last',id());write(id(),draft);panel='intake';render()
-}
-function accept(data){
- s=data;draft.version=s.version;
- if(draft.scope&&draft.scope!=='brand'&&!businesses().some(b=>b.id===draft.scope)){draft.scope='';draft.guide=null}
- write(id(),draft);
-}
-function stateLabel(f){
- return f.status==='pending'?(f.issue||!f.scope?'待澄清':'待确认'):f.status==='disputed'?'已暂停':isPublic(f)?'可写作':f.visibility==='private'?'仅内部':'已确认';
-}
 function option(k,v,sel){return `<option value="${h(k)}" ${k===sel?'selected':''}>${h(v)}</option>`}
-function scopeOptions(sel,auto=true){
- return (auto?option('','自动识别业务',sel):'')+option('brand','品牌通用',sel)+businesses().map(b=>option(b.id,b.name,sel)).join('')
-}
 function input(k,title,value,place,extra=''){
  return `<label class="field">${title}<input id="${k}" value="${h(value)}" placeholder="${h(place)}" maxlength="240" autocomplete="off" ${extra}></label>`
 }
 function spin(){return '<span class="spinner"></span>'}
-function heading(){
- return `<div class="pagehead"><h1>${panel==='library'?'我的档案':'品牌资料'}</h1><div class="tools">${panel!=='library'?`<span id="sync">${icon('cloud',17)}${savedText()}</span>`:''}<button class="btn small" data-a="new">${icon('plus',17)}新建档案</button></div></div>`
-}
-function savedText(){return draft.text||!s||draft.name!==defaults().name||draft.area!==defaults().area||draft.contact!==defaults().contact?'草稿已保存在本机':'已保存到本机'}
-function hero(){
- if(info.mode==='manual')return `<div class="hero"><div class="eyebrow">${icon('edit')} 手动填写</div><h2>先认识一下你的品牌</h2><p>当前未启用模型。你可以添加业务，自己整理和授权资料。</p><img src="/storefront.svg" alt=""></div>`;
- return `<div class="hero"><div><div class="eyebrow">${icon('spark',17)} AI 填写助手</div><h2>先认识一下你的品牌</h2>
- <p>简单说几句，我会根据你的业务帮你完善资料。</p></div><img src="/storefront.svg" alt=""></div>`
-}
-function intro(){
- return `${hero()}<div class="content">
- ${input('name','品牌名称 <small>选填</small>',draft.name,'店名、公司名或你平时使用的称呼')}
- <div class="field"><div class="between"><label for="text">你主要提供什么产品或服务？</label>
- ${info.mode==='manual'?'':`<button class="link hint" data-a="ideas">${icon('bulb',16)}不知道怎么写</button>`}</div>
- ${editor('像和顾客聊天一样，简单说说你做什么、卖什么，或最近接了什么单。')}</div>
- <details id="optional" ${draft.expanded?'open':''}><summary>${icon('plus',16)} 补充经营地区和联系方式 <small>选填</small></summary>
- <div class="pair">${input('area','经营地区',draft.area,'城市、街区或服务范围')+input('contact','联系方式',draft.contact,'电话、邮箱等')}</div>
- <p class="muted">默认仅内部可见，联系方式无需交给模型。</p></details>
- ${warning()}
- <div class="foot"><button class="link secondary" data-a="manual">直接手动填写</button>
- <button data-a="submit" id="submit" class="btn primary">${info.mode==='manual'?'手动记录':'开始整理'} ${icon('arrow',19)}</button></div></div>`
-}
-function warning(){
- if(!err)return '';
- return `<div class="notice error">原话已保留，这次没能可靠地整理。可补充说明后再试，或直接核对原话。
- <button class="link" data-a="use-text">用这段原话手动保存 ${icon('chev',14)}</button>
- <details><summary>查看原因</summary>${h(err)}</details></div>`
-}
-function editor(placeholder){
- return `<div class="editor"><textarea id="text" maxlength="2500" placeholder="${h(placeholder)}" aria-label="经营情况">${h(draft.text)}</textarea><div><span id="count">${draft.text?.length||0}</span> / 2500</div></div>`
-}
 
-function conversation(){
- const g=activeGuide(), q=fetching?'正在想一个适合你的问题…':g?.question||'还有什么想让顾客知道？';
- const last=P().inputs.filter(u=>u.source==='merchant'&&u.status==='applied').at(-1);
- const n=last?current().filter(f=>f.evidence.at(-1).input_id===last.id).length:0;
- return `<div class="content conversation">
- <div class="between"><div class="eyebrow">${icon('spark')} ${info.mode==='manual'?'手动填写':g?.necessary?'需要澄清':'AI 填写助手'}</div>
- <button class="link secondary" data-a="finish">先到这里 ${icon('chev',15)}</button></div>
- ${last?`<div class="capture"><div><span>${icon('check',16)} ${n?'上次整理了 '+n+' 条资料':'已保留上次输入'}</span>
- <button data-a="history" class="link secondary">查看原话</button></div><p>${h(last.text)}</p></div>`:''}
- ${P().notices.map(x=>`<p class="notice">${h(x)}</p>`).join('')}
- <div class="question"><h2>${fetching?spin():''}${h(q)}</h2>
- ${!fetching&&g?.why?`<p class="muted">${h(g.why)}</p>`:''}
- ${guideError?`<p class="notice">${h(guideError)}</p>`:''}
- ${!fetching&&g?.hints?.length?`<div class="chips"><span>换个角度问我</span>${g.hints.map((x,i)=>`<button data-a="hint" data-k="${i}">${h(x)} ${icon('chev',13)}</button>`).join('')}</div>`:''}</div>
- <div class="between response"><select id="scope" aria-label="这段话属于哪项业务">${scopeOptions(draft.scope)}</select>
- ${info.mode==='manual'?'':`<button class="link" data-a="guide" ${fetching?'disabled':''}>${icon('cycle',15)}${g?'换个问题':'给我一个提示'}</button>`}</div>
- ${editor(g?'用自己的话回答就好。想聊别的业务，可以切换上面的范围。':'可以补充产品、做法、条件或顾客常问的问题。')}
- ${warning()}
- <div class="foot"><div class="row"><button class="link secondary" data-a="manual">${icon('edit',16)}手动添加</button>
- ${g?'<button class="link secondary" data-a="skip">跳过</button>':''}</div>
- <button class="btn primary" id="submit" data-a="submit">${info.mode==='manual'?'手动记录':'整理回答'} ${icon('arrow',18)}</button></div></div>`
-}
-function finished(){
- const n=current().filter(f=>f.status==='pending').length,m=current().filter(isPublic).length;
- return `<div class="content finished"><div class="eyebrow">${icon('check',19)} 已保存到本机</div>
- <h2>${h(P().brand.name||'你的品牌')} · 档案小结</h2>
- <p>已整理 ${businesses().length} 项业务，${n} 条资料待确认，${m} 条可用于写作。</p>
- <div class="actions"><button class="btn primary" data-a="${n?'review':'export'}">${n?'核对资料':'预览与导出'} ${icon('arrow')}</button><button class="btn" data-a="continue">继续补充</button></div></div>`
-}
-function itemText(f){return `<div class="value">${h(f.value)}</div>${Object.keys(f.qualifiers).length?`<div class="quals">${Object.entries(f.qualifiers).map(([k,v])=>h(k)+' '+h(v)).join(' · ')}</div>`:''}`}
-function factBadge(f){return `<span class="badge ${isPublic(f)?'good':f.status==='pending'?'pending':''}">${stateLabel(f)}</span>`}
-function empty(){
- return `<div class="empty"><svg aria-hidden="true" width="74" height="62" viewBox="0 0 90 74">
- <ellipse cx="45" cy="65" rx="32" ry="4" fill="#ede6de"/><path fill="#ffc991" d="M14 52V18q0-5 5-5h19l8 8h23q5 0 5 5v31H17z"/>
- <g transform="rotate(-9 42 33)"><rect x="26" y="9" width="39" height="43" rx="4" fill="#fff8ef" stroke="#efd3b7"/><path d="M34 18h12m-12 6h23" fill="none" stroke="#ecb184" stroke-width="2.5" stroke-linecap="round"/></g>
- <path fill="#ffab6b" d="M15 58l-4-24q0-4 4-4h59q5 0 4 5l-4 23q-1 5-6 5H21q-5 0-6-5"/><path d="M39 40h13" fill="none" stroke="white" stroke-linecap="round" stroke-width="4"/>
- <path fill="#ffac48" d="m76 8 2.1 5.9L84 16l-5.9 2.1L76 24l-2-5.9-6-2.1 6-2.1z"/><path d="m5 17 4 3m-7 4 5 1" stroke="#f3b98a" stroke-width="2" stroke-linecap="round"/></svg>
- <div>还没有产品或服务</div><p>${info.mode==='manual'?'点击上方加号，添加一项业务':'介绍业务后，AI 会在这里分类整理'}</p></div>`
-}
-function preview(){
- const rows=ordinary(), b=businesses(), n=rows.filter(f=>f.status==='pending').length;
- const line=(key,ic,label,empty)=>`<div class="basic-line">${icon(ic,16)}${label}<span id="pv-${key}" class="${draft[key]?'':'ghost'}">${h(draft[key]||empty)}</span></div>`
- const group=(scope,name)=>{
-   const facts=rows.filter(f=>f.scope===scope), isBiz=scope&&scope!=='brand';
-   return `<div class="business"><div class="between"><button class="biz-title" data-a="${isBiz?'editbiz':'review'}" data-k="${h(scope||'')}">${icon(isBiz?'layers':'file',16)}${h(name)}${isBiz?icon('edit',14):''}</button>
-   ${scope?`<button class="link" data-a="about" data-k="${h(scope)}">补充 ${icon('plus',14)}</button>`:''}</div>
-   ${facts.length?facts.map(f=>`<button class="factline" data-a="detail" data-k="${f.id}"><div><div class="tiny">${h(f.kind==='customer_question'?'顾客提问':f.label)}</div>${itemText(f)}</div>${factBadge(f)}</button>`).join(''):'<p class="muted">暂时没有具体资料</p>'}</div>`
- };
- return `<aside class="card preview"><div class="between preview-title"><h3>${icon('file',21)}档案预览</h3>
- <button data-a="export" class="link secondary" title="预览并导出">${icon('save',17)} 导出</button></div>
- <div class="basic-block"><div class="between"><h4>基础信息</h4><button data-a="base" class="iconbtn" aria-label="编辑基础信息">${icon('edit',16)}</button></div>
- ${line("name","store","品牌名称","待填写") + line("area","pin","经营地区","未填写") + line("contact","phone","联系方式","未填写")}</div>
- <div class="biz-block"><div class="between"><h4>产品与服务${b.length?` <span class="tag">${b.length}</span>`:''}</h4><button data-a="addbiz" class="iconbtn" aria-label="添加业务">${icon('plus',19)}</button></div>
- ${!b.length&&!rows.length?empty():''}
- ${rows.some(f=>!f.scope)?group(null,'归属待定'):''}
- ${rows.some(f=>f.scope==='brand')?group('brand','品牌通用'):''}
- ${b.map(o=>group(o.id,o.name)).join('')}</div>
- ${current().length||b.length?`<button data-a="review" class="btn whole accent">${icon('check')} 核对与授权 ${n?' · '+n+' 条待确认':''}</button>`:''}
- <div class="safe">${icon("shield",16)}只有经你确认并授权的资料才会用于写作</div></aside>`
-}
-function render(){
- const lib=panel==='library';
- $$('nav button').forEach(b=>b.classList.toggle('current',(b.dataset.a==='library')===lib));
- if(lib){
-  app.innerHTML=heading()+`<div class="records">${library.length?library.map(r=>`<button class="card record" data-a="open" data-k="${r.id}"><h3>${icon('folder',21)}${h(r.name||'未命名品牌')}</h3><div>${h(r.businesses.join('、')||'暂无业务')}</div><p>${r.confirmed} 条已确认 · ${r.pending} 条待确认</p><div class="between muted">${new Date(r.updated*1000).toLocaleString('zh-CN')}${icon('chev')}</div></button>`).join(''):'<p class="muted">还没有保存的档案。</p>'}</div>`;
-  return
- }
- app.innerHTML=heading()+`<div class="layout"><section><div class="card maincard">${!draft.started?intro():draft.finished?finished():conversation()}</div>
- <div class="under"><span>${icon('lock',14)} 资料保存在本机，可随时回来修改</span>
- ${P().inputs.length?`<button class="link secondary" data-a="history">${icon('clock',15)} 填写记录</button>`:''}</div></section>${preview()}</div>`;
-}
-function dialog(title,body,actions='',wide=false,permissions=''){
+function dialog(title,body,actions='',wide=false){
  modal.className=wide?'wide':'';
  modal.innerHTML=`<div class="dlghead"><h2 id="dialog-title">${h(title)}</h2><button class="iconbtn" data-a="close" aria-label="关闭">${icon('x',20)}</button></div>
- <div class="dlgbody">${body}</div>${permissions?`<div class="permissions">${permissions}</div>`:''}
- <div id="dialog-error" role="alert"></div>${actions?`<div class="dlgfoot">${actions}</div>`:''}`;
+ <div class="dlgbody">${body}</div><div id="dialog-error" role="alert"></div>${actions?`<div class="dlgfoot">${actions}</div>`:''}`;
  if(!modal.open)modal.showModal();
  $('.dlgbody',modal).scrollTop=0;
 }
 const act=(a,text,pri=true,key='')=>`<button data-a="${a}" data-k="${h(key)}" class="btn ${pri?'primary':''}">${text}</button>`;
-const checkbox=(key,title,checked=false)=>`<label class="tick"><input type="checkbox" id="${key}" ${checked?'checked':''}>${title}</label>`;
-function baseDialog(){
- const fields=[['name','品牌名称','可以暂时不填'],['area','经营地区','所在地、服务范围或常驻区域'],['contact','联系方式','电话、微信或邮箱']];
- dialog('基础信息','<p class="muted">所有信息均为选填。默认仅内部可见。</p>'+fields.map(([k,t,ph])=>{
- const pub=k==='name'?P().brand.public:(s.basic[k]&&isPublic(find(s.basic[k])));
- return `<div class="setting">${input('basic-'+k,t,draft[k],ph)}${checkbox('share-'+k,'允许用于对外写作',pub&&defaults()[k]===draft[k])}</div>`
- }).join(''),act('close','取消',false)+act('save-base','保存基础信息'));
+const agent=title=>`<div class="agent">${icon('spark',22)}${title}</div>`;
+const heading=(title,sub='')=>`<h1 tabindex="-1">${h(title)}</h1>${sub?`<p class="sub">${sub}</p>`:''}`;
+const quiet=(a,label,i='',key='')=>`<button class="quiet" data-a="${a}" data-k="${h(key)}">${i?icon(i,16):''}${label}</button>`;
+const topLine=(back,label)=>`<div class="topline">${quiet(back,label,'back')}<div class="identity row">${icon('store',16)}${h(P().brand.name||'未命名品牌')}</div></div>`;
+const meta=(t)=>`<span class="meta">${t}</span>`;
+const field=(k,title,value,placeholder,extra='')=>`<div><label class="label" for="${k}">${title}</label><div class="input"><input id="${k}" value="${h(value)}" placeholder="${h(placeholder)}" autocomplete="off" ${extra}></div></div>`;
+function baseFields(data,p=''){
+ const addr=p+'address',industry=p+'industry';
+ return `<div class="fields">
+ ${field(p+'name','公司或品牌名称',data.name,'填写门店名或对外使用的名称','required maxlength="100"')}
+ <div class="sector"><label class="label" for="${industry}">所属行业</label>
+ <div class="input"><input id="${industry}" required maxlength="100" placeholder="选择行业，或直接输入" value="${h(data.industry)}" autocomplete="off" aria-expanded="false" aria-controls="${industry}-menu">
+ <button type="button" class="iconbtn" data-browse aria-label="浏览行业">${icon('down')}</button></div>
+ <div class="sectors" id="${industry}-menu" hidden></div>${!p&&info.model?quiet('industry-options','AI 帮我确认行业','spark'): ''}</div></div>
+ <div class="address"><label class="label" for="${addr}">公司地址</label><div class="input">${icon('pin')}<input id="${addr}" required maxlength="200" placeholder="${info.amap_enabled?'输入详细地址或搜索门店':'填写详细经营地址'}" value="${h(data.address)}" autocomplete="off">
+ ${info.amap_enabled?'<div class="line"></div>'+quiet('search','搜索门店','store',p):''}</div><div id="${p}places" aria-live="polite"></div></div>
+ `;
 }
-function businessDialog(key){
- const b=businesses().find(x=>x.id===key);
- dialog(b?'修改业务名称':'添加产品或服务',input('biz','业务名称',b?.name||'','填写这项产品、服务或项目的名称')+
- `<p class="muted">${b?'更名会暂停该业务的写作授权，请核对后重新授权。':'具体的经营细节可以稍后再补。'}</p>`,
- (b?.status==='pending'?act('reject-biz','忽略这项业务',false,key):'')+act('save-biz',b?'保存修改':'添加业务',true,key));
+// The visible input always holds the actual value, including custom text.
+function closeIndustry(root){
+ if(!root)return;
+ $('.sectors',root).hidden=true;
+ $('input',root).setAttribute('aria-expanded','false');
 }
-function evidence(f){
- return `<details class="sources"><summary>${icon('clock',15)} 查看依据与修改记录</summary>${[...f.evidence].reverse().map(e=>{
-  const u=P().inputs.find(x=>x.id===e.input_id);
-  return `<div><small>${u.source==='manual'?'手动记录':'商家原话'} · ${h(new Date(u.at).toLocaleString('zh-CN'))}</small>
- ${u.question?`<p>当时的问题 · ${h(u.question)}</p>`:''}<blockquote>${h(e.quote)}</blockquote></div>`
- }).join('')}</details>`
-}
-function factDialog(key='',scope='brand',editing=false){
- const f=find(key);if(f&&Object.values(s.basic).includes(f.id))return baseDialog();
- const disabled=f?.status==='disputed'&&current().some(x=>x.status==='pending'&&x.replaces===key);
- if(f&&!editing){
-   const pending=f.status==='pending', allowed=isPublic(f);
-   const before=f.replaces?find(f.replaces):null;
-   dialog('资料详情',`<div class="between"><strong>${h(scopeName(f.scope))} · ${h(f.label)}</strong>${factBadge(f)}</div>
-   <div class="quote">${itemText(f)}<p class="tiny">${kinds[f.kind]}</p></div>
-   ${before?`<p class="muted">上一版 · ${h(before.value)}</p>`:''}
-   ${f.issue?`<p class="notice">${h(f.issue.replace(/\bS\d+\s*中\s*/g,''))}</p>`:''}
-   ${disabled?'<div class="notice">这条说法已暂停，请先核对新版本。</div>':''}
-   ${evidence(f)}
-   <div class="detailactions">${!disabled?act('edit','修改内容或归属',false,key):''}
-   ${act('remove',pending?'拒绝候选':'删除资料',false,key)}</div>
-   ${pending&&!f.issue?checkbox("one-share","确认时也允许这条资料及业务名用于写作"):''}`,
-   disabled||f.issue?'':pending?act('approve','确认属实',true,key):f.status==='disputed'?act('approve','重新确认旧版',true,key):act(allowed?'private':'public',allowed?'撤回写作许可':'允许这条资料及业务名用于写作',true,key));
-   return
+const industryJobs=new Map();
+let industryTimer;
+function identifyIndustry(input){
+ const value=input.value.trim();
+ if(!value||!info.model||industries.some(g=>g.name===value||g.children.includes(value)||g.children.some(c=>g.name+' / '+c===value)))return Promise.resolve(value);
+ if(!industryJobs.has(value)){
+  const job=api('industry-options',{clue:value}).then(r=>{
+   const label=r.choices[0];
+   if(!label)throw Error('暂时无法判断行业，请补充经营内容。');
+   return label
+  }).catch(e=>{industryJobs.delete(value);throw e});
+  industryJobs.set(value,job)
  }
- const qualifiers=Object.entries(f?.qualifiers||{});
- dialog(f?'修改资料':'手动添加资料',`<div class="pair">
- <label class="field">适用范围<select id="owner">${f&&!f.scope?'<option value="">请选择归属</option>':''}${scopeOptions(f?f.scope:scope,false)}</select></label>
- <label class="field">信息类型<select id="kind">${Object.entries(kinds).map(([k,n])=>option(k,n,f?.kind||'other')).join('')}</select></label></div>
- ${input('label','资料名称',f?.label,'可以自定义，如预约方式、交付条件')}
- <label class="field">具体内容<textarea id="value" rows="3" maxlength="4000" placeholder="保留对象、数字、时间和适用条件。">${h(f?.value)}</textarea></label>
- <div id="quals">${qualifiers.map(([k,v])=>qual(k,v)).join('')}</div>
- <button data-a="qual" class="link">${icon('plus',16)}添加限定条件</button>
- ${f?evidence(f):''}<hr>
- ${checkbox('one-share','允许这条资料及相关业务名用于写作')}`,act('close','取消',false)+act('save-fact','确认并保存',true,key));
+ return industryJobs.get(value).then(label=>{
+  if(input.isConnected&&input.value.trim()===value){
+   input.value=label;
+   input.dataset.analyzed=label;
+   if(input.id==="industry")draft.businessClue={raw:value,label};
+   if(input.id==='industry'){
+    closeIndustry(input.closest('.sector'));
+    draft.basic=readBasic();snapshot()
+   }
+  }
+  return label
+ })
 }
-function qual(k='',v=''){
- return `<div class="qual"><input placeholder="限定名称" value="${h(k)}"><input placeholder="具体条件" value="${h(v)}"><button data-a="dropqual" class="iconbtn" aria-label="移除条件">${icon('x')}</button></div>`
+async function settleIndustry(){
+ clearTimeout(industryTimer);
+ const el=$('#industry');
+ if(!el||el.dataset.analyzed===el.value.trim())return;
+ const value=el.value.trim();
+ if(!value||industries.some(g=>g.name.includes(value)||g.children.some(x=>x.includes(value))))return;
+ try{await identifyIndustry(el)}catch(e){notify(e.message)}
 }
-function reviewDialog(){
- const html=[...businesses().map(b=>b.id),'brand',null].map(key=>{
-   const rows=ordinary().filter(f=>f.scope===key);
-  const pending=businesses().some(b=>b.id===key&&b.status==='pending');
-  if(!rows.length&&!pending)return '';
-  return `<section class="review-group"><h4>${h(scopeName(key))}${pending?'<small> · 选择下方资料会一并确认业务</small>':''}</h4>
-   ${!rows.length?act('approve-biz','确认这项业务',false,key):''}
-   ${rows.map(f=>{
-     const locked=!!f.issue||!key||f.status==='disputed'||isPublic(f)||f.visibility==='private';
-     const checked=!locked&&f.status==='pending'&&!f.replaces&&!f.individual;
-     const label=f.replaces?'修订，单独勾选':f.individual&&f.status==='pending'?'请单独核对':kinds[f.kind];
-     return `<div class="review-line"><input type="checkbox" aria-label="选择${h(f.label)}" data-select="${f.id}" ${locked?'disabled':''} ${checked?'checked':''}>
-     <button class="review-text" data-a="detail" data-k="${f.id}"><div class="tiny">${h(f.label)} · ${label}</div>${itemText(f)}
-     ${f.status==='pending'?`<div class="origin">依据 · ${h(f.evidence.at(-1).quote)}</div>`:''}</button>
-     <button data-a="detail" data-k="${f.id}">${factBadge(f)}${icon('chev',14)}</button></div>`
-   }).join('')}</section>`
+
+function browseIndustry(root,group,search=false){
+ const el=$('input',root),menu=$('.sectors',root),value=el.value.trim();
+ menu.dataset.search=search?'1':'0';
+ const query=search?value.toLowerCase():'';
+ const matches=text=>text.toLowerCase().includes(query);
+ const results=industries.map(({name,children},i)=>({name,i,children:matches(name)?children:children.filter(matches)})).filter(g=>g.children.length);
+ const current=results.find(g=>g.i===group) || results.find(g=>value.startsWith(g.name+' / ')) || results[0];
+ const pick=(text,label=text)=>`<button data-pick="${h(text)}" aria-pressed="${value===text}">${h(label)}</button>`;
+ clearTimeout(industryTimer);
+ if(!current&&query&&info.model&&el.id==='industry'){
+  menu.hidden=false;el.setAttribute('aria-expanded','true');
+  menu.innerHTML='<div class="no-match" role="status">'+spin()+' 正在识别所属行业…</div>';
+  industryTimer=setTimeout(()=>identifyIndustry(el).catch(e=>{
+   if(el.value.trim()===value)menu.textContent=e.message
+  }),700);
+  return
+ }
+ menu.hidden=false;el.setAttribute('aria-expanded','true');
+ menu.innerHTML=`${value?`<button class="own" data-pick="${h(value)}">${icon('check',15)}使用「${h(value)}」作为行业</button>`:''}
+ ${current?`<div class="columns"><div class="categories">${results.map(g=>`<button data-group="${g.i}" aria-pressed="${g===current}">${h(g.name)}${icon('chev',14)}</button>`).join('')}</div>
+ <div class="branches">${pick(current.name,'选择整个大类')+current.children.map(n=>pick(current.name+' / '+n,n)).join('')}</div></div>`:
+ '<div class="no-match">没有匹配的分类，可直接使用你写的行业。</div>'}`;
+ const left=$('.categories',menu),active=$('.categories [aria-pressed=true]',menu);
+ if(left&&active)left.scrollTop=active.offsetTop-left.offsetTop-left.clientHeight/3;
+}
+document.addEventListener('focusin',e=>{
+ const root=e.target.closest('.sector');
+ $$('.sector').forEach(r=>{if(r!==root)closeIndustry(r)});
+ if(root&&e.target.matches('input'))browseIndustry(root);
+});
+document.addEventListener('click',e=>{
+ const root=e.target.closest('.sector');
+ if(!root){$$('.sector').forEach(closeIndustry);return}
+ if(working)return;
+ const el=$('input',root),menu=$('.sectors',root),b=e.target.closest('button');
+ if(!b){if(menu.hidden)browseIndustry(root);return}
+ if(b.hasAttribute('data-browse')){
+  if(menu.hidden)browseIndustry(root);else closeIndustry(root);
+ }else if(b.hasAttribute('data-group')){
+  const y=$('.categories',root).scrollTop;
+  browseIndustry(root,Number(b.dataset.group),menu.dataset.search==='1');
+  $('.categories',root).scrollTop=y;
+  $('.categories [aria-pressed=true]',root).focus({preventScroll:true});
+ }else if(b.hasAttribute('data-pick')){
+  el.value=b.dataset.pick;
+  el.dispatchEvent(new Event('input',{bubbles:true}));
+  el.focus();closeIndustry(root);
+ }
+});
+document.addEventListener('keydown',e=>{
+ const root=e.target.closest('.sector');
+ if(!root||e.isComposing||working)return;
+ const menu=$('.sectors',root);
+ if(e.key==='Escape'&&!menu.hidden||e.key==='Enter'&&e.target.matches('input')){
+  e.preventDefault();$('input',root).focus();closeIndustry(root)
+ }else if(e.key==='ArrowDown'&&e.target.matches('input')){
+  e.preventDefault();if(menu.hidden)browseIndustry(root);
+  $('.categories [aria-pressed=true],.own',root)?.focus()
+ }
+});
+function textBox(placeholder,rows=3){
+ return `<textarea id="text" maxlength="300" rows="${rows}" aria-label="自定义" placeholder="${h(placeholder)}">${h(draft.text)}</textarea>`;
+}
+const errors=()=>`<div id="error" role="alert">${err?`<div class="notice">${h(err)}</div>`:''}</div>`;
+function intro(){
+ const manual=!info.model;
+ return `<div class="page lead maincard">${heroArt}<div class="heading">${agent('建立品牌档案')+heading('先认识一下你的品牌',manual?'填好基本信息后，可以在编辑页填写品牌资料。':'根据你的行业和回答，逐步完善品牌资料。')}</div>
+ ${baseFields(draft.basic||identity())}
+  <details class='extra'><summary>已有经营介绍（选填）</summary><textarea id='hints' rows='3' maxlength='3000' placeholder='可以粘贴简短介绍，也可以留空'>${h(draft.hints||'')}</textarea></details>
+ <div id="missing" role="alert">${draft.noAddress&&!basicValue('address')?'上次暂时没有适用的地址，补上真实经营地址即可继续。':''}</div>
+ <div class="actions">${quiet('library','稍后再填','clock')}${act('begin','下一步'+icon('arrow'))}</div></div>
+ <div class="tips">${icon('lock',15)}${manual?'手动模式':info.mode==='local'?'使用本机模型。':'问答内容将发送至已配置的模型。'}请勿在经营介绍中填写隐私信息。</div>`;
+}
+
+function choices(g){
+ const grid=g.choices.map((choice,i)=>{
+  const active=draft.selected.includes(choice);
+  return `<button class="choice ${active?'active':''}" data-a="choose" data-k="${i}" aria-pressed="${active}"><em>${active?icon('check',15):''}</em>${h(choice)}</button>`;
  }).join('');
- dialog('核对与授权',`<p class="muted">核对所选内容和归属。点击资料可修改、拒绝或查看原话，未选择的资料保持原状。</p>
- ${html||'<p>暂无业务资料，基础信息可单独设置。</p>'}`,
- act('export','预览导出',false)+act('batch','确认所选'),true,`
- ${P().brand.name&&!P().brand.public?checkbox('share-brand','允许写作时使用品牌名称「'+h(P().brand.name)+'」'):''}
- ${checkbox('share-all','同时允许所选资料和相关业务名用于对外写作')}`);countSelected();
+ const more=g.choices.length>20;
+ return `<div class="choices ${g.choices.length<4||g.choices.some(c=>c.length>8)?'compact':''}" ${more?'data-short':''}>${grid}${more?quiet('expand','展开其余 '+(g.choices.length-20)+' 项','down'):''}</div>`;
 }
-function countSelected(){
- const count=$$('[data-select]:checked',modal).length, share=$('#share-all')?.checked;
- const b=$('[data-a="batch"]',modal);
- b.textContent=(share?'确认并授权':'确认所选')+(count?' · '+count:'');
+
+function conversation(){
+ const g=openTurn();
+ if(draft.stage==='finalizing')return `<div class="page q maincard">
+ <div class="thinking" role="status">${spin()} 正在整理品牌资料…</div>
+ <p class="sub">正在归整自定义回答并生成预览。</p></div>`;
+ if(fetching||!g)return `<div class="page q maincard"><div role="status" class="thinking">${spin()} ${g?'正在更新品牌资料…':'正在了解你的业务…'}</div></div>`;
+ return `<div class="page q maincard">
+ ${agent('品牌助手')}
+ ${heading(g.question,g.multiple?'可多选':'单选')}
+ ${choices(g)}
+ <div class="input choice-input">${icon('edit')}<label for="text">自定义</label>${textBox('填写你的答案',1)}</div>
+ ${errors()}
+ <div class="actions">${quiet('skip','跳过')}${act('submit','提交回答'+icon('arrow'))}</div></div>`;
 }
-function history(){
- dialog('填写记录',[...P().inputs].reverse().map(u=>`<div class="quote"><div class="tiny">${h(new Date(u.at).toLocaleString('zh-CN'))} · ${u.source==='manual'?'手动编辑':u.status==='failed'?'未能整理':'商家输入'}</div>${u.question?`<p>${h(u.question)}</p>`:''}${h(u.text)}</div>`).join('')||'暂无记录')
+
+const baseKey=key=>key==='company_address'?'address':key;
+function answerRow(v){
+ return `<div class="fact"><div class="linecontent"><div class="value">${h(v.text)}${v.applies_to?`<span class="origin">　适用于 ${h(v.applies_to)}</span>`:''}</div></div>
+ <div class="lineedit">${quiet('edit-value','修改','edit',v.id)}${quiet('remove-value','删除','x',v.id)}</div></div>`;
 }
-function exportDialog(){
- dialog('预览与导出',`<label class="field">导出范围<select id="exports">
- <option value="*">全部已授权资料</option><option value="brand">仅品牌通用</option>
- ${businesses().filter(b=>b.status==='confirmed').map(b=>option(b.id,b.name+' + 品牌通用','')).join('')}
- <option value="internal">内部完整档案（含原文和私密内容）</option></select></label>
- <div id="pack" class="pack"></div>`,act('review','核对与授权',false)+act('download',icon('save')+' 下载 JSON'),true);
- return loadExport()
+function fieldRow(f,editing){
+ const base=BASE_FIELDS.includes(f.key);
+ const rows=[...f.values,...f.pending];
+ const empty=!rows.length&&!f.text;
+ const title=empty?(C().state.skipped.includes(f.key)?'已跳过':'未填写'):'';
+ let tools='',body='';
+ if(base){
+  body=`<div class="value">${h(f.text)}</div>`;
+  const poi=P().brand.poi;
+  if(f.key==='company_address'&&poi){
+   body+=`<div class="bound-place">${icon('pin',15)}${h(poi.name)} · ${h([poi.city,poi.district].filter(Boolean).join(' · '))}</div>`;
+  }
+  if(editing)tools=quiet('edit-basic','修改','edit',f.key)+(f.text?quiet('clear-basic','删除','x',f.key):'');
+ }else{
+  if(editing)tools=quiet('add-field',empty?'填写':'补充','plus',f.key);
+  const separator=['main_products','brand_features','target_customers'].includes(f.key)?'、':'；';
+  const text=rows.map(v=>v.applies_to?v.applies_to+'：'+v.text:v.text).join(separator);
+  body=editing?rows.map(answerRow).join(''):`<div class="value">${h(text)}</div>`;
+ }
+ return `<section class="item"><div class="media">${icon(FIELD_ICONS[f.key]||'file',27)}</div>
+ <div class="itemmain"><div class="titleline"><h3>${h(f.label)}</h3><span class="meta">${title}</span><div class="row extras">${tools}</div></div>${body}</div></section>`;
 }
-async function loadExport(){
- const scope=$('#exports').value,internal=scope==='internal';modalState=null;
- const root=$('#pack');root.innerHTML=spin();
- const data=await api('export',internal?{purpose:'internal'}:{scope});
- if(!modal.open||root!==$('#pack')||scope!==$('#exports').value)return;
- const rows=[...data.facts,...data.questions];
- root.innerHTML=internal?'<p class="notice">仅供内部保管，包含全部原话、待确认资料和历史。请勿用于公开内容。</p>':
- `<p class="muted">仅含已授权资料，省略内部原文和修改历史。</p>
- ${data.brand.name?`<h4>${h(data.brand.name)}</h4>`:''}
- ${rows.length?rows.map(f=>`<div class="quote"><div class="tiny">${h(f.business_name||'品牌通用')} · ${h(f.label)} · ${kinds[f.kind]}</div>${itemText(f)}</div>`).join(''):'<div class="notice">当前范围没有可写作的资料。请先核对资料并勾选允许写作。</div>'}`;
- root.innerHTML+=`<details><summary>查看 JSON</summary><pre>${h(JSON.stringify(data,null,2))}</pre></details>`;
- modalState={data,scope};
+function summary(editing=false){
+ return `<div class="page review maincard">
+ <div class="titleline">${agent(editing?'编辑品牌资料':'品牌资料预览')}${editing?act('summary','完成编辑'):quiet('edit-all','编辑全部资料','edit')}</div>
+ ${errors()}
+ <div class="summary">${C().result.fields.map(f=>fieldRow(f,editing)).join('')}</div>
+</div>`;
+}
+function records(){
+ return `<div class="page"><div class="titleline">${heading('我的档案')+act('new',icon('plus')+'新建品牌')}</div>
+ <p class="sub">仅保存在当前电脑。点开档案即可接着填写。</p>
+ <div class="records">${library.map(r=>`<div class="record"><button class="record-open" data-a="open" data-k="${r.id}"><strong>${h(r.name||'未命名草稿')}</strong><p>${h(r.businesses.join('、')||'还没有填写主营产品')}</p></button><div class="between"><span>${h(new Date(r.updated*1000).toLocaleDateString())}</span>${quiet('delete','删除','trash',r.id)}</div></div>`).join('')}</div></div>`;
+}
+let cleanupTimer;
+function watchCleanup(){
+ clearTimeout(cleanupTimer);
+ if(panel!=='intake'||draft.stage!=='summary'||!C()?.state.values.some(v=>v.cleaning))return;
+ const version=C().version,session=id();
+ cleanupTimer=setTimeout(async()=>{
+  if(working||modal.open)return watchCleanup();
+  if(id()!==session||draft.stage!=='summary'||panel!=='intake')return;
+  // Keep writes and auto-collection serialized with the existing card version.
+  locked(true);
+  try{
+   const next=await api('card',{collect:true});
+   if(id()===session&&C().version===version){
+    accept(next);
+    if(C().version!==version)render();else watchCleanup()
+   }
+  }catch(e){notify('已保留填写内容，下次打开档案时会同步。')}
+  finally{locked(false)}
+ },1400);
+}
+function render(){
+ watchCleanup();
+ $('#header').innerHTML=header();
+ app.className=draft.stage==='intro'?'intro':'';
+ app.innerHTML=panel==='library'?records():draft.stage==='intro'?intro():['summary','edit'].includes(draft.stage)?summary(draft.stage==='edit'):conversation();
+ if($('#address')){
+  $('#address').poi=(draft.basic||identity()).poi;
+  if(info.amap_enabled)showStore('',$('#address').poi)
+ }
+}
+function header(){
+ return `<div class="brand"><img src="/logo.svg" width="31" alt="">GEO<i></i><b>品牌资料</b></div>
+ <div class="tools row"><span class="quiet">${icon('cloud')}<span id="sync">${storageOK?'草稿已存本机':'未保存草稿'}</span></span>
+ <button class="quiet help" data-a="help" aria-label="使用说明">${icon('help')}<span>帮助</span></button>
+ <button class="chip" data-a="${panel==='library'?'intake':'library'}">${panel==='library'?icon('back',16)+' 返回填写':icon('folder',16)+' 我的档案'}</button></div>`;
+}
+
+// The browser owns only unfinished edits and the current answer. Durable records live in Workspace.
+const basicValue=k=>find(s.basic[k])?.value||'';
+const find=k=>k?P().facts.find(f=>f.id===k):null;
+const identity=()=>({name:P().brand.name||'',industry:basicValue('industry'),address:basicValue('address'),contact:basicValue('contact'),poi:P().brand.poi||null});
+function snapshot(){
+ if(!s)return;
+ write(id(),{...draft,version:s.version,cardVersion:C()?.version??null});
+ const msg=$('#sync');if(msg)msg.textContent=storageOK?'草稿已存本机':'浏览器无法保存草稿';
+}
+function accept(next){s=next;snapshot()}
+async function setSession(next){
+ turn++;fetching=false;s=next;err='';panel='intake';
+ if(!next.card&&!missingBasic(identity()))next=s=await api('card');
+ const cached=read(id(),null);
+ draft={text:'',selected:[],basic:null,noAddress:false,...(cached?.version===s.version&&cached?.cardVersion===(C()?.version??null)?cached:{})};
+ const refresh=info.model&&openTurn()&&!openTurn().context_checked&&!draft.text&&!draft.selected.length;
+ const resume=info.model&&C()&&!openTurn()&&(C().state.error||C().state.turns.length)&&
+  C().result.fields.some(f=>!BASE_FIELDS.includes(f.key)&&!C().state.turns.some(t=>t.field===f.key&&t.question&&(t.skipped||t.text||t.selected.length)));
+ draft.stage=!C()&&missingBasic(identity())?'intro':openTurn()||resume?'question':'summary';
+ write('last',id());snapshot();render();scrollTo(0,0);
+ if(refresh||resume)await nextCard();else if(C()?.state.finished&&C().state.values.some(v=>v.cleaning))await finishPreview()
+}
+function readBasic(p=''){
+ const data={};
+ for(const k of ['name','industry','address',...(p?['area']:[])])data[k]=$('#'+p+k)?.value.trim()||'';
+ data.poi=$('#'+p+'address').poi||null;
+ return data;
 }
 async function persistBasic(){
- const changed={};
- for(const [k,v] of Object.entries(defaults()))if(v!==draft[k].trim())changed[k]=draft[k].trim();
- if(Object.keys(changed).length){accept(await api('basic',changed));Object.assign(draft,defaults());write(id(),draft)}
+ const data=draft.basic;if(!data)return;
+ const next=await api('basic',data);draft.basic=null;accept(next);
 }
-function forgetGuide(){
- turn++;fetching=false;guideError='';
- const old=activeGuide();if(old)draft.skipped=[...(draft.skipped||[]),old.question].slice(-12);
- draft.guide=null;
-}
-function nextScope(exclude){
- const admissible=businesses().filter(b=>{
-  const facts=current().filter(f=>f.scope===b.id);
-  return !facts.length||facts.some(f=>f.visibility!=='private'&&!P().hold_ids.includes(f.id))
- });
- const count=b=>ordinary().filter(f=>f.scope===b.id).length;
- const ordered=admissible.sort((a,b)=>count(a)-count(b));
- return (ordered.find(b=>b.id!==exclude)||ordered[0])?.id||'';
-}
-async function ask(scope='',focus=''){
- forgetGuide();const step=turn;
- err='';draft.scope=scope;draft.started=true;draft.finished=false;
- if(info.mode==='manual'){guideError='当前为手动模式，可直接添加业务和资料。';render();return}
- fetching=true;write(id(),draft);render();
- try{
-  const data=await api('guide',{scope:scope||null,skipped:draft.skipped,focus});
-  if(step!==turn)return;
-  snapshot();if(draft.text.trim())return;
-  const g=data.guide;draft.guide=g.question?g:null;draft.scope=g.scope||scope;
-  if(!g.question)guideError='已经有一些具体资料了。你可以先核对，也可以继续补充。';
- }catch(e){if(step===turn)guideError=e.message}
- finally{
-  if(step===turn){
-   fetching=false;snapshot();
-   if(panel==='intake'&&!draft.text.trim()){draft.scope=draft.guide?.scope||scope;write(id(),draft);render()}
-   else if($('[data-a="guide"]')){$('[data-a="guide"]').disabled=false;$('.question').innerHTML='<h2>继续补充你的业务</h2>'}
-  }
- }
-}
-async function submit(){
- if(!draft.text?.trim()){notify('先说一句你的经营情况，或点「不知道怎么写」。');$('#text').focus();return}
- if(info.mode==='manual'){
-  await persistBasic();return command('use-text')
- }
- const g=activeGuide(), prev=draft.scope;
- if(!draft.started)await persistBasic();
- const data=await api('ingest',{text:draft.text.trim(),scope:prev||null,question:g?.question||null});
- accept(data);err=data.error||'';
- if(data.error){render();return}
- forgetGuide();draft.text='';draft.scope='';draft.started=true;
- const status=P().inputs.at(-1).status;
- if(P().stopped)draft.finished=true;
- if(P().clarifications.length)draft.guide={question:P().clarifications[0],necessary:true};
- write(id(),draft);render();
- if(!draft.guide&&!draft.finished&&status==='applied')void ask(nextScope(prev));
- else if(status==='skipped')notify('已跳过，你可以随时换个方向。')
+function go(stage){
+ ++turn;fetching=false;draft.stage=stage;
+ if(modal.open)modal.close();
+ snapshot();render();scrollTo(0,0);
 }
 async function update(route,data,notice='已保存'){
- const answer=await api(route,data);
- accept(answer);
- if(route==='basic')Object.assign(draft,defaults());
- if(draft.guide?.necessary&&!P().clarifications.length)forgetGuide();
- if(route==='business'||route==='fact')draft.started=true;
- if(route==='fact'&&$('#value')?.dataset.original){
-  draft.text='';err='';forgetGuide()
- }
- if(route==='business'&&draft.guide)forgetGuide();
- if(draft.guide?.scope&&draft.guide.scope!=='brand'&&!businesses().some(b=>b.id===draft.guide.scope))forgetGuide();
- write(id(),draft);modal.close();render();notify(notice);
+ const next=await api(route,data);
+ if(route==='basic')draft.basic=null;
+ accept(next);err='';
+ if(modal.open)modal.close();
+ render();notify(notice);
 }
-async function approve(keys,share,brand=false){
- const operations=[],owners=new Set();
- const op=(action,id)=>operations.push({action,id});
- for(const key of keys){
-  const f=find(key);
-  if(!f)throw new Error('这条资料已变动，请刷新核对。');
-  if(businesses().some(b=>b.id===f.scope&&b.status==='pending')&&!owners.has(f.scope)){
-   op('confirm',f.scope);owners.add(f.scope)
-  }
-  if(f.status!=='confirmed')op('confirm',key);
-  if(share)op('public',key)
+function missingBasic(d){
+ return [['name','请填写公司或品牌名称。'],['industry','请选择行业，或输入自己的行业。'],['address','请填写真实的公司或经营地址。不方便填写可以先存为草稿。']].find(([key])=>!d[key]);
+}
+function businessHints(){
+ const clue=draft.businessClue;
+ const original=clue?.label===(draft.basic?.industry||identity().industry)?clue?.raw:'';
+ return [original?'商家描述的实际经营：'+original:'',draft.hints].filter(Boolean).join('\n').slice(0,3000)
+}
+async function nextCard(){
+ const request=++turn;
+ fetching=true;err='';draft.stage='loading';snapshot();render();scrollTo(0,0);
+ try{
+  const next=await api('card',{start:true,hints:businessHints()});
+  if(request!==turn)return;
+  accept(next);
+  if(openTurn(next))go('question');
+  else if(C().state.finished)await finishPreview();
+  else go('summary');
+ }catch(e){
+  if(request===turn){err='连接暂时中断，请刷新页面恢复进度。';go('summary')}
  }
- if(!operations.length&&!brand)throw new Error('请选择待确认资料，已确认的资料可勾选写作授权。');
- if(operations.length)accept(await api('review',{operations}));
- if(brand)accept(await api('basic',{name_public:true}));
- modal.close();render();notify(share?'已确认并授权，可在导出中查看':'已保存核对结果');
+}
+async function begin(){
+ draft.basic=readBasic();draft.hints=$('#hints')?.value||'';snapshot();
+ const missing=missingBasic(draft.basic);
+ if(missing){
+  const [key,message]=missing;
+  $('#missing').textContent=message;
+  if(key==='address')$('#missing').insertAdjacentHTML('beforeend',quiet('no-address','暂时没有适用的地址，继续填写'));
+  $('#'+key).setAttribute('aria-invalid','true');
+  setTimeout(()=>$('#'+key)?.focus(),0);return
+ }
+ await settleIndustry();
+ await persistBasic();
+ draft.selected=[];draft.text='';
+ if(!info.model){accept(await api('card'));go('summary');return}
+ await nextCard()
+}
+async function finishPreview(){
+ go('finalizing');
+ const request=turn;
+ const deadline=Date.now()+18000;
+ do{
+  await new Promise(resolve=>setTimeout(resolve,650));
+  if(request!==turn)return;
+  if(!C().state.values.some(v=>v.cleaning))break;
+  try{accept(await api('card',{collect:true}))}catch{break}
+ }while(Date.now()<deadline);
+ if(request===turn)go('summary')
+}
+async function submit(skip=false){
+ const text=draft.selected.length||draft.text.trim();
+ if(!skip&&!text)throw Error('请选择答案或填写自定义内容，也可以跳过。');
+ const limits={average_order_value:100,brand_positioning:200};
+ const limit=limits[openTurn().field]||300;
+ if(!skip&&draft.text.trim().length>limit)throw Error(`本题自定义内容最多可填 ${limit} 字。`);
+ fetching=true;render();
+ try{
+  await persistBasic();
+  const next=await api('answer',skip?{skip:true}:{selected:draft.selected,text:draft.text});
+  draft.selected=[];draft.text='';
+  accept(next);err='';
+  if(openTurn(next))go('question');
+  else if(C().state.finished)await finishPreview();
+  else if(C().state.error)await nextCard();
+  else go('summary');
+ }catch(e){
+  fetching=false;err=e.message;render();return;
+ }
+}
+let amapPromise;
+function loadAmap(){
+ if(!amapPromise)amapPromise=api('amap-config').then(({js_key})=>{
+  if(!js_key)return null;
+  window._AMapSecurityConfig={serviceHost:location.origin+'/_AMapService'};
+  return new Promise((resolve,reject)=>{
+   const script=document.createElement('script');
+   const timeout=setTimeout(()=>{script.remove();reject(Error('地图加载超时'));},9000);
+   script.src='https://webapi.amap.com/maps?v=2.0&key='+encodeURIComponent(js_key);
+   script.onload=()=>{clearTimeout(timeout);window.AMap?resolve(window.AMap):reject(Error('地图初始化失败'))};
+   script.onerror=()=>{clearTimeout(timeout);script.remove();reject(Error('地图加载失败'))};
+   document.head.append(script)
+  })
+ }).catch(e=>{amapPromise=null;throw e});
+ return amapPromise
+}
+
+function showStore(p,poi,candidates=[],list=''){
+ const target=$('#'+p+'places');
+ if(!target)return;
+ target.innerHTML=`<div class="store-location">
+ <div class="store-map" aria-label="高德地图">${spin()}</div>
+ ${poi?`<div class="store-binding">${poi.name.startsWith("门牌定位")?"已定位地址：":"已绑定高德门店："}${h(poi.name)}（${h([poi.city,poi.district].filter(Boolean).join(' · '))}）${quiet('unbind','解除绑定','',p)}</div>`:''}
+ </div>${list}`;
+ const box=$('.store-map',target);
+ loadAmap().then(AMap=>{
+  if(!box.isConnected)return;
+  if(!AMap){box.hidden=true;return}
+  const point=place=>place?.longitude&&place?.latitude?[Number(place.longitude),Number(place.latitude)]:null;
+  const center=point(poi);
+  box.replaceChildren();
+  const map=new AMap.Map(box,{center:center||[113.264385,23.129112],zoom:center?17:13,viewMode:'2D',resizeEnable:true});
+  const marker=(position,title,label)=>new AMap.Marker({position,title,anchor:'bottom-center',
+   content:`<div class="store-marker"><span>${label}</span><i></i></div>`});
+  if(center)map.add(marker(center,poi.name,poi.name.startsWith('门牌定位')?'当前地址':'当前门店'));
+  const markers=candidates.flatMap((candidate,index)=>{
+   const position=point(candidate);
+   if(!position)return [];
+   const pin=marker(position,candidate.name,String(index+1));
+   pin.on('click',()=>$('.places [data-a=place][data-k="'+index+'"]',target)?.click());
+   return [pin]
+  });
+  if(markers.length){map.add(markers);map.setFitView(markers,false,[50,50,50,50],17)}
+  const observer=new MutationObserver(()=>{
+   if(!box.isConnected){observer.disconnect();map.destroy()}
+  });
+  observer.observe(document.body,{childList:true,subtree:true})
+ }).catch(()=>{box.textContent='地图暂时无法加载，可以从下方列表选择门店。'})
+}
+async function search(p){
+ const el=$('#'+p+'address'),target=$('#'+p+'places');
+ const keyword=el.value.trim()||$('#'+p+'name')?.value.trim()||identity().name;
+ if(!keyword)throw Error('请先输入门店名或地址关键词。');
+ target.innerHTML=spin();
+ try{
+  const result=await api('places',{keyword});
+  if(!target.isConnected)return;
+  places=result.places;
+  const list=places.length?`<div class="places">${places.map((r,i)=>`<div class="between"><button data-a="place" data-k="${i}" data-prefix="${p}"><b>${h(r.name)}</b><p>${h(r.full_address)}</p></button>${r.map_url?`<a href="${h(r.map_url)}" target="_blank" rel="noreferrer">看地图</a>`:''}</div>`).join('')}</div>`:meta('没有找到匹配的门店，请换个关键词或直接填地址。');
+  showStore(p,el.poi,places,list);
+ }catch(e){target.textContent=e.message}
+}
+function valueDialog(vid){
+ const v=C().state.values.find(x=>x.id===vid);if(!v)return;
+ dialog('修改资料',`<label class='field'>字段<select id='field'>${C().result.fields.filter(f=>!BASE_FIELDS.includes(f.key)).map(f=>option(f.key,f.label,v.field)).join('')}</select></label><label class='field'>具体内容<textarea id='value' rows='3' maxlength='300'>${h(v.text)}</textarea></label><label class='field'>适用产品或服务（通用则留空）<input id='scope' maxlength='40' value='${h(v.applies_to)}'></label>`,
+ act('close','取消',false)+act('save-value','保存修改',true,vid));
+}
+function addDialog(key=''){
+ dialog('填写资料',`<label class="field">填写哪个字段<select id="field">${C().result.fields.filter(f=>!BASE_FIELDS.includes(f.key)).map(f=>option(f.key,f.label,key)).join('')}</select></label>
+ <label class="field">具体内容<textarea id="value" rows="3" maxlength="300" placeholder="写一件实际经营中的事，不要写宣传语。"></textarea></label>
+ <label class='field'>适用产品或服务（通用则留空）<input id='scope' maxlength='40'></label><p class="muted">名称、行业和地址可在编辑页直接修改。</p>`,
+ act('close','取消',false)+act('save-add','保存',true));
 }
 async function command(a,k,button){
  if(a==='close'){modal.close();return}
  if(a==='help'){
-  dialog('使用帮助',`<h4>从一句话开始</h4><p>说说你提供的产品或服务。可以不填品牌名，先试着描述一件顾客常找你做的事。</p>
-  <h4>按业务补充</h4><p>助手会从已知内容里挑一个细节提问。点击回忆角度只会换一种问法。你可以跳过、换业务，也可以直接手动添加。</p>
-  <h4>你决定哪些资料可以写进内容</h4><p>点击资料可看原话、改归属或拒绝候选。核对时可同时允许写作。完整内部档案含私人资料，请妥善保管。</p>
-  <h4>当前模型</h4><p>${h(info.model||'未启用模型')} · ${info.mode==='local'?'本机运行，原话不发往云端':info.mode==='api'?'输入和必要上下文会发往配置的服务':'请按 README 配置模型后重启'}</p>
-  <p class="muted">已整理的档案存放在本机，没提交的草稿留在当前浏览器。此页面由本机服务提供，请在个人设备上使用。</p>`,act('close','明白了'));return
+  dialog('如何建立品牌档案',`<h4>用平常和顾客说话的方式填写</h4><p>先填名称、所属行业和公司地址。行业可直接输入，手填地址即可继续。请勿在回答里提供客户隐私或保密内容。</p>
+ <h4>按实际情况回答</h4><p>助手会依次覆盖六项经营资料。每题可以点选、自己写，也可以跳过；跳过的字段不再追问。你的回答会直接保存，问完后可以统一修改。</p>
+ <h4>保存</h4><p>档案保存在本机，未提交的草稿保存在本浏览器。请勿在经营介绍中填写隐私信息。详细地址和联系方式将尽量过滤。</p>
+ <div class="note">${h(info.mode==='local'?'本机模型':info.mode==='manual'?'手动整理':'已配置的模型接口')}　${h(info.model||'')}</div>
+ <p class="meta">${info.amap_enabled?'主动搜索门店时，关键词会发送给高德。':'高德服务未配置。可直接手填地址。'}</p>`);return
  }
- if(a==='new'||a==='open'||a==='library'||a==='intake'){
-  if(panel==='intake'&&s)await persistBasic();
-  turn++;fetching=false;
-  if(a==='intake'){panel='intake';render();return}
-  if(a==='library'){const r=await api('sessions');library=r.sessions;panel='library';render();if(r.unreadable)notify('有档案无法读取，原文件已保留。');return}
-  if(a==='new'&&panel==='intake'&&!P().inputs.length&&!draft.text&&!draft.name&&!draft.started){$('#name').focus();return}
-  setSession(await api(a==='open'?'open':'create',{id:k||null}));
-  window.scrollTo(0,0);return
+ if(a==='intake'){panel='intake';render();return}
+ if(a==='no-address'){await settleIndustry();draft.noAddress=true;await persistBasic();if(!C())accept(await api('card',{hints:businessHints()}));if(info.model)await nextCard();else go('summary');return}
+ if(a==='library'){
+  if(fetching)return;
+  snapshot();await persistBasic();info=await api('sessions');library=info.sessions;panel='library';render();return
  }
- if(a==='ideas'){
-  await persistBasic();void ask('');return
+ if(a==='open')return setSession(await api('open',{id:k}));
+ if(a==='delete'){
+  const r=library.find(x=>x.id===k);if(!r)return;
+  return dialog('删除这份档案？',`<p>「${h(r.name||'未命名草稿')}」的全部填写内容和核对记录会从这台电脑上删除，删除后无法恢复。</p>`,
+   act('delete-yes','确认删除',true,k)+quiet('close','取消'));
  }
- if(a==='guide'||a==='hint'||a==='about'){
-  if(!draft.started)await persistBasic();
-  const focus=a==='hint'?activeGuide()?.hints[Number(k)]:'';
-  const scope=a==='about'?k:a==='hint'?draft.scope:nextScope(draft.scope);
-  if(draft.text?.trim()&&draft.scope!==scope){notify('请先整理当前输入，或清空后切换业务。');return}
-  void ask(scope,focus);return
+ if(a==='delete-yes'){
+  const mine=id()===k;await api('delete',{id:k});modal.close();
+  info=await api('sessions');library=info.sessions;
+  if(mine)return setSession(await api('create'));
+  panel='library';render();return;
  }
- if(a==='submit'){await submit();return}
- if(a==='skip'||a==='finish'||a==='continue'){
-  if(a==='continue'&&P().stopped)accept(await api('open'));
-  forgetGuide();draft.scope='';err='';
-  if(a==='skip')accept(await api('skip'));
-  draft.finished=a==='finish';write(id(),draft);render();if(a==='finish'&&ordinary().some(f=>f.status==='pending'))reviewDialog();
+ if(a==='new'){
+  if(!hasTurns()&&!draft.text&&!Object.values(identity()).some(Boolean)&&!draft.basic){panel='intake';render();return}
+  return setSession(await api('create'))
+ }
+ if(a==='begin')return begin();
+ if(a==='industry-options'){
+   const clue=$('#industry').value.trim()||$('#hints')?.value.trim();
+   if(!clue)throw Error('请先输入几个经营关键词。');
+   const result=await api('industry-options',{clue});
+   dialog('确认所属行业',`<p>选择一个符合实际经营的行业，或关闭后继续使用自己的行业描述。</p><div class='choices'>${result.choices.map(x=>act('pick-industry',h(x),false,x)).join('')}</div>`);return
+ }
+ if(a==='pick-industry'){draft.businessClue={raw:$('#industry').value.trim(),label:k};$('#industry').value=k;draft.basic=readBasic();snapshot();modal.close();return}
+
+ if(a==='expand'){button.parentElement.removeAttribute('data-short');button.remove();return}
+ if(a==='unbind'){
+  $('#'+k+'address').poi=null;showStore(k,null);
+  if(!k){draft.basic=readBasic();snapshot()}
   return
  }
- if(a==='base')return baseDialog();
- if(a==='save-base'){
-  const data={};for(const key of ['name','area','contact']){data[key]=$('#basic-'+key).value;data[key+'_public']=$('#share-'+key).checked}
-  return update('basic',data)
+ if(a==='search')return search(k);
+ if(a==='place'){
+  const p=button.dataset.prefix,r=places[Number(k)],el=$('#'+p+'address');
+  el.value=r.full_address;el.poi=r;showStore(p,r);
+  if(!p){draft.basic=readBasic();draft.noAddress=false;$('#missing').textContent='';el.removeAttribute('aria-invalid');snapshot()}return
  }
- if(a==='addbiz'||a==='editbiz')return businessDialog(k);
- if(a==='save-biz'){
-  await persistBasic();return update('business',{name:$('#biz').value,business_id:k||null})
- }
- if(a==='manual'){
-  await persistBasic();
-  dialog('直接填写',`<p class="muted">可以先建一项业务，也可以直接记录一条品牌通用信息。</p><div class="manual-actions">${act('addbiz',icon('layers')+' 添加产品或服务',false)+act('addfact',icon('file')+' 添加具体资料',false)}</div>`);
-  return
- }
- if(a==='use-text'){
-  const issues=ordinary().filter(f=>f.status==='pending'&&f.issue);
-  const target=activeGuide()?.necessary&&issues.length===1?issues[0].id:'';
-  factDialog(target,draft.scope||'brand',true);
-  $('#value').value=draft.text.trim();$('#value').dataset.original='1';
-  if(!target&&!draft.scope&&businesses().length){
-   $('#owner').insertAdjacentHTML('afterbegin','<option value="">请选择归属</option>');$('#owner').value=''
+ if(a==='edit-all')return go('edit');
+ if(a==='edit-basic'||a==='clear-basic'){
+  const f=C().result.fields.find(x=>x.key===k);
+  const key=baseKey(k);
+  if(a==='clear-basic')return dialog('删除'+f.label+'？',h(f.text),act('close','取消',false)+act('delete-basic','删除',true,key));
+  if(key==='address'&&info.amap_enabled){
+   dialog('修改公司地址',`<div class="address"><div class="input"><input id="basic-address" maxlength="200" value="${h(identity().address)}">${quiet('search','搜索门店','store','basic-')}</div><div id="basic-places"></div></div>`,
+    act('close','取消',false)+act('save-basic','保存修改',true,key),true);
+   $('#basic-address').poi=identity().poi;
+   showStore('basic-',identity().poi);
+   return
   }
-  return
+  return dialog('修改'+f.label,input('basic-value',f.label,identity()[key]||'',''),act('close','取消',false)+act('save-basic','保存修改',true,key));
  }
- if(a==='addfact'||a==='edit'||a==='detail')return factDialog(k,draft.scope||'brand',a==='edit');
- if(a==='qual'){$('#quals').insertAdjacentHTML('beforeend',qual());return}
- if(a==='dropqual'){button.closest('.qual').remove();return}
- if(a==='save-fact'){
-  const qualifiers=Object.create(null);
-  for(const row of $$('.qual',modal)){
-    const [key,v]=$$('input',row).map(i=>i.value.trim());
-    if(!key&&!v)continue;
-    if(!key||!v||key in qualifiers)throw new Error('请填完整限定条件，并避免重名。');
-    qualifiers[key]=v
-  }
-  if(!$('#owner').value)throw new Error('请指定这条资料属于谁。');
-  return update('fact',{fact_id:k||null,label:$('#label').value,value:$('#value').value,kind:$('#kind').value,scope:$('#owner').value,qualifiers,confirm:true,public:$('#one-share').checked})
+ if(a==='save-basic'||a==='delete-basic'){
+  const el=$('#basic-address')||$('#basic-value');
+  if(k==='industry'&&a==='save-basic'&&el.value.trim()!==identity().industry)await identifyIndustry(el);
+  const value=a==='delete-basic'?'':el.value.trim();
+  if(a==='save-basic'&&!value)throw Error('请填写内容，或使用删除按钮。');
+  return update('basic',{[k]:value,...(k==='address'?{poi:el?.poi||null}:{})},value?'已修改':'已删除');
  }
- if(a==='history')return history();
- if(a==='review')return reviewDialog();
- if(a==='approve')return approve([k],$('#one-share')?.checked);
- if(a==='batch')return approve($$('[data-select]:checked',modal).map(x=>x.dataset.select),$('#share-all').checked,$('#share-brand')?.checked);
- if(a==='reject-biz'||a==='remove'){
-  const action=a==='reject-biz'||find(k)?.status==='pending'?'reject':'delete';
-  dialog('确认移除',`<p>${a==='reject-biz'?'拒绝这项业务也会拒绝其下所有待确认资料。':'此条资料将退出当前档案和后续导出，内部修改记录会保留。'}</p>`,act('close','取消',false)+act(action,'确认移除',true,k));return
+ if(a==='choose'){
+  const g=openTurn(),c=g.choices[Number(k)];
+  draft.selected=draft.selected.includes(c)?draft.selected.filter(x=>x!==c):g.multiple?[...draft.selected,c]:[c];
+  snapshot();
+  $$('.choice').forEach((b,i)=>{
+   const active=draft.selected.includes(g.choices[i]);
+   b.setAttribute('aria-pressed',String(active));b.classList.toggle('active',active);
+   $('em',b).innerHTML=active?icon('check',15):'';
+  });return
  }
- if(['private','public','reject','delete','approve-biz'].includes(a)){
-  return update('review',{operations:[{action:a==='approve-biz'?'confirm':a,id:k}]})
- }
- if(a==='export'){await persistBasic();return exportDialog()}
- if(a==='download'&&!modalState)throw new Error('请稍候，正在准备导出。');
- if(a==='download'&&modalState){
-  const {data,scope}=modalState,link=document.createElement('a');
-  link.href=URL.createObjectURL(new Blob([JSON.stringify(data,null,2)],{type:'application/json'}));
-  link.download='品牌资料-'+(scope==='internal'?'内部档案':scope==='*'?'写作素材':scopeName(scope))+'.json';
-  link.click();setTimeout(()=>URL.revokeObjectURL(link.href),5000);
- }
+ if(a==='summary')return go('summary');
+ if(a==='skip')return submit(true);
+ if(a==='submit')return submit();
+ if(a==='remove-value')return update('value',{vid:k,do:'remove'},'已删除');
+ if(a==='edit-value')return valueDialog(k);
+ if(a==='save-value')return update('value',{vid:k,do:'edit',text:$('#value').value,field:$('#field').value,applies_to:$('#scope').value},'已修改');
+ if(a==='add-field')return addDialog(k);
+ if(a==='save-add')return update('add',{field:$('#field').value,text:$('#value').value,applies_to:$('#scope').value},'已添加');
+
 }
+
 function report(error){
- const msg=error instanceof TypeError?'连接本机服务失败，请检查启动窗口后重试。':error.message;
- if(modal.open)$('#dialog-error').textContent=msg;else notify(msg)
+ const msg=error.message||'操作失败，请重试。';
+ if(modal.open)$('#dialog-error').textContent=msg;else notify(msg);
 }
 document.addEventListener('click',async e=>{
- const b=e.target.closest('button[data-a]');if(!b||working)return;
- snapshot();const a=b.dataset.a;
- if(a==='submit'&&draft.text?.trim())b.innerHTML=spin()+' 正在整理…';
+ const b=e.target.closest('button[data-a]');if(!b||working||b.disabled)return;
+ e.preventDefault();const a=b.dataset.a;
+ if(modal.open)$('#dialog-error').textContent='';
+ locked(true);
  try{
-  locked(true);await command(a,b.dataset.k||'',b);
- }catch(error){report(error)}
- finally{
-  locked(false);
-  if(a==='submit'&&b.isConnected)b.innerHTML=(info.mode==='manual'?'手动记录':draft.started?'整理回答':'开始整理')+icon('arrow');
- }
+  await command(a,b.dataset.k||'',b);
+ }catch(e){report(e)}finally{locked(false)}
 });
-app.addEventListener('input',e=>{
- snapshot();const key=e.target.id,v=e.target.value;
- if(key==='text')$('#count').textContent=v.length;
- if(['name','area','contact'].includes(key)){
-  $('#pv-'+key).textContent=v||(key==='name'?'待填写':'未填写');$('#pv-'+key).classList.toggle('ghost',!v)
- }
- if($('#sync'))$('#sync').textContent=savedText()
-});
-app.addEventListener('toggle',e=>{if(e.target.id==='optional'){draft.expanded=e.target.open;snapshot()}},true);
-app.addEventListener('change',e=>{
- if(e.target.id==='scope'){
-  const scope=e.target.value;forgetGuide();draft.scope=scope;
-  if(!draft.text.trim()&&scope)void ask(scope);else{snapshot();render()}
- }
-});
-modal.addEventListener('input',e=>{
- if(e.target.id.startsWith('basic-'))$('#share-'+e.target.id.slice(6)).checked=false;
- if($('#share-all'))countSelected();
-});
-modal.addEventListener('change',e=>{if(e.target.id==='exports')loadExport().catch(report)});
 modal.addEventListener('cancel',e=>{if(working)e.preventDefault()});
-document.addEventListener('keydown',e=>{if(e.target.id==='text'&&e.key==='Enter'&&(e.ctrlKey||e.metaKey))$('#submit').click()});
+document.addEventListener('input',e=>{
+ const el=e.target,key=el.id;
+ if(key==='industry')delete draft.businessClue;
+ if(key==='text'){draft.text=el.value;snapshot();return}
+  if(key==='hints'){draft.hints=el.value;snapshot();return}
+ if(key==='address'||key==='basic-address'){
+  if(el.poi){el.poi=null;showStore(key==='address'?'':'basic-',null)}
+  if(key==='address'&&draft.noAddress){draft.noAddress=false;$('#missing').textContent=''}
+ }
+ if(el.matches('.sector input'))browseIndustry(el.closest('.sector'),null,true);
+ if(el.hasAttribute('aria-invalid')){el.removeAttribute('aria-invalid');if($('#missing'))$('#missing').textContent=''}
+ if(['name','address','industry','contact'].includes(key)){draft.basic=readBasic();snapshot()}
+});
+document.addEventListener('keydown',e=>{
+ if(e.isComposing||working||e.key!=='Enter')return;
+ if(e.target.id==='text'&&(e.ctrlKey||e.metaKey)){e.preventDefault();$('[data-a="submit"]')?.click()}
+ if(info.amap_enabled&&['basic-address','address'].includes(e.target.id)){
+  e.preventDefault();$('[data-a="search"]',e.target.parentElement).click()
+ }
+});
 async function boot(){
- try{
-  info=await api('sessions');
-  $('#model').innerHTML=`<span class="dot ${info.model?'':'off'}"></span>${info.mode==='local'?'本机模型已连接':info.mode==='api'?'已配置模型':'手动模式'}`;
-  $('.help').innerHTML=icon('help',17)+'<span>使用帮助</span>';
-  const prev=read('last','');
-  const existing=info.sessions.find(r=>r.id===prev)||info.sessions[0];
-  setSession(existing?await api('open',{id:existing.id}):await api('create'));
- }catch(e){app.innerHTML=`<p class="notice error">${h(e.message)} 请检查本机服务后刷新页面。</p>`}
+ info=await api('sessions');
+ const last=read('last',null),row=info.sessions.find(r=>r.id===last);
+ await setSession(await api(row?'open':'create',row?{id:last}:{}));
 }
-boot();
+boot().catch(e=>{app.innerHTML=`<div class="page"><p>暂时无法打开档案。${h(e.message)}</p><button class="link" id="retry">重新连接</button></div>`;$('#retry').onclick=()=>location.reload()});

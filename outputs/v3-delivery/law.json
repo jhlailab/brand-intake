@@ -1,0 +1,548 @@
+{
+  "case": "law",
+  "label": "律所：服务与律师分工",
+  "holdout": false,
+  "completed_by_model": true,
+  "state": {
+    "schema_version": "3.0",
+    "id": "i_f0834245be5a4ff2",
+    "base": {
+      "name": "正衡律师事务所",
+      "industry": "法律服务",
+      "industry_source": "custom",
+      "address": "厦门市思明区湖滨东路某写字楼",
+      "address_note": "",
+      "hints": ""
+    },
+    "values": [
+      {
+        "id": "v_99aaf823a8d744e1",
+        "field": "main_products",
+        "text": "刑事辩护",
+        "applies_to": "",
+        "status": "confirmed",
+        "source": "model",
+        "basis": "刑事辩护",
+        "replaces": "",
+        "needs_scope": false,
+        "edited": false,
+        "at": "2026-12-29T01:29:03.975971+00:00"
+      },
+      {
+        "id": "v_9f43cb3ca6f144a3",
+        "field": "brand_features",
+        "text": "刑事辩护",
+        "applies_to": "刑事辩护",
+        "status": "rejected",
+        "source": "model",
+        "basis": "刑事辩护",
+        "replaces": "",
+        "needs_scope": false,
+        "edited": false,
+        "at": "2026-12-29T01:29:06.172387+00:00"
+      }
+    ],
+    "turns": [
+      {
+        "n": 1,
+        "field": "main_products",
+        "question": "您主要提供哪些具体的法律服务？",
+        "choices": [
+          "婚姻家事",
+          "刑事辩护",
+          "企业法务",
+          "知识产权"
+        ],
+        "multiple": true,
+        "why": "当前资料仅标注行业为法律服务，未明确具体主营领域，需先确认核心产品。",
+        "selected": [
+          "刑事辩护"
+        ],
+        "text": "",
+        "skipped": false,
+        "processed": true,
+        "candidates": [
+          "v_99aaf823a8d744e1",
+          "v_9f43cb3ca6f144a3"
+        ],
+        "notes": [],
+        "raw": "{\"candidates\":[{\"field\":\"brand_features\",\"text\":\"刑事辩护\",\"basis\":\"S1\",\"applies_to\":\"刑事辩护\"}],\"question\":{\"field\":\"brand_features\",\"text\":\"您提供刑事辩护服务时，主要采用哪种方式？\",\"choices\":[\"线上咨询\",\"线下面谈\",\"混合模式\"],\"multiple\":true,\"why\":\"已有主营，需了解具体经营做法\"}}",
+        "repairs": [
+          "目前只有主营，请询问一个具体经营做法或产品差异；如不方便可跳过。"
+        ],
+        "error": "",
+        "model": "Qwen3.5-4B-Q5_K_M",
+        "latency_ms": 2196,
+        "calls": 2,
+        "at": "2026-12-29T01:29:03.028883+00:00"
+      },
+      {
+        "n": 2,
+        "field": "brand_features",
+        "question": "您提供刑事辩护服务时，主要采用哪种方式？",
+        "choices": [
+          "线上咨询",
+          "线下面谈",
+          "混合模式"
+        ],
+        "multiple": true,
+        "why": "已有主营，需了解具体经营做法",
+        "selected": [],
+        "text": "",
+        "skipped": true,
+        "processed": true,
+        "candidates": [],
+        "notes": [],
+        "raw": "{\"candidates\":[],\"question\":null}",
+        "repairs": [
+          "字段 brand_features 商家已经跳过，不要再问，换一个方向或结束"
+        ],
+        "error": "",
+        "model": "Qwen3.5-4B-Q5_K_M",
+        "latency_ms": 447,
+        "calls": 2,
+        "at": "2026-12-29T01:29:06.172387+00:00"
+      }
+    ],
+    "skipped": [
+      "brand_features"
+    ],
+    "shared": [],
+    "finished": true,
+    "error": "",
+    "model": "Qwen3.5-4B-Q5_K_M",
+    "created": "2026-12-29T01:29:01.424336+00:00",
+    "updated": "2026-12-29T01:29:01.424336+00:00"
+  },
+  "calls": [
+    {
+      "request": {
+        "industry": "法律服务",
+        "confirmed": {},
+        "recent": [],
+        "skipped": [],
+        "current": null,
+        "ask_next": "main_products",
+        "focus": null,
+        "ask_next_once_products": "feature_details"
+      },
+      "at": 1798507741.4243364,
+      "ok": true,
+      "raw": "{\"candidates\":[],\"question\":{\"field\":\"main_products\",\"text\":\"您主要提供哪些具体的法律服务？\",\"choices\":[\"婚姻家事\",\"刑事辩护\",\"企业法务\",\"知识产权\",\"其他\"],\"multiple\":true,\"why\":\"当前资料仅标注行业为法律服务，未明确具体主营领域，需先确认核心产品。\"}}",
+      "usage": {
+        "completion_tokens": 63,
+        "prompt_tokens": 621,
+        "total_tokens": 684
+      },
+      "model": "Qwen3.5-4B-Q5_K_M",
+      "latency_ms": 1604
+    },
+    {
+      "request": {
+        "industry": "法律服务",
+        "confirmed": {},
+        "recent": [
+          {
+            "field": "main_products",
+            "question": "您主要提供哪些具体的法律服务？",
+            "selected": [
+              "刑事辩护"
+            ],
+            "text": "",
+            "skipped": false
+          }
+        ],
+        "skipped": [],
+        "current": {
+          "field": "main_products",
+          "question": "您主要提供哪些具体的法律服务？",
+          "skipped": false,
+          "words": {
+            "S1": "刑事辩护"
+          }
+        },
+        "ask_next": "main_products",
+        "focus": null,
+        "ask_next_once_products": "feature_details"
+      },
+      "at": 1798507743.0288837,
+      "ok": true,
+      "raw": "{\"candidates\":[{\"field\":\"main_products\",\"text\":\"刑事辩护\",\"basis\":\"S1\"}],\"question\":null}",
+      "usage": {
+        "completion_tokens": 23,
+        "prompt_tokens": 689,
+        "total_tokens": 712
+      },
+      "model": "Qwen3.5-4B-Q5_K_M",
+      "latency_ms": 948
+    },
+    {
+      "request": {
+        "industry": "法律服务",
+        "confirmed": {},
+        "recent": [
+          {
+            "field": "main_products",
+            "question": "您主要提供哪些具体的法律服务？",
+            "selected": [
+              "刑事辩护"
+            ],
+            "text": "",
+            "skipped": false
+          }
+        ],
+        "skipped": [],
+        "current": {
+          "field": "main_products",
+          "question": "您主要提供哪些具体的法律服务？",
+          "skipped": false,
+          "words": {
+            "S1": "刑事辩护"
+          }
+        },
+        "ask_next": "main_products",
+        "focus": null,
+        "ask_next_once_products": "feature_details",
+        "repair": "目前只有主营，请询问一个具体经营做法或产品差异；如不方便可跳过。",
+        "retained_candidates": [
+          {
+            "field": "main_products",
+            "text": "刑事辩护"
+          }
+        ]
+      },
+      "at": 1798507743.9759712,
+      "ok": true,
+      "raw": "{\"candidates\":[{\"field\":\"brand_features\",\"text\":\"刑事辩护\",\"basis\":\"S1\",\"applies_to\":\"刑事辩护\"}],\"question\":{\"field\":\"brand_features\",\"text\":\"您提供刑事辩护服务时，主要采用哪种方式？\",\"choices\":[\"线上咨询\",\"线下面谈\",\"混合模式\"],\"multiple\":true,\"why\":\"已有主营，需了解具体经营做法\"}}",
+      "usage": {
+        "completion_tokens": 72,
+        "prompt_tokens": 732,
+        "total_tokens": 804
+      },
+      "model": "Qwen3.5-4B-Q5_K_M",
+      "latency_ms": 2196
+    },
+    {
+      "request": {
+        "industry": "法律服务",
+        "confirmed": {
+          "main_products": [
+            {
+              "id": "v_99aaf823a8d744e1",
+              "text": "刑事辩护"
+            }
+          ]
+        },
+        "recent": [
+          {
+            "field": "main_products",
+            "question": "您主要提供哪些具体的法律服务？",
+            "selected": [
+              "刑事辩护"
+            ],
+            "text": "",
+            "skipped": false
+          },
+          {
+            "field": "brand_features",
+            "question": "您提供刑事辩护服务时，主要采用哪种方式？",
+            "selected": [],
+            "text": "",
+            "skipped": true
+          }
+        ],
+        "skipped": [
+          "brand_features"
+        ],
+        "current": {
+          "field": "brand_features",
+          "question": "您提供刑事辩护服务时，主要采用哪种方式？",
+          "skipped": true,
+          "words": {}
+        },
+        "ask_next": "feature_details",
+        "focus": null
+      },
+      "at": 1798507746.173388,
+      "ok": true,
+      "raw": "{\"candidates\":[],\"question\":{\"field\":\"brand_features\",\"text\":\"您提供刑事辩护服务时，主要采用哪种方式？\",\"choices\":[],\"multiple\":false,\"why\":\"商家已跳过该问题，需重新询问以获取品牌特点信息\"}}",
+      "usage": {
+        "completion_tokens": 50,
+        "prompt_tokens": 749,
+        "total_tokens": 799
+      },
+      "model": "Qwen3.5-4B-Q5_K_M",
+      "latency_ms": 1408
+    },
+    {
+      "request": {
+        "industry": "法律服务",
+        "confirmed": {
+          "main_products": [
+            {
+              "id": "v_99aaf823a8d744e1",
+              "text": "刑事辩护"
+            }
+          ]
+        },
+        "recent": [
+          {
+            "field": "main_products",
+            "question": "您主要提供哪些具体的法律服务？",
+            "selected": [
+              "刑事辩护"
+            ],
+            "text": "",
+            "skipped": false
+          },
+          {
+            "field": "brand_features",
+            "question": "您提供刑事辩护服务时，主要采用哪种方式？",
+            "selected": [],
+            "text": "",
+            "skipped": true
+          }
+        ],
+        "skipped": [
+          "brand_features"
+        ],
+        "current": {
+          "field": "brand_features",
+          "question": "您提供刑事辩护服务时，主要采用哪种方式？",
+          "skipped": true,
+          "words": {}
+        },
+        "ask_next": "feature_details",
+        "focus": null,
+        "repair": "字段 brand_features 商家已经跳过，不要再问，换一个方向或结束",
+        "retained_candidates": []
+      },
+      "at": 1798507747.5809488,
+      "ok": true,
+      "raw": "{\"candidates\":[],\"question\":null}",
+      "usage": {
+        "completion_tokens": 9,
+        "prompt_tokens": 776,
+        "total_tokens": 785
+      },
+      "model": "Qwen3.5-4B-Q5_K_M",
+      "latency_ms": 447
+    }
+  ],
+  "decisions": [
+    {
+      "id": "v_99aaf823a8d744e1",
+      "field": "main_products",
+      "text": "刑事辩护",
+      "applies_to": "",
+      "basis": "刑事辩护",
+      "verdict": "supported"
+    },
+    {
+      "id": "v_9f43cb3ca6f144a3",
+      "field": "brand_features",
+      "text": "刑事辩护",
+      "applies_to": "刑事辩护",
+      "basis": "刑事辩护",
+      "verdict": "unsupported"
+    }
+  ],
+  "result": {
+    "fields": [
+      {
+        "key": "name",
+        "label": "公司名称",
+        "required": true,
+        "text": "正衡律师事务所",
+        "status": "confirmed",
+        "pending": [],
+        "values": [],
+        "shared": false
+      },
+      {
+        "key": "industry",
+        "label": "所属行业",
+        "required": true,
+        "text": "法律服务",
+        "status": "confirmed",
+        "pending": [],
+        "values": [],
+        "shared": false
+      },
+      {
+        "key": "company_address",
+        "label": "公司地址",
+        "required": true,
+        "text": "厦门市思明区湖滨东路某写字楼",
+        "status": "confirmed",
+        "pending": [],
+        "values": [],
+        "shared": false
+      },
+      {
+        "key": "main_products",
+        "label": "主营产品",
+        "required": true,
+        "text": "刑事辩护",
+        "status": "confirmed",
+        "pending": [],
+        "values": [
+          {
+            "id": "v_99aaf823a8d744e1",
+            "text": "刑事辩护",
+            "applies_to": "",
+            "basis": "刑事辩护",
+            "source": "model",
+            "edited": false
+          }
+        ],
+        "shared": false
+      },
+      {
+        "key": "brand_features",
+        "label": "品牌特点",
+        "required": true,
+        "text": "",
+        "status": "empty",
+        "pending": [],
+        "values": [],
+        "shared": false
+      },
+      {
+        "key": "feature_details",
+        "label": "特点详情",
+        "required": false,
+        "text": "",
+        "status": "empty",
+        "pending": [],
+        "values": [],
+        "shared": false
+      },
+      {
+        "key": "average_order_value",
+        "label": "客单价",
+        "required": false,
+        "text": "",
+        "status": "empty",
+        "pending": [],
+        "values": [],
+        "shared": false
+      },
+      {
+        "key": "target_customers",
+        "label": "客户类型",
+        "required": false,
+        "text": "",
+        "status": "empty",
+        "pending": [],
+        "values": [],
+        "shared": false
+      },
+      {
+        "key": "brand_positioning",
+        "label": "品牌定位",
+        "required": false,
+        "text": "",
+        "status": "empty",
+        "pending": [],
+        "values": [],
+        "shared": false
+      }
+    ],
+    "missing_required": [
+      "品牌特点"
+    ],
+    "pending_count": 0,
+    "finished": true
+  },
+  "export_shared": {
+    "schema": "geo-agent brand form (nine string fields)",
+    "fields": {
+      "name": "",
+      "industry": "",
+      "company_address": "",
+      "main_products": "",
+      "brand_features": "",
+      "feature_details": "",
+      "average_order_value": "",
+      "target_customers": "",
+      "brand_positioning": ""
+    },
+    "facts_key_map": {
+      "name": "name",
+      "industry": "industry",
+      "company_address": "address",
+      "main_products": "products",
+      "brand_features": "features",
+      "feature_details": "details",
+      "average_order_value": "price",
+      "target_customers": "target",
+      "brand_positioning": "positioning"
+    },
+    "compatible_with_geo_form": false,
+    "missing_required": [
+      "公司名称",
+      "所属行业",
+      "公司地址",
+      "主营产品",
+      "品牌特点"
+    ],
+    "issues": [],
+    "withheld_fields": [
+      "name",
+      "industry",
+      "company_address",
+      "main_products"
+    ],
+    "unconfirmed_values_excluded": 0,
+    "note": "仅包含已确认且已允许用于写作的字段；未确认候选、已拒绝和已移除的旧值均不导出。"
+  },
+  "export_all_confirmed": {
+    "schema": "geo-agent brand form (nine string fields)",
+    "fields": {
+      "name": "正衡律师事务所",
+      "industry": "法律服务",
+      "company_address": "厦门市思明区湖滨东路某写字楼",
+      "main_products": "刑事辩护",
+      "brand_features": "",
+      "feature_details": "",
+      "average_order_value": "",
+      "target_customers": "",
+      "brand_positioning": ""
+    },
+    "facts_key_map": {
+      "name": "name",
+      "industry": "industry",
+      "company_address": "address",
+      "main_products": "products",
+      "brand_features": "features",
+      "feature_details": "details",
+      "average_order_value": "price",
+      "target_customers": "target",
+      "brand_positioning": "positioning"
+    },
+    "compatible_with_geo_form": false,
+    "missing_required": [
+      "品牌特点"
+    ],
+    "issues": [],
+    "withheld_fields": [],
+    "unconfirmed_values_excluded": 0,
+    "note": "仅包含已确认且已允许用于写作的字段；未确认候选、已拒绝和已移除的旧值均不导出。"
+  },
+  "metrics": {
+    "turns": 2,
+    "answered": 2,
+    "skipped": 1,
+    "typed_chars": 0,
+    "clicks": 1,
+    "calls": 5,
+    "repairs": 2,
+    "model_ms": 6603,
+    "wall_ms": 6603,
+    "candidates": 2,
+    "confirmed": 1,
+    "partial": 0,
+    "unsupported": 1
+  }
+}

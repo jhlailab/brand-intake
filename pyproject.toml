@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "brand-intake"
-version = "1.0.0"
+version = "3.0.0"
 description = "Independent local, evidence-backed merchant information intake"
 readme = "README.md"
 requires-python = ">=3.11"

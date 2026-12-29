@@ -1,0 +1,470 @@
+{
+  "case": "machine",
+  "label": "机械加工：加工与安装",
+  "holdout": false,
+  "completed_by_model": true,
+  "state": {
+    "schema_version": "3.0",
+    "id": "i_5edc6525d0bb45ae",
+    "base": {
+      "name": "精达机械加工厂",
+      "industry": "机械加工",
+      "industry_source": "custom",
+      "address": "东莞市长安镇某工业区",
+      "address_note": "",
+      "hints": ""
+    },
+    "values": [
+      {
+        "id": "v_4bb2ffbb5b1f4298",
+        "field": "main_products",
+        "text": "来料加工",
+        "applies_to": "",
+        "status": "confirmed",
+        "source": "model",
+        "basis": "做来料加工，也做设备安装",
+        "replaces": "",
+        "needs_scope": false,
+        "edited": false,
+        "at": "2026-12-29T01:29:34.285416+00:00"
+      },
+      {
+        "id": "v_7621a1f70d284d27",
+        "field": "main_products",
+        "text": "设备安装",
+        "applies_to": "",
+        "status": "confirmed",
+        "source": "model",
+        "basis": "做来料加工，也做设备安装",
+        "replaces": "",
+        "needs_scope": false,
+        "edited": false,
+        "at": "2026-12-29T01:29:34.285416+00:00"
+      },
+      {
+        "id": "v_24bc42ab1fb64101",
+        "field": "brand_features",
+        "text": "做来料加工",
+        "applies_to": "",
+        "status": "rejected",
+        "source": "model",
+        "basis": "做来料加工，也做设备安装",
+        "replaces": "",
+        "needs_scope": false,
+        "edited": false,
+        "at": "2026-12-29T01:29:34.285416+00:00"
+      },
+      {
+        "id": "v_2f031a23dbfc4bdf",
+        "field": "brand_features",
+        "text": "做设备安装",
+        "applies_to": "",
+        "status": "rejected",
+        "source": "model",
+        "basis": "做来料加工，也做设备安装",
+        "replaces": "",
+        "needs_scope": false,
+        "edited": false,
+        "at": "2026-12-29T01:29:34.285416+00:00"
+      }
+    ],
+    "turns": [
+      {
+        "n": 1,
+        "field": "main_products",
+        "question": "您店铺主要销售哪些具体的机械加工产品？",
+        "choices": [
+          "金属零件",
+          "机械配件",
+          "模具"
+        ],
+        "multiple": true,
+        "why": "当前资料仅提及行业大类，未明确具体主营产品名称，需先确认主营范围。",
+        "selected": [],
+        "text": "做来料加工，也做设备安装",
+        "skipped": false,
+        "processed": true,
+        "candidates": [
+          "v_4bb2ffbb5b1f4298",
+          "v_7621a1f70d284d27",
+          "v_24bc42ab1fb64101",
+          "v_2f031a23dbfc4bdf"
+        ],
+        "notes": [],
+        "raw": "{\"candidates\":[{\"field\":\"main_products\",\"text\":\"来料加工\",\"basis\":\"S1\"},{\"field\":\"main_products\",\"text\":\"设备安装\",\"basis\":\"S1\"},{\"field\":\"brand_features\",\"text\":\"做来料加工\",\"basis\":\"S1\"},{\"field\":\"brand_features\",\"text\":\"做设备安装\",\"basis\":\"S1\"}],\"question\":null}",
+        "repairs": [
+          "字段 main_products 已经问过，请换一个没问过的字段，或写 null 结束"
+        ],
+        "error": "",
+        "model": "Qwen3.5-4B-Q5_K_M",
+        "latency_ms": 1766,
+        "calls": 2,
+        "at": "2026-12-29T01:29:31.478965+00:00"
+      }
+    ],
+    "skipped": [],
+    "shared": [],
+    "finished": true,
+    "error": "",
+    "model": "Qwen3.5-4B-Q5_K_M",
+    "created": "2026-12-29T01:29:30.000546+00:00",
+    "updated": "2026-12-29T01:29:30.000546+00:00"
+  },
+  "calls": [
+    {
+      "request": {
+        "industry": "机械加工",
+        "confirmed": {},
+        "recent": [],
+        "skipped": [],
+        "current": null,
+        "ask_next": "main_products",
+        "focus": null,
+        "ask_next_once_products": "feature_details"
+      },
+      "at": 1798507770.0005465,
+      "ok": true,
+      "raw": "{\"candidates\":[],\"question\":{\"field\":\"main_products\",\"text\":\"您店铺主要销售哪些具体的机械加工产品？\",\"choices\":[\"金属零件\",\"机械配件\",\"模具\",\"其他\"],\"multiple\":true,\"why\":\"当前资料仅提及行业大类，未明确具体主营产品名称，需先确认主营范围。\"}}",
+      "usage": {
+        "completion_tokens": 62,
+        "prompt_tokens": 621,
+        "total_tokens": 683
+      },
+      "model": "Qwen3.5-4B-Q5_K_M",
+      "latency_ms": 1479
+    },
+    {
+      "request": {
+        "industry": "机械加工",
+        "confirmed": {},
+        "recent": [
+          {
+            "field": "main_products",
+            "question": "您店铺主要销售哪些具体的机械加工产品？",
+            "selected": [],
+            "text": "做来料加工，也做设备安装",
+            "skipped": false
+          }
+        ],
+        "skipped": [],
+        "current": {
+          "field": "main_products",
+          "question": "您店铺主要销售哪些具体的机械加工产品？",
+          "skipped": false,
+          "words": {
+            "S1": "做来料加工，也做设备安装"
+          }
+        },
+        "ask_next": "main_products",
+        "focus": null,
+        "ask_next_once_products": "feature_details"
+      },
+      "at": 1798507771.479966,
+      "ok": true,
+      "raw": "{\"candidates\":[{\"field\":\"main_products\",\"text\":\"来料加工\",\"basis\":\"S1\"},{\"field\":\"main_products\",\"text\":\"设备安装\",\"basis\":\"S1\"},{\"field\":\"brand_features\",\"text\":\"做来料加工\",\"basis\":\"S1\"},{\"field\":\"brand_features\",\"text\":\"做设备安装\",\"basis\":\"S1\"}],\"question\":{\"field\":\"main_products\",\"text\":\"您店铺主要销售哪些具体的机械加工产品？\",\"choices\":[\"来料加工\",\"设备安装\",\"其他\"],\"multiple\":true,\"why\":\"需明确主营产品以区分来料加工与设备安装的侧重点\"}}",
+      "usage": {
+        "completion_tokens": 117,
+        "prompt_tokens": 707,
+        "total_tokens": 824
+      },
+      "model": "Qwen3.5-4B-Q5_K_M",
+      "latency_ms": 2805
+    },
+    {
+      "request": {
+        "industry": "机械加工",
+        "confirmed": {},
+        "recent": [
+          {
+            "field": "main_products",
+            "question": "您店铺主要销售哪些具体的机械加工产品？",
+            "selected": [],
+            "text": "做来料加工，也做设备安装",
+            "skipped": false
+          }
+        ],
+        "skipped": [],
+        "current": {
+          "field": "main_products",
+          "question": "您店铺主要销售哪些具体的机械加工产品？",
+          "skipped": false,
+          "words": {
+            "S1": "做来料加工，也做设备安装"
+          }
+        },
+        "ask_next": "main_products",
+        "focus": null,
+        "ask_next_once_products": "feature_details",
+        "repair": "字段 main_products 已经问过，请换一个没问过的字段，或写 null 结束",
+        "retained_candidates": [
+          {
+            "field": "main_products",
+            "text": "来料加工"
+          },
+          {
+            "field": "main_products",
+            "text": "设备安装"
+          },
+          {
+            "field": "brand_features",
+            "text": "做来料加工"
+          },
+          {
+            "field": "brand_features",
+            "text": "做设备安装"
+          }
+        ]
+      },
+      "at": 1798507774.2854161,
+      "ok": true,
+      "raw": "{\"candidates\":[{\"field\":\"main_products\",\"text\":\"来料加工\",\"basis\":\"S1\"},{\"field\":\"main_products\",\"text\":\"设备安装\",\"basis\":\"S1\"},{\"field\":\"brand_features\",\"text\":\"做来料加工\",\"basis\":\"S1\"},{\"field\":\"brand_features\",\"text\":\"做设备安装\",\"basis\":\"S1\"}],\"question\":null}",
+      "usage": {
+        "completion_tokens": 71,
+        "prompt_tokens": 795,
+        "total_tokens": 866
+      },
+      "model": "Qwen3.5-4B-Q5_K_M",
+      "latency_ms": 1766
+    }
+  ],
+  "decisions": [
+    {
+      "id": "v_4bb2ffbb5b1f4298",
+      "field": "main_products",
+      "text": "来料加工",
+      "applies_to": "",
+      "basis": "做来料加工，也做设备安装",
+      "verdict": "supported"
+    },
+    {
+      "id": "v_7621a1f70d284d27",
+      "field": "main_products",
+      "text": "设备安装",
+      "applies_to": "",
+      "basis": "做来料加工，也做设备安装",
+      "verdict": "supported"
+    },
+    {
+      "id": "v_24bc42ab1fb64101",
+      "field": "brand_features",
+      "text": "做来料加工",
+      "applies_to": "",
+      "basis": "做来料加工，也做设备安装",
+      "verdict": "unsupported"
+    },
+    {
+      "id": "v_2f031a23dbfc4bdf",
+      "field": "brand_features",
+      "text": "做设备安装",
+      "applies_to": "",
+      "basis": "做来料加工，也做设备安装",
+      "verdict": "unsupported"
+    }
+  ],
+  "result": {
+    "fields": [
+      {
+        "key": "name",
+        "label": "公司名称",
+        "required": true,
+        "text": "精达机械加工厂",
+        "status": "confirmed",
+        "pending": [],
+        "values": [],
+        "shared": false
+      },
+      {
+        "key": "industry",
+        "label": "所属行业",
+        "required": true,
+        "text": "机械加工",
+        "status": "confirmed",
+        "pending": [],
+        "values": [],
+        "shared": false
+      },
+      {
+        "key": "company_address",
+        "label": "公司地址",
+        "required": true,
+        "text": "东莞市长安镇某工业区",
+        "status": "confirmed",
+        "pending": [],
+        "values": [],
+        "shared": false
+      },
+      {
+        "key": "main_products",
+        "label": "主营产品",
+        "required": true,
+        "text": "来料加工、设备安装",
+        "status": "confirmed",
+        "pending": [],
+        "values": [
+          {
+            "id": "v_4bb2ffbb5b1f4298",
+            "text": "来料加工",
+            "applies_to": "",
+            "basis": "做来料加工，也做设备安装",
+            "source": "model",
+            "edited": false
+          },
+          {
+            "id": "v_7621a1f70d284d27",
+            "text": "设备安装",
+            "applies_to": "",
+            "basis": "做来料加工，也做设备安装",
+            "source": "model",
+            "edited": false
+          }
+        ],
+        "shared": false
+      },
+      {
+        "key": "brand_features",
+        "label": "品牌特点",
+        "required": true,
+        "text": "",
+        "status": "empty",
+        "pending": [],
+        "values": [],
+        "shared": false
+      },
+      {
+        "key": "feature_details",
+        "label": "特点详情",
+        "required": false,
+        "text": "",
+        "status": "empty",
+        "pending": [],
+        "values": [],
+        "shared": false
+      },
+      {
+        "key": "average_order_value",
+        "label": "客单价",
+        "required": false,
+        "text": "",
+        "status": "empty",
+        "pending": [],
+        "values": [],
+        "shared": false
+      },
+      {
+        "key": "target_customers",
+        "label": "客户类型",
+        "required": false,
+        "text": "",
+        "status": "empty",
+        "pending": [],
+        "values": [],
+        "shared": false
+      },
+      {
+        "key": "brand_positioning",
+        "label": "品牌定位",
+        "required": false,
+        "text": "",
+        "status": "empty",
+        "pending": [],
+        "values": [],
+        "shared": false
+      }
+    ],
+    "missing_required": [
+      "品牌特点"
+    ],
+    "pending_count": 0,
+    "finished": true
+  },
+  "export_shared": {
+    "schema": "geo-agent brand form (nine string fields)",
+    "fields": {
+      "name": "",
+      "industry": "",
+      "company_address": "",
+      "main_products": "",
+      "brand_features": "",
+      "feature_details": "",
+      "average_order_value": "",
+      "target_customers": "",
+      "brand_positioning": ""
+    },
+    "facts_key_map": {
+      "name": "name",
+      "industry": "industry",
+      "company_address": "address",
+      "main_products": "products",
+      "brand_features": "features",
+      "feature_details": "details",
+      "average_order_value": "price",
+      "target_customers": "target",
+      "brand_positioning": "positioning"
+    },
+    "compatible_with_geo_form": false,
+    "missing_required": [
+      "公司名称",
+      "所属行业",
+      "公司地址",
+      "主营产品",
+      "品牌特点"
+    ],
+    "issues": [],
+    "withheld_fields": [
+      "name",
+      "industry",
+      "company_address",
+      "main_products"
+    ],
+    "unconfirmed_values_excluded": 0,
+    "note": "仅包含已确认且已允许用于写作的字段；未确认候选、已拒绝和已移除的旧值均不导出。"
+  },
+  "export_all_confirmed": {
+    "schema": "geo-agent brand form (nine string fields)",
+    "fields": {
+      "name": "精达机械加工厂",
+      "industry": "机械加工",
+      "company_address": "东莞市长安镇某工业区",
+      "main_products": "来料加工、设备安装",
+      "brand_features": "",
+      "feature_details": "",
+      "average_order_value": "",
+      "target_customers": "",
+      "brand_positioning": ""
+    },
+    "facts_key_map": {
+      "name": "name",
+      "industry": "industry",
+      "company_address": "address",
+      "main_products": "products",
+      "brand_features": "features",
+      "feature_details": "details",
+      "average_order_value": "price",
+      "target_customers": "target",
+      "brand_positioning": "positioning"
+    },
+    "compatible_with_geo_form": false,
+    "missing_required": [
+      "品牌特点"
+    ],
+    "issues": [],
+    "withheld_fields": [],
+    "unconfirmed_values_excluded": 0,
+    "note": "仅包含已确认且已允许用于写作的字段；未确认候选、已拒绝和已移除的旧值均不导出。"
+  },
+  "metrics": {
+    "turns": 1,
+    "answered": 1,
+    "skipped": 0,
+    "typed_chars": 12,
+    "clicks": 0,
+    "calls": 3,
+    "repairs": 1,
+    "model_ms": 6050,
+    "wall_ms": 6051,
+    "candidates": 4,
+    "confirmed": 2,
+    "partial": 0,
+    "unsupported": 2
+  }
+}

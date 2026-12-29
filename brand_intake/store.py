@@ -68,6 +68,9 @@ class Store:
         Profile.model_validate(data)
         atomic_json(self.path(profile.id), data)
 
+    def delete(self, sid: str):
+        self.path(sid).unlink(missing_ok=True)
+
     @contextmanager
     def locked(self, sid: str):
         try:

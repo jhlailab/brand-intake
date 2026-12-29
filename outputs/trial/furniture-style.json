@@ -1,0 +1,106 @@
+{
+  "schema_version": "1.0",
+  "brand": {
+    "id": "brand_4475b8727df24359",
+    "name": "松果家居"
+  },
+  "businesses": [
+    {
+      "id": "b_a5980cec7ba34d6f",
+      "name": "桌子"
+    },
+    {
+      "id": "b_e3197b52aafc4f34",
+      "name": "椅子"
+    },
+    {
+      "id": "b_845fce839c854411",
+      "name": "床"
+    },
+    {
+      "id": "b_cfd479b9d0ee40c0",
+      "name": "沙发"
+    }
+  ],
+  "facts": [
+    {
+      "id": "f_6b3809f8032e404f",
+      "scope": "brand",
+      "label": "所属行业",
+      "value": "家具零售",
+      "qualifiers": {},
+      "kind": "other",
+      "revision": 1,
+      "business_name": null,
+      "source_ids": [
+        "u_fede31ca4bbc4d04"
+      ]
+    },
+    {
+      "id": "f_94dd51eaa42a48a7",
+      "scope": "b_a5980cec7ba34d6f",
+      "label": "经营项目",
+      "value": "桌子",
+      "qualifiers": {},
+      "kind": "other",
+      "revision": 1,
+      "business_name": "桌子",
+      "source_ids": [
+        "u_61a1a95851484d1c"
+      ]
+    },
+    {
+      "id": "f_776fdf38cf3d4640",
+      "scope": "b_e3197b52aafc4f34",
+      "label": "经营项目",
+      "value": "椅子",
+      "qualifiers": {},
+      "kind": "other",
+      "revision": 1,
+      "business_name": "椅子",
+      "source_ids": [
+        "u_61a1a95851484d1c"
+      ]
+    },
+    {
+      "id": "f_a7ddbe37e4b046f9",
+      "scope": "b_845fce839c854411",
+      "label": "经营项目",
+      "value": "床",
+      "qualifiers": {},
+      "kind": "other",
+      "revision": 1,
+      "business_name": "床",
+      "source_ids": [
+        "u_61a1a95851484d1c"
+      ]
+    },
+    {
+      "id": "f_aee6311f5ff7489b",
+      "scope": "b_cfd479b9d0ee40c0",
+      "label": "经营项目",
+      "value": "沙发",
+      "qualifiers": {},
+      "kind": "other",
+      "revision": 1,
+      "business_name": "沙发",
+      "source_ids": [
+        "u_61a1a95851484d1c"
+      ]
+    },
+    {
+      "id": "f_d5c4bcfe2e0247e3",
+      "scope": "b_a5980cec7ba34d6f",
+      "label": "可选类型",
+      "value": "中式、欧式",
+      "qualifiers": {},
+      "kind": "other",
+      "revision": 1,
+      "business_name": "桌子",
+      "source_ids": [
+        "u_1d148c44e083459e"
+      ]
+    }
+  ],
+  "questions": []
+}

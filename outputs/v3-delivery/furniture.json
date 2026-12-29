@@ -1,0 +1,643 @@
+{
+  "case": "furniture",
+  "label": "家具店：多产品、风格与定制",
+  "holdout": false,
+  "completed_by_model": true,
+  "state": {
+    "schema_version": "3.0",
+    "id": "i_b04f79125f3e4036",
+    "base": {
+      "name": "木语家居",
+      "industry": "家具店",
+      "industry_source": "custom",
+      "address": "广东省佛山市顺德区乐从镇家具城二楼",
+      "address_note": "",
+      "hints": ""
+    },
+    "values": [
+      {
+        "id": "v_1b23d2e227bf4d8e",
+        "field": "main_products",
+        "text": "餐桌椅",
+        "applies_to": "",
+        "status": "confirmed",
+        "source": "model",
+        "basis": "餐桌椅",
+        "replaces": "",
+        "needs_scope": false,
+        "edited": false,
+        "at": "2026-12-29T01:28:58.131104+00:00"
+      },
+      {
+        "id": "v_7d486563a7014c33",
+        "field": "main_products",
+        "text": "床",
+        "applies_to": "",
+        "status": "confirmed",
+        "source": "model",
+        "basis": "床",
+        "replaces": "",
+        "needs_scope": false,
+        "edited": false,
+        "at": "2026-12-29T01:28:58.131104+00:00"
+      },
+      {
+        "id": "v_7485c77a412641f3",
+        "field": "brand_features",
+        "text": "餐桌椅",
+        "applies_to": "",
+        "status": "confirmed",
+        "source": "model",
+        "basis": "餐桌椅",
+        "replaces": "",
+        "needs_scope": false,
+        "edited": false,
+        "at": "2026-12-29T01:29:00.284599+00:00"
+      },
+      {
+        "id": "v_06e39a227d8141b1",
+        "field": "brand_features",
+        "text": "床",
+        "applies_to": "",
+        "status": "confirmed",
+        "source": "model",
+        "basis": "床",
+        "replaces": "",
+        "needs_scope": false,
+        "edited": false,
+        "at": "2026-12-29T01:29:00.284599+00:00"
+      },
+      {
+        "id": "v_658efc3361344d08",
+        "field": "feature_details",
+        "text": "床都是成品",
+        "applies_to": "",
+        "status": "confirmed",
+        "source": "model",
+        "basis": "床都是成品，餐桌可以按尺寸做",
+        "replaces": "",
+        "needs_scope": false,
+        "edited": false,
+        "at": "2026-12-29T01:29:01.423007+00:00"
+      },
+      {
+        "id": "v_5bf1f725e38c415a",
+        "field": "feature_details",
+        "text": "餐桌可以按尺寸做",
+        "applies_to": "",
+        "status": "confirmed",
+        "source": "model",
+        "basis": "床都是成品，餐桌可以按尺寸做",
+        "replaces": "",
+        "needs_scope": false,
+        "edited": false,
+        "at": "2026-12-29T01:29:01.423007+00:00"
+      }
+    ],
+    "turns": [
+      {
+        "n": 1,
+        "field": "main_products",
+        "question": "您店铺主要销售哪些家具品类？",
+        "choices": [
+          "沙发",
+          "餐桌椅",
+          "床",
+          "衣柜"
+        ],
+        "multiple": true,
+        "why": "当前资料仅标注行业为家具店，未明确具体主营品类，需先确认核心产品范围。",
+        "selected": [
+          "餐桌椅",
+          "床"
+        ],
+        "text": "",
+        "skipped": false,
+        "processed": true,
+        "candidates": [
+          "v_1b23d2e227bf4d8e",
+          "v_7d486563a7014c33",
+          "v_7485c77a412641f3",
+          "v_06e39a227d8141b1"
+        ],
+        "notes": [],
+        "raw": "{\"candidates\":[{\"field\":\"brand_features\",\"text\":\"餐桌椅\",\"basis\":\"S1\"},{\"field\":\"brand_features\",\"text\":\"床\",\"basis\":\"S2\"}],\"question\":{\"field\":\"brand_features\",\"text\":\"您店铺在家具品类上的具体经营特点是什么？\",\"choices\":[\"只做餐桌椅\",\"只做床\",\"两者都做\",\"其他\"],\"multiple\":true,\"why\":\"主营已明确，需了解具体经营特点\"}}",
+        "repairs": [
+          "目前只有主营，请询问一个具体经营做法或产品差异；如不方便可跳过。"
+        ],
+        "error": "",
+        "model": "Qwen3.5-4B-Q5_K_M",
+        "latency_ms": 2153,
+        "calls": 2,
+        "at": "2026-12-29T01:28:57.148602+00:00"
+      },
+      {
+        "n": 2,
+        "field": "brand_features",
+        "question": "您店铺在家具品类上的具体经营特点是什么？",
+        "choices": [
+          "只做餐桌椅",
+          "只做床",
+          "两者都做"
+        ],
+        "multiple": true,
+        "why": "主营已明确，需了解具体经营特点",
+        "selected": [],
+        "text": "床都是成品，餐桌可以按尺寸做",
+        "skipped": false,
+        "processed": true,
+        "candidates": [
+          "v_658efc3361344d08",
+          "v_5bf1f725e38c415a"
+        ],
+        "notes": [],
+        "raw": "{\"candidates\":[{\"field\":\"feature_details\",\"text\":\"床都是成品\",\"basis\":\"S1\"},{\"field\":\"feature_details\",\"text\":\"餐桌可以按尺寸做\",\"basis\":\"S1\"}],\"question\":null}",
+        "repairs": [],
+        "error": "",
+        "model": "Qwen3.5-4B-Q5_K_M",
+        "latency_ms": 1137,
+        "calls": 1,
+        "at": "2026-12-29T01:29:00.284599+00:00"
+      }
+    ],
+    "skipped": [],
+    "shared": [],
+    "finished": true,
+    "error": "",
+    "model": "Qwen3.5-4B-Q5_K_M",
+    "created": "2026-12-29T01:28:55.606520+00:00",
+    "updated": "2026-12-29T01:28:55.606520+00:00"
+  },
+  "calls": [
+    {
+      "request": {
+        "industry": "家具店",
+        "confirmed": {},
+        "recent": [],
+        "skipped": [],
+        "current": null,
+        "ask_next": "main_products",
+        "focus": null,
+        "ask_next_once_products": "feature_details"
+      },
+      "at": 1798507735.6065202,
+      "ok": true,
+      "raw": "{\"candidates\":[],\"question\":{\"field\":\"main_products\",\"text\":\"您店铺主要销售哪些家具品类？\",\"choices\":[\"沙发\",\"餐桌椅\",\"床\",\"衣柜\",\"其他\"],\"multiple\":true,\"why\":\"当前资料仅标注行业为家具店，未明确具体主营品类，需先确认核心产品范围。\"}}",
+      "usage": {
+        "completion_tokens": 65,
+        "prompt_tokens": 622,
+        "total_tokens": 687
+      },
+      "model": "Qwen3.5-4B-Q5_K_M",
+      "latency_ms": 1542
+    },
+    {
+      "request": {
+        "industry": "家具店",
+        "confirmed": {},
+        "recent": [
+          {
+            "field": "main_products",
+            "question": "您店铺主要销售哪些家具品类？",
+            "selected": [
+              "餐桌椅",
+              "床"
+            ],
+            "text": "",
+            "skipped": false
+          }
+        ],
+        "skipped": [],
+        "current": {
+          "field": "main_products",
+          "question": "您店铺主要销售哪些家具品类？",
+          "skipped": false,
+          "words": {
+            "S1": "餐桌椅",
+            "S2": "床"
+          }
+        },
+        "ask_next": "main_products",
+        "focus": null,
+        "ask_next_once_products": "feature_details"
+      },
+      "at": 1798507737.148602,
+      "ok": true,
+      "raw": "{\"candidates\":[{\"field\":\"main_products\",\"text\":\"餐桌椅\",\"basis\":\"S1\"},{\"field\":\"main_products\",\"text\":\"床\",\"basis\":\"S2\"}],\"question\":null}",
+      "usage": {
+        "completion_tokens": 38,
+        "prompt_tokens": 704,
+        "total_tokens": 742
+      },
+      "model": "Qwen3.5-4B-Q5_K_M",
+      "latency_ms": 983
+    },
+    {
+      "request": {
+        "industry": "家具店",
+        "confirmed": {},
+        "recent": [
+          {
+            "field": "main_products",
+            "question": "您店铺主要销售哪些家具品类？",
+            "selected": [
+              "餐桌椅",
+              "床"
+            ],
+            "text": "",
+            "skipped": false
+          }
+        ],
+        "skipped": [],
+        "current": {
+          "field": "main_products",
+          "question": "您店铺主要销售哪些家具品类？",
+          "skipped": false,
+          "words": {
+            "S1": "餐桌椅",
+            "S2": "床"
+          }
+        },
+        "ask_next": "main_products",
+        "focus": null,
+        "ask_next_once_products": "feature_details",
+        "repair": "目前只有主营，请询问一个具体经营做法或产品差异；如不方便可跳过。",
+        "retained_candidates": [
+          {
+            "field": "main_products",
+            "text": "餐桌椅"
+          },
+          {
+            "field": "main_products",
+            "text": "床"
+          }
+        ]
+      },
+      "at": 1798507738.1321032,
+      "ok": true,
+      "raw": "{\"candidates\":[{\"field\":\"brand_features\",\"text\":\"餐桌椅\",\"basis\":\"S1\"},{\"field\":\"brand_features\",\"text\":\"床\",\"basis\":\"S2\"}],\"question\":{\"field\":\"brand_features\",\"text\":\"您店铺在家具品类上的具体经营特点是什么？\",\"choices\":[\"只做餐桌椅\",\"只做床\",\"两者都做\",\"其他\"],\"multiple\":true,\"why\":\"主营已明确，需了解具体经营特点\"}}",
+      "usage": {
+        "completion_tokens": 85,
+        "prompt_tokens": 761,
+        "total_tokens": 846
+      },
+      "model": "Qwen3.5-4B-Q5_K_M",
+      "latency_ms": 2153
+    },
+    {
+      "request": {
+        "industry": "家具店",
+        "confirmed": {
+          "main_products": [
+            {
+              "id": "v_1b23d2e227bf4d8e",
+              "text": "餐桌椅"
+            },
+            {
+              "id": "v_7d486563a7014c33",
+              "text": "床"
+            }
+          ],
+          "brand_features": [
+            {
+              "id": "v_7485c77a412641f3",
+              "text": "餐桌椅"
+            },
+            {
+              "id": "v_06e39a227d8141b1",
+              "text": "床"
+            }
+          ]
+        },
+        "recent": [
+          {
+            "field": "main_products",
+            "question": "您店铺主要销售哪些家具品类？",
+            "selected": [
+              "餐桌椅",
+              "床"
+            ],
+            "text": "",
+            "skipped": false
+          },
+          {
+            "field": "brand_features",
+            "question": "您店铺在家具品类上的具体经营特点是什么？",
+            "selected": [],
+            "text": "床都是成品，餐桌可以按尺寸做",
+            "skipped": false
+          }
+        ],
+        "skipped": [],
+        "current": {
+          "field": "brand_features",
+          "question": "您店铺在家具品类上的具体经营特点是什么？",
+          "skipped": false,
+          "words": {
+            "S1": "床都是成品，餐桌可以按尺寸做"
+          }
+        },
+        "ask_next": "feature_details",
+        "focus": null
+      },
+      "at": 1798507740.284599,
+      "ok": true,
+      "raw": "{\"candidates\":[{\"field\":\"feature_details\",\"text\":\"床都是成品\",\"basis\":\"S1\"},{\"field\":\"feature_details\",\"text\":\"餐桌可以按尺寸做\",\"basis\":\"S1\"}],\"question\":null}",
+      "usage": {
+        "completion_tokens": 43,
+        "prompt_tokens": 870,
+        "total_tokens": 913
+      },
+      "model": "Qwen3.5-4B-Q5_K_M",
+      "latency_ms": 1137
+    }
+  ],
+  "decisions": [
+    {
+      "id": "v_1b23d2e227bf4d8e",
+      "field": "main_products",
+      "text": "餐桌椅",
+      "applies_to": "",
+      "basis": "餐桌椅",
+      "verdict": "supported"
+    },
+    {
+      "id": "v_7d486563a7014c33",
+      "field": "main_products",
+      "text": "床",
+      "applies_to": "",
+      "basis": "床",
+      "verdict": "supported"
+    },
+    {
+      "id": "v_7485c77a412641f3",
+      "field": "brand_features",
+      "text": "餐桌椅",
+      "applies_to": "",
+      "basis": "餐桌椅",
+      "verdict": "supported"
+    },
+    {
+      "id": "v_06e39a227d8141b1",
+      "field": "brand_features",
+      "text": "床",
+      "applies_to": "",
+      "basis": "床",
+      "verdict": "supported"
+    },
+    {
+      "id": "v_658efc3361344d08",
+      "field": "feature_details",
+      "text": "床都是成品",
+      "applies_to": "",
+      "basis": "床都是成品，餐桌可以按尺寸做",
+      "verdict": "supported"
+    },
+    {
+      "id": "v_5bf1f725e38c415a",
+      "field": "feature_details",
+      "text": "餐桌可以按尺寸做",
+      "applies_to": "",
+      "basis": "床都是成品，餐桌可以按尺寸做",
+      "verdict": "supported"
+    }
+  ],
+  "result": {
+    "fields": [
+      {
+        "key": "name",
+        "label": "公司名称",
+        "required": true,
+        "text": "木语家居",
+        "status": "confirmed",
+        "pending": [],
+        "values": [],
+        "shared": false
+      },
+      {
+        "key": "industry",
+        "label": "所属行业",
+        "required": true,
+        "text": "家具店",
+        "status": "confirmed",
+        "pending": [],
+        "values": [],
+        "shared": false
+      },
+      {
+        "key": "company_address",
+        "label": "公司地址",
+        "required": true,
+        "text": "广东省佛山市顺德区乐从镇家具城二楼",
+        "status": "confirmed",
+        "pending": [],
+        "values": [],
+        "shared": false
+      },
+      {
+        "key": "main_products",
+        "label": "主营产品",
+        "required": true,
+        "text": "餐桌椅、床",
+        "status": "confirmed",
+        "pending": [],
+        "values": [
+          {
+            "id": "v_1b23d2e227bf4d8e",
+            "text": "餐桌椅",
+            "applies_to": "",
+            "basis": "餐桌椅",
+            "source": "model",
+            "edited": false
+          },
+          {
+            "id": "v_7d486563a7014c33",
+            "text": "床",
+            "applies_to": "",
+            "basis": "床",
+            "source": "model",
+            "edited": false
+          }
+        ],
+        "shared": false
+      },
+      {
+        "key": "brand_features",
+        "label": "品牌特点",
+        "required": true,
+        "text": "餐桌椅、床",
+        "status": "confirmed",
+        "pending": [],
+        "values": [
+          {
+            "id": "v_7485c77a412641f3",
+            "text": "餐桌椅",
+            "applies_to": "",
+            "basis": "餐桌椅",
+            "source": "model",
+            "edited": false
+          },
+          {
+            "id": "v_06e39a227d8141b1",
+            "text": "床",
+            "applies_to": "",
+            "basis": "床",
+            "source": "model",
+            "edited": false
+          }
+        ],
+        "shared": false
+      },
+      {
+        "key": "feature_details",
+        "label": "特点详情",
+        "required": false,
+        "text": "床都是成品；餐桌可以按尺寸做",
+        "status": "confirmed",
+        "pending": [],
+        "values": [
+          {
+            "id": "v_658efc3361344d08",
+            "text": "床都是成品",
+            "applies_to": "",
+            "basis": "床都是成品，餐桌可以按尺寸做",
+            "source": "model",
+            "edited": false
+          },
+          {
+            "id": "v_5bf1f725e38c415a",
+            "text": "餐桌可以按尺寸做",
+            "applies_to": "",
+            "basis": "床都是成品，餐桌可以按尺寸做",
+            "source": "model",
+            "edited": false
+          }
+        ],
+        "shared": false
+      },
+      {
+        "key": "average_order_value",
+        "label": "客单价",
+        "required": false,
+        "text": "",
+        "status": "empty",
+        "pending": [],
+        "values": [],
+        "shared": false
+      },
+      {
+        "key": "target_customers",
+        "label": "客户类型",
+        "required": false,
+        "text": "",
+        "status": "empty",
+        "pending": [],
+        "values": [],
+        "shared": false
+      },
+      {
+        "key": "brand_positioning",
+        "label": "品牌定位",
+        "required": false,
+        "text": "",
+        "status": "empty",
+        "pending": [],
+        "values": [],
+        "shared": false
+      }
+    ],
+    "missing_required": [],
+    "pending_count": 0,
+    "finished": true
+  },
+  "export_shared": {
+    "schema": "geo-agent brand form (nine string fields)",
+    "fields": {
+      "name": "",
+      "industry": "",
+      "company_address": "",
+      "main_products": "",
+      "brand_features": "",
+      "feature_details": "",
+      "average_order_value": "",
+      "target_customers": "",
+      "brand_positioning": ""
+    },
+    "facts_key_map": {
+      "name": "name",
+      "industry": "industry",
+      "company_address": "address",
+      "main_products": "products",
+      "brand_features": "features",
+      "feature_details": "details",
+      "average_order_value": "price",
+      "target_customers": "target",
+      "brand_positioning": "positioning"
+    },
+    "compatible_with_geo_form": false,
+    "missing_required": [
+      "公司名称",
+      "所属行业",
+      "公司地址",
+      "主营产品",
+      "品牌特点"
+    ],
+    "issues": [],
+    "withheld_fields": [
+      "name",
+      "industry",
+      "company_address",
+      "main_products",
+      "brand_features",
+      "feature_details"
+    ],
+    "unconfirmed_values_excluded": 0,
+    "note": "仅包含已确认且已允许用于写作的字段；未确认候选、已拒绝和已移除的旧值均不导出。"
+  },
+  "export_all_confirmed": {
+    "schema": "geo-agent brand form (nine string fields)",
+    "fields": {
+      "name": "木语家居",
+      "industry": "家具店",
+      "company_address": "广东省佛山市顺德区乐从镇家具城二楼",
+      "main_products": "餐桌椅、床",
+      "brand_features": "餐桌椅、床",
+      "feature_details": "床都是成品；餐桌可以按尺寸做",
+      "average_order_value": "",
+      "target_customers": "",
+      "brand_positioning": ""
+    },
+    "facts_key_map": {
+      "name": "name",
+      "industry": "industry",
+      "company_address": "address",
+      "main_products": "products",
+      "brand_features": "features",
+      "feature_details": "details",
+      "average_order_value": "price",
+      "target_customers": "target",
+      "brand_positioning": "positioning"
+    },
+    "compatible_with_geo_form": true,
+    "missing_required": [],
+    "issues": [],
+    "withheld_fields": [],
+    "unconfirmed_values_excluded": 0,
+    "note": "仅包含已确认且已允许用于写作的字段；未确认候选、已拒绝和已移除的旧值均不导出。"
+  },
+  "metrics": {
+    "turns": 2,
+    "answered": 2,
+    "skipped": 0,
+    "typed_chars": 14,
+    "clicks": 2,
+    "calls": 4,
+    "repairs": 1,
+    "model_ms": 5815,
+    "wall_ms": 5816,
+    "candidates": 6,
+    "confirmed": 6,
+    "partial": 0,
+    "unsupported": 0
+  }
+}

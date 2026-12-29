@@ -27,10 +27,27 @@ class Record(BaseModel):
     model_config = ConfigDict(extra="forbid", strict=True, hide_input_in_errors=True)
 
 
+class AmapPoi(Record):
+    """Optional private metadata for a merchant-selected address."""
+    id: str = Field(default="", max_length=120)
+    name: Short
+    full_address: Short
+    address: str = Field(default="", max_length=240)
+    province: str = Field(default="", max_length=100)
+    city: str = Field(default="", max_length=100)
+    district: str = Field(default="", max_length=100)
+    business_area: str = Field(default="", max_length=240)
+    adcode: str = Field(default="", max_length=20)
+    longitude: str = Field(default="", max_length=24)
+    latitude: str = Field(default="", max_length=24)
+    category: str = Field(default="", max_length=240)
+
+
 class Brand(Record):
     id: str = Field(default_factory=lambda: uid("brand"))
     name: Short | None = None
     public: bool = False
+    poi: AmapPoi | None = None
 
 
 class UserInput(Record):
